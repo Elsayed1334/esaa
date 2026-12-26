@@ -1,0 +1,705 @@
+{
+ "slug": "es1-30",
+ "crumb_ar": "المستوى المتوسط · القانون والسلوكيات",
+ "crumb_en": "Intermediate level · Law and conduct",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المبادئ الأساسية الخمسة",
+   "The five fundamental principles"
+  ],
+  [
+   "التهديدات الخمسة",
+   "The five threats"
+  ],
+  [
+   "الوقاية والاستقلالية",
+   "Safeguards and independence"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الجزء الأول من ميثاق السلوكيات هو «التطبيق العام»: المبادئ الأساسية الخمسة، وإطار المفاهيم الذي يحوّلها إلى قرار. المبدأ لا يقول لك ماذا تفعل في الحالة، بل يقول لك كيف تحكم عليها."
+    },
+    {
+     "type": "p",
+     "t": "وإطار المفاهيم يعمل في ثلاث خطوات: تعرّف على التهديد، قيّمه، ثم اتخذ إجراءً وقائيًا أو ارفض المهمة."
+    },
+    {
+     "type": "note",
+     "t": "الترتيب الثابت: تهديد ← تقييم ← وقاية أو رفض. أي إجابة تبدأ بـ«أقبل» قبل التقييم خاطئة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Part one of the code is general application: the five fundamental principles and the conceptual framework that turns them into a decision. A principle does not decide the case, it tells you how to judge it."
+    },
+    {
+     "type": "p",
+     "t": "The framework runs in three steps: identify the threat, evaluate it, then apply a safeguard or decline the engagement."
+    },
+    {
+     "type": "note",
+     "t": "Threat, evaluation, safeguard or decline."
+    }
+   ]
+  },
+  {
+   "h_ar": "المبادئ الأساسية الخمسة",
+   "h_en": "The five fundamental principles",
+   "ar": [
+    {
+     "type": "table",
+     "title": "المبادئ",
+     "head": "",
+     "rows": [
+      [
+       "المبدأ",
+       "معناه",
+       "مثال إخلال"
+      ],
+      [
+       "النزاهة",
+       "صدق واستقامة في العمل",
+       "تقرير يعرف كاتبه أنه مضلل"
+      ],
+      [
+       "الموضوعية",
+       "لا تحيّز ولا تعارض مصالح",
+       "قبول هدية مؤثرة"
+      ],
+      [
+       "الكفاءة والعناية",
+       "علم ومهارة واجتهاد",
+       "قبول مهمة بلا خبرة"
+      ],
+      [
+       "السرية",
+       "حفظ معلومات العميل",
+       "إفشاء بيانات لطرف ثالث"
+      ],
+      [
+       "السلوك المهني",
+       "الالتزام بالقانون وسمعة المهنة",
+       "إعلان مضلل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والسرية ليست مطلقة: تُرفع بإذن العميل أو بنص قانون أو بحكم قضائي، وفي حدود ما تسمح به المهنة."
+    },
+    {
+     "type": "note",
+     "t": "السرية تنتهي عند: الإذن، أو النص القانوني، أو أمر المحكمة. وليس عند الفضول أو الإلحاح."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Principles",
+     "head": "",
+     "rows": [
+      [
+       "Principle",
+       "Meaning",
+       "A breach"
+      ],
+      [
+       "Integrity",
+       "Honest and straightforward",
+       "A knowingly misleading report"
+      ],
+      [
+       "Objectivity",
+       "No bias or conflict",
+       "Accepting an influential gift"
+      ],
+      [
+       "Competence and care",
+       "Skill and diligence",
+       "Taking work without competence"
+      ],
+      [
+       "Confidentiality",
+       "Protecting client information",
+       "Disclosing data to a third party"
+      ],
+      [
+       "Professional behaviour",
+       "Law and reputation",
+       "Misleading advertising"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Confidentiality is not absolute: it lifts with consent, a legal provision or a court order, within professional limits."
+    },
+    {
+     "type": "note",
+     "t": "Consent, statute or court order."
+    }
+   ]
+  },
+  {
+   "h_ar": "التهديدات الخمسة",
+   "h_en": "The five threats",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إطار المفاهيم يصنف التهديدات إلى خمسة أنواع. وتسمية التهديد بدقة هي نصف الحل، لأن كل تهديد له وقايته المناسبة."
+    },
+    {
+     "type": "table",
+     "title": "التهديدات",
+     "head": "",
+     "rows": [
+      [
+       "التهديد",
+       "متى يظهر",
+       "مثال"
+      ],
+      [
+       "المصلحة الذاتية",
+       "مصلحة مالية للمراجع",
+       "أتعاب متأخرة كبيرة"
+      ],
+      [
+       "المراجعة الذاتية",
+       "مراجعة عمل قام به",
+       "مراجعة قيود أدخلها"
+      ],
+      [
+       "الدعوة",
+       "الدفاع عن موقف العميل",
+       "الترويج لقرار"
+      ],
+      [
+       "الألفة",
+       "علاقة قريبة",
+       "صديق قديم أو قريب"
+      ],
+      [
+       "الإرهاب",
+       "ضغط أو تهديد",
+       "تهديد بفقد العميل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإرهاب هنا بمعنى الضغط (Intimidation) لا بمعناه الجنائي. اضبط المصطلح في الإجابة الإنجليزية."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Threats",
+     "head": "",
+     "rows": [
+      [
+       "Threat",
+       "When it appears",
+       "Example"
+      ],
+      [
+       "Self-interest",
+       "A financial interest",
+       "Large overdue fees"
+      ],
+      [
+       "Self-review",
+       "Reviewing own work",
+       "Auditing entries he posted"
+      ],
+      [
+       "Advocacy",
+       "Promoting the client position",
+       "Promoting a decision"
+      ],
+      [
+       "Familiarity",
+       "A close relationship",
+       "An old friend or relative"
+      ],
+      [
+       "Intimidation",
+       "Pressure or threats",
+       "Threat of losing the client"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Name the threat precisely: each threat has its own safeguard."
+    }
+   ]
+  },
+  {
+   "h_ar": "الوقاية والاستقلالية",
+   "h_en": "Safeguards and independence",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الوقاية قد تكون على مستوى المهنة (تشريع ومعايير وتعليم) أو على مستوى المهمة (مراجعة شريك آخر، لجنة، فصل الأتعاب عن الرأي). وإذا لم تكفِ الوقاية، فالانسحاب هو القرار."
+    },
+    {
+     "type": "table",
+     "title": "الوقاية",
+     "head": "",
+     "rows": [
+      [
+       "المستوى",
+       "الأداة",
+       "ملاحظة"
+      ],
+      [
+       "المهنة",
+       "تشريع ومعايير",
+       "إطار عام"
+      ],
+      [
+       "المكتب",
+       "سياسات ورقابة جودة",
+       "داخل المنشأة"
+      ],
+      [
+       "المهمة",
+       "مراجعة مستقلة",
+       "شريك ثانٍ"
+      ],
+      [
+       "العميل",
+       "لجنة مراجعة",
+       "حوكمة"
+      ],
+      [
+       "الانسحاب",
+       "آخر الحلول",
+       "عند عدم كفاية الوقاية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والاستقلالية في مهام التأكد لها وجهان: استقلال العقل (حالة ذهنية) واستقلال المظهر (ما يراه الغير). والثاني لا يُشفع له بالأول."
+    },
+    {
+     "type": "note",
+     "t": "استقلال المظهر لا يُستنتج من النية: لو ظهر الخلل للغير، فقد الاستقلال ولو كان العقل سليمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Safeguards may be at profession level (law, standards, education) or engagement level (a second partner, a committee, separating fees from the opinion). If they do not suffice, withdrawal is the decision."
+    },
+    {
+     "type": "table",
+     "title": "Safeguards",
+     "head": "",
+     "rows": [
+      [
+       "Level",
+       "Tool",
+       "Note"
+      ],
+      [
+       "Profession",
+       "Law and standards",
+       "General frame"
+      ],
+      [
+       "Firm",
+       "Policies and quality control",
+       "Inside the firm"
+      ],
+      [
+       "Engagement",
+       "Independent review",
+       "A second partner"
+      ],
+      [
+       "Client",
+       "Audit committee",
+       "Governance"
+      ],
+      [
+       "Withdrawal",
+       "The last resort",
+       "When safeguards fail"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Independence in assurance has two sides: independence of mind and independence in appearance, and the second is not excused by the first."
+    },
+    {
+     "type": "note",
+     "t": "Appearance is judged by others, not by intention."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "تهديد ← تقييم ← وقاية أو رفض",
+       "إطار"
+      ],
+      [
+       "خمسة مبادئ: نزاهة، موضوعية، كفاءة، سرية، سلوك مهني",
+       "مبادئ"
+      ],
+      [
+       "خمسة تهديدات: مصلحة ذاتية، مراجعة ذاتية، دعوة، ألفة، إرهاب",
+       "تهديدات"
+      ],
+      [
+       "السرية تُرفع بإذن أو نص أو حكم",
+       "سرية"
+      ],
+      [
+       "استقلال العقل + استقلال المظهر",
+       "استقلالية"
+      ],
+      [
+       "الانسحاب عند عدم كفاية الوقاية",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد تحمل معظم درجات هذا الجزء."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Threat, evaluation, safeguard or decline",
+       "Framework"
+      ],
+      [
+       "Five principles: integrity, objectivity, competence, confidentiality, behaviour",
+       "Principles"
+      ],
+      [
+       "Five threats: self-interest, self-review, advocacy, familiarity, intimidation",
+       "Threats"
+      ],
+      [
+       "Confidentiality lifts by consent, statute or judgment",
+       "Confidentiality"
+      ],
+      [
+       "Independence of mind and in appearance",
+       "Independence"
+      ],
+      [
+       "Withdraw when safeguards fail",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "ميثاق السلوكيات (١): المبادئ الأساسية وإطار المفاهيم",
+  "sub": "المستوى المتوسط · مادة السلوكيات — الجزء الأول من الميثاق: التطبيق العام، والمبادئ الأساسية الخمسة، وأنواع التهديدات الخمسة، والوقاية، واستقلالية العقل والمظهر (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "المبادئ",
+    "kids": [
+     "النزاهة",
+     "الموضوعية",
+     "الكفاءة",
+     "السرية",
+     "السلوك"
+    ]
+   },
+   {
+    "t": "التهديدات",
+    "kids": [
+     "مصلحة ذاتية",
+     "مراجعة ذاتية",
+     "دعوة",
+     "ألفة",
+     "إرهاب"
+    ]
+   },
+   {
+    "t": "الوقاية",
+    "kids": [
+     "مهنة",
+     "مكتب",
+     "مهمة",
+     "انسحاب"
+    ]
+   },
+   {
+    "t": "الاستقلالية",
+    "kids": [
+     "العقل",
+     "المظهر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "عدد المبادئ الأساسية في الميثاق:",
+    "opts": [
+     "خمسة",
+     "ثلاثة",
+     "سبعة",
+     "عشرة"
+    ],
+    "a": 0,
+    "why": "خمسة مبادئ."
+   },
+   {
+    "q": "مراجعة المراجع لقيود أدخلها بنفسه تهديد:",
+    "opts": [
+     "المراجعة الذاتية",
+     "الألفة",
+     "الإرهاب",
+     "الدعوة"
+    ],
+    "a": 0,
+    "why": "مراجعة عمل نفسه."
+   },
+   {
+    "q": "الأتعاب المتأخرة الكبيرة تهديد:",
+    "opts": [
+     "المصلحة الذاتية",
+     "المراجعة الذاتية",
+     "الألفة",
+     "لا تهديد"
+    ],
+    "a": 0,
+    "why": "مصلحة مالية."
+   },
+   {
+    "q": "السرية تُرفع:",
+    "opts": [
+     "بإذن العميل أو نص قانون أو حكم قضائي",
+     "بطلب أي طرف",
+     "بالفضول المهني",
+     "لا تُرفع أبدًا"
+    ],
+    "a": 0,
+    "why": "ثلاث حالات."
+   },
+   {
+    "q": "استقلال المظهر:",
+    "opts": [
+     "يُحكم عليه من الغير",
+     "يكفي فيه استقلال العقل",
+     "لا يهم",
+     "خاص بالمراجعة الداخلية"
+    ],
+    "a": 0,
+    "why": "منظور خارجي."
+   },
+   {
+    "q": "عند عدم كفاية الوقاية:",
+    "opts": [
+     "الانسحاب",
+     "الاستمرار مع الإفصاح",
+     "تخفيض الأتعاب",
+     "تأجيل الرأي"
+    ],
+    "a": 0,
+    "why": "آخر الحلول."
+   },
+   {
+    "q": "الإرهاب (Intimidation) في الميثاق يعني:",
+    "opts": [
+     "الضغط والتهديد",
+     "العنف الجنائي",
+     "الألفة",
+     "الدعوة"
+    ],
+    "a": 0,
+    "why": "ضغط."
+   },
+   {
+    "q": "ترتيب إطار المفاهيم:",
+    "opts": [
+     "تعرّف التهديد ثم قيّمه ثم وقاية أو رفض",
+     "اقبل ثم راجع",
+     "ارفض دائمًا",
+     "استشر العميل فقط"
+    ],
+    "a": 0,
+    "why": "ترتيب ثابت."
+   }
+  ]
+ },
+ "en": {
+  "title": "Code of conduct (1): fundamental principles and the conceptual framework",
+  "sub": "Intermediate level, conduct - part one of the code: general application, the five fundamental principles, the five threat types, safeguards, and independence of mind and appearance (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Principles",
+    "kids": [
+     "Integrity",
+     "Objectivity",
+     "Competence",
+     "Confidentiality",
+     "Behaviour"
+    ]
+   },
+   {
+    "t": "Threats",
+    "kids": [
+     "Self-interest",
+     "Self-review",
+     "Advocacy",
+     "Familiarity",
+     "Intimidation"
+    ]
+   },
+   {
+    "t": "Safeguards",
+    "kids": [
+     "Profession",
+     "Firm",
+     "Engagement",
+     "Withdrawal"
+    ]
+   },
+   {
+    "t": "Independence",
+    "kids": [
+     "Mind",
+     "Appearance"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The number of fundamental principles is:",
+    "opts": [
+     "five",
+     "three",
+     "seven",
+     "ten"
+    ],
+    "a": 0,
+    "why": "Five."
+   },
+   {
+    "q": "Auditing entries the auditor posted is a:",
+    "opts": [
+     "self-review threat",
+     "familiarity threat",
+     "intimidation threat",
+     "advocacy threat"
+    ],
+    "a": 0,
+    "why": "Own work."
+   },
+   {
+    "q": "Large overdue fees are a:",
+    "opts": [
+     "self-interest threat",
+     "self-review threat",
+     "familiarity threat",
+     "no threat"
+    ],
+    "a": 0,
+    "why": "Financial interest."
+   },
+   {
+    "q": "Confidentiality lifts:",
+    "opts": [
+     "by consent, statute or court order",
+     "on any party request",
+     "out of curiosity",
+     "never"
+    ],
+    "a": 0,
+    "why": "Three cases."
+   },
+   {
+    "q": "Independence in appearance:",
+    "opts": [
+     "is judged by others",
+     "is satisfied by mind alone",
+     "does not matter",
+     "applies to internal audit"
+    ],
+    "a": 0,
+    "why": "External view."
+   },
+   {
+    "q": "When safeguards do not suffice:",
+    "opts": [
+     "withdraw",
+     "continue with disclosure",
+     "cut the fee",
+     "defer the opinion"
+    ],
+    "a": 0,
+    "why": "Last resort."
+   },
+   {
+    "q": "Intimidation means:",
+    "opts": [
+     "pressure and threats",
+     "criminal violence",
+     "familiarity",
+     "advocacy"
+    ],
+    "a": 0,
+    "why": "Pressure."
+   },
+   {
+    "q": "The framework order is:",
+    "opts": [
+     "identify, evaluate, safeguard or decline",
+     "accept then review",
+     "always decline",
+     "ask the client only"
+    ],
+    "a": 0,
+    "why": "Fixed order."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة قانون وسلوكيات مزاولي المهنة، ثانيًا: سلوكيات مزاولي المهنة، الجزء الأول «التطبيق العام للميثاق»: المقدمة والمبادئ الأساسية، والنزاهة، والموضوعية، والكفاءة المهنية والعناية الواجبة، والسرية، والسلوك المهني. ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا، ولا ننسخ نص الميثاق.",
+ "source_en": "Official ESAA syllabus, intermediate level, law and professional conduct, second part: professional conduct, part one general application of the code - introduction and fundamental principles, integrity, objectivity, professional competence and due care, confidentiality and professional behaviour. Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own; the code text is not reproduced."
+}

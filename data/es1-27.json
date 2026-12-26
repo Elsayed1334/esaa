@@ -1,0 +1,683 @@
+{
+ "slug": "es1-27",
+ "crumb_ar": "المستوى المتوسط · القانون والسلوكيات",
+ "crumb_en": "Intermediate level · Law and conduct",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الإفصاح والطرح",
+   "Disclosure and offering"
+  ],
+  [
+   "الترخيص والصناديق",
+   "Licensing and funds"
+  ],
+  [
+   "القيد والشطب وقواعد البورصة",
+   "Listing, delisting and exchange rules"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قانون سوق رأس المال ٩٥ لسنة ١٩٩٢ (المعدل بالقانون ١٣ لسنة ٢٠٢٢) ينظم الإصدار والتداول والإفصاح والترخيص في سوق الأوراق المالية. وقانون ١٠ لسنة ٢٠٠٩ أنشأ الهيئة العامة للرقابة المالية التي تراقب الأسواق والأدوات المالية غير المصرفية."
+    },
+    {
+     "type": "p",
+     "t": "والمحاسب والمراجع في هذا المادة معنيّان بالإفصاح: القوائم والتقارير التي تُنشر، ومن يعتمدها، ومسؤوليته عن صحتها."
+    },
+    {
+     "type": "note",
+     "t": "افصل بين المُنظِّم (الهيئة) والسوق (البورصة): الهيئة ترخّص وتراقب، والبورصة تشغّل التداول وتضع قواعد القيد والشطب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Capital market law 95 of 1992, as amended by law 13 of 2022, governs issue, trading, disclosure and licensing. Law 10 of 2009 created the Financial Regulatory Authority, supervising non-banking financial markets."
+    },
+    {
+     "type": "p",
+     "t": "For the accountant the core is disclosure: which statements are published, who approves them, and who answers for them."
+    },
+    {
+     "type": "note",
+     "t": "Separate the regulator from the exchange."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإفصاح والطرح",
+   "h_en": "Disclosure and offering",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإفصاح هو أساس حماية المستثمر: تُفصح الشركة المقيدة عن قوائمها ونتائجها وأحداثها الجوهرية في المواعيد المقررة، ويُعتمد الطرح العام على نشرة إصدار تُراجع وتُعتمد."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "المضمون",
+       "الجهة"
+      ],
+      [
+       "نشرة الإصدار",
+       "بيانات الطرح والمخاطر",
+       "تُعتمد وفق القانون"
+      ],
+      [
+       "الإفصاح الدوري",
+       "قوائم ونتائج",
+       "الشركة المقيدة"
+      ],
+      [
+       "الأحداث الجوهرية",
+       "إفصاح فوري",
+       "الشركة"
+      ],
+      [
+       "تداول المطلعين",
+       "حظر ومنع",
+       "الرقابة"
+      ],
+      [
+       "المراجع",
+       "تقارير معتمدة",
+       "مقيد لدى الهيئة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وحظر تداول المطلعين يقوم على فكرة أن من يعلم معلومة جوهرية غير معلنة لا يجوز أن يتداول قبل الإفصاح عنها."
+    },
+    {
+     "type": "note",
+     "t": "الإفصاح قبل التداول: من علم أولًا لا يتداول أولًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Disclosure protects investors: a listed company publishes its statements, results and material events on time, and a public offering rests on an approved prospectus."
+    },
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Content",
+       "Party"
+      ],
+      [
+       "Prospectus",
+       "Offering data and risks",
+       "Approved per the law"
+      ],
+      [
+       "Periodic disclosure",
+       "Statements and results",
+       "The listed company"
+      ],
+      [
+       "Material events",
+       "Immediate disclosure",
+       "The company"
+      ],
+      [
+       "Insider dealing",
+       "Prohibited",
+       "The regulator"
+      ],
+      [
+       "Auditor",
+       "Approved reports",
+       "Registered with the authority"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The insider rule rests on the idea that someone holding undisclosed material information may not trade before it is disclosed."
+    },
+    {
+     "type": "note",
+     "t": "Disclosure before trading."
+    }
+   ]
+  },
+  {
+   "h_ar": "الترخيص والصناديق",
+   "h_en": "Licensing and funds",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشركات العاملة في الأوراق المالية (السمسرة، إدارة المحافظ، الترويج والتغطية) تحتاج ترخيصًا من الهيئة. وصناديق الاستثمار جمّعت أموالًا من الجمهور بغرض الاستثمار، ولها مدير وأمين حفظ ورقابة."
+    },
+    {
+     "type": "table",
+     "title": "الأدوار",
+     "head": "",
+     "rows": [
+      [
+       "الدور",
+       "المسؤولية",
+       "ملاحظة"
+      ],
+      [
+       "مدير الصندوق",
+       "الاستثمار",
+       "وفق سياسة الصندوق"
+      ],
+      [
+       "أمين الحفظ",
+       "حيازة الأصول",
+       "فصل الأصول"
+      ],
+      [
+       "المراجع",
+       "مراجعة القوائم",
+       "تقرير للمساهمين"
+      ],
+      [
+       "الهيئة",
+       "الترخيص والرقابة",
+       "جزاءات إدارية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "فصل الأصول بين المدير وأمين الحفظ هو جوهر حماية أموال المكتتبين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Firms dealing in securities need a licence from the authority, and investment funds pool public money with a manager, a custodian and oversight."
+    },
+    {
+     "type": "table",
+     "title": "Roles",
+     "head": "",
+     "rows": [
+      [
+       "Role",
+       "Responsibility",
+       "Note"
+      ],
+      [
+       "Fund manager",
+       "Investment",
+       "Per the fund policy"
+      ],
+      [
+       "Custodian",
+       "Holding assets",
+       "Asset separation"
+      ],
+      [
+       "Auditor",
+       "Audit of statements",
+       "Report to holders"
+      ],
+      [
+       "Authority",
+       "Licensing and supervision",
+       "Administrative sanctions"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Asset separation is the core protection."
+    }
+   ]
+  },
+  {
+   "h_ar": "القيد والشطب وقواعد البورصة",
+   "h_en": "Listing, delisting and exchange rules",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قواعد القيد والشطب تصدر عن البورصة وتُعتمد من الهيئة، وتحدد شروط القيد والاستمرار في القيد وحالات الشطب. وهي من «الموضوعات الأخرى ذات الصلة» في المنهج الرسمي."
+    },
+    {
+     "type": "table",
+     "title": "القيد",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "ما يُطلب",
+       "ملاحظة"
+      ],
+      [
+       "القيد",
+       "شروط الحجم والإفصاح",
+       "قواعد البورصة"
+      ],
+      [
+       "الاستمرار",
+       "التزامات دورية",
+       "الإخلال قد يؤدي للشطب"
+      ],
+      [
+       "الشطب",
+       "إجراء وحالات",
+       "قرار معلن"
+      ],
+      [
+       "الإيقاف",
+       "مؤقت",
+       "قرار السوق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الشروط العددية للقيد تُقرأ من قواعد البورصة المعتمدة وقت السؤال، لا من ذاكرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Listing and delisting rules are issued by the exchange and approved by the authority, setting entry and continued listing conditions and delisting cases. They fall under the syllabus \"other related subjects\"."
+    },
+    {
+     "type": "table",
+     "title": "Listing",
+     "head": "",
+     "rows": [
+      [
+       "Stage",
+       "Requirement",
+       "Note"
+      ],
+      [
+       "Listing",
+       "Size and disclosure conditions",
+       "Exchange rules"
+      ],
+      [
+       "Continued listing",
+       "Periodic duties",
+       "Breach may lead to delisting"
+      ],
+      [
+       "Delisting",
+       "Procedure and cases",
+       "A published decision"
+      ],
+      [
+       "Suspension",
+       "Temporary",
+       "An exchange decision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Numeric listing conditions are read from the current approved rules."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الهيئة ترخّص وتراقب، والبورصة تشغّل وتقيد",
+       "تقسيم"
+      ],
+      [
+       "لا طرح عام بلا نشرة معتمدة",
+       "إفصاح"
+      ],
+      [
+       "إفصاح دوري وفوري على المقيد",
+       "إفصاح"
+      ],
+      [
+       "حظر تداول المطلعين قبل الإفصاح",
+       "نزاهة"
+      ],
+      [
+       "فصل أصول الصناديق عن مديرها",
+       "حماية"
+      ],
+      [
+       "قواعد القيد والشطب تُقرأ من النسخة السارية",
+       "تحديث"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. لو السؤال «مين يرخّص شركة سمسرة؟» الإجابة الهيئة، ولو «مين يضع قواعد القيد؟» البورصة باعتماد الهيئة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The authority licenses, the exchange lists",
+       "Division"
+      ],
+      [
+       "No public offering without an approved prospectus",
+       "Disclosure"
+      ],
+      [
+       "Periodic and immediate disclosure",
+       "Disclosure"
+      ],
+      [
+       "Insiders may not trade before disclosure",
+       "Integrity"
+      ],
+      [
+       "Fund assets are separated from the manager",
+       "Protection"
+      ],
+      [
+       "Listing rules are read from the version in force",
+       "Currency"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "سوق رأس المال والرقابة المالية: الإفصاح والقيد والترخيص",
+  "sub": "المستوى المتوسط · مادة القانون — قانون سوق رأس المال ٩٥ لسنة ١٩٩٢ المعدل بالقانون ١٣ لسنة ٢٠٢٢، وقانون الهيئة العامة للرقابة المالية ١٠ لسنة ٢٠٠٩: الإفصاح والطرح والترخيص والصناديق وقواعد القيد والشطب (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "المنظم",
+    "kids": [
+     "الهيئة ١٠/٢٠٠٩",
+     "الترخيص",
+     "الجزاءات"
+    ]
+   },
+   {
+    "t": "الإفصاح",
+    "kids": [
+     "النشرة",
+     "الدوري",
+     "الجوهري",
+     "المطلعون"
+    ]
+   },
+   {
+    "t": "السوق",
+    "kids": [
+     "القيد",
+     "الشطب",
+     "الإيقاف"
+    ]
+   },
+   {
+    "t": "الصناديق",
+    "kids": [
+     "المدير",
+     "أمين الحفظ",
+     "المراجع"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الهيئة العامة للرقابة المالية أُنشئت بـ:",
+    "opts": [
+     "القانون ١٠ لسنة ٢٠٠٩",
+     "القانون ٩٥ لسنة ١٩٩٢",
+     "القانون ١٥٩ لسنة ١٩٨١",
+     "القانون ٧٢ لسنة ٢٠١٧"
+    ],
+    "a": 0,
+    "why": "قانون ١٠/٢٠٠٩."
+   },
+   {
+    "q": "الطرح العام يقوم على:",
+    "opts": [
+     "نشرة إصدار معتمدة",
+     "إعلان صحفي",
+     "موافقة البنك",
+     "تقرير المراجع وحده"
+    ],
+    "a": 0,
+    "why": "النشرة أساس الطرح."
+   },
+   {
+    "q": "حظر تداول المطلعين معناه:",
+    "opts": [
+     "من علم معلومة جوهرية لا يتداول قبل الإفصاح",
+     "يمنع التداول نهائيًا",
+     "خاص بمجلس الإدارة",
+     "لا وجود له"
+    ],
+    "a": 0,
+    "why": "الإفصاح قبل التداول."
+   },
+   {
+    "q": "قواعد القيد والشطب تضعها:",
+    "opts": [
+     "البورصة باعتماد الهيئة",
+     "الهيئة وحدها",
+     "البنك المركزي",
+     "الشركات"
+    ],
+    "a": 0,
+    "why": "تقسيم الأدوار."
+   },
+   {
+    "q": "ترخيص شركات السمسرة من اختصاص:",
+    "opts": [
+     "الهيئة",
+     "البورصة",
+     "وزارة التجارة",
+     "البنك المركزي"
+    ],
+    "a": 0,
+    "why": "الهيئة هي المُرخِّص."
+   },
+   {
+    "q": "أمين الحفظ في صناديق الاستثمار:",
+    "opts": [
+     "يحفظ الأصول منفصلة عن مدير الصندوق",
+     "يدير الاستثمار",
+     "يعتمد القوائم",
+     "يضع قواعد القيد"
+    ],
+    "a": 0,
+    "why": "فصل الأصول."
+   },
+   {
+    "q": "الإفصاح عن الأحداث الجوهرية:",
+    "opts": [
+     "فوري على الشركة المقيدة",
+     "سنوي فقط",
+     "عند الشطب",
+     "اختياري"
+    ],
+    "a": 0,
+    "why": "إفصاح فوري."
+   },
+   {
+    "q": "الشروط العددية للقيد:",
+    "opts": [
+     "تُقرأ من قواعد البورصة السارية",
+     "ثابتة لا تتغير",
+     "من ذاكرة المحاسب",
+     "يحددها المراجع"
+    ],
+    "a": 0,
+    "why": "النسخة السارية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Capital market and financial regulation: disclosure, listing and licensing",
+  "sub": "Intermediate level, law - capital market law 95 of 1992 as amended by law 13 of 2022, and the Financial Regulatory Authority law 10 of 2009: disclosure, offering, licensing, funds, and listing and delisting rules (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Regulator",
+    "kids": [
+     "Law 10/2009",
+     "Licensing",
+     "Sanctions"
+    ]
+   },
+   {
+    "t": "Disclosure",
+    "kids": [
+     "Prospectus",
+     "Periodic",
+     "Material",
+     "Insiders"
+    ]
+   },
+   {
+    "t": "Market",
+    "kids": [
+     "Listing",
+     "Delisting",
+     "Suspension"
+    ]
+   },
+   {
+    "t": "Funds",
+    "kids": [
+     "Manager",
+     "Custodian",
+     "Auditor"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The Financial Regulatory Authority was created by:",
+    "opts": [
+     "law 10 of 2009",
+     "law 95 of 1992",
+     "law 159 of 1981",
+     "law 72 of 2017"
+    ],
+    "a": 0,
+    "why": "Law 10 of 2009."
+   },
+   {
+    "q": "A public offering rests on:",
+    "opts": [
+     "an approved prospectus",
+     "a press release",
+     "bank approval",
+     "the audit report alone"
+    ],
+    "a": 0,
+    "why": "The prospectus."
+   },
+   {
+    "q": "The insider rule means:",
+    "opts": [
+     "a holder of material information may not trade before disclosure",
+     "trading is banned",
+     "it applies to the board only",
+     "it does not exist"
+    ],
+    "a": 0,
+    "why": "Disclosure first."
+   },
+   {
+    "q": "Listing and delisting rules are set by:",
+    "opts": [
+     "the exchange with the authority approval",
+     "the authority alone",
+     "the central bank",
+     "companies"
+    ],
+    "a": 0,
+    "why": "Divided roles."
+   },
+   {
+    "q": "Licensing brokers is for:",
+    "opts": [
+     "the authority",
+     "the exchange",
+     "the trade ministry",
+     "the central bank"
+    ],
+    "a": 0,
+    "why": "The authority licenses."
+   },
+   {
+    "q": "A fund custodian:",
+    "opts": [
+     "holds assets separately from the manager",
+     "runs the investment",
+     "approves the statements",
+     "writes listing rules"
+    ],
+    "a": 0,
+    "why": "Asset separation."
+   },
+   {
+    "q": "Disclosure of material events is:",
+    "opts": [
+     "immediate by the listed company",
+     "annual only",
+     "on delisting",
+     "optional"
+    ],
+    "a": 0,
+    "why": "Immediate."
+   },
+   {
+    "q": "Numeric listing conditions:",
+    "opts": [
+     "come from the rules in force",
+     "never change",
+     "come from memory",
+     "are set by the auditor"
+    ],
+    "a": 0,
+    "why": "Current version."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة قانون وسلوكيات مزاولي المهنة: قانون سوق رأس المال ٩٥ لسنة ١٩٩٢ (نسخة محدثة ٢٠٢٢) وقانون تنظيم الرقابة على الأسواق والأدوات المالية غير المصرفية ١٠ لسنة ٢٠٠٩ على موقع الهيئة العامة للرقابة المالية: https://fra.gov.eg/regulations/ — وقواعد القيد والشطب من البورصة المصرية، والشرح والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, law and professional conduct: capital market law 95 of 1992 (2022 updated version) and the non-banking financial markets regulation law 10 of 2009, on the Financial Regulatory Authority site: https://fra.gov.eg/regulations/ - listing and delisting rules come from the Egyptian Exchange; explanation and questions are our own."
+}

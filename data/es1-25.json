@@ -1,0 +1,711 @@
+{
+ "slug": "es1-25",
+ "crumb_ar": "المستوى المتوسط · القانون والسلوكيات",
+ "crumb_en": "Intermediate level · Law and conduct",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التأسيس والنظام الأساسي",
+   "Formation and the articles"
+  ],
+  [
+   "أجهزة الشركة",
+   "The company organs"
+  ],
+  [
+   "الرقابة على الحسابات والمسؤولية",
+   "Audit and liability"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قانون الشركات ١٥٩ لسنة ١٩٨١ ينظم شركات المساهمة والتوصية بالأسهم والمسؤولية المحدودة وشركات الشخص الواحد: كيف تُنشأ، وكيف تُدار، وكيف تُراقب، وكيف تنقضي."
+    },
+    {
+     "type": "p",
+     "t": "وأهم ما يخص المحاسب والمراجع فيه: الرقابة على الحسابات، وتعيين مراقب الحسابات واستقلاله، والجمعية العامة، والحدود بين سلطة مجلس الإدارة وسلطة الجمعية."
+    },
+    {
+     "type": "note",
+     "t": "احفظ الشكل: تأسيس ← نظام أساسي ← أجهزة (جمعية عامة ومجلس إدارة ومراقب حسابات) ← تعديل وانقضاء. أي سؤال في القانون يقع في أحد هذه المواضع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Companies law 159 of 1981 governs joint stock, partnership limited by shares, limited liability and single person companies: how they are formed, managed, supervised and wound up."
+    },
+    {
+     "type": "p",
+     "t": "For the accountant and auditor the key parts are the audit requirement, the appointment and independence of the auditor, the general assembly and the boundary between board and assembly powers."
+    },
+    {
+     "type": "note",
+     "t": "Hold the shape: formation, articles, organs, amendment and winding up."
+    }
+   ]
+  },
+  {
+   "h_ar": "التأسيس والنظام الأساسي",
+   "h_en": "Formation and the articles",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التأسيس يمر بمراحل: الترخيص أو ما يقوم مقامه، وإعداد العقد والنظام الأساسي، وإتمام الإجراءات أمام الجهة المختصة، والقيد. والشركة تكتسب شخصيتها الاعتبارية بالقيد لا بالتوقيع."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص في التأسيس",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "السؤال",
+       "أثره"
+      ],
+      [
+       "الشكل",
+       "أي نوع من الشركات؟",
+       "يحدد الحد الأدنى للمساهمين والمسؤولية"
+      ],
+      [
+       "رأس المال",
+       "مدفوع أم مصرح؟",
+       "يحدد قيمة السهم والمسؤولية"
+      ],
+      [
+       "النظام الأساسي",
+       "هل يخالف القانون؟",
+       "البطلان أو التعديل"
+      ],
+      [
+       "القيد",
+       "هل تم؟",
+       "الشخصية الاعتبارية"
+      ],
+      [
+       "الغرض",
+       "نشاط مشروع",
+       "نطاق الإدارة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وشركة الشخص الواحد شكل خاص أُجيز بتعديلات القانون: مساهم واحد ومسؤولية محدودة، ولها قواعدها في القيد والحسابات."
+    },
+    {
+     "type": "note",
+     "t": "الشخصية الاعتبارية تبدأ بالقيد. قبل القيد لا توجد شركة، وإن وُقّع العقد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Formation runs through approval, the articles, the procedures before the competent authority and registration. Legal personality comes with registration, not signature."
+    },
+    {
+     "type": "table",
+     "title": "Formation checkpoints",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Question",
+       "Effect"
+      ],
+      [
+       "Form",
+       "Which company type",
+       "Members and liability"
+      ],
+      [
+       "Capital",
+       "Paid or authorised",
+       "Share value and liability"
+      ],
+      [
+       "Articles",
+       "Do they breach the law",
+       "Nullity or amendment"
+      ],
+      [
+       "Registration",
+       "Done or not",
+       "Legal personality"
+      ],
+      [
+       "Purpose",
+       "Lawful activity",
+       "Scope of management"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The single person company is a special form: one shareholder with limited liability, with its own registration and accounting rules."
+    },
+    {
+     "type": "note",
+     "t": "Personality begins at registration."
+    }
+   ]
+  },
+  {
+   "h_ar": "أجهزة الشركة",
+   "h_en": "The company organs",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الجمعية العامة صاحبة السلطة العليا: تعتمد الحسابات، وتوزع الأرباح، وتعزل وتعين، وتعدل النظام الأساسي في الحدود. ومجلس الإدارة يدير النشاط اليومي، ومراقب الحسابات يراقب الحسابات ويقدم تقريره للجمعية."
+    },
+    {
+     "type": "table",
+     "title": "السلطات",
+     "head": "",
+     "rows": [
+      [
+       "القرار",
+       "جهة الاختصاص",
+       "ملاحظة"
+      ],
+      [
+       "اعتماد الحسابات",
+       "الجمعية العامة",
+       "بناءً على تقرير المراجع"
+      ],
+      [
+       "توزيع الأرباح",
+       "الجمعية العامة",
+       "لا توزيع بلا أرباح قابلة"
+      ],
+      [
+       "تعيين المراجع",
+       "الجمعية العامة",
+       "وتحدد أتعابه"
+      ],
+      [
+       "الإدارة اليومية",
+       "مجلس الإدارة",
+       "داخل حدود الغرض"
+      ],
+      [
+       "تعديل النظام",
+       "الجمعية العامة",
+       "وفق إجراءات القانون"
+      ],
+      [
+       "العزل",
+       "الجمعية العامة",
+       "للمراجع ولمجلس الإدارة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وتعيين مراقب الحسابات من الجمعية العامة لا من الإدارة هو ضمانة الاستقلال: من يعيّن هو من يُساءل، ومن يُعيّن من الإدارة يفقد الحماية."
+    },
+    {
+     "type": "note",
+     "t": "تعيين المراجع من الجمعية العامة لا من مجلس الإدارة. سؤال متكرر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The general assembly holds the highest power: it approves the accounts, distributes profits, appoints and dismisses, and amends the articles within limits. The board runs the business and the auditor reports to the assembly."
+    },
+    {
+     "type": "table",
+     "title": "Powers",
+     "head": "",
+     "rows": [
+      [
+       "Decision",
+       "Competent organ",
+       "Note"
+      ],
+      [
+       "Approving accounts",
+       "General assembly",
+       "On the auditor report"
+      ],
+      [
+       "Profit distribution",
+       "General assembly",
+       "Only distributable profits"
+      ],
+      [
+       "Appointing the auditor",
+       "General assembly",
+       "And fixing the fee"
+      ],
+      [
+       "Daily management",
+       "Board",
+       "Within the purpose"
+      ],
+      [
+       "Amending articles",
+       "General assembly",
+       "Per the law"
+      ],
+      [
+       "Dismissal",
+       "General assembly",
+       "Auditor and board"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Appointment of the auditor by the assembly, not by management, is the independence safeguard."
+    },
+    {
+     "type": "note",
+     "t": "The auditor is appointed by the assembly."
+    }
+   ]
+  },
+  {
+   "h_ar": "الرقابة على الحسابات والمسؤولية",
+   "h_en": "Audit and liability",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القانون يفرض مسك دفاتر وحسابات، وإعداد قوائم مالية سنوية، وعرضها على مراقب الحسابات ثم على الجمعية العامة. وتقرير المراجع يُقرأ مع القوائم لا بدلًا منها."
+    },
+    {
+     "type": "table",
+     "title": "حدود المسؤولية",
+     "head": "",
+     "rows": [
+      [
+       "الطرف",
+       "المسؤولية",
+       "ملاحظة"
+      ],
+      [
+       "مجلس الإدارة",
+       "إدارة وأخطاء",
+       "المسؤولية تضامنية عند المخالفة"
+      ],
+      [
+       "مراقب الحسابات",
+       "مهمة الرقابة",
+       "وفق معايير المراجعة"
+      ],
+      [
+       "المساهم",
+       "حد مسؤوليته",
+       "بقدر ما لم يُسدَّد"
+      ],
+      [
+       "الشركة",
+       "شخص اعتباري",
+       "ذمتها مستقلة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مسؤولية المراجع مهنية لا ضامنة للنتيجة: يُسأل عن أداء مهمته وفق المعايير، لا عن خسارة الشركة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The law requires books and records, annual financial statements, and their submission to the auditor then to the assembly. The report is read with the statements, not instead of them."
+    },
+    {
+     "type": "table",
+     "title": "Liability limits",
+     "head": "",
+     "rows": [
+      [
+       "Party",
+       "Liability",
+       "Note"
+      ],
+      [
+       "Board",
+       "Management and faults",
+       "Joint where the law says"
+      ],
+      [
+       "Auditor",
+       "The assurance engagement",
+       "Per auditing standards"
+      ],
+      [
+       "Shareholder",
+       "Limited to the unpaid",
+       "On the shares"
+      ],
+      [
+       "Company",
+       "A separate person",
+       "Separate estate"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The auditor answers for the engagement, not for the outcome."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد مفتاحية",
+     "lines": [
+      [
+       "الشخصية الاعتبارية = القيد",
+       "تأسيس"
+      ],
+      [
+       "تعيين المراجع = الجمعية العامة",
+       "رقابة"
+      ],
+      [
+       "اعتماد الحسابات = الجمعية العامة",
+       "رقابة"
+      ],
+      [
+       "لا توزيع بلا أرباح قابلة للتوزيع",
+       "توزيع"
+      ],
+      [
+       "المساهم لا يضمن إلا ما لم يُسدَّد",
+       "مسؤولية"
+      ],
+      [
+       "تعديل النظام الأساسي بإجراءات القانون",
+       "تعديل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. لو السؤال «مين يعيّن المراجع؟» الإجابة الجمعية العامة، ولو «إمتى تبدأ الشخصية؟» الإجابة القيد."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Key rules",
+     "lines": [
+      [
+       "Legal personality = registration",
+       "Formation"
+      ],
+      [
+       "Auditor appointed = general assembly",
+       "Assurance"
+      ],
+      [
+       "Accounts approved = general assembly",
+       "Assurance"
+      ],
+      [
+       "No distribution without distributable profit",
+       "Distribution"
+      ],
+      [
+       "A shareholder guarantees only the unpaid",
+       "Liability"
+      ],
+      [
+       "Articles amended per the law",
+       "Amendment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قانون الشركات: التأسيس والأجهزة والرقابة",
+  "sub": "المستوى المتوسط · مادة القانون — شركات المساهمة والتوصية بالأسهم والمسؤولية المحدودة وشركات الشخص الواحد: التأسيس والنظام الأساسي والجمعية العامة ومجلس الإدارة وتعيين مراقب الحسابات والمسؤولية (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "التأسيس",
+    "kids": [
+     "الشكل",
+     "رأس المال",
+     "القيد",
+     "الشخصية"
+    ]
+   },
+   {
+    "t": "الأجهزة",
+    "kids": [
+     "الجمعية العامة",
+     "مجلس الإدارة",
+     "مراقب الحسابات"
+    ]
+   },
+   {
+    "t": "الرقابة",
+    "kids": [
+     "الدفاتر",
+     "القوائم",
+     "تقرير المراجع"
+    ]
+   },
+   {
+    "t": "المسؤولية",
+    "kids": [
+     "المجلس",
+     "المراجع",
+     "المساهم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الشخصية الاعتبارية للشركة تبدأ:",
+    "opts": [
+     "بالقيد",
+     "بتوقيع العقد",
+     "بأول اجتماع",
+     "بأول أرباح"
+    ],
+    "a": 0,
+    "why": "القيد هو المنشئ."
+   },
+   {
+    "q": "مراقب الحسابات تُعيّنه:",
+    "opts": [
+     "الجمعية العامة",
+     "مجلس الإدارة",
+     "المدير العام",
+     "الجهة الرقابية وحدها"
+    ],
+    "a": 0,
+    "why": "ضمانة الاستقلال."
+   },
+   {
+    "q": "اعتماد القوائم المالية السنوية من اختصاص:",
+    "opts": [
+     "الجمعية العامة",
+     "مجلس الإدارة",
+     "مراقب الحسابات",
+     "الموظفين"
+    ],
+    "a": 0,
+    "why": "سلطة الجمعية."
+   },
+   {
+    "q": "توزيع الأرباح مشروط بـ:",
+    "opts": [
+     "وجود أرباح قابلة للتوزيع",
+     "موافقة المراجع",
+     "زيادة رأس المال",
+     "موافقة البنك"
+    ],
+    "a": 0,
+    "why": "لا توزيع من رأس المال."
+   },
+   {
+    "q": "مسؤولية المساهم في شركة المساهمة:",
+    "opts": [
+     "بقدر ما لم يُسدَّد من قيمة أسهمه",
+     "غير محدودة",
+     "بقدر أرباح الشركة",
+     "بقدر ديون الشركة كاملة"
+    ],
+    "a": 0,
+    "why": "مسؤولية محدودة."
+   },
+   {
+    "q": "شركة الشخص الواحد:",
+    "opts": [
+     "شكل خاص بمساهم واحد ومسؤولية محدودة",
+     "غير جائزة",
+     "مسؤولية غير محدودة",
+     "لا تحتاج قيدًا"
+    ],
+    "a": 0,
+    "why": "أُجيزت بتعديلات القانون."
+   },
+   {
+    "q": "تعديل النظام الأساسي من اختصاص:",
+    "opts": [
+     "الجمعية العامة بإجراءات القانون",
+     "مجلس الإدارة منفردًا",
+     "المراجع",
+     "الجهة الإدارية"
+    ],
+    "a": 0,
+    "why": "سلطة الجمعية."
+   },
+   {
+    "q": "مسؤولية مراقب الحسابات:",
+    "opts": [
+     "مهنية عن أداء المهمة وفق المعايير",
+     "ضامنة لنتيجة أعمال الشركة",
+     "غير قائمة",
+     "مقتصرة على الجرد"
+    ],
+    "a": 0,
+    "why": "ليست ضمانًا للنتيجة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Companies law: formation, organs and assurance",
+  "sub": "Intermediate level, law - joint stock, partnership limited by shares, limited liability and single person companies: formation, articles, the general assembly, the board, appointment of the auditor and liability (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Formation",
+    "kids": [
+     "Form",
+     "Capital",
+     "Registration",
+     "Personality"
+    ]
+   },
+   {
+    "t": "Organs",
+    "kids": [
+     "Assembly",
+     "Board",
+     "Auditor"
+    ]
+   },
+   {
+    "t": "Assurance",
+    "kids": [
+     "Books",
+     "Statements",
+     "Report"
+    ]
+   },
+   {
+    "t": "Liability",
+    "kids": [
+     "Board",
+     "Auditor",
+     "Shareholder"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Legal personality begins:",
+    "opts": [
+     "with registration",
+     "with signing",
+     "with the first meeting",
+     "with the first profit"
+    ],
+    "a": 0,
+    "why": "Registration creates it."
+   },
+   {
+    "q": "The auditor is appointed by:",
+    "opts": [
+     "the general assembly",
+     "the board",
+     "the general manager",
+     "the regulator alone"
+    ],
+    "a": 0,
+    "why": "Independence safeguard."
+   },
+   {
+    "q": "Approving the annual statements is for:",
+    "opts": [
+     "the general assembly",
+     "the board",
+     "the auditor",
+     "the staff"
+    ],
+    "a": 0,
+    "why": "Assembly power."
+   },
+   {
+    "q": "Distribution requires:",
+    "opts": [
+     "distributable profits",
+     "auditor approval",
+     "a capital increase",
+     "bank approval"
+    ],
+    "a": 0,
+    "why": "Not from capital."
+   },
+   {
+    "q": "A shareholder in a joint stock company is liable:",
+    "opts": [
+     "for the unpaid part of the shares",
+     "without limit",
+     "for the profits",
+     "for all debts"
+    ],
+    "a": 0,
+    "why": "Limited liability."
+   },
+   {
+    "q": "The single person company:",
+    "opts": [
+     "is a special form with one shareholder and limited liability",
+     "is not permitted",
+     "has unlimited liability",
+     "needs no registration"
+    ],
+    "a": 0,
+    "why": "Permitted by amendment."
+   },
+   {
+    "q": "Amending the articles is for:",
+    "opts": [
+     "the general assembly per the law",
+     "the board alone",
+     "the auditor",
+     "the authority"
+    ],
+    "a": 0,
+    "why": "Assembly power."
+   },
+   {
+    "q": "The auditor liability is:",
+    "opts": [
+     "professional, for the engagement",
+     "a guarantee of results",
+     "none",
+     "limited to the count"
+    ],
+    "a": 0,
+    "why": "Not a guarantee."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة قانون وسلوكيات مزاولي المهنة: قانون شركات المساهمة وشركات التوصية بالأسهم والشركات ذات المسؤولية المحدودة رقم ١٥٩ لسنة ١٩٨١ وتعديلاته. نص القانون على موقع الهيئة العامة للرقابة المالية: https://fra.gov.eg/regulations/قانون-رقم-159-لسنة-1981/ — والشرح والأمثلة والأسئلة من تأليفنا، ولا تُذكر أرقام أو حدود إلا من نص القانون واللائحة.",
+ "source_en": "Official ESAA syllabus, intermediate level, law and professional conduct: joint stock, partnership limited by shares and limited liability companies law 159 of 1981 and its amendments. The text on the Financial Regulatory Authority site: https://fra.gov.eg/regulations/قانون-رقم-159-لسنة-1981/ - explanation and questions are our own, and no figure is stated except from the law text and its executive regulations."
+}

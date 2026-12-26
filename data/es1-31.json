@@ -1,0 +1,727 @@
+{
+ "slug": "es1-31",
+ "crumb_ar": "المستوى المتوسط · القانون والسلوكيات",
+ "crumb_en": "Intermediate level · Law and conduct",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التعيين المهني والرأي الثاني",
+   "Professional appointment and second opinions"
+  ],
+  [
+   "تعارض المصالح",
+   "Conflicts of interest"
+  ],
+  [
+   "الأتعاب والتسويق والهدايا",
+   "Fees, marketing, gifts"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الجزء الثاني من الميثاق يخص «المحاسب المهني المزاول»: كيف يقبل العميل، وكيف يتعامل مع تعارض المصالح والرأي الثاني، وكيف يحدد الأتعاب، وكيف يسوّق خدماته، وكيف يتعامل مع الهدايا وأصول العملاء."
+    },
+    {
+     "type": "p",
+     "t": "والخيط الجامع أن كل بند منها هو تهديد محتمل للموضوعية أو الاستقلالية، والميثاق لا يمنع الفعل بل يضبط شروطه."
+    },
+    {
+     "type": "note",
+     "t": "لا توجد إجابة «ممنوع دائمًا» إلا في حالات قليلة: الأتعاب المشروطة بالرأي، وحيازة أصول العملاء بغير الوجه القانوني."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Part two covers the professional accountant in practice: client acceptance, conflicts of interest, second opinions, fees, marketing, gifts and client assets."
+    },
+    {
+     "type": "p",
+     "t": "The common thread is that each item is a potential threat to objectivity or independence, and the code sets conditions rather than banning outright."
+    },
+    {
+     "type": "note",
+     "t": "Few things are banned outright: contingent fees on the opinion and unlawful custody of client assets."
+    }
+   ]
+  },
+  {
+   "h_ar": "التعيين المهني والرأي الثاني",
+   "h_en": "Professional appointment and second opinions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قبول العميل قرار مهني: تُفحص نزاهة العميل ونطاق العمل والكفاءة والاستقلالية، ويُوثَّق الاتفاق في خطاب ارتباط. وعند تغيير المراجع يُتواصل مع المراجع السابق بإذن العميل."
+    },
+    {
+     "type": "table",
+     "title": "الخطوات",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "قبول العميل",
+       "فحص النزاهة والمخاطر",
+       "قرار موثق"
+      ],
+      [
+       "خطاب الارتباط",
+       "النطاق والمسؤوليات",
+       "مكتوب"
+      ],
+      [
+       "تغيير المراجع",
+       "تواصل بإذن العميل",
+       "بلا كشف أسرار"
+      ],
+      [
+       "الرأي الثاني",
+       "رأي على محاسبة أو معيار",
+       "بلا استبدال المراجع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والرأي الثاني مسموح لكن بحدود: يُطلب الرأي من طرف آخر في مسألة محاسبية، ولا يجوز أن يتحول إلى إدارة المهمة بدل المراجع القائم."
+    },
+    {
+     "type": "note",
+     "t": "الرأي الثاني: يقدم رأيًا في المسألة، لا تقريرًا على القوائم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Client acceptance is a professional decision: client integrity, scope, competence and independence are examined and the agreement is documented in an engagement letter, with communication to the predecessor auditor with the client consent."
+    },
+    {
+     "type": "table",
+     "title": "Steps",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Content",
+       "Note"
+      ],
+      [
+       "Client acceptance",
+       "Integrity and risk",
+       "Documented decision"
+      ],
+      [
+       "Engagement letter",
+       "Scope and duties",
+       "In writing"
+      ],
+      [
+       "Change of auditor",
+       "Communication with consent",
+       "No disclosure of secrets"
+      ],
+      [
+       "Second opinion",
+       "An opinion on accounting",
+       "Not replacing the auditor"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A second opinion is allowed within limits: it answers the question, it does not take over the engagement."
+    },
+    {
+     "type": "note",
+     "t": "A second opinion is on the issue, not on the statements."
+    }
+   ]
+  },
+  {
+   "h_ar": "تعارض المصالح",
+   "h_en": "Conflicts of interest",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تعارض المصالح يظهر عندما يخدم رأي واحد طرفين متعارضين. والعلاج: الإفصاح والموافقة، أو الفصل بين الفريقين بحواجز معلومات، أو رفض المهمة."
+    },
+    {
+     "type": "table",
+     "title": "العلاج",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "الأداة",
+       "ملاحظة"
+      ],
+      [
+       "طرفان متعارضان",
+       "إفصاح وموافقة",
+       "بعد تقييم"
+      ],
+      [
+       "معلومات حساسة",
+       "حواجز معلومات",
+       "فصل الفرق"
+      ],
+      [
+       "خدمات متعددة",
+       "تقييم التهديد",
+       "ليس ممنوعًا بذاته"
+      ],
+      [
+       "رفض",
+       "عند عدم كفاية الوقاية",
+       "قرار"
+      ],
+      [
+       "توثيق",
+       "تسجيل القرار",
+       "إثبات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "تقديم خدمات متعددة ليس ممنوعًا: الممنوع ما يخلق تهديدًا لا وقاية له."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A conflict appears when one opinion serves two opposing parties. The remedy: disclosure and consent, information barriers between teams, or declining the work."
+    },
+    {
+     "type": "table",
+     "title": "Remedies",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Tool",
+       "Note"
+      ],
+      [
+       "Opposing parties",
+       "Disclosure and consent",
+       "After evaluation"
+      ],
+      [
+       "Sensitive information",
+       "Information barriers",
+       "Team separation"
+      ],
+      [
+       "Multiple services",
+       "Threat evaluation",
+       "Not banned as such"
+      ],
+      [
+       "Declining",
+       "When safeguards fail",
+       "A decision"
+      ],
+      [
+       "Documentation",
+       "Record the decision",
+       "Evidence"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Multiple services are not banned; an unmitigated threat is."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأتعاب والتسويق والهدايا",
+   "h_en": "Fees, marketing, gifts",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأتعاب تُحدد بحسب العمل والوقت والمهارة، ولا يجوز ربطها بنتيجة الرأي. والتسويق مسموح بشرط ألا يكون مضللًا. والهدايا والضيافة مسموحة إن كانت غير مؤثرة ولا تخلق التزامًا."
+    },
+    {
+     "type": "table",
+     "title": "الحدود",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "المسموح",
+       "الممنوع"
+      ],
+      [
+       "الأتعاب",
+       "بحسب العمل",
+       "المشروطة بالرأي"
+      ],
+      [
+       "العمولة",
+       "على إحالة مشروعة مع الإفصاح",
+       "العمولة السرية"
+      ],
+      [
+       "التسويق",
+       "صادق وواقعي",
+       "مضلل أو مبالغ"
+      ],
+      [
+       "الهدايا",
+       "غير مؤثرة",
+       "مؤثرة أو متكررة"
+      ],
+      [
+       "الضيافة",
+       "معتادة",
+       "إسراف مقصود"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وحيازة أصول العملاء لا تجوز إلا في الحدود التي يسمح بها القانون، وبفصل كامل عن أصول المكتب."
+    },
+    {
+     "type": "note",
+     "t": "الهدية تُقاس بأثرها لا بسعرها فقط: هدية صغيرة متكررة قد تكون تهديدًا أكبر من هدية كبيرة لمرة واحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Fees follow the work, time and skill, never the opinion. Marketing is allowed if not misleading, and gifts and hospitality if insignificant and free of obligation."
+    },
+    {
+     "type": "table",
+     "title": "Limits",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Allowed",
+       "Banned"
+      ],
+      [
+       "Fees",
+       "By the work",
+       "Contingent on the opinion"
+      ],
+      [
+       "Commission",
+       "On a lawful referral with disclosure",
+       "Secret commission"
+      ],
+      [
+       "Marketing",
+       "Honest and factual",
+       "Misleading or exaggerated"
+      ],
+      [
+       "Gifts",
+       "Inconsequential",
+       "Influential or repeated"
+      ],
+      [
+       "Hospitality",
+       "Customary",
+       "Deliberate extravagance"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Client assets are held only within the law, fully separate from the firm assets."
+    },
+    {
+     "type": "note",
+     "t": "Judge a gift by its effect and repetition, not only its price."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "خطاب ارتباط مكتوب قبل العمل",
+       "تعيين"
+      ],
+      [
+       "تغيير المراجع: تواصل بإذن العميل",
+       "تعيين"
+      ],
+      [
+       "الرأي الثاني على المسألة لا على القوائم",
+       "رأي ثانٍ"
+      ],
+      [
+       "تعارض المصالح: إفصاح أو حواجز أو رفض",
+       "تعارض"
+      ],
+      [
+       "الأتعاب لا تُربط بالرأي",
+       "أتعاب"
+      ],
+      [
+       "الهدية تُقاس بأثرها",
+       "هدايا"
+      ],
+      [
+       "أصول العملاء مفصولة",
+       "حيازة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سبع قواعد تغطي الجزء الثاني كله."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A written engagement letter before work",
+       "Appointment"
+      ],
+      [
+       "Change of auditor: communicate with consent",
+       "Appointment"
+      ],
+      [
+       "A second opinion on the issue, not the statements",
+       "Second opinion"
+      ],
+      [
+       "Conflicts: disclose, barrier or decline",
+       "Conflict"
+      ],
+      [
+       "Fees are never tied to the opinion",
+       "Fees"
+      ],
+      [
+       "Judge a gift by its effect",
+       "Gifts"
+      ],
+      [
+       "Client assets are segregated",
+       "Custody"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Seven rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "ميثاق السلوكيات (٢): المحاسب المهني المزاول",
+  "sub": "المستوى المتوسط · مادة السلوكيات — الجزء الثاني من الميثاق: التعيين المهني وتغيير المراجع، والرأي الثاني، وتعارض المصالح، والأتعاب، والتسويق، والهدايا والضيافة، وحيازة أصول العملاء، والموضوعية والاستقلالية (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "التعيين",
+    "kids": [
+     "قبول العميل",
+     "خطاب الارتباط",
+     "تغيير المراجع"
+    ]
+   },
+   {
+    "t": "الرأي الثاني",
+    "kids": [
+     "حدوده"
+    ]
+   },
+   {
+    "t": "التعارض",
+    "kids": [
+     "إفصاح",
+     "حواجز",
+     "رفض"
+    ]
+   },
+   {
+    "t": "الأتعاب",
+    "kids": [
+     "ليست بالرأي",
+     "العمولة"
+    ]
+   },
+   {
+    "t": "الهدايا",
+    "kids": [
+     "الأثر",
+     "التكرار"
+    ]
+   },
+   {
+    "t": "أصول العملاء",
+    "kids": [
+     "الفصل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الأتعاب المشروطة بنتيجة الرأي:",
+    "opts": [
+     "ممنوعة",
+     "مسموحة دائمًا",
+     "مسموحة بموافقة العميل",
+     "مسموحة في الشركات الصغيرة"
+    ],
+    "a": 0,
+    "why": "تهديد لا وقاية له."
+   },
+   {
+    "q": "عند تغيير المراجع يُتواصل مع السابق:",
+    "opts": [
+     "بإذن العميل",
+     "بلا إذن",
+     "بأمر المحكمة فقط",
+     "لا يُتواصل"
+    ],
+    "a": 0,
+    "why": "بإذن العميل."
+   },
+   {
+    "q": "الرأي الثاني يكون على:",
+    "opts": [
+     "مسألة محاسبية محددة",
+     "القوائم المالية كاملة",
+     "أعمال المراجع",
+     "الضرائب فقط"
+    ],
+    "a": 0,
+    "why": "على المسألة."
+   },
+   {
+    "q": "تعارض المصالح يُعالج بـ:",
+    "opts": [
+     "الإفصاح والحواجز أو الرفض",
+     "الاستمرار بصمت",
+     "تخفيض الأتعاب",
+     "تأجيل الرأي"
+    ],
+    "a": 0,
+    "why": "ثلاثة حلول."
+   },
+   {
+    "q": "الهدية المؤثرة:",
+    "opts": [
+     "تهديد للموضوعية",
+     "مسموحة",
+     "لا علاقة لها بالميثاق",
+     "خاصة بالإدارة"
+    ],
+    "a": 0,
+    "why": "تهديد."
+   },
+   {
+    "q": "أصول العملاء:",
+    "opts": [
+     "تُحفظ مفصولة وفي الحدود القانونية",
+     "تُستخدم مؤقتًا",
+     "تُخلط بأصول المكتب",
+     "تُستثمر لحساب المكتب"
+    ],
+    "a": 0,
+    "why": "فصل."
+   },
+   {
+    "q": "خطاب الارتباط:",
+    "opts": [
+     "مكتوب ويحدد النطاق والمسؤوليات",
+     "شفهي يكفي",
+     "من العميل وحده",
+     "غير لازم"
+    ],
+    "a": 0,
+    "why": "توثيق."
+   },
+   {
+    "q": "تقديم خدمات متعددة للعميل:",
+    "opts": [
+     "ليس ممنوعًا بذاته ويُقيَّم تهديده",
+     "ممنوع دائمًا",
+     "مسموح بلا قيود",
+     "خاص بالمراجعة"
+    ],
+    "a": 0,
+    "why": "تقييم التهديد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Code of conduct (2): the professional accountant in practice",
+  "sub": "Intermediate level, conduct - part two of the code: professional appointment and change of auditor, second opinions, conflicts of interest, fees, marketing, gifts and hospitality, custody of client assets, objectivity and independence (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Appointment",
+    "kids": [
+     "Acceptance",
+     "Engagement letter",
+     "Change"
+    ]
+   },
+   {
+    "t": "Second opinion",
+    "kids": [
+     "Limits"
+    ]
+   },
+   {
+    "t": "Conflict",
+    "kids": [
+     "Disclosure",
+     "Barriers",
+     "Decline"
+    ]
+   },
+   {
+    "t": "Fees",
+    "kids": [
+     "Not contingent",
+     "Commission"
+    ]
+   },
+   {
+    "t": "Gifts",
+    "kids": [
+     "Effect",
+     "Repetition"
+    ]
+   },
+   {
+    "t": "Client assets",
+    "kids": [
+     "Segregation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Fees contingent on the opinion are:",
+    "opts": [
+     "prohibited",
+     "always allowed",
+     "allowed with consent",
+     "allowed for small firms"
+    ],
+    "a": 0,
+    "why": "No safeguard."
+   },
+   {
+    "q": "On a change of auditor, the predecessor is contacted:",
+    "opts": [
+     "with client consent",
+     "without consent",
+     "only by court order",
+     "never"
+    ],
+    "a": 0,
+    "why": "With consent."
+   },
+   {
+    "q": "A second opinion is on:",
+    "opts": [
+     "a specific accounting issue",
+     "the full statements",
+     "the auditor work",
+     "tax only"
+    ],
+    "a": 0,
+    "why": "On the issue."
+   },
+   {
+    "q": "Conflicts are handled by:",
+    "opts": [
+     "disclosure, barriers or declining",
+     "carrying on silently",
+     "cutting the fee",
+     "deferring the opinion"
+    ],
+    "a": 0,
+    "why": "Three routes."
+   },
+   {
+    "q": "An influential gift is:",
+    "opts": [
+     "a threat to objectivity",
+     "allowed",
+     "unrelated to the code",
+     "an issue for management"
+    ],
+    "a": 0,
+    "why": "A threat."
+   },
+   {
+    "q": "Client assets:",
+    "opts": [
+     "are held segregated and within the law",
+     "may be used temporarily",
+     "may be mixed",
+     "may be invested for the firm"
+    ],
+    "a": 0,
+    "why": "Segregation."
+   },
+   {
+    "q": "The engagement letter is:",
+    "opts": [
+     "written with scope and duties",
+     "oral is enough",
+     "from the client only",
+     "unnecessary"
+    ],
+    "a": 0,
+    "why": "Documentation."
+   },
+   {
+    "q": "Providing multiple services:",
+    "opts": [
+     "is not banned as such; the threat is evaluated",
+     "is always banned",
+     "is allowed without limits",
+     "is for audit only"
+    ],
+    "a": 0,
+    "why": "Evaluate the threat."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة قانون وسلوكيات مزاولي المهنة، ثانيًا: سلوكيات مزاولي المهنة، الجزء الثاني «المحاسب المهني المزاول»: المقدمة، والتعيين المهني، وتعارض المصالح، والحاجة إلى رأي ثانٍ، والأتعاب والأنواع الأخرى للمقابل، وتسويق الخدمات المهنية، والهدايا والضيافة، وحيازة أصول العملاء، والموضوعية في كافة الخدمات، والاستقلالية في عمليات خدمة التأكد. ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأسئلة من تأليفنا، ولا ننسخ نص الميثاق.",
+ "source_en": "Official ESAA syllabus, intermediate level, law and professional conduct, second part: professional conduct, part two the professional accountant in practice - introduction, professional appointment, conflicts of interest, second opinions, fees and other types of remuneration, marketing professional services, gifts and hospitality, custody of client assets, objectivity in all services, and independence in assurance. Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own; the code text is not reproduced."
+}

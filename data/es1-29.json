@@ -1,0 +1,681 @@
+{
+ "slug": "es1-29",
+ "crumb_ar": "المستوى المتوسط · القانون والسلوكيات",
+ "crumb_en": "Intermediate level · Law and conduct",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الترخيص والحوكمة",
+   "Licensing and governance"
+  ],
+  [
+   "الائتمان والسرية",
+   "Credit and secrecy"
+  ],
+  [
+   "المراجعة والرقابة",
+   "Audit and supervision"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قانون البنك المركزي والجهاز المصرفي ١٩٤ لسنة ٢٠٢٠ ينظم البنك المركزي وصلاحياته، وترخيص البنوك، وحوكمتها، والرقابة على الائتمان، والسرية المصرفية، ومراجعة حسابات البنوك."
+    },
+    {
+     "type": "p",
+     "t": "والمحاسب في هذا الباب معنيّ بأمرين: من يعتمد القوائم، ومن يراقب المخاطر. فمراجعة البنك ليست مراجعة شركة تجارية."
+    },
+    {
+     "type": "note",
+     "t": "البنك المركزي مُنظِّم ومُرخِّص، لا بنك منافس. والقانون يحدد من يعيّن مراجع البنك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The central bank and banking sector law 194 of 2020 governs the central bank, bank licensing, governance, credit supervision, banking secrecy and bank audit."
+    },
+    {
+     "type": "p",
+     "t": "For the accountant two questions matter: who approves the statements and who watches the risks. A bank audit is not a trading company audit."
+    },
+    {
+     "type": "note",
+     "t": "The central bank is the regulator and licensor."
+    }
+   ]
+  },
+  {
+   "h_ar": "الترخيص والحوكمة",
+   "h_en": "Licensing and governance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لا يعمل بنك في مصر إلا بترخيص من البنك المركزي، ويشترط شكله القانوني ورأس ماله ونظامه. وللحوكمة متطلبات في مجلس الإدارة واللجان والإدارة التنفيذية."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "السؤال",
+       "ملاحظة"
+      ],
+      [
+       "الترخيص",
+       "هل صدر؟",
+       "شرط المزاولة"
+      ],
+      [
+       "الشكل",
+       "شركة مساهمة",
+       "وفق القانون"
+      ],
+      [
+       "رأس المال",
+       "الحد المقرر",
+       "يُقرأ من القانون وتعليمات المركزي"
+      ],
+      [
+       "مجلس الإدارة",
+       "التشكيل والاستقلال",
+       "متطلبات حوكمة"
+      ],
+      [
+       "اللجان",
+       "مراجعة ومخاطر",
+       "أدوار رقابية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الحد الأدنى لرأس المال يتغير بتعليمات البنك المركزي: يُقرأ من التعليمات السارية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "No bank may operate without a central bank licence, with a required legal form, capital and governance."
+    },
+    {
+     "type": "table",
+     "title": "Checks",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Question",
+       "Note"
+      ],
+      [
+       "Licence",
+       "Issued?",
+       "Condition to operate"
+      ],
+      [
+       "Form",
+       "Joint stock",
+       "Per the law"
+      ],
+      [
+       "Capital",
+       "The set minimum",
+       "From the law and central bank rules"
+      ],
+      [
+       "Board",
+       "Composition and independence",
+       "Governance requirements"
+      ],
+      [
+       "Committees",
+       "Audit and risk",
+       "Oversight roles"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The capital minimum changes with central bank instructions."
+    }
+   ]
+  },
+  {
+   "h_ar": "الائتمان والسرية",
+   "h_en": "Credit and secrecy",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الرقابة على الائتمان تشمل حدود التركيز، والتمويل للأطراف ذات العلاقة، وتصنيف المخاطر وتكوين المخصصات. والسرية المصرفية تمنع إفشاء بيانات العملاء إلا في الحالات التي يجيزها القانون."
+    },
+    {
+     "type": "table",
+     "title": "قواعد",
+     "head": "",
+     "rows": [
+      [
+       "القاعدة",
+       "المضمون",
+       "الأثر"
+      ],
+      [
+       "تركيز الائتمان",
+       "حدود للعميل الواحد",
+       "إدارة المخاطر"
+      ],
+      [
+       "الأطراف ذات العلاقة",
+       "قيود على التمويل",
+       "حماية الودائع"
+      ],
+      [
+       "المخصصات",
+       "تصنيف وتكوين",
+       "سلامة القوائم"
+      ],
+      [
+       "السرية",
+       "حظر الإفشاء",
+       "استثناءات قانونية"
+      ],
+      [
+       "الإفصاح",
+       "لجهات محددة",
+       "بقانون"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السرية ليست مطلقة: تُرفع أمام الجهات التي يحددها القانون، ومنها الرقابة والنيابة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Credit supervision covers concentration limits, related party funding, risk classification and provisioning, while banking secrecy bars disclosure of customer data except where the law allows."
+    },
+    {
+     "type": "table",
+     "title": "Rules",
+     "head": "",
+     "rows": [
+      [
+       "Rule",
+       "Content",
+       "Effect"
+      ],
+      [
+       "Concentration",
+       "Limits per client",
+       "Risk management"
+      ],
+      [
+       "Related parties",
+       "Funding restrictions",
+       "Depositor protection"
+      ],
+      [
+       "Provisions",
+       "Classification and provisioning",
+       "Statement integrity"
+      ],
+      [
+       "Secrecy",
+       "No disclosure",
+       "Legal exceptions"
+      ],
+      [
+       "Disclosure",
+       "To defined bodies",
+       "By law"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Secrecy is not absolute."
+    }
+   ]
+  },
+  {
+   "h_ar": "المراجعة والرقابة",
+   "h_en": "Audit and supervision",
+   "ar": [
+    {
+     "type": "p",
+     "t": "للبنك مراجع خارجي، وتُعتمد تقاريره في إطار تعليمات البنك المركزي، مع تقرير إضافي عن الرقابة الداخلية والمخاطر. والبنك المركزي يراقب الالتزام ويعاقب الإخلال."
+    },
+    {
+     "type": "table",
+     "title": "الأطراف",
+     "head": "",
+     "rows": [
+      [
+       "الطرف",
+       "الدور",
+       "ملاحظة"
+      ],
+      [
+       "مراجع خارجي",
+       "مراجعة القوائم",
+       "وفق المعايير"
+      ],
+      [
+       "مراجع داخلي",
+       "الرقابة الداخلية",
+       "تقرير للجنة المراجعة"
+      ],
+      [
+       "البنك المركزي",
+       "الرقابة",
+       "جزاءات"
+      ],
+      [
+       "لجنة المراجعة",
+       "المتابعة",
+       "استقلال"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "وجود مراجع داخلي وخارجي معًا ليس ازدواجًا: الأول يراقب النظام، والثاني يحكم على القوائم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bank has an external auditor whose reports follow central bank instructions, with additional reporting on internal control and risk, and the central bank supervises and sanctions."
+    },
+    {
+     "type": "table",
+     "title": "Parties",
+     "head": "",
+     "rows": [
+      [
+       "Party",
+       "Role",
+       "Note"
+      ],
+      [
+       "External auditor",
+       "Audit of statements",
+       "Per standards"
+      ],
+      [
+       "Internal auditor",
+       "Internal control",
+       "Reports to the audit committee"
+      ],
+      [
+       "Central bank",
+       "Supervision",
+       "Sanctions"
+      ],
+      [
+       "Audit committee",
+       "Follow-up",
+       "Independence"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Internal and external audit are not duplication."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا بنك بلا ترخيص من المركزي",
+       "ترخيص"
+      ],
+      [
+       "حدود التركيز والأطراف ذات العلاقة",
+       "ائتمان"
+      ],
+      [
+       "المخصصات من تصنيف المخاطر",
+       "سلامة"
+      ],
+      [
+       "السرية تُرفع بقانون لا بإذن شفهي",
+       "سرية"
+      ],
+      [
+       "المراجع الخارجي والداخلي دورين مختلفين",
+       "رقابة"
+      ],
+      [
+       "الحد الأدنى لرأس المال من تعليمات المركزي",
+       "تحديث"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: السرية وحدودها، والفرق بين المراجعة الداخلية والخارجية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No bank without a central bank licence",
+       "Licensing"
+      ],
+      [
+       "Concentration and related party limits",
+       "Credit"
+      ],
+      [
+       "Provisions follow risk classification",
+       "Integrity"
+      ],
+      [
+       "Secrecy is lifted by law",
+       "Secrecy"
+      ],
+      [
+       "Internal and external audit differ",
+       "Assurance"
+      ],
+      [
+       "The capital minimum comes from central bank rules",
+       "Currency"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قانون البنوك والائتمان: الترخيص والحوكمة والسرية",
+  "sub": "المستوى المتوسط · مادة القانون — قانون البنك المركزي والجهاز المصرفي ١٩٤ لسنة ٢٠٢٠: الترخيص والحوكمة ورقابة الائتمان والسرية المصرفية والمراجعة (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "الترخيص",
+    "kids": [
+     "المركزي",
+     "الشكل",
+     "رأس المال"
+    ]
+   },
+   {
+    "t": "الحوكمة",
+    "kids": [
+     "المجلس",
+     "اللجان"
+    ]
+   },
+   {
+    "t": "الائتمان",
+    "kids": [
+     "التركيز",
+     "الأطراف",
+     "المخصصات"
+    ]
+   },
+   {
+    "t": "السرية والمراجعة",
+    "kids": [
+     "السرية",
+     "مراجع داخلي",
+     "مراجع خارجي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "ترخيص البنوك في مصر من اختصاص:",
+    "opts": [
+     "البنك المركزي",
+     "الهيئة العامة للرقابة المالية",
+     "البورصة",
+     "وزارة التجارة"
+    ],
+    "a": 0,
+    "why": "المركزي هو المُرخِّص."
+   },
+   {
+    "q": "السرية المصرفية:",
+    "opts": [
+     "تُرفع في الحالات التي يجيزها القانون",
+     "مطلقة",
+     "تُرفع بإذن شفهي من العميل",
+     "لا وجود لها"
+    ],
+    "a": 0,
+    "why": "استثناءات قانونية."
+   },
+   {
+    "q": "حدود تركيز الائتمان تهدف إلى:",
+    "opts": [
+     "إدارة مخاطر التركيز",
+     "زيادة الأرباح",
+     "تقليل عدد العملاء",
+     "منع المنافسة"
+    ],
+    "a": 0,
+    "why": "إدارة المخاطر."
+   },
+   {
+    "q": "المخصصات تُكوَّن بناءً على:",
+    "opts": [
+     "تصنيف المخاطر",
+     "رأي الإدارة وحدها",
+     "طلب العميل",
+     "عدد الفروع"
+    ],
+    "a": 0,
+    "why": "تصنيف المخاطر."
+   },
+   {
+    "q": "المراجع الداخلي يختلف عن الخارجي في أنه:",
+    "opts": [
+     "يراقب النظام ويقدم تقريرًا للجنة المراجعة",
+     "يعتمد القوائم",
+     "يعيّنه المركزي",
+     "لا دور له"
+    ],
+    "a": 0,
+    "why": "دور مختلف."
+   },
+   {
+    "q": "الحد الأدنى لرأس مال البنك:",
+    "opts": [
+     "يُقرأ من القانون وتعليمات البنك المركزي",
+     "ثابت لا يتغير",
+     "من ذاكرة المحاسب",
+     "يحدده المراجع"
+    ],
+    "a": 0,
+    "why": "تعليمات سارية."
+   },
+   {
+    "q": "تمويل الأطراف ذات العلاقة:",
+    "opts": [
+     "تقييده لحماية الودائع",
+     "مباح بلا حد",
+     "ممنوع كليًا",
+     "خاص بالفروع"
+    ],
+    "a": 0,
+    "why": "حماية."
+   },
+   {
+    "q": "الإفصاح عن بيانات العملاء:",
+    "opts": [
+     "لجهات محددة بقانون",
+     "لأي جهة تطلب",
+     "لا يجوز أبدًا",
+     "بموافقة الموظف"
+    ],
+    "a": 0,
+    "why": "بقانون."
+   }
+  ]
+ },
+ "en": {
+  "title": "Banking and credit law: licensing, governance and secrecy",
+  "sub": "Intermediate level, law - central bank and banking sector law 194 of 2020: licensing, governance, credit supervision, banking secrecy and audit (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Licensing",
+    "kids": [
+     "Central bank",
+     "Form",
+     "Capital"
+    ]
+   },
+   {
+    "t": "Governance",
+    "kids": [
+     "Board",
+     "Committees"
+    ]
+   },
+   {
+    "t": "Credit",
+    "kids": [
+     "Concentration",
+     "Related parties",
+     "Provisions"
+    ]
+   },
+   {
+    "t": "Secrecy and audit",
+    "kids": [
+     "Secrecy",
+     "Internal",
+     "External"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Bank licensing in Egypt is for:",
+    "opts": [
+     "the central bank",
+     "the financial regulatory authority",
+     "the exchange",
+     "the trade ministry"
+    ],
+    "a": 0,
+    "why": "The central bank licenses."
+   },
+   {
+    "q": "Banking secrecy:",
+    "opts": [
+     "is lifted in cases the law allows",
+     "is absolute",
+     "is lifted by oral consent",
+     "does not exist"
+    ],
+    "a": 0,
+    "why": "Legal exceptions."
+   },
+   {
+    "q": "Credit concentration limits aim at:",
+    "opts": [
+     "managing concentration risk",
+     "raising profit",
+     "reducing clients",
+     "blocking competition"
+    ],
+    "a": 0,
+    "why": "Risk management."
+   },
+   {
+    "q": "Provisions are built on:",
+    "opts": [
+     "risk classification",
+     "management opinion alone",
+     "the client request",
+     "branch count"
+    ],
+    "a": 0,
+    "why": "Risk classification."
+   },
+   {
+    "q": "The internal auditor differs from the external in that he:",
+    "opts": [
+     "monitors the system and reports to the audit committee",
+     "approves the statements",
+     "is appointed by the central bank",
+     "has no role"
+    ],
+    "a": 0,
+    "why": "Different role."
+   },
+   {
+    "q": "The bank capital minimum:",
+    "opts": [
+     "comes from the law and central bank rules",
+     "never changes",
+     "comes from memory",
+     "is set by the auditor"
+    ],
+    "a": 0,
+    "why": "Rules in force."
+   },
+   {
+    "q": "Related party funding:",
+    "opts": [
+     "is restricted to protect deposits",
+     "is unlimited",
+     "is fully banned",
+     "is for branches only"
+    ],
+    "a": 0,
+    "why": "Protection."
+   },
+   {
+    "q": "Disclosure of customer data:",
+    "opts": [
+     "to defined bodies by law",
+     "to anyone asking",
+     "never",
+     "with staff consent"
+    ],
+    "a": 0,
+    "why": "By law."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة قانون وسلوكيات مزاولي المهنة: قانون البنك المركزي والجهاز المصرفي ١٩٤ لسنة ٢٠٢٠ ولائحته. نص القانون على موقع البنك المركزي المصري: https://www.cbe.org.eg/-/media/project/cbe/page-content/other-links/cbe-law-no%2C-d-%2C-194-of-2020.pdf — والشرح والأمثلة والأسئلة من تأليفنا، والنسب والحدود تُقرأ من القانون وتعليمات البنك المركزي.",
+ "source_en": "Official ESAA syllabus, intermediate level, law and professional conduct: central bank and banking sector law 194 of 2020 and its regulations. The text on the Central Bank of Egypt site: https://www.cbe.org.eg/-/media/project/cbe/page-content/other-links/cbe-law-no%2C-d-%2C-194-of-2020.pdf - explanation and questions are our own; ratios and limits are read from the law and central bank instructions."
+}

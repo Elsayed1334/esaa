@@ -34,7 +34,15 @@ PARTS = [
      ('es1-24','الضرائب: العقارات المبنية والدمغة ورسم التنمية','Taxation: building tax, stamp tax and the development fee')
    ]},
    {'k':'E','ar':'قانون وسلوكيات مزاولي مهنة المحاسبة والمراجعة','en':'Law and ethics of the accounting and auditing profession','pct':'—','topics':[
-     ('es1-05','قانون وسلوكيات مزاولي المهنة: الواجبات والمسؤولية','Law and ethics of practice: duties and liability')]},
+     ('es1-05','قانون وسلوكيات مزاولي المهنة: الواجبات والمسؤولية','Law and ethics of practice: duties and liability'),
+     ('es1-25','قانون الشركات: التأسيس والأجهزة والرقابة','Companies law: formation, organs and assurance'),
+     ('es1-26','قانون التجارة: التاجر والدفاتر والعقود والأوراق التجارية','Trade law: trader, books, contracts and commercial paper'),
+     ('es1-27','سوق رأس المال والرقابة المالية: الإفصاح والقيد والترخيص','Capital market and financial regulation: disclosure, listing and licensing'),
+     ('es1-28','قانون الاستثمار: الضمانات والحوافز والمناطق','Investment law: guarantees, incentives and zones'),
+     ('es1-29','قانون البنوك والائتمان: الترخيص والحوكمة والسرية','Banking and credit law: licensing, governance and secrecy'),
+     ('es1-30','ميثاق السلوكيات (١): المبادئ الأساسية وإطار المفاهيم','Code of conduct (1): fundamental principles and the conceptual framework'),
+     ('es1-31','ميثاق السلوكيات (٢): المحاسب المهني المزاول','Code of conduct (2): the professional accountant in practice')
+   ]},
   ]},
  {'n':2,'ar':'المستوى النهائي: خمس مواد','en':'Final level: five subjects','sections':[
    {'k':'A','ar':'المحاسبة المالية','en':'Financial accounting','pct':'—','topics':[

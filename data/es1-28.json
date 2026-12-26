@@ -1,0 +1,679 @@
+{
+ "slug": "es1-28",
+ "crumb_ar": "المستوى المتوسط · القانون والسلوكيات",
+ "crumb_en": "Intermediate level · Law and conduct",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الضمانات",
+   "The guarantees"
+  ],
+  [
+   "الحوافز العامة والخاصة",
+   "General and special incentives"
+  ],
+  [
+   "الجهة والتسوية",
+   "The authority and settlement"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قانون الاستثمار ٧٢ لسنة ٢٠١٧ جمع ضمانات الاستثمار وحوافزه في قانون واحد: الحماية من التأميم والمصادرة، وحرية التحويل، والمساواة بين المستثمر المحلي والأجنبي، وحوافز عامة وخاصة، ومناطق استثمارية، وتسوية للمنازعات."
+    },
+    {
+     "type": "p",
+     "t": "وأثره على المحاسب أنه يحدد الإطار الذي تُبنى عليه الحوافز والمعاملة الضريبية والجمركية للمشروع، لا أن يحدد النسب بنفسه."
+    },
+    {
+     "type": "note",
+     "t": "افصل بين «الحماية» (ضمانات) و«الحافز» (ميزة مشروطة). الأول حق، والثاني مشروط بنشاط أو منطقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Investment law 72 of 2017 gathers investment guarantees and incentives in one law: protection from nationalisation and seizure, freedom of transfer, equal treatment of local and foreign investors, general and special incentives, investment zones and dispute settlement."
+    },
+    {
+     "type": "p",
+     "t": "For the accountant it defines the frame on which incentives, tax and customs treatment rest, without setting the rates itself."
+    },
+    {
+     "type": "note",
+     "t": "Separate protection from incentive: a right versus a conditional benefit."
+    }
+   ]
+  },
+  {
+   "h_ar": "الضمانات",
+   "h_en": "The guarantees",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضمانات تشمل عدم التأميم أو المصادرة إلا بحكم قضائي، وعدم إلغاء الترخيص إلا في حالات محددة، وحرية تحويل الأرباح ورأس المال، والمساواة في المعاملة."
+    },
+    {
+     "type": "table",
+     "title": "الضمانة",
+     "head": "",
+     "rows": [
+      [
+       "الضمانة",
+       "المضمون",
+       "حدّها"
+      ],
+      [
+       "عدم التأميم",
+       "حماية الملكية",
+       "بحكم قضائي"
+      ],
+      [
+       "عدم المصادرة",
+       "الأموال",
+       "إجراءات قانونية"
+      ],
+      [
+       "تحويل الأرباح",
+       "حرية التحويل",
+       "وفق قواعد النقد الأجنبي"
+      ],
+      [
+       "المساواة",
+       "معاملة المستثمر الأجنبي",
+       "بالحد الأدنى المقرر"
+      ],
+      [
+       "تسوية المنازعات",
+       "التحكيم والطرق المتفق عليها",
+       "وفق القانون"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الضمانة ليست حصانة: التأميم ممنوع إلا بحكم قضائي، والمصادرة ممنوعة إلا في الحدود القانونية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Guarantees include no nationalisation or seizure except by court judgment, no licence revocation except in defined cases, free transfer of profits and capital, and equal treatment."
+    },
+    {
+     "type": "table",
+     "title": "Guarantee",
+     "head": "",
+     "rows": [
+      [
+       "Guarantee",
+       "Content",
+       "Limit"
+      ],
+      [
+       "No nationalisation",
+       "Ownership protection",
+       "By court judgment"
+      ],
+      [
+       "No seizure",
+       "Funds",
+       "Legal process"
+      ],
+      [
+       "Transfer of profits",
+       "Free transfer",
+       "Per foreign exchange rules"
+      ],
+      [
+       "Equality",
+       "Foreign investor treatment",
+       "At the set minimum"
+      ],
+      [
+       "Dispute settlement",
+       "Arbitration and agreed routes",
+       "Per the law"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A guarantee is not immunity."
+    }
+   ]
+  },
+  {
+   "h_ar": "الحوافز العامة والخاصة",
+   "h_en": "General and special incentives",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحوافز العامة تُمنح للمشروعات في نطاق القانون، والحوافز الخاصة تُمنح لأنشطة أو مناطق محددة. وهي في الغالب حوافز ضريبية أو جمركية أو في مقابل الاستثمار في مناطق معينة."
+    },
+    {
+     "type": "table",
+     "title": "نوعا الحافز",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "الأساس",
+       "ملاحظة"
+      ],
+      [
+       "عام",
+       "جميع المشروعات الخاضعة",
+       "يُطبق تلقائيًا"
+      ],
+      [
+       "خاص",
+       "نشاط أو منطقة محددة",
+       "يحتاج قرارًا"
+      ],
+      [
+       "مناطق استثمارية",
+       "إطار خاص",
+       "مزايا ونسب تُقرأ من اللائحة"
+      ],
+      [
+       "مناطق حرة",
+       "نظام جمركي وضريبي خاص",
+       "قواعد مستقلة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وقاعدة مهمة: النسب والمزايا تُقرأ من نص القانون ولائحته والقرارات المنفذة وقت السؤال. فلا يُذكر رقم حافز من الذاكرة."
+    },
+    {
+     "type": "note",
+     "t": "كل رقم في هذا الباب (نسبة، مدة، حد) يُقرأ من القانون واللائحة والقرارات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "General incentives apply to projects within the law, special incentives to defined activities or areas, usually tax, customs or area-based."
+    },
+    {
+     "type": "table",
+     "title": "Two kinds",
+     "head": "",
+     "rows": [
+      [
+       "Kind",
+       "Basis",
+       "Note"
+      ],
+      [
+       "General",
+       "All covered projects",
+       "Applies automatically"
+      ],
+      [
+       "Special",
+       "A defined activity or area",
+       "Needs a decision"
+      ],
+      [
+       "Investment zones",
+       "A special frame",
+       "Terms read from the regulations"
+      ],
+      [
+       "Free zones",
+       "Special customs and tax regime",
+       "Separate rules"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The rule: rates and benefits are read from the law, its regulations and implementing decisions in force at the time."
+    },
+    {
+     "type": "note",
+     "t": "Every figure here is read from the law and regulations."
+    }
+   ]
+  },
+  {
+   "h_ar": "الجهة والتسوية",
+   "h_en": "The authority and settlement",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الهيئة العامة للاستثمار هي الجهة المعنية بتطبيق القانون، ولها دور في التأسيس والتراخيص والخدمات المجمعة، وتسوية المنازعات الاستثمارية عبر لجان أو تحكيم."
+    },
+    {
+     "type": "table",
+     "title": "المسار",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "الجهة",
+       "ملاحظة"
+      ],
+      [
+       "التأسيس",
+       "الهيئة/السجل",
+       "وفق الشكل القانوني"
+      ],
+      [
+       "التراخيص",
+       "الجهة المختصة",
+       "بالتنسيق"
+      ],
+      [
+       "الحوافز",
+       "الهيئة",
+       "بقرار"
+      ],
+      [
+       "النزاع",
+       "اللجنة أو التحكيم",
+       "بالاتفاق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "تسوية المنازعات ليست محكمة واحدة: اتفاق الطرفين هو الذي يحدد المسار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "GAFI applies the law, handling formation, licensing and investment dispute settlement through committees or arbitration."
+    },
+    {
+     "type": "table",
+     "title": "Path",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Body",
+       "Note"
+      ],
+      [
+       "Formation",
+       "Authority/register",
+       "Per the legal form"
+      ],
+      [
+       "Licences",
+       "Competent body",
+       "Coordinated"
+      ],
+      [
+       "Incentives",
+       "The authority",
+       "By decision"
+      ],
+      [
+       "Dispute",
+       "Committee or arbitration",
+       "By agreement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Dispute settlement follows the parties agreement."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "لا تأميم ولا مصادرة إلا بحكم قضائي",
+       "ضمانة"
+      ],
+      [
+       "حرية تحويل الأرباح ورأس المال",
+       "ضمانة"
+      ],
+      [
+       "الحافز العام تلقائي والخاص بقرار",
+       "حافز"
+      ],
+      [
+       "النسب والمدد من القانون واللائحة",
+       "تحديث"
+      ],
+      [
+       "المناطق الحرة نظام مستقل",
+       "تمييز"
+      ],
+      [
+       "التسوية بالاتفاق لا بحكم واحد",
+       "نزاع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. أكثر ما يُسأل: الفرق بين الضمانة والحافز، ومصدر النسب."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "No nationalisation or seizure except by court judgment",
+       "Guarantee"
+      ],
+      [
+       "Free transfer of profits and capital",
+       "Guarantee"
+      ],
+      [
+       "General incentive automatic, special by decision",
+       "Incentive"
+      ],
+      [
+       "Rates and periods from the law and regulations",
+       "Currency"
+      ],
+      [
+       "Free zones are a separate regime",
+       "Distinction"
+      ],
+      [
+       "Settlement follows the agreement",
+       "Dispute"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قانون الاستثمار: الضمانات والحوافز والمناطق",
+  "sub": "المستوى المتوسط · مادة القانون — قانون الاستثمار ٧٢ لسنة ٢٠١٧ ولائحته التنفيذية: الضمانات والحوافز العامة والخاصة والمناطق الاستثمارية والحرة وتسوية المنازعات (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "ضمانات",
+    "kids": [
+     "عدم التأميم",
+     "التحويل",
+     "المساواة"
+    ]
+   },
+   {
+    "t": "حوافز",
+    "kids": [
+     "عامة",
+     "خاصة",
+     "مناطق"
+    ]
+   },
+   {
+    "t": "الهيئة",
+    "kids": [
+     "التأسيس",
+     "التراخيص",
+     "النزاعات"
+    ]
+   },
+   {
+    "t": "حدود",
+    "kids": [
+     "النص لا الذاكرة",
+     "اللائحة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التأميم في قانون الاستثمار ٧٢ لسنة ٢٠١٧:",
+    "opts": [
+     "ممنوع إلا بحكم قضائي",
+     "مسموح بقرار إداري",
+     "مسموح دائمًا",
+     "غير منظم"
+    ],
+    "a": 0,
+    "why": "ضمانة صريحة."
+   },
+   {
+    "q": "الحافز الخاص يُمنح:",
+    "opts": [
+     "لأنشطة أو مناطق محددة بقرار",
+     "لكل المشروعات تلقائيًا",
+     "بطلب من المراجع",
+     "بالاتفاق مع البنك"
+    ],
+    "a": 0,
+    "why": "يحتاج قرارًا."
+   },
+   {
+    "q": "حرية تحويل الأرباح:",
+    "opts": [
+     "ضمانة للمستثمر وفق قواعد النقد الأجنبي",
+     "ممنوعة",
+     "مشروطة بالترخيص",
+     "خاصة بالمصريين"
+    ],
+    "a": 0,
+    "why": "ضمانة منظمة."
+   },
+   {
+    "q": "نسب الحوافز:",
+    "opts": [
+     "تُقرأ من القانون واللائحة والقرارات",
+     "ثابتة تاريخيًا",
+     "من ذاكرة المحاسب",
+     "يحددها المراجع"
+    ],
+    "a": 0,
+    "why": "النسخة السارية."
+   },
+   {
+    "q": "الجهة المعنية بتطبيق قانون الاستثمار:",
+    "opts": [
+     "الهيئة العامة للاستثمار",
+     "البنك المركزي",
+     "البورصة",
+     "مصلحة الضرائب وحدها"
+    ],
+    "a": 0,
+    "why": "الهيئة."
+   },
+   {
+    "q": "المناطق الحرة:",
+    "opts": [
+     "نظام جمركي وضريبي خاص",
+     "نفس النظام العام",
+     "بلا تنظيم",
+     "للمشروعات الصغيرة فقط"
+    ],
+    "a": 0,
+    "why": "نظام مستقل."
+   },
+   {
+    "q": "الفرق بين الضمانة والحافز:",
+    "opts": [
+     "الضمانة حق والحافز ميزة مشروطة",
+     "لا فرق",
+     "الحافز حق دائم",
+     "الضمانة مشروطة"
+    ],
+    "a": 0,
+    "why": "طبيعة مختلفة."
+   },
+   {
+    "q": "تسوية المنازعات الاستثمارية:",
+    "opts": [
+     "بالاتفاق بين الطرق المقررة",
+     "بمحكمة واحدة إلزامية",
+     "لا توجد",
+     "بقرار إداري نهائي"
+    ],
+    "a": 0,
+    "why": "بحسب الاتفاق."
+   }
+  ]
+ },
+ "en": {
+  "title": "Investment law: guarantees, incentives and zones",
+  "sub": "Intermediate level, law - investment law 72 of 2017 and its regulations: guarantees, general and special incentives, investment and free zones, and dispute settlement (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Guarantees",
+    "kids": [
+     "No nationalisation",
+     "Transfer",
+     "Equality"
+    ]
+   },
+   {
+    "t": "Incentives",
+    "kids": [
+     "General",
+     "Special",
+     "Zones"
+    ]
+   },
+   {
+    "t": "Authority",
+    "kids": [
+     "Formation",
+     "Licensing",
+     "Disputes"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Text not memory",
+     "Regulations"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Nationalisation under investment law 72 of 2017 is:",
+    "opts": [
+     "barred except by court judgment",
+     "allowed by administrative decision",
+     "always allowed",
+     "unregulated"
+    ],
+    "a": 0,
+    "why": "An explicit guarantee."
+   },
+   {
+    "q": "A special incentive is granted:",
+    "opts": [
+     "to defined activities or areas by decision",
+     "to all projects automatically",
+     "on the auditor request",
+     "by bank agreement"
+    ],
+    "a": 0,
+    "why": "Needs a decision."
+   },
+   {
+    "q": "Freedom to transfer profits is:",
+    "opts": [
+     "a guarantee subject to foreign exchange rules",
+     "prohibited",
+     "conditional on a licence",
+     "for Egyptians only"
+    ],
+    "a": 0,
+    "why": "A regulated guarantee."
+   },
+   {
+    "q": "Incentive rates:",
+    "opts": [
+     "are read from the law, regulations and decisions",
+     "are fixed historically",
+     "come from memory",
+     "are set by the auditor"
+    ],
+    "a": 0,
+    "why": "Current version."
+   },
+   {
+    "q": "The body applying the investment law is:",
+    "opts": [
+     "the investment authority",
+     "the central bank",
+     "the exchange",
+     "the tax authority alone"
+    ],
+    "a": 0,
+    "why": "The authority."
+   },
+   {
+    "q": "Free zones:",
+    "opts": [
+     "have a special customs and tax regime",
+     "follow the general regime",
+     "are unregulated",
+     "are for small projects only"
+    ],
+    "a": 0,
+    "why": "A separate regime."
+   },
+   {
+    "q": "A guarantee versus an incentive:",
+    "opts": [
+     "a guarantee is a right, an incentive a conditional benefit",
+     "no difference",
+     "an incentive is a permanent right",
+     "a guarantee is conditional"
+    ],
+    "a": 0,
+    "why": "Different nature."
+   },
+   {
+    "q": "Investment disputes are settled:",
+    "opts": [
+     "through the routes agreed",
+     "by one mandatory court",
+     "not at all",
+     "by a final administrative decision"
+    ],
+    "a": 0,
+    "why": "By agreement."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة قانون وسلوكيات مزاولي المهنة: قانون ضمانات وحوافز الاستثمار ٧٢ لسنة ٢٠١٧ ولائحته التنفيذية وتعديلاتهما. نص القانون على موقع الهيئة العامة للاستثمار: https://gafiadmin.gafi.gov.eg/media/p5edrscs/investmentlaw72_ar-final.pdf — والشرح والأمثلة والأسئلة من تأليفنا، والنسب والمدد تُقرأ من القانون واللائحة.",
+ "source_en": "Official ESAA syllabus, intermediate level, law and professional conduct: investment guarantees and incentives law 72 of 2017, its executive regulations and amendments. The text on the General Authority for Investment site: https://gafiadmin.gafi.gov.eg/media/p5edrscs/investmentlaw72_ar-final.pdf - explanation and questions are our own; rates and periods are read from the law and regulations."
+}

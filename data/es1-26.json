@@ -1,0 +1,683 @@
+{
+ "slug": "es1-26",
+ "crumb_ar": "المستوى المتوسط · القانون والسلوكيات",
+ "crumb_en": "Intermediate level · Law and conduct",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التاجر والسجل التجاري والدفاتر",
+   "Trader, register and books"
+  ],
+  [
+   "العقود التجارية",
+   "Commercial contracts"
+  ],
+  [
+   "الأوراق التجارية",
+   "Commercial paper"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قانون التجارة ١٧ لسنة ١٩٩٩ ينظم العمل التجاري: من هو التاجر، وما الأعمال التجارية، والالتزامات على التاجر من سجل تجاري ودفاتر، والعقود التجارية، والأوراق التجارية."
+    },
+    {
+     "type": "p",
+     "t": "وخصيصته أن الالتزامات تنشأ من صفة التاجر ومن طبيعة العمل، لا من شكل العقد وحده. فالسؤال الأول دائمًا: هل هذا عمل تجاري؟ ومن الطرفان؟"
+    },
+    {
+     "type": "note",
+     "t": "ترتيب التحليل: عمل تجاري؟ ← تاجر؟ ← التزامات (سجل ودفاتر) ← عقد أو ورقة تجارية ← أثر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The trade law 17 of 1999 governs commercial activity: who a trader is, what commercial acts are, the trader duties of register and books, commercial contracts and commercial paper."
+    },
+    {
+     "type": "p",
+     "t": "Its mark is that obligations flow from trader status and the nature of the act, not from the contract form alone. The first question is always: is this a commercial act, and who are the parties?"
+    },
+    {
+     "type": "note",
+     "t": "Order: commercial act, trader, duties, contract or paper, effect."
+    }
+   ]
+  },
+  {
+   "h_ar": "التاجر والسجل التجاري والدفاتر",
+   "h_en": "Trader, register and books",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التاجر هو من يباشر الأعمال التجارية باسمه ولحسابه، ولو لم يتخذها حرفة. ويلتزم بالقيد في السجل التجاري، ومسك دفاتر تجارية منتظمة، وحفظ المستندات."
+    },
+    {
+     "type": "table",
+     "title": "الالتزامات",
+     "head": "",
+     "rows": [
+      [
+       "الالتزام",
+       "المضمون",
+       "الأثر عند الإخلال"
+      ],
+      [
+       "القيد في السجل",
+       "بيانات النشاط",
+       "جزاءات وحرمان من الدفوع"
+      ],
+      [
+       "الدفاتر التجارية",
+       "دفتر يومية وجرد",
+       "قيمة إثباتية محدودة"
+      ],
+      [
+       "حفظ المستندات",
+       "المدة القانونية",
+       "قرينة ضد التاجر"
+      ],
+      [
+       "القوائم",
+       "الحسابات الختامية",
+       "أساس المحاسبة والمراجعة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والدفاتر التجارية لها قيمة إثباتية خاصة: نظام «الإثبات بين التجار» يسمح بالبينة الكتابية والقرائن، والدفتر المنتظم حجة على التاجر في حدود القانون."
+    },
+    {
+     "type": "note",
+     "t": "الدفتر غير المنتظم يقلب القرينة على التاجر: عدم الانتظام ليس فراغًا، بل دليل ضد من أخلّ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A trader conducts commercial acts in his own name and for his account, even without making it a profession, and must register, keep regular commercial books and retain documents."
+    },
+    {
+     "type": "table",
+     "title": "Duties",
+     "head": "",
+     "rows": [
+      [
+       "Duty",
+       "Content",
+       "Effect of breach"
+      ],
+      [
+       "Registration",
+       "Activity data",
+       "Penalties and lost defences"
+      ],
+      [
+       "Books",
+       "Journal and inventory",
+       "Limited evidential value"
+      ],
+      [
+       "Retention",
+       "The legal period",
+       "Presumption against the trader"
+      ],
+      [
+       "Statements",
+       "Closing accounts",
+       "Basis for accounting and audit"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Commercial books carry special evidential weight between traders, and a regular book is evidence against the trader within the law."
+    },
+    {
+     "type": "note",
+     "t": "Irregular books reverse the presumption against the trader."
+    }
+   ]
+  },
+  {
+   "h_ar": "العقود التجارية",
+   "h_en": "Commercial contracts",
+   "ar": [
+    {
+     "type": "p",
+     "t": "من عقود القانون: البيع التجاري، والوكالة بالعمولة، والسمسرة، والنقل، والرهن التجاري، والوكالة في التوزيع. ولكل عقد أحكامه في الالتزامات والضمان."
+    },
+    {
+     "type": "table",
+     "title": "أحكام تُسأل",
+     "head": "",
+     "rows": [
+      [
+       "العقد",
+       "الخاصية",
+       "ملاحظة"
+      ],
+      [
+       "البيع التجاري",
+       "ضمان العيوب",
+       "التزامات البائع والمشتري"
+      ],
+      [
+       "الوكالة بالعمولة",
+       "يعمل باسمه لحساب غيره",
+       "أثرها في الملكية"
+      ],
+      [
+       "السمسرة",
+       "وسيط لا طرف",
+       "الأتعاب عند الإتمام"
+      ],
+      [
+       "النقل",
+       "مسؤولية الناقل",
+       "حدود الإعفاء"
+      ],
+      [
+       "التوزيع",
+       "شروط حصرية",
+       "حدود المنافسة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "في الوكالة بالعمولة الوكيل يعمل باسمه: يظهر طرفًا في العقد لا وكيلًا ظاهرًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The law covers commercial sale, commission agency, brokerage, carriage, commercial pledge and distribution agency, each with its own obligations and warranties."
+    },
+    {
+     "type": "table",
+     "title": "Key rules",
+     "head": "",
+     "rows": [
+      [
+       "Contract",
+       "Feature",
+       "Note"
+      ],
+      [
+       "Commercial sale",
+       "Defect warranty",
+       "Seller and buyer duties"
+      ],
+      [
+       "Commission agency",
+       "Acts in his own name for another",
+       "Effect on title"
+      ],
+      [
+       "Brokerage",
+       "A mediator not a party",
+       "Fee on completion"
+      ],
+      [
+       "Carriage",
+       "Carrier liability",
+       "Exemption limits"
+      ],
+      [
+       "Distribution",
+       "Exclusivity terms",
+       "Competition limits"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A commission agent acts in his own name."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأوراق التجارية",
+   "h_en": "Commercial paper",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشيك والكمبيالة والسند الإذني أوراق تجارية لها شروط شكلية وأحكام في التظهير والضمان والوفاء والتقادم. وقد أُلغيت أحكام الشيك من قانون التجارة ونُقلت إلى قانون الشيك، فانتبه لأي نص تعتمد عليه."
+    },
+    {
+     "type": "table",
+     "title": "التمييز",
+     "head": "",
+     "rows": [
+      [
+       "الورقة",
+       "الطبيعة",
+       "ملاحظة"
+      ],
+      [
+       "الشيك",
+       "أداة وفاء",
+       "له قانون خاص"
+      ],
+      [
+       "الكمبيالة",
+       "أمر بالوفاء لأجل",
+       "قابلة للتظهير"
+      ],
+      [
+       "السند الإذني",
+       "تعهد بالوفاء",
+       "توقيع المدين"
+      ],
+      [
+       "التظهير",
+       "نقل الحق",
+       "يضمن الوفاء في الحدود"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الشيك أداة وفاء لا أداة ائتمان: تاريخ الاستحقاق فيه لا يُؤجل بالاتفاق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Cheques, bills of exchange and promissory notes are commercial paper with formal requirements and rules on endorsement, guarantee, payment and limitation. Cheque provisions moved to a separate cheques law, so check which text you rely on."
+    },
+    {
+     "type": "table",
+     "title": "The distinction",
+     "head": "",
+     "rows": [
+      [
+       "Paper",
+       "Nature",
+       "Note"
+      ],
+      [
+       "Cheque",
+       "Payment instrument",
+       "Its own law"
+      ],
+      [
+       "Bill",
+       "Order to pay later",
+       "Endorsable"
+      ],
+      [
+       "Note",
+       "Promise to pay",
+       "Debtor signature"
+      ],
+      [
+       "Endorsement",
+       "Transfer of right",
+       "Warrants payment within limits"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A cheque is a payment instrument, not credit."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "عمل تجاري ← تاجر ← التزامات",
+       "ترتيب"
+      ],
+      [
+       "التاجر = مباشرة الأعمال باسمه ولحسابه",
+       "تعريف"
+      ],
+      [
+       "السجل والدفاتر التزامان لا خياران",
+       "التزام"
+      ],
+      [
+       "الدفتر غير المنتظم قرينة ضد التاجر",
+       "إثبات"
+      ],
+      [
+       "الوكيل بالعمولة يعمل باسمه",
+       "تمييز"
+      ],
+      [
+       "الشيك أداة وفاء وله قانون خاص",
+       "ورقة تجارية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: صفة التاجر، والقيمة الإثباتية للدفاتر، وطبيعة الشيك."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Commercial act, trader, duties",
+       "Order"
+      ],
+      [
+       "A trader acts in his own name and account",
+       "Definition"
+      ],
+      [
+       "Register and books are duties",
+       "Duty"
+      ],
+      [
+       "Irregular books are a presumption against the trader",
+       "Evidence"
+      ],
+      [
+       "A commission agent acts in his own name",
+       "Distinction"
+      ],
+      [
+       "A cheque is a payment instrument with its own law",
+       "Paper"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قانون التجارة: التاجر والدفاتر والعقود والأوراق التجارية",
+  "sub": "المستوى المتوسط · مادة القانون — قانون التجارة ١٧ لسنة ١٩٩٩: الأعمال التجارية وصفة التاجر والسجل التجاري والدفاتر التجارية وقيمتها الإثباتية والعقود التجارية والأوراق التجارية (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "التاجر",
+    "kids": [
+     "الأعمال التجارية",
+     "السجل",
+     "الدفاتر"
+    ]
+   },
+   {
+    "t": "العقود",
+    "kids": [
+     "البيع",
+     "الوكالة بالعمولة",
+     "السمسرة",
+     "النقل"
+    ]
+   },
+   {
+    "t": "الأوراق",
+    "kids": [
+     "الشيك",
+     "الكمبيالة",
+     "السند",
+     "التظهير"
+    ]
+   },
+   {
+    "t": "الإثبات",
+    "kids": [
+     "الدفاتر",
+     "القرائن"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التاجر هو من يباشر الأعمال التجارية:",
+    "opts": [
+     "باسمه ولحسابه",
+     "باسم غيره",
+     "لحساب الدولة",
+     "دون قيد"
+    ],
+    "a": 0,
+    "why": "باسمه ولحسابه."
+   },
+   {
+    "q": "الدفاتر التجارية غير المنتظمة:",
+    "opts": [
+     "تقلب القرينة على التاجر",
+     "لا أثر لها",
+     "تعفي من المسؤولية",
+     "تصلح كدليل ضده فقط إن أراد"
+    ],
+    "a": 0,
+    "why": "قرينة ضد المخل."
+   },
+   {
+    "q": "الوكيل بالعمولة يعمل:",
+    "opts": [
+     "باسمه لحساب غيره",
+     "باسم الأصيل دائمًا",
+     "لحسابه",
+     "باسم البنك"
+    ],
+    "a": 0,
+    "why": "يظهر طرفًا."
+   },
+   {
+    "q": "الشيك:",
+    "opts": [
+     "أداة وفاء وله قانون خاص",
+     "أداة ائتمان",
+     "ورقة بلا شروط شكلية",
+     "سند إذني"
+    ],
+    "a": 0,
+    "why": "أداة وفاء."
+   },
+   {
+    "q": "قيمة الدفاتر التجارية في الإثبات بين التجار:",
+    "opts": [
+     "معتبرة وفق القانون",
+     "منعدمة",
+     "قاصرة على التاجر",
+     "بلا تنظيم"
+    ],
+    "a": 0,
+    "why": "لها قيمة إثباتية."
+   },
+   {
+    "q": "القيد في السجل التجاري:",
+    "opts": [
+     "التزام على التاجر",
+     "اختياري",
+     "خاص بالشركات فقط",
+     "بلا جزاء"
+    ],
+    "a": 0,
+    "why": "التزام قانوني."
+   },
+   {
+    "q": "السمسرة:",
+    "opts": [
+     "وسيط لا طرف في العقد",
+     "طرف دائم",
+     "وكالة بالعمولة",
+     "نقل ملكية"
+    ],
+    "a": 0,
+    "why": "وسيط."
+   },
+   {
+    "q": "أحكام الشيك في التشريع المصري:",
+    "opts": [
+     "لها قانون خاص مستقل",
+     "في قانون التجارة وحده",
+     "في قانون الشركات",
+     "لا تنظيم لها"
+    ],
+    "a": 0,
+    "why": "نُقلت لقانون الشيك."
+   }
+  ]
+ },
+ "en": {
+  "title": "Trade law: trader, books, contracts and commercial paper",
+  "sub": "Intermediate level, law - trade law 17 of 1999: commercial acts, trader status, the commercial register, commercial books and their evidential value, commercial contracts and commercial paper (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Trader",
+    "kids": [
+     "Commercial acts",
+     "Register",
+     "Books"
+    ]
+   },
+   {
+    "t": "Contracts",
+    "kids": [
+     "Sale",
+     "Commission agency",
+     "Brokerage",
+     "Carriage"
+    ]
+   },
+   {
+    "t": "Paper",
+    "kids": [
+     "Cheque",
+     "Bill",
+     "Note",
+     "Endorsement"
+    ]
+   },
+   {
+    "t": "Evidence",
+    "kids": [
+     "Books",
+     "Presumptions"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A trader acts:",
+    "opts": [
+     "in his own name and account",
+     "in another name",
+     "for the state",
+     "without registration"
+    ],
+    "a": 0,
+    "why": "Own name and account."
+   },
+   {
+    "q": "Irregular commercial books:",
+    "opts": [
+     "reverse the presumption against the trader",
+     "have no effect",
+     "excuse liability",
+     "help only if he wishes"
+    ],
+    "a": 0,
+    "why": "Against the defaulter."
+   },
+   {
+    "q": "A commission agent acts:",
+    "opts": [
+     "in his own name for another account",
+     "always in the principal name",
+     "for himself",
+     "for the bank"
+    ],
+    "a": 0,
+    "why": "Appears as a party."
+   },
+   {
+    "q": "A cheque is:",
+    "opts": [
+     "a payment instrument with its own law",
+     "a credit instrument",
+     "free of formal requirements",
+     "a promissory note"
+    ],
+    "a": 0,
+    "why": "Payment instrument."
+   },
+   {
+    "q": "Commercial books as evidence between traders:",
+    "opts": [
+     "count per the law",
+     "count for nothing",
+     "only against the trader who keeps them",
+     "unregulated"
+    ],
+    "a": 0,
+    "why": "Evidential value."
+   },
+   {
+    "q": "Commercial registration is:",
+    "opts": [
+     "a trader duty",
+     "optional",
+     "for companies only",
+     "without sanction"
+    ],
+    "a": 0,
+    "why": "A legal duty."
+   },
+   {
+    "q": "Brokerage is:",
+    "opts": [
+     "a mediator, not a party",
+     "always a party",
+     "a commission agency",
+     "a transfer of title"
+    ],
+    "a": 0,
+    "why": "A mediator."
+   },
+   {
+    "q": "Cheque provisions in Egypt:",
+    "opts": [
+     "sit in a separate cheques law",
+     "only in the trade law",
+     "in companies law",
+     "are not regulated"
+    ],
+    "a": 0,
+    "why": "Moved to the cheques law."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة قانون وسلوكيات مزاولي المهنة: قانون التجارة رقم ١٧ لسنة ١٩٩٩ ولائحته التنفيذية وتعديلاتهما. نص القانون على موقع البنك المركزي المصري: https://www.cbe.org.eg/-/media/project/cbe/page-content/rich-text/others/tradelawnumber17year1999n.pdf — والشرح والأمثلة والأسئلة من تأليفنا، ولا تُذكر أرقام أو مدد إلا من نص القانون.",
+ "source_en": "Official ESAA syllabus, intermediate level, law and professional conduct: trade law 17 of 1999, its executive regulations and amendments. The text on the Central Bank of Egypt site: https://www.cbe.org.eg/-/media/project/cbe/page-content/rich-text/others/tradelawnumber17year1999n.pdf - explanation and questions are our own, and no figure or period is stated except from the law text."
+}
