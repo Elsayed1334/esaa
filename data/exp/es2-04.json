@@ -1,0 +1,56 @@
+{
+ "sections": [
+  {
+   "h_ar": "الأسعار التحويلية: من المبدأ إلى التعديل",
+   "h_en": "Transfer pricing: from principle to adjustment",
+   "ar": [
+    {"type": "p", "t": "السعر التحويلي ليس سعرًا داخليًا حرًا، بل سعر يُقاس بمعيار خارجي: ماذا كان سيدفع طرف مستقل في نفس الظروف؟ والفرق بين السعر الداخلي والسعر المحايد هو ما يُعدّل في الوعاء، لا الفرق بين الأرباح."},
+    {"type": "table", "title": "طرق السعر المحايد ومتى تُستخدم", "head": ["الطريقة", "المعيار", "متى تُفضَّل"], "rows": [["سعر إعادة البيع", "سعر البيع للغير ناقص هامش", "عندما يكون الموزع بلا قيمة مضافة كبيرة"], ["التكلفة مضافًا إليها هامش", "تكلفة المنتج + هامش", "عندما يكون المصنع هو الطرف ذا الوظائف البسيطة"], ["هامش الربح الصافي للمعاملات", "نسبة ربح صافي مقارنة بمعاملات مماثلة", "عندما تكون المنتجات متشابهة والوظائف متقاربة"], ["تقسيم الربح", "توزيع الربح المشترك بحسب المساهمة", "في المعاملات المعقدة والأصول غير الملموسة"]]},
+    {"type": "calc", "title": "حساب التعديل", "lines": [["الكمية المبيعة داخليًا", "١٠٬٠٠٠ وحدة"], ["السعر الداخلي", "١٬٢٠٠"], ["السعر المحايد المقارن", "١٬٥٠٠"], ["الفرق للوحدة", "٣٠٠"], ["إجمالي التعديل = ٣٠٠ × ١٠٬٠٠٠", "٣٬٠٠٠٬٠٠٠"], ["يُضاف إلى وعاء البائع", "٣٬٠٠٠٬٠٠٠"], ["ويُخصم من وعاء المشتري في الحدود المسموحة", "وفق القواعد"]]},
+    {"type": "calc", "title": "أثر التعديل على الخسارة المرحّلة", "lines": [["وعاء البائع قبل التعديل", "−٥٠٠٬٠٠٠ (خسارة)"], ["بعد التعديل", "٢٬٥٠٠٬٠٠٠ (ربح)"], ["الخسارة المرحّلة التي كانت ستُستخدم", "لم تُستخدم"], ["وعاء المشتري بعد التعديل", "ينخفض ٣٬٠٠٠٬٠٠٠ في الحدود"], ["النتيجة", "توزيع مختلف للعبء الضريبي داخل المجموعة"]]},
+    {"type": "note", "t": "الملف المؤيد ليس ترفًا: بدونه لا يوجد أساس لمقارنة السعر، ويصبح التعديل تقديرًا من المصلحة لا حوارًا معها. وثّق الوظائف والمخاطر والأصول المستخدمة قبل المعاملة."}
+   ],
+   "en": [
+    {"type": "p", "t": "A transfer price is not a free internal number but one measured against an external benchmark: what would an independent party pay in the same circumstances? The gap between the internal and arm's length price is what adjusts the base, not the difference in profits."},
+    {"type": "table", "title": "Arm's length methods and when they fit", "head": ["Method", "Benchmark", "Preferred when"], "rows": [["Resale price", "Third party price less a margin", "The distributor adds little value"], ["Cost plus", "Product cost plus a margin", "The manufacturer performs simple functions"], ["Transactional net margin", "A net profit ratio compared with similar dealings", "Products are similar and functions comparable"], ["Profit split", "Splitting combined profit by contribution", "Complex transactions and intangibles"]]},
+    {"type": "calc", "title": "Computing the adjustment", "lines": [["Quantity sold internally", "10,000 units"], ["Internal price", "1,200"], ["Comparable arm's length price", "1,500"], ["Difference per unit", "300"], ["Total adjustment = 300 x 10,000", "3,000,000"], ["Added to the seller's base", "3,000,000"], ["Deducted from the buyer's base within the limits", "As the rules allow"]]},
+    {"type": "calc", "title": "The effect on a carried-forward loss", "lines": [["Seller's base before adjustment", "-500,000 (a loss)"], ["After adjustment", "2,500,000 (a profit)"], ["The loss that would have been used", "Is not used"], ["Buyer's base after adjustment", "Falls by 3,000,000 within the limits"], ["The result", "A different allocation of the tax burden within the group"]]},
+    {"type": "note", "t": "The supporting file is not decoration: without it there is no basis for the price comparison and the adjustment becomes an authority estimate rather than a dialogue. Document functions, risks and assets used before the transaction."}
+   ]
+  },
+  {
+   "h_ar": "الضريبة المؤجلة: بناء الجدول",
+   "h_en": "Deferred tax: building the schedule",
+   "ar": [
+    {"type": "p", "t": "الضريبة المؤجلة ليست ضريبة إضافية، بل نقل عبء من سنة إلى سنة. تُبنى بجدول يقارن القيمة الدفترية بوعاء البند الضريبي، ويُقاس الفرق المؤقت بالسعر المتوقع عند الانعكاس."},
+    {"type": "table", "title": "جدول الفروق المؤقتة", "head": ["البند", "القيمة الدفترية", "الوعاء الضريبي", "الفرق"], "rows": [["أصول ثابتة", "٦٤٠٬٠٠٠", "٥٨٠٬٠٠٠", "٦٠٬٠٠٠ خاضع"], ["مخصص غير مقبول", "٤٠٬٠٠٠", "صفر", "٤٠٬٠٠٠ خاضع"], ["إيراد مؤجل ضريبيًا", "١٠٠٬٠٠٠", "صفر", "١٠٠٬٠٠٠ قابل للخصم"], ["خسائر مرحّلة", "—", "٥٠٬٠٠٠", "٥٠٬٠٠٠ قابل للخصم"]]},
+    {"type": "calc", "title": "القياس بسعر افتراضي ٢٠٪ للتوضيح فقط", "lines": [["التزام مؤجل: (٦٠٬٠٠٠ + ٤٠٬٠٠٠) × ٢٠٪", "٢٠٬٠٠٠"], ["أصل مؤجل: (١٠٠٬٠٠٠ + ٥٠٬٠٠٠) × ٢٠٪", "٣٠٬٠٠٠"], ["صافي المركز المؤجل", "أصل ١٠٬٠٠٠"], ["السعر الحقيقي يُراجع من eta.gov.eg", "—"]]},
+    {"type": "h", "t": "شروط الاعتراف بالأصل المؤجل"},
+    {"type": "ul", "items": ["وجود أرباح ضريبية مستقبلية محتملة يمكن استخدام الفرق القابل للخصم ضدها.", "عدم وجود قيود قانونية تمنع استخدام الخسائر المرحّلة.", "مراجعة التقدير سنويًا: الأصل المؤجل لا يُثبت لمجرد أنه ظهر في الجدول."]},
+    {"type": "note", "t": "قاعدة الفصل: الفرق المؤقت ينشأ من التوقيت فقط. إذا كان السبب رفضًا دائمًا للبند أو إعفاءً دائمًا، فلا مؤجلة، ولو كان الرقم كبيرًا."}
+   ],
+   "en": [
+    {"type": "p", "t": "Deferred tax is not extra tax but a shift of the burden between years. It is built in a schedule comparing the carrying amount with the tax base of the item, and the temporary difference is measured at the rate expected on reversal."},
+    {"type": "table", "title": "The temporary differences schedule", "head": ["Item", "Carrying amount", "Tax base", "Difference"], "rows": [["Property and equipment", "640,000", "580,000", "60,000 taxable"], ["Disallowed provision", "40,000", "Nil", "40,000 taxable"], ["Income deferred for tax", "100,000", "Nil", "100,000 deductible"], ["Carried-forward losses", "-", "50,000", "50,000 deductible"]]},
+    {"type": "calc", "title": "Measurement at an assumed 20% for illustration only", "lines": [["Deferred liability: (60,000 + 40,000) x 20%", "20,000"], ["Deferred asset: (100,000 + 50,000) x 20%", "30,000"], ["Net deferred position", "An asset of 10,000"], ["The real rate is checked on eta.gov.eg", "-"]]},
+    {"type": "h", "t": "Conditions for recognising a deferred asset"},
+    {"type": "ul", "items": ["Probable future taxable profits against which the deductible difference can be used.", "No legal restriction preventing use of the carried-forward losses.", "Annual review of the estimate: a deferred asset is not recognised merely because it appears in the schedule."]},
+    {"type": "note", "t": "The separation rule: a temporary difference arises from timing alone. Where the cause is a permanent disallowance or a permanent exemption there is no deferred tax, however large the figure."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقواعد",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "الوعاء المتقدم", "lines": [["وعاء كل شركة = ربحها المحاسبي + تسوياتها الخاصة", "ممول مستقل"], ["تعديل السعر التحويلي = (السعر المحايد − السعر الداخلي) × الكمية", "تعديل"], ["الضريبة المؤجلة = الفرق المؤقت × السعر المتوقع عند الانعكاس", "قياس"], ["صافي المركز المؤجل = (فروق خاضعة − فروق قابلة للخصم) × السعر", "عرض"]]},
+    {"type": "calc", "title": "قواعد الفحص", "lines": [["المعاملة بين أطراف مرتبطة تُقاس بالسعر المحايد", "مبدأ"], ["التوثيق قبل المعاملة لا بعدها", "إثبات"], ["الإفصاح شرط المشروعية", "تخطيط"], ["الإخفاء يحوّل التخطيط إلى تهرب", "حد فاصل"]]},
+    {"type": "note", "t": "ثلاث كلمات تحكم الباب: الممول، الفرق، التوثيق. من يعرف من الممول، ونوع الفرق، ويملك المستند، يستطيع الإجابة على أي سؤال متقدم."}
+   ],
+   "en": [
+    {"type": "calc", "title": "The advanced base", "lines": [["Each company's base = its accounting profit + its own adjustments", "Separate taxpayer"], ["Transfer pricing adjustment = (arm's length - internal price) x quantity", "Adjustment"], ["Deferred tax = temporary difference x rate expected on reversal", "Measurement"], ["Net deferred position = (taxable differences - deductible differences) x rate", "Presentation"]]},
+    {"type": "calc", "title": "Examination rules", "lines": [["A related party transaction is measured at arm's length", "Principle"], ["Documentation is prepared before the transaction, not after", "Evidence"], ["Disclosure is a condition of legitimacy", "Planning"], ["Concealment turns planning into evasion", "The line"]]},
+    {"type": "note", "t": "Three words govern the area: taxpayer, difference, documentation. Whoever knows who the taxpayer is, what kind of difference it is, and holds the document can answer any advanced question."}
+   ]
+  }
+ ]
+}
