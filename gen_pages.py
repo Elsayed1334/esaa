@@ -29,7 +29,7 @@ def gen_index():
                 '<a class="chip" href="membership.html"><span class="ar">طريق العضوية</span><span class="en">The membership path</span></a>'
                 '<a class="chip" href="plan.html"><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">10-week study plan</span></a>'
                 '<a class="chip" href="exams.html"><span class="ar">بنية الامتحان</span><span class="en">Exam structure</span></a></div>')
-    body.append('<section class="sec"><h2><span class="ar">الأجزاء الثلاثة</span><span class="en">The three parts</span></h2><div class="grid">')
+    body.append('<section class="sec"><h2><span class="ar">الجزءان</span><span class="en">The two parts</span></h2><div class="grid">')
     for p in PARTS:
         body.append(card('الجزء %d' % p['n'], 'Part %d' % p['n'], 'part%d.html' % p['n'],
                          p['ar'].split(': ', 1)[1], p['en'].split(': ', 1)[1]))
@@ -68,8 +68,7 @@ def gen_part(p):
     body = []
     body.append('<div class="crumb"><span class="ar">الجزء %d</span><span class="en">Part %d</span></div>' % (p['n'], p['n']))
     body.append('<h1><span class="ar">%s</span><span class="en">%s</span></h1>' % (esc(p['ar'].split(': ',1)[1]), esc(p['en'].split(': ',1)[1])))
-    body.append('<p class="sub"><span class="ar">أقسام الجزء بنسبها الرسمية، وكل موضوع بصفحة كاملة فيها شجرة الفهم والأقسام السبعة وأسئلة وPDF.</span><span class="en">The part’s sections with their official weights, each topic on its own page with the understanding tree, the seven sections, questions and a PDF.</span></p>')
-    body.append('<p><a class="chip" href="pdfs/cia-part%d.pdf" target="_blank" rel="noopener"><span class="ar">تحميل الجزء كاملًا PDF</span><span class="en">Download the whole part as one PDF</span></a></p>' % p['n'])
+    body.append('<p class="sub"><span class="ar">مواد الجزء الخمس، وكل موضوع بصفحة كاملة فيها شجرة الفهم وعشرة أقسام وأسئلة وملف PDF.</span><span class="en">The part’s five subjects, each topic on its own page with the understanding tree, ten sections, questions and a PDF.</span></p>')
     for s in p['sections']:
         _pct = s.get('pct') or ''
         _suffix_ar = (' — ' + _pct + '%') if _pct and _pct != '—' else ''
@@ -87,61 +86,68 @@ def gen_part(p):
 
 def gen_plan():
     weeks = [
-        ('١', 'الجزء ١ · أ', 'طبيعة المراجعة الداخلية والميثاق وخدمات التأكيد', 'c1-01'),
-        ('٢', 'الجزء ١ · أ', 'الاستقلالية والموضوعية والخطوط الثلاثة', 'c1-03'),
-        ('٣', 'الجزء ١ · ب', 'النزاهة والموضوعية والعناية المهنية والسرية', 'c1-04'),
-        ('٤', 'الجزء ١ · ج', 'الحوكمة والثقافة والمخاطر', 'c1-06'),
-        ('٥', 'الجزء ١ · ج د', 'الضوابط الداخلية ومخاطر الغش', 'c1-08'),
-        ('٦', 'الجزء ٢ · أ', 'أهداف المهمة وتقييم المخاطر وبرنامج العمل', 'c2-01'),
-        ('٧', 'الجزء ٢ · ب', 'الأدلة والتحليلات والنتائج وأوراق العمل', 'c2-04'),
-        ('٨', 'الجزء ٢ · ج', 'الإشراف والتواصل', 'c2-08'),
-        ('٩', 'الجزء ٣ · أ ب ج', 'العمليات والخطة والجودة', 'c3-01'),
-        ('١٠', 'الجزء ٣ · د', 'توصيل النتائج والمتابعة + مراجعة نهائية', 'c3-06'),
+        ('١', 'الجزء ١ · أ', 'المحاسبة المالية: القوائم والإطار', 'es1-01'),
+        ('٢', 'الجزء ١ · ب', 'المحاسبة الإدارية: التكاليف والقرار', 'es1-02'),
+        ('٣', 'الجزء ١ · ج', 'محاسبة التكاليف: الأنظمة والتخصيص', 'es1-03'),
+        ('٤', 'الجزء ١ · د', 'الضرائب: الوعاء والالتزام', 'es1-04'),
+        ('٥', 'الجزء ١ · هـ', 'القانون التجاري: العقود والشركات', 'es1-05'),
+        ('٦', 'الجزء ٢ · أ', 'التقارير المالية المتقدمة: التوحيد والأدوات', 'es2-01'),
+        ('٧', 'الجزء ٢ · ب', 'المراجعة: المخاطر والأدلة والتقرير', 'es2-02'),
+        ('٨', 'الجزء ٢ · ج', 'قرارات الإدارة والموازنات والأداء', 'es2-03'),
+        ('٩', 'الجزء ٢ · د', 'الضرائب المتقدمة: الكيانات والتخطيط', 'es2-04'),
+        ('١٠', 'الجزء ٢ · هـ', 'قانون الشركات والأوراق المالية + مراجعة نهائية', 'es2-05'),
     ]
     rows = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (w[0], w[1], esc(w[2]), ('<a href="%s.html">صفحة الموضوع</a>' % w[3]) if published(w[3]) else '—') for w in weeks)
     body = ['<h1><span class="ar">خطة مذاكرة ١٠ أسابيع</span><span class="en">A 10-week study plan</span></h1>',
-            '<p class="sub"><span class="ar">الجزء الأول يأخذ خمسة أسابيع لأنه الأكبر وزنًا في الأساسيات، والجزءان الثاني والثالث يقرب من أسبوعين لكل منهما. عدّل الإيقاع حسب وقتك، لكن لا تنقل أسبوعًا كاملًا بدون حل أسئلة.</span>'
-            '<span class="en">Part 1 takes five weeks because it carries the foundations, and Parts 2 and 3 take about two weeks each. Adjust the pace, but never move a week without working questions.</span></p>',
+            '<p class="sub"><span class="ar">موضوع واحد كل أسبوع: خمسة أسابيع للمستوى المتوسط وخمسة للنهائي. عدّل الإيقاع حسب وقتك، لكن لا تنقل أسبوعًا كاملًا بدون حل أسئلة.</span>'
+            '<span class="en">One topic a week: five weeks for the intermediate level and five for the final. Adjust the pace, but never move a week without working questions.</span></p>',
             '<section class="sec"><h2><span class="ar">الجدول</span><span class="en">The schedule</span></h2><div class="tw"><table><thead><tr><th><span class="ar">الأسبوع</span><span class="en">Week</span></th><th><span class="ar">النطاق</span><span class="en">Scope</span></th><th><span class="ar">الموضوع</span><span class="en">Topic</span></th><th><span class="ar">الرابط</span><span class="en">Link</span></th></tr></thead><tbody>%s</tbody></table></div></section>' % rows,
             '<section class="sec"><h2><span class="ar">قواعد تسريع الخطة</span><span class="en">Rules that make the plan work</span></h2><div class="ar"><ul>'
             '<li>كل أسبوع: اقرأ الموضوع ثم حل أسئلته قبل ما تفتح الإجابة.</li>'
             '<li>سجّل كل سؤال غلط في ورقة واحدة، وراجعها قبل الأسبوع الجديد.</li>'
-            '<li>الامتحان كله اختيار من متعدد: تدرّب على السرعة، ٧٢ ثانية للسؤال في الجزء الأول و٧٢ في الثاني والثالث.</li>'
-            '<li>في الأسبوع العاشر حل امتحانًا كاملًا بالوقت لكل جزء تقدم له.</li></ul></div>'
+            '<li>حمّل ملف PDF للموضوع وذاكر منه بعيدًا عن الشاشة عند الحاجة.</li>'
+            '<li>في الأسبوع العاشر حل امتحانًا كاملًا بالوقت لكل مادة تقدم لها.</li>'
+            '<li>الشكل الرسمي لكل مادة (عدد الأسئلة والزمن والدرجة) يُراجع من موقع الجمعية esaa.org.eg.</li></ul></div>'
             '<div class="en"><ul><li>Each week: read the topic, then answer its questions before opening the answers.</li>'
             '<li>Keep one sheet of every question you got wrong and review it before the next week.</li>'
-            '<li>The exam is all multiple choice: practise speed, about 72 seconds per question.</li>'
-            '<li>In week 10 sit a full timed mock for each part you are sitting.</li></ul></div></section>']
+            '<li>Download the topic PDF and study from it away from the screen when that helps.</li>'
+            '<li>In week 10 sit a full timed mock for each subject you are sitting.</li>'
+            '<li>The official format of each subject (question count, time, pass mark) is checked on the Society site esaa.org.eg.</li></ul></div></section>']
     open(os.path.join(ROOT, 'plan.html'), 'w', encoding='utf-8').write(
-        B.page('خطة مذاكرة CFA — ١٠ أسابيع', 'A 10-week CFA study plan covering the three parts, week by week.', SITE + '/plan.html', ''.join(body)))
+        B.page('خطة مذاكرة ESAA — ١٠ أسابيع', 'A 10-week ESAA study plan across the intermediate and final levels.', SITE + '/plan.html', ''.join(body)))
     print('plan.html')
 
 def gen_exams():
-    body = ['<h1><span class="ar">بنية امتحان CFA والاستعداد له</span><span class="en">The CFA exam: structure and how to prepare</span></h1>',
-            '<p class="sub"><span class="ar">ما يقيسه الامتحان، وكيف توزّع وقتك، وكيف تتعامل مع الأسئلة السيناريوية.</span><span class="en">What the exam measures, how to budget time, and how to handle scenario questions.</span></p>',
-            '''<div class="note"><span class="ar"><b>تنبيه لمن يختبر بالعربية:</b> الاختبار بالعربية ما زال على مخطط ٢٠١٩ حتى ٢٧ ديسمبر ٢٠٢٦ (الجزء الأول Internal Audit Basics، والثاني Internal Audit Practice، والثالث Internal Audit Knowledge Elements)، وينتقل إلى مخطط ٢٠٢٥ المستخدم في هذا الموقع في ٢٨ ديسمبر ٢٠٢٦. راجع <a href="register.html">صفحة الرسوم والتسجيل</a> للتفصيل.</span><span class="en"><b>If you sit in Arabic:</b> the Arabic exam stays on the 2019 syllabus through 27 December 2026 (Part 1 Internal Audit Basics, Part 2 Internal Audit Practice, Part 3 Internal Audit Knowledge Elements) and moves to the 2025 syllabus used on this site on 28 December 2026. See the <a href="register.html">fees and registration page</a> for the detail.</span></div>''',
-            '<section class="sec"><h2><span class="ar">الشكل الرسمي</span><span class="en">The official format</span></h2><div class="tw"><table><thead><tr><th><span class="ar">الجزء</span><span class="en">Part</span></th><th><span class="ar">الأسئلة</span><span class="en">Questions</span></th><th><span class="ar">الوقت</span><span class="en">Time</span></th></tr></thead><tbody>'
-            '<tr><td><span class="ar">الأول: أساسيات المراجعة الداخلية</span><span class="en">Part 1: Internal Audit Fundamentals</span></td><td>١٢٥ / 125</td><td><span class="ar">١٥٠ دقيقة</span><span class="en">150 minutes</span></td></tr>'
-            '<tr><td><span class="ar">الثاني: تنفيذ مهمة المراجعة</span><span class="en">Part 2: Internal Audit Engagement</span></td><td>١٠٠ / 100</td><td><span class="ar">١٢٠ دقيقة</span><span class="en">120 minutes</span></td></tr>'
-            '<tr><td><span class="ar">الثالث: وظيفة المراجعة الداخلية</span><span class="en">Part 3: Internal Audit Function</span></td><td>١٠٠ / 100</td><td><span class="ar">١٢٠ دقيقة</span><span class="en">120 minutes</span></td></tr>'
-            '</tbody></table></div><p class="fine"><span class="ar">كل الأسئلة اختيار من متعدد، والنجاح ٦٠٠ من ٧٥٠ في كل جزء. المصدر: منهج CFA الرسمي الصادر عن CFA Institute، النسخة المعدّلة السارية من ٢٠٢٥.</span>'
-            '<span class="en">All questions are multiple choice, and the passing score is 600 out of 750 per part. Source: The CFA Institute exam syllabi, revised version effective 2025.</span></p></section>',
-            '<section class="sec"><h2><span class="ar">توزيع الوقت داخل الامتحان</span><span class="en">Budgeting time in the exam</span></h2><div class="ar"><ul>'
-            '<li>الجزء الأول: ١٢٥ سؤالًا في ١٥٠ دقيقة = ٧٢ ثانية للسؤال.</li>'
-            '<li>الجزء الثاني والثالث: ١٠٠ سؤال في ١٢٠ دقيقة = ٧٢ ثانية للسؤال.</li>'
-            '<li>أي سؤال ياخد أكثر من دقيقتين يُعلَّم ويُرجع له في الآخر، ولا تترك سؤالًا فارغًا.</li>'
-            '<li>الأسئلة السيناريوية تُقرأ من الآخر: المطلوب أولًا، ثم الشرط الاستثنائي (أي عبارة فيها «الأفضل» أو «الأولى» أو «ما عدا»).</li>'
-            '<li>في أسئلة «أفضل إجراء» لا تختر الإجراء الصحيح فقط، بل الإجراء الذي يقع داخل دور المحلل المالي وحدود معاييره.</li></ul></div>'
-            '<div class="en"><ul><li>Part 1: 125 questions in 150 minutes is 72 seconds each.</li>'
-            '<li>Parts 2 and 3: 100 questions in 120 minutes is also 72 seconds each.</li>'
-            '<li>Flag anything over two minutes and return to it; never leave a blank.</li>'
-            '<li>For scenario questions read the requirement first, then the qualifier (“best”, “first”, “except”).</li>'
-            '<li>In “best action” questions, choose the action that sits inside the internal auditor’s role and standards, not merely the correct business fix.</li></ul></div></section>',
-            '<section class="sec"><h2><span class="ar">الامتحانات الكاملة</span><span class="en">Full mock exams</span></h2>'
-            '<p><span class="ar">بنك الأسئلة الكامل والامتحانات المحاكية للأجزاء الثلاثة بيتنزّلوا على دفعات بعد ما تخلص صفحات المواضيع، لأن كل امتحان يُبنى من المواضيع المنشورة فعلًا حتى لا يُسأل الدارس في موضوع لم يقرأه.</span>'
-            '<span class="en">The full question bank and mock exams for the three parts follow in batches once the topic pages are complete, because each mock is built only from topics already published.</span></p></section>']
+    body = ['<h1><span class="ar">بنية امتحان ESAA والاستعداد له</span><span class="en">The ESAA exam: structure and how to prepare</span></h1>',
+            '<p class="sub"><span class="ar">مستويان، خمس مواد في كل مستوى، وامتحان مستقل لكل مادة. ما يلي طريقة الاستعداد، والأرقام الرسمية تُراجع من موقع الجمعية.</span>'
+            '<span class="en">Two levels, five subjects in each, and a separate exam for every subject. Below is how to prepare; the official figures are checked on the Society site.</span></p>',
+            '<section class="sec"><h2><span class="ar">الشكل العام</span><span class="en">The general shape</span></h2><div class="tw"><table><thead><tr><th><span class="ar">المستوى</span><span class="en">Level</span></th><th><span class="ar">المواد</span><span class="en">Subjects</span></th><th><span class="ar">طريقة التقييم</span><span class="en">Assessment</span></th></tr></thead><tbody>'
+            '<tr><td><span class="ar">المتوسط</span><span class="en">Intermediate</span></td><td><span class="ar">خمس مواد: محاسبة مالية، محاسبة إدارية، تكاليف، ضرائب، قانون تجاري</span><span class="en">Five subjects: financial accounting, management accounting, cost accounting, taxation, commercial law</span></td><td><span class="ar">امتحان لكل مادة على حدة</span><span class="en">One exam per subject</span></td></tr>'
+            '<tr><td><span class="ar">النهائي</span><span class="en">Final</span></td><td><span class="ar">خمس مواد: تقارير متقدمة، مراجعة، قرارات إدارة، ضرائب متقدمة، قانون شركات وأوراق مالية</span><span class="en">Five subjects: advanced reporting, auditing, management decisions, advanced tax, companies and securities law</span></td><td><span class="ar">امتحان لكل مادة على حدة</span><span class="en">One exam per subject</span></td></tr>'
+            '</tbody></table></div><p class="fine"><span class="ar">عدد الأسئلة والزمن والدرجة ورسوم كل مادة تُراجع من موقع الجمعية الرسمي esaa.org.eg؛ لا ننشر أرقامًا رسمية من عندنا.</span>'
+            '<span class="en">Question count, time, pass mark and fees for each subject are checked on the official Society site esaa.org.eg; we publish no official figures of our own.</span></p></section>',
+            '<section class="sec"><h2><span class="ar">كيف تستعد لمادة كاملة</span><span class="en">How to prepare one subject</span></h2><div class="ar"><ul>'
+            '<li>ابدأ بشجرة الفهم في أول صفحة الموضوع: تعرف خريطة المادة قبل أي تفصيل.</li>'
+            '<li>اقرأ «التفاصيل بند بند» مع المعادلات، ثم حل الحالة العملية بالأرقام بنفسك قبل النظر للحل.</li>'
+            '<li>حل أسئلة الموضوع كلها، وسجّل كل خطأ وسببه لا الإجابة فقط.</li>'
+            '<li>راجع «نقاط الحفظ وأخطاء شائعة» في الليلة السابقة للامتحان، فهي أسرع مراجعة.</li>'
+            '<li>اطبع ملف PDF للموضوع وذاكر منه في مكان بلا مقاطعات.</li></ul></div>'
+            '<div class="en"><ul><li>Start from the understanding tree on the topic page: the map before any detail.</li>'
+            '<li>Read the detail-by-detail section with the formulas, then work the numeric case yourself before looking at the solution.</li>'
+            '<li>Answer every question in the topic, and record each mistake with its cause, not just the right answer.</li>'
+            '<li>Review the memory notes and common errors the night before the exam; it is the fastest revision.</li>'
+            '<li>Print the topic PDF and study from it somewhere you will not be interrupted.</li></ul></div></section>',
+            '<section class="sec"><h2><span class="ar">في يوم الامتحان</span><span class="en">On exam day</span></h2><div class="ar"><ul>'
+            '<li>اقرأ المطلوب في السؤال قبل الأرقام، ثم حدد المعطيات الناقصة.</li>'
+            '<li>في الأسئلة الحسابية اكتب المعادلة أولًا ثم عوّض؛ هذا يقلل الخطأ ويسرّع المراجعة.</li>'
+            '<li>أي سؤال يأخذ وقتًا أطول من المتوقع يُعلَّم ويُرجع له في الآخر.</li>'
+            '<li>لا تترك سؤالًا فارغًا؛ الاستبعاد المنطقي يرفع احتمال الإجابة الصحيحة.</li></ul></div>'
+            '<div class="en"><ul><li>Read what the question asks before the numbers, then identify the missing data.</li>'
+            '<li>For calculations write the formula first, then substitute; it reduces errors and speeds review.</li>'
+            '<li>Flag anything taking longer than expected and return to it at the end.</li>'
+            '<li>Never leave a blank; elimination raises the chance of a correct answer.</li></ul></div></section>']
     open(os.path.join(ROOT, 'exams.html'), 'w', encoding='utf-8').write(
-        B.page('امتحان CFA: البنية والاستعداد — إتقان ESAA', 'CFA exam format, timing strategy and how to handle scenario questions.', SITE + '/exams.html', ''.join(body)))
+        B.page('امتحان ESAA: البنية والاستعداد — إتقان ESAA', 'ESAA exam structure across the intermediate and final levels, and how to prepare each subject.', SITE + '/exams.html', ''.join(body)))
     print('exams.html')
 
 def gen_misc():
@@ -151,7 +157,7 @@ def gen_misc():
     open(os.path.join(ROOT, 'assets', 'logo.svg'), 'w', encoding='utf-8').write(logo)
     open(os.path.join(ROOT, 'CNAME'), 'w').write('esaa.itqan-ifrs.com\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n' % SITE)
-    urls = ['/', '/part1.html', '/part2.html', '/membership.html', '/plan.html', '/exams.html', '/register.html', '/formulas.html', '/mock.html', '/progress.html', '/glossary.html', '/cards.html', '/faq.html']
+    urls = ['/', '/part1.html', '/part2.html', '/membership.html', '/plan.html', '/exams.html']
     for p in PARTS:
         for s in p['sections']:
             for t in s['topics']:
