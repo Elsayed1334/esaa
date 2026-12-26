@@ -1,0 +1,597 @@
+{
+ "slug": "es2-27",
+ "crumb_ar": "المستوى النهائي · حوكمة الشركات والمخاطر",
+ "crumb_en": "Final level · Corporate governance and risk",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أدوات الرقابة وإدارة المخاطر",
+   "Control tools and risk management"
+  ],
+  [
+   "دور مراقب الحسابات في الحوكمة",
+   "The auditor role in governance"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحوكمة بلا أدوات رقابة تبقى ورقًا. الأدوات هي: نظام رقابة داخلي، وإدارة مخاطر، ولجنة مراجعة، ومراجع داخلي، ومراجع خارجي مستقل. ودور مراقب الحسابات في الحوكمة هو أن يشهد على صدق المعلومات التي تُبنى عليها القرارات."
+    },
+    {
+     "type": "p",
+     "t": "وكل أداة لها حدود: الرقابة الداخلية لا تمنع كل خطأ، وإدارة المخاطر لا تُلغي الخطر، والمراجع يعطي تأكدًا لا ضمانًا."
+    },
+    {
+     "type": "note",
+     "t": "الفصل الحاكم: الإدارة تُدير الخطر، والرقابة تراقب، والمراجع يشهد، ولجنة المراجعة تسأل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Governance without control tools is paper: internal control, risk management, an audit committee, internal audit and an independent external auditor."
+    },
+    {
+     "type": "note",
+     "t": "Management manages risk, control monitors, the auditor attests, the committee questions."
+    }
+   ]
+  },
+  {
+   "h_ar": "أدوات الرقابة وإدارة المخاطر",
+   "h_en": "Control tools and risk management",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نظام الرقابة الداخلية يقوم على بيئة رقابة، وتقييم مخاطر، وأنشطة رقابة، ومعلومات واتصال، ومتابعة. وإدارة المخاطر تحدد المخاطر وتقيسها وتضع حدودًا للتعرض ومؤشرات إنذار مبكر."
+    },
+    {
+     "type": "table",
+     "title": "الأداة",
+     "head": "",
+     "rows": [
+      [
+       "الأداة",
+       "الوظيفة",
+       "ملاحظة"
+      ],
+      [
+       "بيئة الرقابة",
+       "النزاهة والهيكل",
+       "الأساس"
+      ],
+      [
+       "تقييم المخاطر",
+       "تحديد وتحليل",
+       "دوري"
+      ],
+      [
+       "أنشطة الرقابة",
+       "اعتمادات وفصل مهام",
+       "تنفيذي"
+      ],
+      [
+       "معلومات واتصال",
+       "تقارير وقنوات",
+       "شفافية"
+      ],
+      [
+       "متابعة",
+       "اختبار وتصحيح",
+       "استمرارية"
+      ],
+      [
+       "حدود التعرض",
+       "سياسات",
+       "تُعتمد من المجلس"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الرقابة الداخلية ليست قسمًا واحدًا: هي خمسة مكونات تعمل معًا أو تفشل معًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Internal control rests on the control environment, risk assessment, control activities, information and communication, and monitoring; risk management sets limits and early warning indicators."
+    },
+    {
+     "type": "table",
+     "title": "Tool",
+     "head": "",
+     "rows": [
+      [
+       "Tool",
+       "Function",
+       "Note"
+      ],
+      [
+       "Control environment",
+       "Integrity and structure",
+       "The base"
+      ],
+      [
+       "Risk assessment",
+       "Identify and analyse",
+       "Periodic"
+      ],
+      [
+       "Control activities",
+       "Approvals and segregation",
+       "Operating"
+      ],
+      [
+       "Information",
+       "Reports and channels",
+       "Transparency"
+      ],
+      [
+       "Monitoring",
+       "Testing and correction",
+       "Continuous"
+      ],
+      [
+       "Limits",
+       "Policies",
+       "Board approved"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Internal control is five components working together."
+    }
+   ]
+  },
+  {
+   "h_ar": "دور مراقب الحسابات في الحوكمة",
+   "h_en": "The auditor role in governance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مراقب الحسابات يخدم الحوكمة من ثلاث جهات: رأي مستقل في القوائم، وتقرير عن أوجه القصور في الرقابة الداخلية، وتواصل مع لجنة المراجعة بشأن المخاطر والمسائل المهمة."
+    },
+    {
+     "type": "table",
+     "title": "الدور",
+     "head": "",
+     "rows": [
+      [
+       "الدور",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "الرأي",
+       "تأكد معقول",
+       "لا ضمان"
+      ],
+      [
+       "الرقابة الداخلية",
+       "ملاحظات وتحسين",
+       "تقرير للإدارة واللجنة"
+      ],
+      [
+       "التواصل",
+       "مسائل مهمة",
+       "لجنة المراجعة"
+      ],
+      [
+       "الاستقلالية",
+       "شرط الدور",
+       "لا خدمات تتعارض"
+      ],
+      [
+       "الاستمرارية",
+       "تقييم",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا قدّم المراجع خدمات إضافية للعميل، تهدأ قيمة دوره الرقابي حتى لو بقي مستقلًا شكلًا. ولهذا تُقيّد بعض الأنظمة الخدمات غير المراجعة."
+    },
+    {
+     "type": "note",
+     "t": "استقلال المراجع شرط لخدمة الحوكمة، لا ميزة إضافية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The auditor serves governance through an independent opinion, reporting on internal control deficiencies, and communication with the audit committee."
+    },
+    {
+     "type": "table",
+     "title": "Role",
+     "head": "",
+     "rows": [
+      [
+       "Role",
+       "Content",
+       "Note"
+      ],
+      [
+       "Opinion",
+       "Reasonable assurance",
+       "Not a guarantee"
+      ],
+      [
+       "Internal control",
+       "Findings and improvement",
+       "To management and the committee"
+      ],
+      [
+       "Communication",
+       "Significant matters",
+       "To the audit committee"
+      ],
+      [
+       "Independence",
+       "A condition",
+       "No conflicting services"
+      ],
+      [
+       "Going concern",
+       "Assessment",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Non-audit services weaken the oversight role even where formal independence remains."
+    },
+    {
+     "type": "note",
+     "t": "Independence is a condition, not a bonus."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "خمسة مكونات للرقابة الداخلية",
+       "رقابة"
+      ],
+      [
+       "إدارة المخاطر: تحديد وقياس وحدود ومؤشرات",
+       "مخاطر"
+      ],
+      [
+       "لجنة المراجعة تسأل والمراجع يشهد",
+       "أدوار"
+      ],
+      [
+       "الخدمات غير المراجعة تُضعف الدور الرقابي",
+       "استقلال"
+      ],
+      [
+       "المراجع يعطي تأكدًا لا ضمانًا",
+       "حدود"
+      ],
+      [
+       "حدود التعرض تُعتمد من المجلس",
+       "حوكمة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: مكونات الرقابة الداخلية، وأثر الخدمات غير المراجعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Five internal control components",
+       "Control"
+      ],
+      [
+       "Risk management: identify, measure, limits, indicators",
+       "Risk"
+      ],
+      [
+       "The committee questions, the auditor attests",
+       "Roles"
+      ],
+      [
+       "Non-audit services weaken oversight",
+       "Independence"
+      ],
+      [
+       "An auditor gives assurance, not a guarantee",
+       "Limits"
+      ],
+      [
+       "Exposure limits are board approved",
+       "Governance"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "أدوات الرقابة ودور مراقب الحسابات في الحوكمة",
+  "sub": "المستوى النهائي · مادة الحوكمة — أدوات الرقابة وإدارة المخاطر، ودور مراقب الحسابات في حوكمة الشركات.",
+  "tree": [
+   {
+    "t": "رقابة",
+    "kids": [
+     "بيئة",
+     "تقييم",
+     "أنشطة",
+     "معلومات",
+     "متابعة"
+    ]
+   },
+   {
+    "t": "مخاطر",
+    "kids": [
+     "تحديد",
+     "قياس",
+     "حدود",
+     "مؤشرات"
+    ]
+   },
+   {
+    "t": "المراجع",
+    "kids": [
+     "رأي",
+     "ملاحظات",
+     "تواصل",
+     "استقلال"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مكونات الرقابة الداخلية:",
+    "opts": [
+     "خمسة",
+     "ثلاثة",
+     "سبعة",
+     "اثنان"
+    ],
+    "a": 0,
+    "why": "خمسة مكونات."
+   },
+   {
+    "q": "دور مراقب الحسابات في الحوكمة:",
+    "opts": [
+     "تأكد مستقل وتقرير عن القصور وتواصل مع اللجنة",
+     "إدارة المخاطر",
+     "اتخاذ القرار",
+     "إعداد الاستراتيجية"
+    ],
+    "a": 0,
+    "why": "دور تأكد."
+   },
+   {
+    "q": "الخدمات غير المراجعة:",
+    "opts": [
+     "تُضعف الدور الرقابي ولو بقي الشكل مستقلًا",
+     "لا أثر لها",
+     "تقوي الاستقلال",
+     "ممنوعة دائمًا"
+    ],
+    "a": 0,
+    "why": "تهديد استقلال."
+   },
+   {
+    "q": "المراجع يعطي:",
+    "opts": [
+     "تأكدًا معقولًا لا ضمانًا",
+     "ضمانًا كاملًا",
+     "إدارة للمخاطر",
+     "قرارًا إداريًا"
+    ],
+    "a": 0,
+    "why": "حدود الدور."
+   },
+   {
+    "q": "حدود التعرض للمخاطر تُعتمد من:",
+    "opts": [
+     "المجلس",
+     "الإدارة التنفيذية وحدها",
+     "المراجع",
+     "المصلحة"
+    ],
+    "a": 0,
+    "why": "حوكمة."
+   },
+   {
+    "q": "لجنة المراجعة وظيفتها:",
+    "opts": [
+     "المساءلة والتواصل مع المراجع",
+     "الإدارة اليومية",
+     "إعداد القوائم",
+     "وضع الميزانية"
+    ],
+    "a": 0,
+    "why": "رقابة."
+   },
+   {
+    "q": "إدارة المخاطر تشمل:",
+    "opts": [
+     "تحديد وقياس وحدود ومؤشرات إنذار",
+     "إلغاء الخطر",
+     "تأخير القرار",
+     "تجنب الإفصاح"
+    ],
+    "a": 0,
+    "why": "منظومة."
+   },
+   {
+    "q": "بيئة الرقابة هي:",
+    "opts": [
+     "أساس النظام (نزاهة وهيكل)",
+     "نشاط رقابي فقط",
+     "تقرير سنوي",
+     "مراجع خارجي"
+    ],
+    "a": 0,
+    "why": "الأساس."
+   }
+  ]
+ },
+ "en": {
+  "title": "Control tools and the auditor role in governance",
+  "sub": "Final level, governance - control tools and risk management, and the role of the auditor in corporate governance.",
+  "tree": [
+   {
+    "t": "Control",
+    "kids": [
+     "Environment",
+     "Assessment",
+     "Activities",
+     "Information",
+     "Monitoring"
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     "Identify",
+     "Measure",
+     "Limits",
+     "Indicators"
+    ]
+   },
+   {
+    "t": "Auditor",
+    "kids": [
+     "Opinion",
+     "Findings",
+     "Communication",
+     "Independence"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Internal control components number:",
+    "opts": [
+     "five",
+     "three",
+     "seven",
+     "two"
+    ],
+    "a": 0,
+    "why": "Five."
+   },
+   {
+    "q": "The auditor role in governance:",
+    "opts": [
+     "independent assurance, control findings and committee communication",
+     "risk management",
+     "decision making",
+     "strategy setting"
+    ],
+    "a": 0,
+    "why": "Assurance."
+   },
+   {
+    "q": "Non-audit services:",
+    "opts": [
+     "weaken oversight even if form stays independent",
+     "have no effect",
+     "strengthen independence",
+     "are always banned"
+    ],
+    "a": 0,
+    "why": "Independence threat."
+   },
+   {
+    "q": "The auditor gives:",
+    "opts": [
+     "reasonable assurance, not a guarantee",
+     "a full guarantee",
+     "risk management",
+     "an administrative decision"
+    ],
+    "a": 0,
+    "why": "Limits."
+   },
+   {
+    "q": "Risk exposure limits are approved by:",
+    "opts": [
+     "the board",
+     "executive management alone",
+     "the auditor",
+     "the regulator"
+    ],
+    "a": 0,
+    "why": "Governance."
+   },
+   {
+    "q": "The audit committee function:",
+    "opts": [
+     "accountability and liaison with the auditor",
+     "daily management",
+     "preparing statements",
+     "budgeting"
+    ],
+    "a": 0,
+    "why": "Oversight."
+   },
+   {
+    "q": "Risk management covers:",
+    "opts": [
+     "identifying, measuring, limits and early indicators",
+     "eliminating risk",
+     "delaying decisions",
+     "avoiding disclosure"
+    ],
+    "a": 0,
+    "why": "A system."
+   },
+   {
+    "q": "The control environment is:",
+    "opts": [
+     "the base (integrity and structure)",
+     "a control activity only",
+     "an annual report",
+     "an external auditor"
+    ],
+    "a": 0,
+    "why": "The base."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة حوكمة الشركات والمخاطر: الجزء الأول (أدوات الرقابة وإدارة المخاطر؛ دور مراقب الحسابات في حوكمة الشركات). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, corporate governance and risk: part one (control tools and risk management; the auditor role in corporate governance). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

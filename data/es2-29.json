@@ -1,0 +1,723 @@
+{
+ "slug": "es2-29",
+ "crumb_ar": "المستوى النهائي · حوكمة الشركات والمخاطر",
+ "crumb_en": "Final level · Corporate governance and risk",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "تعريف المخاطر وتقييمها",
+   "Defining and assessing risk"
+  ],
+  [
+   "الرقابة على المخاطر",
+   "Controlling risk"
+  ],
+  [
+   "الشركات العائلية",
+   "Family businesses"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الجزء الثالث يجمع موضوعين متقاربين: المخاطر (تعريفها وتقييمها والرقابة عليها)، والشركات العائلية (ماهيتها ومجلس إدارتها) لأنها أكثر أنواع الشركات التي تختلط فيها الملكية بالإدارة."
+    },
+    {
+     "type": "p",
+     "t": "والرابط بينهما: الشركة العائلية تُدار بمشاعر وعلاقات لا بهيكل، فتزيد مخاطر الحوكمة والاستمرارية."
+    },
+    {
+     "type": "note",
+     "t": "في الشركة العائلية، أكبر خطر ليس السوق بل الانتقال بين الأجيال وتعارض الأدوار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Part three joins two related subjects: risk (definition, assessment and control) and family businesses (nature and board)."
+    },
+    {
+     "type": "note",
+     "t": "In a family business the biggest risk is succession and role confusion."
+    }
+   ]
+  },
+  {
+   "h_ar": "تعريف المخاطر وتقييمها",
+   "h_en": "Defining and assessing risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخطر هو احتمال حدوث حدث يؤثر سلبًا على تحقيق الأهداف. ويُقاس بأثر × احتمال، ويُقيَّم بحسب قدرة المنشأة على تحمله (شهية المخاطر) وبحسب سرعة اكتشافه."
+    },
+    {
+     "type": "table",
+     "title": "الخطوات",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "تحديد",
+       "ما يمكن أن يحدث؟",
+       "داخلي وخارجي"
+      ],
+      [
+       "قياس",
+       "أثر × احتمال",
+       "نوعي أو كمي"
+      ],
+      [
+       "ترتيب",
+       "أولوية",
+       "بحسب الشهية"
+      ],
+      [
+       "استجابة",
+       "تجنب/تقليل/نقل/قبول",
+       "قرار موثق"
+      ],
+      [
+       "متابعة",
+       "مؤشرات إنذار",
+       "دورية"
+      ],
+      [
+       "إفصاح",
+       "مخاطر جوهرية",
+       "للإدارة والمجلس"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والاستجابات أربع: التجنب (إلغاء النشاط)، والتقليل (رقابة)، والنقل (تأمين أو تحوط)، والقبول (مع مراقبة). ولا توجد استجابة واحدة صحيحة لكل خطر."
+    },
+    {
+     "type": "note",
+     "t": "قبول الخطر قرار واعٍ لا إهمال: يُوثق ويُراجع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Risk is the probability of an event affecting objectives; it is measured as impact times likelihood and judged against risk appetite."
+    },
+    {
+     "type": "table",
+     "title": "Steps",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Content",
+       "Note"
+      ],
+      [
+       "Identify",
+       "What can happen",
+       "Internal and external"
+      ],
+      [
+       "Measure",
+       "Impact x likelihood",
+       "Qualitative or quantitative"
+      ],
+      [
+       "Rank",
+       "Priority",
+       "Against appetite"
+      ],
+      [
+       "Respond",
+       "Avoid/reduce/transfer/accept",
+       "A documented decision"
+      ],
+      [
+       "Monitor",
+       "Early indicators",
+       "Periodic"
+      ],
+      [
+       "Disclose",
+       "Material risks",
+       "To management and board"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Four responses: avoid, reduce, transfer, accept."
+    },
+    {
+     "type": "note",
+     "t": "Accepting risk is a conscious decision, not neglect."
+    }
+   ]
+  },
+  {
+   "h_ar": "الرقابة على المخاطر",
+   "h_en": "Controlling risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الرقابة على المخاطر تعني وضع حدود وضوابط ومؤشرات، وفصل المهام، والتأكد من أن الاستجابة نُفذت فعلًا. وتشمل مخاطر مالية (ائتمان، سيولة، سوق) وتشغيلية (نظم، أفراد) واستراتيجية وتنظيمية."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "مثال",
+       "أداة الرقابة"
+      ],
+      [
+       "ائتمان",
+       "تعثر عميل",
+       "حدود وتصنيف"
+      ],
+      [
+       "سيولة",
+       "عدم القدرة على السداد",
+       "احتياطي وتخطيط"
+      ],
+      [
+       "سوق",
+       "تغير سعر أو سعر فائدة",
+       "تحوط"
+      ],
+      [
+       "تشغيلي",
+       "خطأ أو احتيال",
+       "فصل مهام ورقابة داخلية"
+      ],
+      [
+       "استراتيجي",
+       "قرار توسع خاطئ",
+       "دراسة وحوكمة قرار"
+      ],
+      [
+       "سمعة",
+       "أزمة إعلامية",
+       "إفصاح وإدارة أزمات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الرقابة على المخاطر ليست تقريرًا سنويًا: هي حدود تُطبق ومؤشرات تُراقب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Controlling risk means limits, controls, indicators and segregation of duties, covering financial, operational, strategic and reputational risk."
+    },
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Example",
+       "Control"
+      ],
+      [
+       "Credit",
+       "Client default",
+       "Limits and classification"
+      ],
+      [
+       "Liquidity",
+       "Inability to pay",
+       "Reserve and planning"
+      ],
+      [
+       "Market",
+       "Price or rate change",
+       "Hedging"
+      ],
+      [
+       "Operational",
+       "Error or fraud",
+       "Segregation and internal control"
+      ],
+      [
+       "Strategic",
+       "A wrong expansion",
+       "Study and decision governance"
+      ],
+      [
+       "Reputation",
+       "A media crisis",
+       "Disclosure and crisis management"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Limits and indicators, not an annual report."
+    }
+   ]
+  },
+  {
+   "h_ar": "الشركات العائلية",
+   "h_en": "Family businesses",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشركة العائلية هي التي تملك فيها أسرة نسبة مؤثرة وتشارك في الإدارة. وتتميز بسرعة القرار وولاء طويل، وتضعف باختلاط الأدوار وضعف الحوكمة وصعوبة الانتقال بين الأجيال."
+    },
+    {
+     "type": "table",
+     "title": "الخصوصية",
+     "head": "",
+     "rows": [
+      [
+       "الموضوع",
+       "الشركة العائلية",
+       "ملاحظة"
+      ],
+      [
+       "الملكية",
+       "مركزة في أسرة",
+       "قرار أسرع"
+      ],
+      [
+       "الإدارة",
+       "أفراد الأسرة",
+       "اختلاط الأدوار"
+      ],
+      [
+       "المجلس",
+       "غالبًا شكلي",
+       "يحتاج استقلالًا"
+      ],
+      [
+       "الانتقال",
+       "بين الأجيال",
+       "أكبر خطر"
+      ],
+      [
+       "الإفصاح",
+       "أقل",
+       "يحتاج شفافية"
+      ],
+      [
+       "التعيين",
+       "بالقرابة",
+       "يحتاج معايير كفاءة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ومجلس إدارة الشركة العائلية الناجح يفصل بين مجلس الأسرة ومجلس الشركة، ويضع دستورًا عائليًا لانتقال الملكية، ويعين أعضاء مستقلين."
+    },
+    {
+     "type": "note",
+     "t": "دستور عائلي مكتوب + مجلس مستقل = استمرارية. غيابهما = خطر انتقال."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A family business is owned significantly by a family that also manages it: fast decisions and loyalty, but role confusion, weak governance and succession risk."
+    },
+    {
+     "type": "table",
+     "title": "Specifics",
+     "head": "",
+     "rows": [
+      [
+       "Topic",
+       "Family business",
+       "Note"
+      ],
+      [
+       "Ownership",
+       "Concentrated in a family",
+       "Faster decisions"
+      ],
+      [
+       "Management",
+       "Family members",
+       "Role confusion"
+      ],
+      [
+       "Board",
+       "Often formal",
+       "Needs independence"
+      ],
+      [
+       "Succession",
+       "Across generations",
+       "The biggest risk"
+      ],
+      [
+       "Disclosure",
+       "Less",
+       "Needs transparency"
+      ],
+      [
+       "Appointment",
+       "By kinship",
+       "Needs competence criteria"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A sound family board separates the family council from the company board, sets a family constitution and appoints independents."
+    },
+    {
+     "type": "note",
+     "t": "A written constitution plus an independent board equals continuity."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الخطر = أثر × احتمال",
+       "قياس"
+      ],
+      [
+       "أربع استجابات: تجنب، تقليل، نقل، قبول",
+       "استجابة"
+      ],
+      [
+       "حدود التعرض ومؤشرات الإنذار أدوات الرقابة",
+       "رقابة"
+      ],
+      [
+       "قبول الخطر قرار موثق",
+       "حوكمة"
+      ],
+      [
+       "الشركة العائلية: فصل مجلس الأسرة عن مجلس الشركة",
+       "عائلية"
+      ],
+      [
+       "دستور عائلي + مستقلون = استمرارية",
+       "عائلية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: معادلة الخطر، والاستجابات الأربع، وخصوصية الشركات العائلية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Risk = impact x likelihood",
+       "Measurement"
+      ],
+      [
+       "Four responses: avoid, reduce, transfer, accept",
+       "Response"
+      ],
+      [
+       "Limits and early indicators are control tools",
+       "Control"
+      ],
+      [
+       "Accepting risk is documented",
+       "Governance"
+      ],
+      [
+       "Separate the family council from the company board",
+       "Family"
+      ],
+      [
+       "Constitution plus independents means continuity",
+       "Family"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المخاطر والشركات العائلية",
+  "sub": "المستوى النهائي · مادة الحوكمة — الجزء الثالث: تعريف وتقييم المخاطر والرقابة عليها، وماهية الشركات العائلية ومجلس إدارتها.",
+  "tree": [
+   {
+    "t": "خطر",
+    "kids": [
+     "تحديد",
+     "قياس",
+     "ترتيب",
+     "استجابة"
+    ]
+   },
+   {
+    "t": "رقابة",
+    "kids": [
+     "حدود",
+     "مؤشرات",
+     "فصل مهام"
+    ]
+   },
+   {
+    "t": "عائلية",
+    "kids": [
+     "ملكية",
+     "إدارة",
+     "انتقال",
+     "مجلس"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الخطر يُقاس بـ:",
+    "opts": [
+     "الأثر × الاحتمال",
+     "الأثر فقط",
+     "الاحتمال فقط",
+     "حجم الشركة"
+    ],
+    "a": 0,
+    "why": "معادلة الخطر."
+   },
+   {
+    "q": "من استجابات الخطر:",
+    "opts": [
+     "التجنب والتقليل والنقل والقبول",
+     "الإفصاح فقط",
+     "التأجيل",
+     "الإلغاء دائمًا"
+    ],
+    "a": 0,
+    "why": "أربع استجابات."
+   },
+   {
+    "q": "قبول الخطر:",
+    "opts": [
+     "قرار واعٍ موثق",
+     "إهمال",
+     "ممنوع",
+     "تلقائي"
+    ],
+    "a": 0,
+    "why": "قرار."
+   },
+   {
+    "q": "أكبر خطر في الشركة العائلية:",
+    "opts": [
+     "الانتقال بين الأجيال",
+     "المنافسة",
+     "الضرائب",
+     "التسويق"
+    ],
+    "a": 0,
+    "why": "استمرارية."
+   },
+   {
+    "q": "فصل مجلس الأسرة عن مجلس الشركة يهدف إلى:",
+    "opts": [
+     "منع اختلاط الأدوار",
+     "زيادة الأرباح",
+     "تقليل الإفصاح",
+     "إلغاء الجمعية"
+    ],
+    "a": 0,
+    "why": "فصل أدوار."
+   },
+   {
+    "q": "الرقابة على المخاطر تعني:",
+    "opts": [
+     "حدود ومؤشرات وضوابط مطبقة",
+     "تقرير سنوي",
+     "إلغاء المخاطر",
+     "تأجيل القرار"
+    ],
+    "a": 0,
+    "why": "تطبيق."
+   },
+   {
+    "q": "مخاطر السيولة تُدار بـ:",
+    "opts": [
+     "احتياطي وتخطيط تدفقات",
+     "تأمين فقط",
+     "تحوط أسعار",
+     "إعلان"
+    ],
+    "a": 0,
+    "why": "سيولة."
+   },
+   {
+    "q": "تعيين الأقارب بلا معايير كفاءة:",
+    "opts": [
+     "خطر حوكمة في الشركة العائلية",
+     "ميزة دائمة",
+     "لا أثر",
+     "شرط قانوني"
+    ],
+    "a": 0,
+    "why": "خطر."
+   }
+  ]
+ },
+ "en": {
+  "title": "Risk and family businesses",
+  "sub": "Final level, governance - part three: defining, assessing and controlling risk, and the nature of family businesses and their boards.",
+  "tree": [
+   {
+    "t": "Risk",
+    "kids": [
+     "Identify",
+     "Measure",
+     "Rank",
+     "Respond"
+    ]
+   },
+   {
+    "t": "Control",
+    "kids": [
+     "Limits",
+     "Indicators",
+     "Segregation"
+    ]
+   },
+   {
+    "t": "Family",
+    "kids": [
+     "Ownership",
+     "Management",
+     "Succession",
+     "Board"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Risk is measured as:",
+    "opts": [
+     "impact x likelihood",
+     "impact only",
+     "likelihood only",
+     "company size"
+    ],
+    "a": 0,
+    "why": "The formula."
+   },
+   {
+    "q": "Risk responses include:",
+    "opts": [
+     "avoid, reduce, transfer, accept",
+     "disclosure only",
+     "deferral",
+     "always cancel"
+    ],
+    "a": 0,
+    "why": "Four responses."
+   },
+   {
+    "q": "Accepting risk is:",
+    "opts": [
+     "a documented conscious decision",
+     "neglect",
+     "prohibited",
+     "automatic"
+    ],
+    "a": 0,
+    "why": "A decision."
+   },
+   {
+    "q": "The biggest risk in a family business:",
+    "opts": [
+     "succession across generations",
+     "competition",
+     "tax",
+     "marketing"
+    ],
+    "a": 0,
+    "why": "Continuity."
+   },
+   {
+    "q": "Separating the family council from the board aims at:",
+    "opts": [
+     "preventing role confusion",
+     "raising profit",
+     "less disclosure",
+     "abolishing the assembly"
+    ],
+    "a": 0,
+    "why": "Role separation."
+   },
+   {
+    "q": "Controlling risk means:",
+    "opts": [
+     "applied limits, indicators and controls",
+     "an annual report",
+     "eliminating risk",
+     "deferring decisions"
+    ],
+    "a": 0,
+    "why": "Application."
+   },
+   {
+    "q": "Liquidity risk is managed by:",
+    "opts": [
+     "reserves and cash flow planning",
+     "insurance only",
+     "price hedging",
+     "advertising"
+    ],
+    "a": 0,
+    "why": "Liquidity."
+   },
+   {
+    "q": "Appointing relatives without competence criteria is:",
+    "opts": [
+     "a governance risk in family firms",
+     "a permanent advantage",
+     "without effect",
+     "a legal condition"
+    ],
+    "a": 0,
+    "why": "A risk."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة حوكمة الشركات والمخاطر: الجزء الثالث (أولًا: تعريف وتقييم المخاطر والرقابة على المخاطر؛ ثانيًا: ماهية الشركات العائلية ومجلس إدارة الشركات العائلية). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, corporate governance and risk: part three (defining and assessing risk and controlling it; the nature of family businesses and their boards). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

@@ -1,0 +1,691 @@
+{
+ "slug": "es2-26",
+ "crumb_ar": "المستوى النهائي · حوكمة الشركات والمخاطر",
+ "crumb_en": "Final level · Corporate governance and risk",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المبادئ والقواعد الدولية",
+   "International principles"
+  ],
+  [
+   "مجلس الإدارة",
+   "The board"
+  ],
+  [
+   "المسؤولية الاجتماعية",
+   "Corporate social responsibility"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حوكمة الشركات هي نظام العلاقات الذي يحدد من يتخذ القرار، وبأي صلاحية، وكيف يُساءل. فهي ليست شعارًا أخلاقيًا، بل توزيع سلطة ومسؤولية بين الجمعية العامة والمجلس والإدارة والمراجع وأصحاب المصالح."
+    },
+    {
+     "type": "p",
+     "t": "والجزء الأول من المنهج يضع الأساس: المبادئ الدولية، ومجلس الإدارة كمركز النظام، والمسؤولية الاجتماعية للشركات."
+    },
+    {
+     "type": "note",
+     "t": "كل سؤال حوكمة يقع في أحد ثلاثة: من يقرر؟ من يراقب؟ من يُساءل؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Corporate governance is the system of relations that fixes who decides, with what authority, and how they are held to account."
+    },
+    {
+     "type": "p",
+     "t": "Part one sets the base: international principles, the board as the centre, and corporate social responsibility."
+    },
+    {
+     "type": "note",
+     "t": "Who decides, who oversees, who is accountable."
+    }
+   ]
+  },
+  {
+   "h_ar": "المبادئ والقواعد الدولية",
+   "h_en": "International principles",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المبادئ الدولية للحوكمة تدور حول: حقوق المساهمين والمعاملة العادلة، ودور أصحاب المصالح، والإفصاح والشفافية، ومسؤوليات المجلس. وهي مبادئ إرشادية تتكيف مع كل نظام قانوني."
+    },
+    {
+     "type": "table",
+     "title": "المبادئ",
+     "head": "",
+     "rows": [
+      [
+       "المبدأ",
+       "المضمون",
+       "الأثر"
+      ],
+      [
+       "حقوق المساهمين",
+       "التصويت والمشاركة",
+       "شرعية القرار"
+      ],
+      [
+       "المعاملة العادلة",
+       "مساواة الأقلية",
+       "حماية الاستثمار"
+      ],
+      [
+       "أصحاب المصالح",
+       "العاملون والدائنون",
+       "استدامة"
+      ],
+      [
+       "الإفصاح",
+       "شفافية المعلومات",
+       "ثقة السوق"
+      ],
+      [
+       "مسؤوليات المجلس",
+       "الرقابة والاستراتيجية",
+       "المساءلة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه مبادئ لا نصوص: تُطبق بحسب قواعد كل دولة، وهي ما يُقارن به النظام المحلي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "International principles cover shareholder rights and fair treatment, the role of stakeholders, disclosure and transparency, and board responsibilities."
+    },
+    {
+     "type": "table",
+     "title": "Principles",
+     "head": "",
+     "rows": [
+      [
+       "Principle",
+       "Content",
+       "Effect"
+      ],
+      [
+       "Shareholder rights",
+       "Voting and participation",
+       "Legitimacy"
+      ],
+      [
+       "Fair treatment",
+       "Minority equality",
+       "Investment protection"
+      ],
+      [
+       "Stakeholders",
+       "Employees and creditors",
+       "Sustainability"
+      ],
+      [
+       "Disclosure",
+       "Transparency",
+       "Market trust"
+      ],
+      [
+       "Board duties",
+       "Oversight and strategy",
+       "Accountability"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Principles, not statutes."
+    }
+   ]
+  },
+  {
+   "h_ar": "مجلس الإدارة",
+   "h_en": "The board",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المجلس هو مركز الحوكمة: يضع الاستراتيجية، ويشرف على الإدارة التنفيذية، ويضمن سلامة التقارير والرقابة. وتشكيله (استقلال الأعضاء، فصل الرئيس عن المدير التنفيذي، اللجان) هو ما يحدد فعاليته."
+    },
+    {
+     "type": "table",
+     "title": "الموضوع",
+     "head": "",
+     "rows": [
+      [
+       "الموضوع",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "التشكيل",
+       "حجم وتنوع واستقلال",
+       "أعضاء غير تنفيذيين"
+      ],
+      [
+       "الصلاحيات",
+       "استراتيجية ورقابة",
+       "لا إدارة يومية"
+      ],
+      [
+       "اللجان",
+       "مراجعة ومخاطر وترشيحات",
+       "أدوار محددة"
+      ],
+      [
+       "الاجتماعات",
+       "دورية ومحاضر",
+       "توثيق"
+      ],
+      [
+       "تعارض المصالح",
+       "إفصاح وتنحي",
+       "قرار موثق"
+      ],
+      [
+       "المسؤولية",
+       "تضامنية عند الإخلال",
+       "قانون الشركات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفصل منصب الرئيس عن المدير التنفيذي وفصل لجنة المراجعة عن الإدارة هما أداتا توازن تمنعان تركّز السلطة في يد واحدة."
+    },
+    {
+     "type": "note",
+     "t": "مجلس بلا أعضاء مستقلين ليس رقابة، بل إدارة أخرى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The board is the centre of governance: it sets strategy, oversees executives and safeguards reporting and control; its composition drives effectiveness."
+    },
+    {
+     "type": "table",
+     "title": "Topic",
+     "head": "",
+     "rows": [
+      [
+       "Topic",
+       "Content",
+       "Note"
+      ],
+      [
+       "Composition",
+       "Size, diversity, independence",
+       "Non-executive members"
+      ],
+      [
+       "Powers",
+       "Strategy and oversight",
+       "Not daily management"
+      ],
+      [
+       "Committees",
+       "Audit, risk, nomination",
+       "Defined roles"
+      ],
+      [
+       "Meetings",
+       "Regular with minutes",
+       "Documentation"
+      ],
+      [
+       "Conflicts",
+       "Disclosure and recusal",
+       "A documented decision"
+      ],
+      [
+       "Liability",
+       "Joint on breach",
+       "Companies law"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Separating chair from CEO and the audit committee from management are the balance tools."
+    },
+    {
+     "type": "note",
+     "t": "A board without independents is not oversight."
+    }
+   ]
+  },
+  {
+   "h_ar": "المسؤولية الاجتماعية",
+   "h_en": "Corporate social responsibility",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المسؤولية الاجتماعية تعني أن الشركة مسؤولة أمام المجتمع والبيئة والعاملين، لا أمام المساهمين وحدهم. وتُترجم إلى سياسات وإفصاح، لا إلى إعلانات."
+    },
+    {
+     "type": "table",
+     "title": "المستوى",
+     "head": "",
+     "rows": [
+      [
+       "المستوى",
+       "الأداة",
+       "ملاحظة"
+      ],
+      [
+       "سياسات",
+       "بيئية وعمالية",
+       "قابلة للقياس"
+      ],
+      [
+       "إفصاح",
+       "تقارير الاستدامة",
+       "اتساق مع القوائم"
+      ],
+      [
+       "حوكمة",
+       "لجنة مسؤولية",
+       "إشراف"
+      ],
+      [
+       "مخاطر",
+       "سمعة والتزام",
+       "تُدار لا تُهمل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مسؤولية بلا إفصاح قياسي = دعاية. المقياس هو ما يُفصح عنه ويُتابع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Corporate social responsibility means accountability to society, environment and employees, not shareholders alone, translated into policies and disclosure."
+    },
+    {
+     "type": "table",
+     "title": "Level",
+     "head": "",
+     "rows": [
+      [
+       "Level",
+       "Tool",
+       "Note"
+      ],
+      [
+       "Policies",
+       "Environmental and labour",
+       "Measurable"
+      ],
+      [
+       "Disclosure",
+       "Sustainability reports",
+       "Consistent with statements"
+      ],
+      [
+       "Governance",
+       "A responsibility committee",
+       "Oversight"
+      ],
+      [
+       "Risk",
+       "Reputation and compliance",
+       "Managed"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Responsibility without disclosure is advertising."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الحوكمة = توزيع سلطة ومساءلة",
+       "تعريف"
+      ],
+      [
+       "خمسة مبادئ دولية: حقوق، عدالة، أصحاب مصالح، إفصاح، مجلس",
+       "مبادئ"
+      ],
+      [
+       "فصل الرئيس عن المدير التنفيذي",
+       "توازن"
+      ],
+      [
+       "لجنة مراجعة مستقلة عن الإدارة",
+       "رقابة"
+      ],
+      [
+       "تعارض المصالح: إفصاح وتنحٍ",
+       "قرار"
+      ],
+      [
+       "مسؤولية اجتماعية بإفصاح لا إعلان",
+       "مسؤولية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: مبادئ الحوكمة، وتشكيل المجلس ولجانه."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Governance is a distribution of power and accountability",
+       "Definition"
+      ],
+      [
+       "Five international principles",
+       "Principles"
+      ],
+      [
+       "Separate chair and CEO",
+       "Balance"
+      ],
+      [
+       "An audit committee independent of management",
+       "Oversight"
+      ],
+      [
+       "Conflicts: disclosure and recusal",
+       "Decision"
+      ],
+      [
+       "Responsibility with disclosure, not advertising",
+       "Responsibility"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مدخل إلى حوكمة الشركات ومجلس الإدارة",
+  "sub": "المستوى النهائي · مادة الحوكمة — الجزء الأول: مقدمة ومدخل إلى حوكمة الشركات وأهم المبادئ والقواعد الدولية، ومجلس إدارة الشركات المساهمة (أحكام تمهيدية وتعريفات، ومجلس الإدارة، والمسؤولية الاجتماعية للشركات).",
+  "tree": [
+   {
+    "t": "مبادئ",
+    "kids": [
+     "حقوق",
+     "عدالة",
+     "أصحاب مصالح",
+     "إفصاح",
+     "مجلس"
+    ]
+   },
+   {
+    "t": "المجلس",
+    "kids": [
+     "تشكيل",
+     "لجان",
+     "تعارض",
+     "مسؤولية"
+    ]
+   },
+   {
+    "t": "اجتماعية",
+    "kids": [
+     "سياسات",
+     "إفصاح",
+     "لجنة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "حوكمة الشركات في جوهرها:",
+    "opts": [
+     "نظام لتوزيع السلطة والمساءلة",
+     "شعار أخلاقي",
+     "قواعد محاسبية",
+     "نظام ضريبي"
+    ],
+    "a": 0,
+    "why": "توزيع سلطة."
+   },
+   {
+    "q": "من المبادئ الدولية للحوكمة:",
+    "opts": [
+     "حقوق المساهمين والإفصاح ومسؤوليات المجلس",
+     "تعظيم الأرباح فقط",
+     "إلغاء الجمعية",
+     "سرية المعلومات"
+    ],
+    "a": 0,
+    "why": "مبادئ."
+   },
+   {
+    "q": "فصل منصب الرئيس عن المدير التنفيذي يهدف إلى:",
+    "opts": [
+     "منع تركّز السلطة",
+     "زيادة الأرباح",
+     "تقليل الاجتماعات",
+     "إلغاء اللجان"
+    ],
+    "a": 0,
+    "why": "توازن."
+   },
+   {
+    "q": "لجنة المراجعة تكون:",
+    "opts": [
+     "مستقلة عن الإدارة التنفيذية",
+     "برئاسة المدير المالي",
+     "جزءًا من الإدارة",
+     "اختيارية دائمًا"
+    ],
+    "a": 0,
+    "why": "استقلال."
+   },
+   {
+    "q": "تعارض المصالح في المجلس يُعالج بـ:",
+    "opts": [
+     "الإفصاح والتنحي عن القرار",
+     "التصويت رغم التعارض",
+     "إلغاء الاجتماع",
+     "تأجيل القرار"
+    ],
+    "a": 0,
+    "why": "إفصاح وتنحٍ."
+   },
+   {
+    "q": "المسؤولية الاجتماعية تُقاس بـ:",
+    "opts": [
+     "سياسات وإفصاح قابل للقياس",
+     "الإعلانات",
+     "عدد الفروع",
+     "الأرباح"
+    ],
+    "a": 0,
+    "why": "إفصاح."
+   },
+   {
+    "q": "مجلس بلا أعضاء مستقلين:",
+    "opts": [
+     "يفقد وظيفة الرقابة",
+     "يحقق الحوكمة",
+     "يزيد الشفافية",
+     "يلغي الحاجة للجمعية"
+    ],
+    "a": 0,
+    "why": "استقلال."
+   },
+   {
+    "q": "أصحاب المصالح في الحوكمة يشملون:",
+    "opts": [
+     "العاملين والدائنين والمجتمع",
+     "المساهمين فقط",
+     "المجلس فقط",
+     "المراجع فقط"
+    ],
+    "a": 0,
+    "why": "أطراف متعددة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Introduction to corporate governance and the board",
+  "sub": "Final level, governance - part one: introduction to corporate governance and the main international principles, the board of joint stock companies (preliminary rules and definitions, the board, and corporate social responsibility).",
+  "tree": [
+   {
+    "t": "Principles",
+    "kids": [
+     "Rights",
+     "Fairness",
+     "Stakeholders",
+     "Disclosure",
+     "Board"
+    ]
+   },
+   {
+    "t": "Board",
+    "kids": [
+     "Composition",
+     "Committees",
+     "Conflicts",
+     "Liability"
+    ]
+   },
+   {
+    "t": "Social",
+    "kids": [
+     "Policies",
+     "Disclosure",
+     "Committee"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Corporate governance in essence is:",
+    "opts": [
+     "a system of power and accountability",
+     "a moral slogan",
+     "accounting rules",
+     "a tax regime"
+    ],
+    "a": 0,
+    "why": "Power distribution."
+   },
+   {
+    "q": "International governance principles include:",
+    "opts": [
+     "shareholder rights, disclosure and board duties",
+     "profit maximisation only",
+     "abolishing the assembly",
+     "information secrecy"
+    ],
+    "a": 0,
+    "why": "Principles."
+   },
+   {
+    "q": "Separating chair from CEO aims at:",
+    "opts": [
+     "preventing concentrated power",
+     "raising profit",
+     "fewer meetings",
+     "abolishing committees"
+    ],
+    "a": 0,
+    "why": "Balance."
+   },
+   {
+    "q": "The audit committee is:",
+    "opts": [
+     "independent of executive management",
+     "chaired by the CFO",
+     "part of management",
+     "always optional"
+    ],
+    "a": 0,
+    "why": "Independence."
+   },
+   {
+    "q": "A board conflict is handled by:",
+    "opts": [
+     "disclosure and recusal",
+     "voting despite the conflict",
+     "cancelling the meeting",
+     "deferring"
+    ],
+    "a": 0,
+    "why": "Disclosure and recusal."
+   },
+   {
+    "q": "Social responsibility is measured by:",
+    "opts": [
+     "policies and measurable disclosure",
+     "advertising",
+     "branch count",
+     "profit"
+    ],
+    "a": 0,
+    "why": "Disclosure."
+   },
+   {
+    "q": "A board without independents:",
+    "opts": [
+     "loses its oversight function",
+     "achieves governance",
+     "raises transparency",
+     "removes the assembly"
+    ],
+    "a": 0,
+    "why": "Independence."
+   },
+   {
+    "q": "Stakeholders include:",
+    "opts": [
+     "employees, creditors and society",
+     "shareholders only",
+     "the board only",
+     "the auditor only"
+    ],
+    "a": 0,
+    "why": "Multiple parties."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة حوكمة الشركات والمخاطر: الجزء الأول (المقدمة والمدخل إلى حوكمة الشركات وأهم المبادئ والقواعد الدولية؛ مجلس إدارة الشركات المساهمة: أحكام تمهيدية وتعريفات، مجلس الإدارة، المسؤولية الاجتماعية للشركات). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, corporate governance and risk: part one (introduction to corporate governance and the main international principles; the board of joint stock companies: preliminary rules and definitions, the board, and corporate social responsibility). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

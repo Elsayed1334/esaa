@@ -77,6 +77,11 @@ PARTS = [
      ('es2-18','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
-     ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management')]},
+     ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),
+     ('es2-26','مدخل إلى حوكمة الشركات ومجلس الإدارة','Introduction to corporate governance and the board'),
+     ('es2-27','أدوات الرقابة ودور مراقب الحسابات في الحوكمة','Control tools and the auditor role in governance'),
+     ('es2-28','الحوكمة في مصر وحوكمة القطاع المصرفي','Governance in Egypt and in the banking sector'),
+     ('es2-29','المخاطر والشركات العائلية','Risk and family businesses')
+   ]},
   ]},
 ]
