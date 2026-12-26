@@ -1,0 +1,787 @@
+{
+ "slug": "es1-21",
+ "crumb_ar": "المستوى المتوسط · الضرائب",
+ "crumb_en": "Intermediate level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الثروة العقارية",
+   "Real estate wealth income"
+  ],
+  [
+   "التوزيعات",
+   "Distributions"
+  ],
+  [
+   "الأرباح الرأسمالية",
+   "Capital gains"
+  ],
+  [
+   "الأطراف المرتبطة والمنشأة الدائمة",
+   "Related parties and the permanent establishment"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أربعة أنواع من الإيراد لها قواعد خاصة تختلف عن النشاط التجاري: الثروة العقارية، والتوزيعات، والأرباح الرأسمالية، ثم الأطراف المرتبطة والمنشأة الدائمة التي تحكم المعاملات عبر الحدود."
+    },
+    {
+     "type": "p",
+     "t": "والقاسم المشترك أن لكل نوع «وعاءً خاصًا» و«مكلفًا محددًا» و«توقيتًا للاستحقاق». والخطأ في تحديد النوع يُفسد الوعاء والمعدل والتوقيت معًا."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: اقرأ الواقعة ثم اسأل: ما نوع الإيراد؟ ومن المكلف؟ ومتى يستحق؟ ثم ابحث عن الأرقام في نص القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Four income types carry rules of their own, away from trading activity: real estate wealth, distributions, capital gains, and the related party and permanent establishment rules that govern cross-border dealings."
+    },
+    {
+     "type": "p",
+     "t": "What they share is that each has its own base, its own taxpayer and its own timing of charge, so a wrong classification corrupts the base, the rate and the timing together."
+    },
+    {
+     "type": "note",
+     "t": "The rule: read the facts, then ask what the income type is, who the taxpayer is and when it is charged, then find the figures in the law text."
+    }
+   ]
+  },
+  {
+   "h_ar": "الثروة العقارية",
+   "h_en": "Real estate wealth income",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إيراد الثروة العقارية هو ما يُحصل من تأجير العقار. ويُحدد الوعاء بعد خصم النسبة المقررة قانونًا مقابل الإهلاك والمصروفات، ثم يُطبَّق المعدل الساري."
+    },
+    {
+     "type": "table",
+     "title": "ما يُلاحظ",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "المعالجة",
+       "ملاحظة"
+      ],
+      [
+       "الإيجار السنوي",
+       "إيراد خاضع",
+       "يُحدد بقيمة الإيجار الفعلي"
+      ],
+      [
+       "الخصم المقرر",
+       "يُخصم بنسبة القانون",
+       "النسبة تُقرأ من النص"
+      ],
+      [
+       "الإيجار غير المحصل",
+       "بحسب قواعد القانون",
+       "لا يُخصم تلقائيًا"
+      ],
+      [
+       "الازدواج مع ضريبة العقارات",
+       "يُعالج بنص",
+       "لا يُفرض مرتين على الشيء نفسه"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "النسبة والمعدل رقمان رسميان: يُذكران من نص القانون مع تاريخه، ولا يُنقلان من الذاكرة أو من مثال قديم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Real estate wealth income is what is earned from letting property. The base is set after the statutory deduction for depreciation and expenses, then the applicable rate is applied."
+    },
+    {
+     "type": "table",
+     "title": "What to watch",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Treatment",
+       "Note"
+      ],
+      [
+       "Annual rent",
+       "Taxable income",
+       "Based on the actual rent"
+      ],
+      [
+       "Statutory deduction",
+       "Deducted at the legal percentage",
+       "Read from the text"
+      ],
+      [
+       "Uncollected rent",
+       "Per the law rules",
+       "Not deducted automatically"
+      ],
+      [
+       "Overlap with building tax",
+       "Handled by the text",
+       "No double charge on the same thing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The percentage and the rate are official figures: quoted from the law text with its date, never from memory or an old example."
+    }
+   ]
+  },
+  {
+   "h_ar": "التوزيعات",
+   "h_en": "Distributions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التوزيعات هي الأرباح التي توزعها الشركة على مساهميها. وتُفرض عند التوزيع لا عند تحقق الربح، لأن الربح المحتجز داخل الشركة لم يخرج إلى المساهم بعد."
+    },
+    {
+     "type": "table",
+     "title": "المعالجة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "المعالجة العامة",
+       "ملاحظة"
+      ],
+      [
+       "توزيع لمساهم فرد",
+       "خاضع عند التوزيع",
+       "يُحصل بالخصم غالبًا"
+      ],
+      [
+       "توزيع لشركة",
+       "بحسب نسبة الملكية والمدة",
+       "للحصص المؤهلة معاملة خاصة"
+      ],
+      [
+       "أرباح محتجزة",
+       "لا تُفرض",
+       "تُفرض عند التوزيع"
+      ],
+      [
+       "توزيع صوري",
+       "يُعاد تكييفه",
+       "الجوهر لا الشكل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الجوهر: التوزيع الصوري أو المقنّع يُعاد تكييفه توزيعًا حقيقيًا. الشكل القانوني لا يغيّر الواقعة الضريبية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Distributions are the profits a company pays to its shareholders. They are charged when distributed rather than when the profit arises, because retained profit has not left the company."
+    },
+    {
+     "type": "table",
+     "title": "Treatment",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "General treatment",
+       "Note"
+      ],
+      [
+       "Distribution to an individual",
+       "Charged on distribution",
+       "Usually withheld at source"
+      ],
+      [
+       "Distribution to a company",
+       "Depends on holding and period",
+       "Qualifying holdings have their own rule"
+      ],
+      [
+       "Retained profit",
+       "Not charged",
+       "Charged on distribution"
+      ],
+      [
+       "Disguised distribution",
+       "Recharacterised",
+       "Substance over form"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The substance rule: a disguised distribution is recharacterised as a real one. Legal form does not change the taxable event."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأرباح الرأسمالية",
+   "h_en": "Capital gains",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الربح الرأسمالي هو الفرق بين حصيلة البيع والتكلفة المعدلة للأصل. ويُفرض عند البيع، ويختلف حكمه بحسب نوع الورقة ومكان التداول ومدة الاحتفاظ."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: بيع حصة",
+     "lines": [
+      [
+       "تكلفة الحصة ٤٠٠ ألف وحصيلة البيع ٦٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "الربح الرأسمالي = ٦٠٠ − ٤٠٠ = ٢٠٠ ألف",
+       "حساب"
+      ],
+      [
+       "المعدل والحكم بحسب نوع الورقة والقانون",
+       "تنبيه"
+      ],
+      [
+       "الخسارة الرأسمالية تُعالج بقواعد القانون لا تُخصم تلقائيًا من أي إيراد",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التكلفة المعدلة ليست سعر الشراء فقط: تُضاف إليها التكاليف الرأسمالية وتُخصم الاستهلاكات المسموحة، وإلا ضُخّم الربح."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A capital gain is the difference between sale proceeds and the adjusted cost of the asset. It is charged on sale, and its treatment depends on the security type, where it trades and the holding period."
+    },
+    {
+     "type": "calc",
+     "title": "Example: selling a stake",
+     "lines": [
+      [
+       "Cost 400k and proceeds 600k",
+       "Data"
+      ],
+      [
+       "Capital gain = 600 - 400 = 200k",
+       "Computation"
+      ],
+      [
+       "The rate and the rule depend on the security and the law",
+       "Caution"
+      ],
+      [
+       "A capital loss follows the law rules and is not automatically set against any income",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Adjusted cost is not just the purchase price: capital costs are added and allowed depreciation is deducted, otherwise the gain is overstated."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأطراف المرتبطة والمنشأة الدائمة",
+   "h_en": "Related parties and the permanent establishment",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عندما تتعامل شركة مع طرف مرتبط بشروط لا تُعقد بين أطراف مستقلة، يُعاد تكييف المعاملة على أساس السعر المحايد. والهدف منع نقل الربح إلى ولاية ضريبية أقل."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "المعنى",
+       "الأثر"
+      ],
+      [
+       "الطرف المرتبط",
+       "علاقة ملكية أو سيطرة",
+       "يُطبَّق السعر المحايد"
+      ],
+      [
+       "السعر المحايد",
+       "سعر تعامل مستقلين",
+       "إعادة تكييف الربح"
+      ],
+      [
+       "المنشأة الدائمة",
+       "وجود تجاري في دولة أخرى",
+       "تخضع للضريبة هناك"
+      ],
+      [
+       "التوثيق",
+       "ملف يثبت منهج التسعير",
+       "يُطلب في الفحص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الملف التعريفي للمعاملات مع الأطراف المرتبطة ليس شكليات: هو ما يحدد نتيجة الفحص. وبلا توثيق يُعاد التقدير ضد الممول."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Where a company deals with a related party on terms not available between independents, the transaction is recharacterised on the arm length basis, to stop profit being moved to a lower tax jurisdiction."
+    },
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Meaning",
+       "Effect"
+      ],
+      [
+       "Related party",
+       "Ownership or control",
+       "The arm length price applies"
+      ],
+      [
+       "Arm length price",
+       "The price independents would agree",
+       "Profit is recharacterised"
+      ],
+      [
+       "Permanent establishment",
+       "A business presence abroad",
+       "Taxable there"
+      ],
+      [
+       "Documentation",
+       "A file proving the pricing method",
+       "Requested on inspection"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The transfer pricing file is not paperwork: it decides the inspection outcome, and without it the assessment is reworked against the taxpayer."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "وعاء الثروة العقارية = الإيجار − الخصم المقرر قانونًا",
+       "عقارية"
+      ],
+      [
+       "ضريبة العقار = الوعاء × المعدل الساري",
+       "عقارية"
+      ],
+      [
+       "الربح الرأسمالي = حصيلة البيع − التكلفة المعدلة",
+       "رأسمالي"
+      ],
+      [
+       "التكلفة المعدلة = سعر الشراء + تكاليف رأسمالية − استهلاكات مسموحة",
+       "رأسمالي"
+      ],
+      [
+       "تسوية السعر المحايد = ربح المعاملة − ربح السعر المحايد",
+       "أطراف مرتبطة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "حدد نوع الإيراد قبل أي رقم",
+       "قاعدة"
+      ],
+      [
+       "التوزيع يُفرض عند التوزيع",
+       "قاعدة"
+      ],
+      [
+       "الجوهر يغلب الشكل في التوزيع الصوري",
+       "قاعدة"
+      ],
+      [
+       "التكلفة المعدلة لا سعر الشراء وحده",
+       "قاعدة"
+      ],
+      [
+       "الأطراف المرتبطة تُقيَّم بسعر محايد",
+       "قاعدة"
+      ],
+      [
+       "الأرقام الرسمية من نص القانون",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس معادلات وست قواعد. وأكثر ما يُسأل: توقيت فرض التوزيع، وحساب الربح الرأسمالي، ومبدأ السعر المحايد."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Real estate base = rent - the statutory deduction",
+       "Real estate"
+      ],
+      [
+       "Property tax = base x applicable rate",
+       "Real estate"
+      ],
+      [
+       "Capital gain = proceeds - adjusted cost",
+       "Capital"
+      ],
+      [
+       "Adjusted cost = purchase + capital costs - allowed depreciation",
+       "Capital"
+      ],
+      [
+       "Arm length adjustment = transaction profit - arm length profit",
+       "Related parties"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Identify the income type before any figure",
+       "Rule"
+      ],
+      [
+       "A distribution is charged when distributed",
+       "Rule"
+      ],
+      [
+       "Substance over form for a disguised distribution",
+       "Rule"
+      ],
+      [
+       "Adjusted cost is not the purchase price alone",
+       "Rule"
+      ],
+      [
+       "Related parties are priced at arm length",
+       "Rule"
+      ],
+      [
+       "Official figures come from the law text",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five formulas and six rules, and the questions turn on the timing of distributions, the capital gain and the arm length principle."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الضرائب: الثروة العقارية والتوزيعات والأرباح الرأسمالية والأطراف المرتبطة",
+  "sub": "المستوى المتوسط · مادة الضرائب — إيراد الثروة العقارية ووعاؤه، والتوزيعات وتوقيت فرضها، والأرباح الرأسمالية والتكلفة المعدلة، والأطراف المرتبطة والسعر المحايد والمنشأة الدائمة (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "عقارية",
+    "kids": [
+     "الإيجار",
+     "الخصم",
+     "المعدل"
+    ]
+   },
+   {
+    "t": "توزيعات",
+    "kids": [
+     "التوقيت",
+     "فرد وشركة",
+     "صوري"
+    ]
+   },
+   {
+    "t": "رأسمالية",
+    "kids": [
+     "الحصيلة",
+     "التكلفة المعدلة",
+     "الخسارة"
+    ]
+   },
+   {
+    "t": "مرتبطة",
+    "kids": [
+     "السعر المحايد",
+     "المنشأة الدائمة",
+     "التوثيق"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "إيراد الثروة العقارية يُحدد وعاؤه بعد:",
+    "opts": [
+     "خصم النسبة المقررة قانونًا",
+     "خصم كل المصروفات الفعلية",
+     "لا خصم",
+     "خصم الضريبة"
+    ],
+    "a": 0,
+    "why": "النسبة يحددها القانون وتُقرأ من نصه."
+   },
+   {
+    "q": "التوزيعات تُفرض ضريبيًا:",
+    "opts": [
+     "عند التوزيع",
+     "عند تحقق الربح",
+     "عند التأسيس",
+     "عند التصفية فقط"
+    ],
+    "a": 0,
+    "why": "الربح المحتجز لم يخرج للمساهم."
+   },
+   {
+    "q": "توزيع مقنّع في شكل قرض بلا سداد:",
+    "opts": [
+     "يُعاد تكييفه توزيعًا",
+     "يُعامل قرضًا",
+     "يُهمل",
+     "يُعامل إيرادًا عاديًا"
+    ],
+    "a": 0,
+    "why": "الجوهر يغلب الشكل."
+   },
+   {
+    "q": "الربح الرأسمالي =",
+    "opts": [
+     "حصيلة البيع − التكلفة المعدلة",
+     "حصيلة البيع فقط",
+     "القيمة السوقية − القيمة الاسمية",
+     "الربح المحاسبي"
+    ],
+    "a": 0,
+    "why": "التكلفة المعدلة تشمل التكاليف الرأسمالية ناقص الاستهلاكات."
+   },
+   {
+    "q": "تكلفة ٤٠٠ وحصيلة ٦٠٠. الربح الرأسمالي:",
+    "opts": [
+     "٢٠٠",
+     "٦٠٠",
+     "١٠٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "٦٠٠ − ٤٠٠ = ٢٠٠."
+   },
+   {
+    "q": "الخسارة الرأسمالية:",
+    "opts": [
+     "تُعالج بقواعد القانون لا تُخصم من أي إيراد",
+     "تُخصم من الأجور",
+     "تُهمل",
+     "تُضاف للوعاء"
+    ],
+    "a": 0,
+    "why": "لها قواعد مقررة."
+   },
+   {
+    "q": "السعر المحايد يعني:",
+    "opts": [
+     "سعر تعامل أطراف مستقلة",
+     "أعلى سعر في السوق",
+     "سعر التكلفة",
+     "سعر الجدول"
+    ],
+    "a": 0,
+    "why": "هو أساس إعادة تكييف معاملات الأطراف المرتبطة."
+   },
+   {
+    "q": "المنشأة الدائمة:",
+    "opts": [
+     "وجود تجاري يخضع للضريبة في دولته",
+     "شركة تابعة دائمًا",
+     "فرع معفى",
+     "مكتب تمثيلي فقط"
+    ],
+    "a": 0,
+    "why": "الوجود التجاري المستقر ينشئ خضوعًا ضريبيًا هناك."
+   }
+  ]
+ },
+ "en": {
+  "title": "Taxation: real estate income, distributions, capital gains and related parties",
+  "sub": "Intermediate level, taxation - real estate wealth income and its base, distributions and their timing, capital gains and adjusted cost, and related parties with the arm length principle and the permanent establishment (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Real estate",
+    "kids": [
+     "Rent",
+     "Deduction",
+     "Rate"
+    ]
+   },
+   {
+    "t": "Distributions",
+    "kids": [
+     "Timing",
+     "Individual and company",
+     "Disguised"
+    ]
+   },
+   {
+    "t": "Capital",
+    "kids": [
+     "Proceeds",
+     "Adjusted cost",
+     "Loss"
+    ]
+   },
+   {
+    "t": "Related parties",
+    "kids": [
+     "Arm length",
+     "Permanent establishment",
+     "Documentation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The real estate income base is set after:",
+    "opts": [
+     "the statutory deduction",
+     "deducting all actual expenses",
+     "no deduction",
+     "deducting the tax"
+    ],
+    "a": 0,
+    "why": "The law sets the percentage."
+   },
+   {
+    "q": "Distributions are charged:",
+    "opts": [
+     "when distributed",
+     "when the profit arises",
+     "on incorporation",
+     "only on liquidation"
+    ],
+    "a": 0,
+    "why": "Retained profit has not left the company."
+   },
+   {
+    "q": "A disguised distribution shaped as an unpaid loan:",
+    "opts": [
+     "is recharacterised as a distribution",
+     "is treated as a loan",
+     "is ignored",
+     "is ordinary income"
+    ],
+    "a": 0,
+    "why": "Substance over form."
+   },
+   {
+    "q": "Capital gain equals:",
+    "opts": [
+     "proceeds - adjusted cost",
+     "proceeds only",
+     "market value - nominal",
+     "accounting profit"
+    ],
+    "a": 0,
+    "why": "Adjusted cost includes capital costs less allowed depreciation."
+   },
+   {
+    "q": "Cost 400 and proceeds 600. The capital gain:",
+    "opts": [
+     "200",
+     "600",
+     "1,000",
+     "zero"
+    ],
+    "a": 0,
+    "why": "600 - 400 = 200."
+   },
+   {
+    "q": "A capital loss:",
+    "opts": [
+     "follows the law rules and is not set against any income",
+     "is deducted from salaries",
+     "is ignored",
+     "is added to the base"
+    ],
+    "a": 0,
+    "why": "Its own rules apply."
+   },
+   {
+    "q": "The arm length price is:",
+    "opts": [
+     "the price independent parties would agree",
+     "the highest market price",
+     "the cost price",
+     "the schedule price"
+    ],
+    "a": 0,
+    "why": "It is the basis for recharacterising related party dealings."
+   },
+   {
+    "q": "A permanent establishment:",
+    "opts": [
+     "is a business presence taxable in its state",
+     "is always a subsidiary",
+     "is an exempt branch",
+     "is only a representative office"
+    ],
+    "a": 0,
+    "why": "A fixed business presence creates a taxable nexus there."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة الضرائب: الضريبة على الدخل من إيرادات الثروة العقارية، والضريبة على الدخل من التوزيعات، والضريبة على الأرباح الرأسمالية للأوراق المالية وأرباح بيع الحصص، والسعر المحايد والأطراف المرتبطة والمنشأة الدائمة وفق آخر التعديلات بالقانون ٣٠ لسنة ٢٠٢٣. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf — والنسب والمعدلات الرسمية تُقرأ من نص القانون، والأرقام هنا توضيحية.",
+ "source_en": "Official ESAA syllabus, intermediate level, taxation: income tax on real estate wealth, on distributions, and on capital gains of securities and share sales, plus the arm length price, related parties and permanent establishment under the latest amendments of law 30 of 2023. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf - official percentages and rates are read from the law text; the figures here are illustrative."
+}
