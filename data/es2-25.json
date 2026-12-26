@@ -1,0 +1,719 @@
+{
+ "slug": "es2-25",
+ "crumb_ar": "المستوى النهائي · المحاسبة المالية",
+ "crumb_en": "Final level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "تصميم السياسات المحاسبية",
+   "Designing accounting policies"
+  ],
+  [
+   "تحليل وتفسير المعلومات المالية",
+   "Analysis and interpretation"
+  ],
+  [
+   "حدود المعلومات والتطورات الجارية",
+   "Information limits and current developments"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "آخر بندين في المنهج ينظران إلى القوائم كمخرَج يُقرأ ويُفسر، ثم إلى ما يتغير في عالم التقارير. الأول مهارة تحليل، والثاني وعي بالتطور."
+    },
+    {
+     "type": "p",
+     "t": "والتحليل يبدأ من السياسة المحاسبية: من اختار السياسة يحدد الأرقام، ومن يقرأ الرقم بلا سياسة يقرأ نصف الحقيقة."
+    },
+    {
+     "type": "note",
+     "t": "قبل أي نسبة: ما السياسة؟ وما سنة الأساس؟ وما القطاع؟ النسبة بلا مرجع لا معنى لها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The last two items treat the statements as something to read and interpret, then look at what is changing in reporting."
+    },
+    {
+     "type": "note",
+     "t": "Policy, base year and sector come before any ratio."
+    }
+   ]
+  },
+  {
+   "h_ar": "تصميم السياسات المحاسبية",
+   "h_en": "Designing accounting policies",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السياسة المحاسبية اختيار بين بدائل مسموحة، ويجب أن تخدم احتياجات المستخدمين وأن تكون ملائمة وموثوقة ومتسقة. وتصميمها يبدأ من طبيعة النشاط وطريقة قياس الأداء."
+    },
+    {
+     "type": "table",
+     "title": "المعايير",
+     "head": "",
+     "rows": [
+      [
+       "المعيار",
+       "السؤال",
+       "ملاحظة"
+      ],
+      [
+       "الملاءمة",
+       "هل تعكس النشاط؟",
+       "مستخدمون"
+      ],
+      [
+       "الاتساق",
+       "هل تُطبق بثبات؟",
+       "مقارنة زمنية"
+      ],
+      [
+       "الجوهر",
+       "هل تعكس الواقع الاقتصادي؟",
+       "لا الشكل"
+      ],
+      [
+       "الإفصاح",
+       "هل تُشرح؟",
+       "شفافية"
+      ],
+      [
+       "التغيير",
+       "هل له مبرر؟",
+       "معالجة بأثر رجعي عادة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "تغيير السياسة ليس خطأً إذا كان مبررًا بمعيار أو بعرض أدق، لكنه يحتاج إفصاحًا ومعالجة بأثر رجعي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An accounting policy is a choice among permitted alternatives that must serve users, be relevant, reliable and consistent, and follow the activity."
+    },
+    {
+     "type": "table",
+     "title": "Criteria",
+     "head": "",
+     "rows": [
+      [
+       "Criterion",
+       "Question",
+       "Note"
+      ],
+      [
+       "Relevance",
+       "Reflects the activity",
+       "Users"
+      ],
+      [
+       "Consistency",
+       "Applied steadily",
+       "Time comparison"
+      ],
+      [
+       "Substance",
+       "Economic reality",
+       "Not form"
+      ],
+      [
+       "Disclosure",
+       "Explained",
+       "Transparency"
+      ],
+      [
+       "Change",
+       "Justified",
+       "Usually retrospective"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A justified change is not an error, but it needs disclosure and retrospective treatment."
+    }
+   ]
+  },
+  {
+   "h_ar": "تحليل وتفسير المعلومات المالية",
+   "h_en": "Analysis and interpretation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التحليل يقيس أربعة أبعاد: السيولة، والربحية، والهيكل المالي (المديونية)، والكفاءة التشغيلية. ولكل بعد نسبه، وللنسب حدود."
+    },
+    {
+     "type": "table",
+     "title": "المؤشرات",
+     "head": "",
+     "rows": [
+      [
+       "البعد",
+       "مؤشر نموذجي",
+       "ما يقيسه"
+      ],
+      [
+       "السيولة",
+       "التداول = الأصول المتداولة ÷ الالتزامات المتداولة",
+       "القدرة على السداد القريب"
+      ],
+      [
+       "السيولة السريعة",
+       "(المتداول − المخزون) ÷ الالتزامات المتداولة",
+       "بلا مخزون"
+      ],
+      [
+       "الربحية",
+       "هامش الربح = الربح ÷ الإيراد",
+       "كفاءة التشغيل"
+      ],
+      [
+       "العائد",
+       "العائد على حقوق الملكية = الربح ÷ حقوق الملكية",
+       "عائد المالكين"
+      ],
+      [
+       "المديونية",
+       "الالتزامات ÷ الأصول",
+       "الرفع المالي"
+      ],
+      [
+       "الكفاءة",
+       "دوران المخزون = تكلفة المبيعات ÷ المخزون",
+       "سرعة الدوران"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتحليل المقارن يقارن بالفترة السابقة وبالقطاع، ويقرأ الاتجاه لا الرقم المفرد."
+    },
+    {
+     "type": "note",
+     "t": "نسبة سيولة عالية قد تكون عيبًا لا ميزة: نقد معطل ومخزون راكد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Analysis measures four dimensions: liquidity, profitability, financial structure and operating efficiency."
+    },
+    {
+     "type": "table",
+     "title": "Measures",
+     "head": "",
+     "rows": [
+      [
+       "Dimension",
+       "A typical measure",
+       "What it shows"
+      ],
+      [
+       "Liquidity",
+       "Current = current assets / current liabilities",
+       "Near-term payment"
+      ],
+      [
+       "Quick",
+       "(current - inventory) / current liabilities",
+       "Without inventory"
+      ],
+      [
+       "Profitability",
+       "Margin = profit / revenue",
+       "Operating efficiency"
+      ],
+      [
+       "Return",
+       "ROE = profit / equity",
+       "Owner return"
+      ],
+      [
+       "Leverage",
+       "Liabilities / assets",
+       "Financial leverage"
+      ],
+      [
+       "Efficiency",
+       "Inventory turnover = cost of sales / inventory",
+       "Turnover speed"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Comparative analysis uses the prior period and the sector, and reads the trend."
+    },
+    {
+     "type": "note",
+     "t": "High liquidity can be a weakness."
+    }
+   ]
+  },
+  {
+   "h_ar": "حدود المعلومات والتطورات الجارية",
+   "h_en": "Information limits and current developments",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التحليل مبني على قوائم تاريخية، وقد تكون المعلومات مجمعة أو غير قابلة للمقارنة أو متأثرة بسياسات وتقديرات. واستنباط النتائج يجب أن يذكر هذه الحدود."
+    },
+    {
+     "type": "table",
+     "title": "الحد",
+     "head": "",
+     "rows": [
+      [
+       "الحد",
+       "الأثر",
+       "العلاج"
+      ],
+      [
+       "تاريخية",
+       "لا تنبؤ مؤكد",
+       "تحليل حساسية"
+      ],
+      [
+       "تجميع",
+       "تخفي التباين",
+       "تفصيل"
+      ],
+      [
+       "سياسات",
+       "اختلاف المقارنة",
+       "تعديل"
+      ],
+      [
+       "تقديرات",
+       "تحيز محتمل",
+       "فحص الافتراضات"
+      ],
+      [
+       "غير مالي",
+       "مفقود",
+       "معلومات إضافية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتطورات الجارية: تقارير البيئة والمسؤولية الاجتماعية، والتقارب بين المعايير المحلية والدولية، ومقارنة متطلبات المعايير المحلية، والمشاكل الجارية في التقارير المالية."
+    },
+    {
+     "type": "note",
+     "t": "التقارب يعني تقليل الفروق لا إلغاء الخصوصية المحلية: المقارنة تحتاج فهم الفروق لا تجاهلها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Analysis rests on historical, often aggregated statements affected by policies and estimates, and its conclusions must state these limits."
+    },
+    {
+     "type": "table",
+     "title": "Limit",
+     "head": "",
+     "rows": [
+      [
+       "Limit",
+       "Effect",
+       "Remedy"
+      ],
+      [
+       "Historical",
+       "No certain forecast",
+       "Sensitivity analysis"
+      ],
+      [
+       "Aggregated",
+       "Hides variance",
+       "Disaggregate"
+      ],
+      [
+       "Policies",
+       "Comparability issues",
+       "Adjustment"
+      ],
+      [
+       "Estimates",
+       "Possible bias",
+       "Test assumptions"
+      ],
+      [
+       "Non-financial",
+       "Missing",
+       "Extra information"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Current developments: environmental and social reporting, convergence with international standards, comparison of local requirements, and current reporting problems."
+    },
+    {
+     "type": "note",
+     "t": "Convergence narrows differences, it does not remove local character."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "التداول = الأصول المتداولة ÷ الالتزامات المتداولة",
+       "سيولة"
+      ],
+      [
+       "السريعة = (المتداول − المخزون) ÷ الالتزامات المتداولة",
+       "سيولة"
+      ],
+      [
+       "هامش الربح = الربح ÷ الإيراد",
+       "ربحية"
+      ],
+      [
+       "العائد على حقوق الملكية = الربح ÷ حقوق الملكية",
+       "عائد"
+      ],
+      [
+       "المديونية = الالتزامات ÷ الأصول",
+       "هيكل"
+      ],
+      [
+       "دوران المخزون = تكلفة المبيعات ÷ المخزون",
+       "كفاءة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست نسب. احفظ البسط والمقام لكل نسبة، فالسؤال الحسابي يبدأ من هنا."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Current ratio = current assets / current liabilities",
+       "Liquidity"
+      ],
+      [
+       "Quick ratio = (current - inventory) / current liabilities",
+       "Liquidity"
+      ],
+      [
+       "Profit margin = profit / revenue",
+       "Profitability"
+      ],
+      [
+       "ROE = profit / equity",
+       "Return"
+      ],
+      [
+       "Leverage = liabilities / assets",
+       "Structure"
+      ],
+      [
+       "Inventory turnover = cost of sales / inventory",
+       "Efficiency"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six ratios."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقييم المركز المالي والأداء والتطورات الجارية",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البندان السادس والسابع: تصميم سياسات محاسبية ملائمة، وتحليل وتفسير المعلومات المالية وقياس الأداء واستنباط النتائج مع مراعاة محدودية المعلومات؛ وتقارير البيئة والتقارير الاجتماعية، والاقتراب بين المعايير المحلية والدولية ومقارنة المتطلبات المحلية ومشاكل التقارير المالية الجارية.",
+  "tree": [
+   {
+    "t": "سياسات",
+    "kids": [
+     "ملاءمة",
+     "اتساق",
+     "إفصاح",
+     "تغيير"
+    ]
+   },
+   {
+    "t": "تحليل",
+    "kids": [
+     "سيولة",
+     "ربحية",
+     "مديونية",
+     "كفاءة"
+    ]
+   },
+   {
+    "t": "حدود",
+    "kids": [
+     "تاريخية",
+     "تجميع",
+     "تقدير"
+    ]
+   },
+   {
+    "t": "تطورات",
+    "kids": [
+     "بيئية",
+     "تقارب",
+     "مقارنة محلية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "نسبة التداول تساوي:",
+    "opts": [
+     "الأصول المتداولة ÷ الالتزامات المتداولة",
+     "الالتزامات ÷ الأصول",
+     "الربح ÷ الإيراد",
+     "المخزون ÷ المبيعات"
+    ],
+    "a": 0,
+    "why": "سيولة."
+   },
+   {
+    "q": "النسبة السريعة تستبعد:",
+    "opts": [
+     "المخزون",
+     "النقد",
+     "الذمم",
+     "الأصول الثابتة"
+    ],
+    "a": 0,
+    "why": "بلا مخزون."
+   },
+   {
+    "q": "العائد على حقوق الملكية:",
+    "opts": [
+     "الربح ÷ حقوق الملكية",
+     "الربح ÷ الأصول",
+     "الإيراد ÷ الأصول",
+     "الالتزامات ÷ الملكية"
+    ],
+    "a": 0,
+    "why": "عائد المالكين."
+   },
+   {
+    "q": "نسبة سيولة مرتفعة جدًا قد تعني:",
+    "opts": [
+     "نقدًا معطلًا ومخزونًا راكدًا",
+     "كفاءة عالية",
+     "ربحية عالية",
+     "مديونية منخفضة فقط"
+    ],
+    "a": 0,
+    "why": "حدود النسب."
+   },
+   {
+    "q": "تغيير السياسة المحاسبية المبرر:",
+    "opts": [
+     "يُعالج بأثر رجعي ويُفصح",
+     "يُهمل",
+     "يُعامل كخطأ",
+     "يُلغى"
+    ],
+    "a": 0,
+    "why": "معالجة وإفصاح."
+   },
+   {
+    "q": "من حدود التحليل:",
+    "opts": [
+     "تاريخية المعلومات وتجميعها",
+     "دقة النسب",
+     "وضوح القوائم",
+     "توفر القطاع"
+    ],
+    "a": 0,
+    "why": "حدود."
+   },
+   {
+    "q": "التقارب مع المعايير الدولية يعني:",
+    "opts": [
+     "تقليل الفروق لا إلغاء الخصوصية",
+     "إلغاء المعايير المحلية",
+     "منع المقارنة",
+     "إلغاء الإفصاح"
+    ],
+    "a": 0,
+    "why": "تقارب."
+   },
+   {
+    "q": "دوران المخزون يقيس:",
+    "opts": [
+     "سرعة تحول المخزون إلى مبيعات",
+     "السيولة الفورية",
+     "الرفع المالي",
+     "الربحية الصافية"
+    ],
+    "a": 0,
+    "why": "كفاءة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Assessing financial position and performance, and current developments",
+  "sub": "Final level, financial accounting - items six and seven: designing suitable accounting policies, analysing and interpreting financial information and measuring performance within information limits; and environmental and social reporting, convergence with international standards, comparison of local requirements and current reporting problems.",
+  "tree": [
+   {
+    "t": "Policies",
+    "kids": [
+     "Relevance",
+     "Consistency",
+     "Disclosure",
+     "Change"
+    ]
+   },
+   {
+    "t": "Analysis",
+    "kids": [
+     "Liquidity",
+     "Profitability",
+     "Leverage",
+     "Efficiency"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Historical",
+     "Aggregated",
+     "Estimates"
+    ]
+   },
+   {
+    "t": "Developments",
+    "kids": [
+     "Environmental",
+     "Convergence",
+     "Local comparison"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The current ratio is:",
+    "opts": [
+     "current assets / current liabilities",
+     "liabilities / assets",
+     "profit / revenue",
+     "inventory / sales"
+    ],
+    "a": 0,
+    "why": "Liquidity."
+   },
+   {
+    "q": "The quick ratio excludes:",
+    "opts": [
+     "inventory",
+     "cash",
+     "receivables",
+     "fixed assets"
+    ],
+    "a": 0,
+    "why": "Without inventory."
+   },
+   {
+    "q": "Return on equity is:",
+    "opts": [
+     "profit / equity",
+     "profit / assets",
+     "revenue / assets",
+     "liabilities / equity"
+    ],
+    "a": 0,
+    "why": "Owner return."
+   },
+   {
+    "q": "A very high liquidity ratio may mean:",
+    "opts": [
+     "idle cash and slow inventory",
+     "high efficiency",
+     "high profit",
+     "only low debt"
+    ],
+    "a": 0,
+    "why": "Ratio limits."
+   },
+   {
+    "q": "A justified policy change is:",
+    "opts": [
+     "treated retrospectively and disclosed",
+     "ignored",
+     "treated as an error",
+     "void"
+    ],
+    "a": 0,
+    "why": "Treatment and disclosure."
+   },
+   {
+    "q": "An analysis limit is:",
+    "opts": [
+     "historical and aggregated data",
+     "ratio accuracy",
+     "clear statements",
+     "sector data"
+    ],
+    "a": 0,
+    "why": "Limits."
+   },
+   {
+    "q": "Convergence with international standards means:",
+    "opts": [
+     "narrowing differences, not erasing local character",
+     "abolishing local standards",
+     "blocking comparison",
+     "ending disclosure"
+    ],
+    "a": 0,
+    "why": "Convergence."
+   },
+   {
+    "q": "Inventory turnover measures:",
+    "opts": [
+     "how fast inventory becomes sales",
+     "immediate liquidity",
+     "leverage",
+     "net profitability"
+    ],
+    "a": 0,
+    "why": "Efficiency."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البندان ٦ و٧ (تصميم سياسات محاسبية ملائمة لتحقيق متطلبات التقارير؛ تحليل وتفسير المعلومات المالية وقياس الأداء واستنباط النتائج مع الأخذ في الاعتبار محدودية المعلومات؛ التطورات الجارية: تقارير البيئة والتقارير الاجتماعية، الاقتراب بين المعايير المحلية والدولية، مقارنة متطلبات المعايير المحلية، مشاكل التقارير المالية الجارية). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأرقام من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, financial accounting: items 6 and 7 (designing suitable accounting policies; analysing and interpreting financial information, measuring performance and drawing conclusions within information limits; current developments: environmental and social reporting, convergence with international standards, comparison of local requirements and current reporting problems). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and figures are our own."
+}

@@ -46,7 +46,15 @@ PARTS = [
   ]},
  {'n':2,'ar':'المستوى النهائي: خمس مواد','en':'Final level: five subjects','sections':[
    {'k':'A','ar':'المحاسبة المالية','en':'Financial accounting','pct':'—','topics':[
-     ('es2-01','المحاسبة المالية (نهائي): التوحيد والأدوات','Financial accounting (final): consolidation and instruments')]},
+     ('es2-01','المحاسبة المالية (نهائي): التوحيد والأدوات','Financial accounting (final): consolidation and instruments'),
+     ('es2-19','الإطار العام للتقارير المالية: الهدف والخصائص والنقد','The general framework of financial reporting: objective, characteristics and critique'),
+     ('es2-20','تقارير الأداء المالي (١): الإيراد والأصول غير المتداولة وغير الملموسة','Performance reporting (1): revenue, non-current and intangible assets'),
+     ('es2-21','تقارير الأداء المالي (٢): الأدوات المالية والتغطية والإيجار','Performance reporting (2): financial instruments, hedging and leases'),
+     ('es2-22','تقارير الأداء المالي (٣): القطاعات ومزايا العاملين والمخصصات والأطراف ذات العلاقة','Performance reporting (3): segments, employee benefits, provisions and related parties'),
+     ('es2-23','القوائم المالية للمجموعة: تجميع الأعمال والتابعة والزميلة والإلغاء','Group statements: business combinations, subsidiaries, associates and eliminations'),
+     ('es2-24','المنشآت المتخصصة والصغيرة وأثر تغيير التشريعات المحاسبية','Specialised and small entities and the effect of changing accounting legislation'),
+     ('es2-25','تقييم المركز المالي والأداء والتطورات الجارية','Assessing financial position and performance, and current developments')
+   ]},
    {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
      ('es2-02','المراجعة (نهائي): المخاطر والأدلة والتقرير','Auditing (final): risk, evidence and the report'),
      ('es2-06','الأهمية النسبية وخطر المراجعة','Materiality and audit risk'),

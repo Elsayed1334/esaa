@@ -1,0 +1,681 @@
+{
+ "slug": "es2-21",
+ "crumb_ar": "المستوى النهائي · المحاسبة المالية",
+ "crumb_en": "Final level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأدوات المالية",
+   "Financial instruments"
+  ],
+  [
+   "محاسبة التغطية",
+   "Hedge accounting"
+  ],
+  [
+   "الإيجار والبيع وإعادة الاستئجار",
+   "Leases and sale and leaseback"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة مواضيع تربطها فكرة المخاطر: الأدوات المالية هي أدوات التعرض للمخاطر، ومحاسبة التغطية هي محاولة تحييد أثرها، والإيجار هو طريقة تمويل أصل بمخاطره."
+    },
+    {
+     "type": "p",
+     "t": "والمحك في الثلاثة: من يحمل المخاطرة اقتصاديًا؟ ومن يعترف بالأصل أو الالتزام؟"
+    },
+    {
+     "type": "note",
+     "t": "السؤال الحاكم: من يتحمل مخاطر المنفعة؟ الإجابة تحدد المعالجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three topics share the risk theme: financial instruments, hedge accounting and leases."
+    },
+    {
+     "type": "note",
+     "t": "Who carries the risk and benefit?"
+    }
+   ]
+  },
+  {
+   "h_ar": "الأدوات المالية",
+   "h_en": "Financial instruments",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأداة المالية تُعترف عندما تصبح المنشأة طرفًا في شروط العقد، وتُصنَّف أصلًا ماليًا أو التزامًا ماليًا أو أداة ملكية بحسب جوهرها لا شكلها."
+    },
+    {
+     "type": "table",
+     "title": "المراحل",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "الاعتراف",
+       "طرف في العقد",
+       "تاريخ التعاقد"
+      ],
+      [
+       "إلغاء الاعتراف",
+       "انتهاء الحقوق",
+       "أو التحويل"
+      ],
+      [
+       "التبويب",
+       "تكلفة مطفأة أم قيمة عادلة",
+       "بحسب نموذج العمل"
+      ],
+      [
+       "القياس",
+       "قيمة عادلة أو تكلفة",
+       "بحسب التبويب"
+      ],
+      [
+       "الاضمحلال",
+       "خسائر ائتمانية متوقعة",
+       "نموذج متوقع"
+      ],
+      [
+       "المشتقات الضمنية",
+       "فصل عن العقد الأساسي",
+       "بشروط"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وخسائر الائتمان المتوقعة تُقاس بنموذج لا ينتظر وقوع الخسارة، بل يقدرها مسبقًا بحسب التغير في المخاطر الائتمانية."
+    },
+    {
+     "type": "note",
+     "t": "التبويب هو الذي يقود القياس، لا العكس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A financial instrument is recognised when the entity becomes party to the contract, and classified by substance into asset, liability or equity."
+    },
+    {
+     "type": "table",
+     "title": "Stages",
+     "head": "",
+     "rows": [
+      [
+       "Stage",
+       "Content",
+       "Note"
+      ],
+      [
+       "Recognition",
+       "Party to a contract",
+       "Trade date"
+      ],
+      [
+       "Derecognition",
+       "Rights expire",
+       "Or transfer"
+      ],
+      [
+       "Classification",
+       "Amortised cost or fair value",
+       "By business model"
+      ],
+      [
+       "Measurement",
+       "Fair value or cost",
+       "Per classification"
+      ],
+      [
+       "Impairment",
+       "Expected credit losses",
+       "A forward model"
+      ],
+      [
+       "Embedded derivatives",
+       "Separated",
+       "On conditions"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Expected credit losses are estimated in advance rather than waiting for default."
+    },
+    {
+     "type": "note",
+     "t": "Classification drives measurement."
+    }
+   ]
+  },
+  {
+   "h_ar": "محاسبة التغطية",
+   "h_en": "Hedge accounting",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التغطية تربط أداة تحوط بالبند المحوط لكي يتحرك أثرهما معًا في نفس الفترة. ولها أنواع: تغطية القيمة العادلة، وتغطية التدفقات النقدية، وتغطية صافي استثمار في عملية أجنبية."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "ما يُغطى",
+       "أين يُعترف الفرق"
+      ],
+      [
+       "قيمة عادلة",
+       "أصل أو التزام محدد",
+       "الأرباح والخسائر"
+      ],
+      [
+       "تدفقات نقدية",
+       "تعرض محتمل لتدفق",
+       "الدخل الشامل ثم يُعاد"
+      ],
+      [
+       "صافي استثمار",
+       "عملية أجنبية",
+       "الدخل الشامل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولا تُقبل التغطية إلا بعلاقة اقتصادية موثقة، وتحديد رسمي، واختبار فعالية. والفعالية التي تفشل تعني وقف محاسبة التغطية وليس تجاهل الخسارة."
+    },
+    {
+     "type": "note",
+     "t": "فشل الفعالية يوقف محاسبة التغطية: لا يُستمر في التغطية «لأنها كانت تعمل»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Hedge accounting links a hedging instrument to a hedged item so their effects move together; types are fair value, cash flow and net investment hedges."
+    },
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Hedged",
+       "Where the difference goes"
+      ],
+      [
+       "Fair value",
+       "A specified item",
+       "Profit or loss"
+      ],
+      [
+       "Cash flow",
+       "A probable exposure",
+       "OCI then recycled"
+      ],
+      [
+       "Net investment",
+       "A foreign operation",
+       "OCI"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Hedging requires a documented economic relation, formal designation and an effectiveness test; failed effectiveness stops hedge accounting."
+    },
+    {
+     "type": "note",
+     "t": "Failed effectiveness stops hedge accounting."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإيجار والبيع وإعادة الاستئجار",
+   "h_en": "Leases and sale and leaseback",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المستأجر يعترف بأصل حق استخدام والتزام إيجار، إلا في حالات الإعفاء المبسطة للعقود القصيرة أو منخفضة القيمة. والمؤجر يصنف العقد تمويليًا أو تشغيليًا بحسب انتقال مخاطر ومنافع الملكية."
+    },
+    {
+     "type": "table",
+     "title": "المعالجة",
+     "head": "",
+     "rows": [
+      [
+       "الطرف",
+       "الاعتراف",
+       "ملاحظة"
+      ],
+      [
+       "المستأجر",
+       "أصل حق استخدام + التزام",
+       "إهلاك + فائدة"
+      ],
+      [
+       "المؤجر التمويلي",
+       "صافي استثمار",
+       "إيراد تمويلي"
+      ],
+      [
+       "المؤجر التشغيلي",
+       "أصل باقٍ",
+       "إيراد إيجار"
+      ],
+      [
+       "البيع وإعادة الاستئجار",
+       "فرق يُعالج بشروط",
+       "حق استخدام محتفظ به"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي البيع وإعادة الاستئجار: إذا انتقل البيع بشروط، يُعترف بربح أو خسارة بقدر الحقوق المنقولة، ويُقاس أصل حق الاستخدام بما يعكس الحق المحتفظ به."
+    },
+    {
+     "type": "note",
+     "t": "الإيجار التمويلي نقل مخاطر ومنافع، لا مجرد بند في العقد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A lessee recognises a right of use asset and a lease liability, with simplifications for short or low value leases; a lessor classifies finance or operating by transfer of risks and rewards."
+    },
+    {
+     "type": "table",
+     "title": "Treatment",
+     "head": "",
+     "rows": [
+      [
+       "Party",
+       "Recognition",
+       "Note"
+      ],
+      [
+       "Lessee",
+       "Right of use plus liability",
+       "Depreciation plus interest"
+      ],
+      [
+       "Finance lessor",
+       "Net investment",
+       "Finance income"
+      ],
+      [
+       "Operating lessor",
+       "Retained asset",
+       "Rental income"
+      ],
+      [
+       "Sale and leaseback",
+       "Difference treated on conditions",
+       "Right retained"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In a sale and leaseback the gain is recognised to the extent of the rights transferred."
+    },
+    {
+     "type": "note",
+     "t": "A finance lease transfers risks and rewards."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "التبويب يقود القياس",
+       "أدوات"
+      ],
+      [
+       "خسائر الائتمان المتوقعة لا تنتظر التعثر",
+       "أدوات"
+      ],
+      [
+       "تغطية: علاقة اقتصادية + تحديد + فعالية",
+       "تغطية"
+      ],
+      [
+       "فشل الفعالية يوقف المحاسبة",
+       "تغطية"
+      ],
+      [
+       "المستأجر: أصل حق استخدام + التزام",
+       "إيجار"
+      ],
+      [
+       "التمويلي نقل مخاطر ومنافع",
+       "إيجار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: تبويب الأداة، وأنواع التغطية، ومعالجة المستأجر."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Classification drives measurement",
+       "Instruments"
+      ],
+      [
+       "Expected losses do not wait for default",
+       "Instruments"
+      ],
+      [
+       "Hedge: economic relation, designation, effectiveness",
+       "Hedging"
+      ],
+      [
+       "Failed effectiveness stops the accounting",
+       "Hedging"
+      ],
+      [
+       "Lessee: right of use plus liability",
+       "Leases"
+      ],
+      [
+       "Finance lease transfers risks and rewards",
+       "Leases"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقارير الأداء المالي (٢): الأدوات المالية والتغطية والإيجار",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الثاني (الجزء الثاني): الأدوات المالية من الاعتراف وإلغاء الاعتراف والتبويب والقياس والاضمحلال والمشتقات الضمنية، ومبادئ محاسبة التغطية (القيمة العادلة وتغطية التدفقات النقدية وعدم الفعالية)، وتبويب الإيجار والبيع وإعادة الاستئجار.",
+  "tree": [
+   {
+    "t": "أدوات",
+    "kids": [
+     "اعتراف",
+     "تبويب",
+     "قياس",
+     "اضمحلال"
+    ]
+   },
+   {
+    "t": "تغطية",
+    "kids": [
+     "قيمة عادلة",
+     "تدفقات",
+     "صافي استثمار"
+    ]
+   },
+   {
+    "t": "إيجار",
+    "kids": [
+     "مستأجر",
+     "مؤجر تمويلي",
+     "تشغيلي",
+     "بيع وإعادة استئجار"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "تبويب الأداة المالية يعتمد على:",
+    "opts": [
+     "جوهرها لا شكلها",
+     "اسمها",
+     "مدة العقد",
+     "العملة"
+    ],
+    "a": 0,
+    "why": "الجوهر."
+   },
+   {
+    "q": "خسائر الائتمان المتوقعة:",
+    "opts": [
+     "تُقاس قبل التعثر",
+     "تُعترف عند التعثر فقط",
+     "لا تُقاس",
+     "تُهمل"
+    ],
+    "a": 0,
+    "why": "نموذج متوقع."
+   },
+   {
+    "q": "تغطية التدفقات النقدية:",
+    "opts": [
+     "تُعترف الفروق في الدخل الشامل ثم تُعاد",
+     "في الأرباح مباشرة",
+     "في حقوق الملكية دائمًا",
+     "لا تُعترف"
+    ],
+    "a": 0,
+    "why": "الدخل الشامل."
+   },
+   {
+    "q": "فشل اختبار الفعالية:",
+    "opts": [
+     "يوقف محاسبة التغطية",
+     "لا أثر له",
+     "يزيد التغطية",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "إيقاف."
+   },
+   {
+    "q": "المستأجر يعترف:",
+    "opts": [
+     "أصل حق استخدام والتزام إيجار",
+     "مصروف إيجار فقط",
+     "لا شيء",
+     "أصلًا فقط"
+    ],
+    "a": 0,
+    "why": "حق استخدام."
+   },
+   {
+    "q": "المؤجر في الإيجار التمويلي يعترف:",
+    "opts": [
+     "صافي استثمار وإيراد تمويلي",
+     "إيراد إيجار عادي",
+     "لا إيراد",
+     "أصلًا مؤجرًا باقيًا"
+    ],
+    "a": 0,
+    "why": "تمويلي."
+   },
+   {
+    "q": "المشتقات الضمنية:",
+    "opts": [
+     "تُفصل بشروط عن العقد الأساسي",
+     "تُهمل",
+     "تُجمع دائمًا",
+     "تُلغى"
+    ],
+    "a": 0,
+    "why": "فصل بشروط."
+   },
+   {
+    "q": "البيع وإعادة الاستئجار:",
+    "opts": [
+     "يُعترف بالربح بقدر الحقوق المنقولة",
+     "لا ربح",
+     "الربح كله دائمًا",
+     "يُلغى البيع"
+    ],
+    "a": 0,
+    "why": "الحقوق المنقولة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Performance reporting (2): financial instruments, hedging and leases",
+  "sub": "Final level, financial accounting - item two, part two: financial instruments (recognition, derecognition, classification, measurement, impairment, embedded derivatives), hedge accounting principles (fair value, cash flow and ineffectiveness), and lease classification with sale and leaseback.",
+  "tree": [
+   {
+    "t": "Instruments",
+    "kids": [
+     "Recognition",
+     "Classification",
+     "Measurement",
+     "Impairment"
+    ]
+   },
+   {
+    "t": "Hedging",
+    "kids": [
+     "Fair value",
+     "Cash flow",
+     "Net investment"
+    ]
+   },
+   {
+    "t": "Leases",
+    "kids": [
+     "Lessee",
+     "Finance lessor",
+     "Operating",
+     "Sale and leaseback"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Classification of a financial instrument follows:",
+    "opts": [
+     "its substance, not its form",
+     "its name",
+     "the term",
+     "the currency"
+    ],
+    "a": 0,
+    "why": "Substance."
+   },
+   {
+    "q": "Expected credit losses:",
+    "opts": [
+     "are measured before default",
+     "are recognised at default only",
+     "are not measured",
+     "are ignored"
+    ],
+    "a": 0,
+    "why": "A forward model."
+   },
+   {
+    "q": "Cash flow hedges:",
+    "opts": [
+     "take differences to OCI then recycle",
+     "directly to profit",
+     "always to equity",
+     "not recognised"
+    ],
+    "a": 0,
+    "why": "OCI."
+   },
+   {
+    "q": "A failed effectiveness test:",
+    "opts": [
+     "stops hedge accounting",
+     "has no effect",
+     "increases hedging",
+     "is ignored"
+    ],
+    "a": 0,
+    "why": "Stops it."
+   },
+   {
+    "q": "The lessee recognises:",
+    "opts": [
+     "a right of use asset and a lease liability",
+     "rent expense only",
+     "nothing",
+     "an asset only"
+    ],
+    "a": 0,
+    "why": "Right of use."
+   },
+   {
+    "q": "A finance lessor recognises:",
+    "opts": [
+     "a net investment and finance income",
+     "ordinary rental income",
+     "no income",
+     "a retained leased asset"
+    ],
+    "a": 0,
+    "why": "Finance."
+   },
+   {
+    "q": "Embedded derivatives:",
+    "opts": [
+     "are separated on conditions",
+     "are ignored",
+     "are always combined",
+     "are void"
+    ],
+    "a": 0,
+    "why": "Separation."
+   },
+   {
+    "q": "Sale and leaseback:",
+    "opts": [
+     "gain recognised to the extent of rights transferred",
+     "no gain",
+     "always the full gain",
+     "the sale is void"
+    ],
+    "a": 0,
+    "why": "Rights transferred."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البند ٢ — الجزء الثاني (الأدوات المالية: الاعتراف وإلغاء الاعتراف والتبويب والقياس والأرباح والخسائر والاضمحلال والمشتقات الضمنية البسيطة؛ مبادئ محاسبة التغطية: القيمة العادلة وتغطية التدفقات النقدية وعدم الفعالية؛ تبويب الإيجار والبيع وإعادة الاستئجار وعقود التأجير التمويلي). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, financial accounting: item 2, part two (financial instruments: recognition, derecognition, classification, measurement, gains and losses, impairment, simple embedded derivatives; hedge accounting: fair value, cash flow and ineffectiveness; lease classification, sale and leaseback and finance leases). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
+}

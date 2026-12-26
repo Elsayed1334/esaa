@@ -1,0 +1,681 @@
+{
+ "slug": "es2-24",
+ "crumb_ar": "المستوى النهائي · المحاسبة المالية",
+ "crumb_en": "Final level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المنشآت المتخصصة وغير الهادفة للربح",
+   "Specialised and not-for-profit entities"
+  ],
+  [
+   "المنشآت الصغيرة والمتوسطة",
+   "Small and medium entities"
+  ],
+  [
+   "أثر تغيير التشريعات المحاسبية",
+   "The effect of changing accounting legislation"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ليست كل منشأة شركة تجارية: المنشآت المتخصصة وغير الهادفة للربح لها أهداف وأساليب تقييم مختلفة، والمنشآت الصغيرة والمتوسطة تحتاج معايير أخف. ثم يأتي تغيير التشريع ليحرك كل هذا."
+    },
+    {
+     "type": "p",
+     "t": "والفكرة الجامعة: نفس الإطار العام، لكن تطبيق مختلف بحسب طبيعة المنشأة وحجمها ومرحلة التشريع."
+    },
+    {
+     "type": "note",
+     "t": "الاختلاف في التطبيق لا في المبادئ: الملاءمة للمستخدم هي التي تحدد التفاصيل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Not every entity is a trading company: specialised and not-for-profit entities have different objectives and performance measures, SMEs need lighter standards, and a change in legislation moves all of it."
+    },
+    {
+     "type": "note",
+     "t": "Different application, same principles."
+    }
+   ]
+  },
+  {
+   "h_ar": "المنشآت المتخصصة وغير الهادفة للربح",
+   "h_en": "Specialised and not-for-profit entities",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هذه المنشآت لا تهدف للربح، فمعيار الأداء ليس الربح بل تحقيق الهدف وخدمة المستفيدين وكفاءة استخدام الموارد. وتُقاس بالأداء البرامجي والاستدامة المالية."
+    },
+    {
+     "type": "table",
+     "title": "ما يتغير",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "منشأة هادفة للربح",
+       "غير هادفة للربح"
+      ],
+      [
+       "الهدف",
+       "ربح",
+       "خدمة/هدف"
+      ],
+      [
+       "مقياس الأداء",
+       "ربحية",
+       "أثر وكفاءة"
+      ],
+      [
+       "التمويل",
+       "إيراد بيع",
+       "تبرعات ومنح"
+      ],
+      [
+       "القوائم",
+       "قائمة دخل",
+       "أنشطة وتدفقات"
+      ],
+      [
+       "القيد",
+       "توزيع أرباح",
+       "قيود على الأموال"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ومن مشكلاتها: التمييز بين الأموال المقيدة وغير المقيدة، والاعتراف بالتبرعات، وتخصيص التكاليف بين البرامج والإدارة."
+    },
+    {
+     "type": "note",
+     "t": "التبرع المقيد ليس إيرادًا حرًا: قيده يحدد استخدامه ويجب الإفصاح عنه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "These entities do not pursue profit, so the performance measure is mission achievement, beneficiary service and resource efficiency."
+    },
+    {
+     "type": "table",
+     "title": "What changes",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "For-profit",
+       "Not-for-profit"
+      ],
+      [
+       "Objective",
+       "Profit",
+       "Mission"
+      ],
+      [
+       "Performance",
+       "Profitability",
+       "Impact and efficiency"
+      ],
+      [
+       "Funding",
+       "Sales",
+       "Donations and grants"
+      ],
+      [
+       "Statements",
+       "Income statement",
+       "Activities and cash flows"
+      ],
+      [
+       "Restrictions",
+       "Dividends",
+       "Restricted funds"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Their issues: restricted versus unrestricted funds, donation recognition and cost allocation between programmes and administration."
+    },
+    {
+     "type": "note",
+     "t": "A restricted donation is not free revenue."
+    }
+   ]
+  },
+  {
+   "h_ar": "المنشآت الصغيرة والمتوسطة",
+   "h_en": "Small and medium entities",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنهج يذكر الاعتبارات العامة في تطوير معايير محاسبة للمنشآت صغيرة ومتوسطة الحجم، وحلول مشكلة الفروق في التقارير المالية بينها وبين المنشآت الكبيرة."
+    },
+    {
+     "type": "table",
+     "title": "الاعتبارات",
+     "head": "",
+     "rows": [
+      [
+       "الاعتبار",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "المستخدمون",
+       "أقل عددًا وأقرب",
+       "تركيز على القوائم الأساسية"
+      ],
+      [
+       "التكلفة",
+       "قدرة إدارية محدودة",
+       "تبسيط"
+      ],
+      [
+       "الفروق",
+       "بين المعايير",
+       "حلول بديلة"
+      ],
+      [
+       "الإفصاح",
+       "أقل حجمًا",
+       "جوهر لا شكل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التبسيط لا يعني إسقاط المبادئ: يُبسط القياس والإفصاح، لا الأمانة والتمثيل الصادق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The syllabus names the general considerations in developing SME standards and solutions to the reporting gap between small and large entities."
+    },
+    {
+     "type": "table",
+     "title": "Considerations",
+     "head": "",
+     "rows": [
+      [
+       "Consideration",
+       "Content",
+       "Note"
+      ],
+      [
+       "Users",
+       "Fewer and closer",
+       "Focus on core statements"
+      ],
+      [
+       "Cost",
+       "Limited capacity",
+       "Simplification"
+      ],
+      [
+       "Gap",
+       "Between standards",
+       "Alternative solutions"
+      ],
+      [
+       "Disclosure",
+       "Smaller",
+       "Substance not form"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Simplification never drops integrity."
+    }
+   ]
+  },
+  {
+   "h_ar": "أثر تغيير التشريعات المحاسبية",
+   "h_en": "The effect of changing accounting legislation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تطبيق معيار جديد ليس تعديلًا فنيًا فقط: يغيّر الأرقام، ويغيّر الهيكل التنظيمي وإجراءات العمل، ويحتاج خطط تحول واختبار أنظمة وتدريبًا، ويؤثر على المؤشرات والتعهدات التعاقدية."
+    },
+    {
+     "type": "table",
+     "title": "الأثر",
+     "head": "",
+     "rows": [
+      [
+       "المستوى",
+       "الأثر",
+       "ملاحظة"
+      ],
+      [
+       "الأرقام",
+       "قياس واعتراف جديد",
+       "مقارنات معادة"
+      ],
+      [
+       "الأنظمة",
+       "تعديل برامج",
+       "اختبار"
+      ],
+      [
+       "الهيكل",
+       "أدوار ومسؤوليات",
+       "تدريب"
+      ],
+      [
+       "التعهدات",
+       "Covenants",
+       "قد تُخترق"
+      ],
+      [
+       "الإفصاح",
+       "سياسات وانتقال",
+       "شفافية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتغيرات المقترحة تُناقش بأثرها على الأداء والميزانية قبل الإلزام: من يتحمل التكلفة، ومن يحصل على المنفعة، وهل التوقيت مناسب."
+    },
+    {
+     "type": "note",
+     "t": "أي إجابة عن «أثر معيار جديد» تُقبل إذا ذكرت الأثر على الأرقام وعلى النظم والهيكل معًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Applying a new standard changes numbers, systems, structure and work procedures, and affects ratios and contractual covenants."
+    },
+    {
+     "type": "table",
+     "title": "Effect",
+     "head": "",
+     "rows": [
+      [
+       "Level",
+       "Effect",
+       "Note"
+      ],
+      [
+       "Numbers",
+       "New recognition and measurement",
+       "Restated comparatives"
+      ],
+      [
+       "Systems",
+       "Software changes",
+       "Testing"
+      ],
+      [
+       "Structure",
+       "Roles and duties",
+       "Training"
+      ],
+      [
+       "Covenants",
+       "Ratios",
+       "May be breached"
+      ],
+      [
+       "Disclosure",
+       "Policies and transition",
+       "Transparency"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Proposed changes are debated for their effect on performance and the balance sheet before they become mandatory."
+    },
+    {
+     "type": "note",
+     "t": "Cover numbers, systems and structure."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "غير الهادف للربح: مقياس الأداء أثر لا ربح",
+       "متخصصة"
+      ],
+      [
+       "الأموال المقيدة تُفصح ولا تُخلط",
+       "متخصصة"
+      ],
+      [
+       "التبسيط في القياس والإفصاح لا في المبادئ",
+       "صغيرة"
+      ],
+      [
+       "المعيار الجديد يغيّر الأرقام والنظم والهيكل",
+       "تشريع"
+      ],
+      [
+       "التغيرات المقترحة تُقاس بأثرها قبل الإلزام",
+       "تشريع"
+      ],
+      [
+       "المقارنات تُعاد عند التطبيق",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: مقياس أداء غير الهادفة للربح، وأثر المعيار الجديد."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Not-for-profit performance is impact, not profit",
+       "Specialised"
+      ],
+      [
+       "Restricted funds are disclosed, not mixed",
+       "Specialised"
+      ],
+      [
+       "Simplification is in measurement and disclosure",
+       "SME"
+      ],
+      [
+       "A new standard changes numbers, systems and structure",
+       "Legislation"
+      ],
+      [
+       "Proposed changes are assessed before mandating",
+       "Legislation"
+      ],
+      [
+       "Comparatives are restated on transition",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المنشآت المتخصصة والصغيرة وأثر تغيير التشريعات المحاسبية",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البندان الرابع والخامس: المنشآت المتخصصة وغير الهادفة للربح وأساليب تقييم أدائها ومتطلبات تقاريرها، ومتطلبات التقارير للمنشآت صغيرة ومتوسطة الحجم واعتبارات تطوير معاييرها، وأثر تغيير التشريعات المحاسبية على التقارير المالية والهيكل التنظيمي والتغيرات المقترحة.",
+  "tree": [
+   {
+    "t": "متخصصة",
+    "kids": [
+     "الهدف",
+     "مقياس الأداء",
+     "أموال مقيدة"
+    ]
+   },
+   {
+    "t": "صغيرة",
+    "kids": [
+     "مستخدمون",
+     "تكلفة",
+     "تبسيط"
+    ]
+   },
+   {
+    "t": "تشريع",
+    "kids": [
+     "أرقام",
+     "نظم",
+     "هيكل",
+     "تعهدات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مقياس أداء المنشأة غير الهادفة للربح:",
+    "opts": [
+     "الأثر والكفاءة لا الربح",
+     "الربح الصافي",
+     "هامش الربح",
+     "ربحية السهم"
+    ],
+    "a": 0,
+    "why": "هدف مختلف."
+   },
+   {
+    "q": "التبرع المقيد:",
+    "opts": [
+     "يُفصح عن قيده ولا يُخلط",
+     "إيراد حر",
+     "لا يُعترف",
+     "يُلغى"
+    ],
+    "a": 0,
+    "why": "قيد."
+   },
+   {
+    "q": "تبسيط معايير المنشآت الصغيرة يكون في:",
+    "opts": [
+     "القياس والإفصاح",
+     "المبادئ الأساسية",
+     "الأمانة",
+     "التمثيل الصادق"
+    ],
+    "a": 0,
+    "why": "تبسيط لا إسقاط."
+   },
+   {
+    "q": "تطبيق معيار جديد يؤثر على:",
+    "opts": [
+     "الأرقام والنظم والهيكل",
+     "الأرقام فقط",
+     "الهيكل فقط",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "أثر شامل."
+   },
+   {
+    "q": "التعهدات التعاقدية (Covenants) قد:",
+    "opts": [
+     "تُخترق بسبب تغير الأرقام",
+     "لا تتأثر",
+     "تُلغى",
+     "تزيد"
+    ],
+    "a": 0,
+    "why": "أثر تعاقدي."
+   },
+   {
+    "q": "المقارنات عند التطبيق:",
+    "opts": [
+     "تُعاد",
+     "تُهمل",
+     "تُلغى",
+     "تُؤجل"
+    ],
+    "a": 0,
+    "why": "إعادة عرض."
+   },
+   {
+    "q": "مشكلة الفروق في التقارير:",
+    "opts": [
+     "بين المنشآت الصغيرة والكبيرة",
+     "بين الدول فقط",
+     "لا وجود لها",
+     "خاصة بالبنوك"
+    ],
+    "a": 0,
+    "why": "فروق حجم."
+   },
+   {
+    "q": "تخصيص التكاليف في غير الهادفة للربح:",
+    "opts": [
+     "بين البرامج والإدارة",
+     "لا يلزم",
+     "يُلغى",
+     "للحكومة"
+    ],
+    "a": 0,
+    "why": "تخصيص."
+   }
+  ]
+ },
+ "en": {
+  "title": "Specialised and small entities and the effect of changing accounting legislation",
+  "sub": "Final level, financial accounting - items four and five: specialised and not-for-profit entities, their performance measures and reporting requirements; reporting requirements for small and medium entities and the considerations in developing their standards; and the effect of changing accounting legislation on reporting, structure and proposed changes.",
+  "tree": [
+   {
+    "t": "Specialised",
+    "kids": [
+     "Objective",
+     "Performance",
+     "Restricted funds"
+    ]
+   },
+   {
+    "t": "SME",
+    "kids": [
+     "Users",
+     "Cost",
+     "Simplification"
+    ]
+   },
+   {
+    "t": "Legislation",
+    "kids": [
+     "Numbers",
+     "Systems",
+     "Structure",
+     "Covenants"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Not-for-profit performance is measured by:",
+    "opts": [
+     "impact and efficiency, not profit",
+     "net profit",
+     "profit margin",
+     "earnings per share"
+    ],
+    "a": 0,
+    "why": "A different objective."
+   },
+   {
+    "q": "A restricted donation:",
+    "opts": [
+     "is disclosed with its restriction",
+     "is free revenue",
+     "is not recognised",
+     "is void"
+    ],
+    "a": 0,
+    "why": "Restriction."
+   },
+   {
+    "q": "SME simplification applies to:",
+    "opts": [
+     "measurement and disclosure",
+     "the fundamental principles",
+     "integrity",
+     "faithful representation"
+    ],
+    "a": 0,
+    "why": "Simplification, not removal."
+   },
+   {
+    "q": "A new standard affects:",
+    "opts": [
+     "numbers, systems and structure",
+     "numbers only",
+     "structure only",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "A broad effect."
+   },
+   {
+    "q": "Covenants may:",
+    "opts": [
+     "be breached because the numbers change",
+     "not be affected",
+     "be voided",
+     "increase"
+    ],
+    "a": 0,
+    "why": "A contractual effect."
+   },
+   {
+    "q": "On transition comparatives are:",
+    "opts": [
+     "restated",
+     "ignored",
+     "voided",
+     "deferred"
+    ],
+    "a": 0,
+    "why": "Restatement."
+   },
+   {
+    "q": "The reporting gap problem is:",
+    "opts": [
+     "between small and large entities",
+     "between countries only",
+     "non-existent",
+     "a banking issue"
+    ],
+    "a": 0,
+    "why": "Size gap."
+   },
+   {
+    "q": "Cost allocation in not-for-profits:",
+    "opts": [
+     "between programmes and administration",
+     "is not required",
+     "is void",
+     "belongs to government"
+    ],
+    "a": 0,
+    "why": "Allocation."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البندان ٤ و٥ (المنشآت المتخصصة وغير الهادفة للربح: الأساليب المختلفة لتقييم الأداء ومتطلبات التقارير وتطبيق المنهج العام؛ متطلبات التقارير المالية للمنشآت صغيرة ومتوسطة الحجم والاعتبارات العامة في تطوير معاييرها وحلول مشكلة الفروق؛ أثر تغيير التشريعات المحاسبية على التقارير المالية والهيكل التنظيمي والتغيرات المقترحة). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, financial accounting: items 4 and 5 (specialised and not-for-profit entities: performance measures, reporting requirements and applying the general framework; reporting for small and medium entities, the considerations in developing their standards and solutions to the gap; the effect of changing accounting legislation on reporting, structure and proposed changes). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
+}

@@ -1,0 +1,821 @@
+{
+ "slug": "es2-23",
+ "crumb_ar": "المستوى النهائي · المحاسبة المالية",
+ "crumb_en": "Final level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "تجميع الأعمال والشهرة",
+   "Business combinations and goodwill"
+  ],
+  [
+   "التابعة والزميلة والمشروع المشترك",
+   "Subsidiary, associate and joint arrangement"
+  ],
+  [
+   "الإجراءات والإلغاء والعملات",
+   "Procedures, eliminations and currencies"
+  ],
+  [
+   "الإيقاف والتغيرات في الهيكل",
+   "Discontinued operations and structural changes"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القوائم المجمعة تعرض مجموعة اقتصادية واحدة كأنها منشأة واحدة، ولو كانت عدة شركات قانونية. والمنطق: السيطرة تفرض العرض الموحد، لا نسبة الملكية وحدها."
+    },
+    {
+     "type": "p",
+     "t": "والخطوات: تحديد المستحوذ، وقياس المقابل، وتوزيعه على الأصول والالتزامات بالقيمة العادلة، ثم إظهار الشهرة أو ربح الشراء المفضل، ثم إلغاء كل أثر داخلي."
+    },
+    {
+     "type": "note",
+     "t": "مفتاح الباب: السيطرة ← تجميع. والتأثير الجوهري ← حقوق الملكية. ولا تجميع بلا سيطرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Consolidated statements present one economic group as a single entity: control forces combination, not ownership percentage alone."
+    },
+    {
+     "type": "note",
+     "t": "Control means consolidation; significant influence means equity method."
+    }
+   ]
+  },
+  {
+   "h_ar": "تجميع الأعمال والشهرة",
+   "h_en": "Business combinations and goodwill",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تُطبق طريقة الاستحواذ: تحديد المستحوذ وتاريخ الاستحواذ، وقياس المقابل المحول، والاعتراف بالأصول المكتسبة والالتزامات المحتملة بالقيمة العادلة في ذلك التاريخ."
+    },
+    {
+     "type": "table",
+     "title": "الخطوات",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "المستحوذ",
+       "من يسيطر؟",
+       "ليس بالضرورة الأكبر"
+      ],
+      [
+       "التاريخ",
+       "انتقال السيطرة",
+       "يحدد القيم"
+      ],
+      [
+       "المقابل",
+       "نقد أو أسهم",
+       "بالقيمة العادلة"
+      ],
+      [
+       "التوزيع",
+       "أصول والتزامات",
+       "بالقيمة العادلة"
+      ],
+      [
+       "الشهرة",
+       "المتبقي",
+       "أو ربح شراء مفضل"
+      ],
+      [
+       "المنافع غير المسيطرة",
+       "حصة الأقلية",
+       "تُقاس بالطريقة المختارة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا زاد المقابل عن صافي الأصول بالقيمة العادلة نشأت شهرة، وإذا قلّ نشأ ربح من شراء مفضل يُعترف به في الأرباح فورًا بعد إعادة تقييم التصنيفات."
+    },
+    {
+     "type": "note",
+     "t": "الشهرة المتبقي لا رقم يُختار، وربح الشراء المفضل يُعترف فورًا لا يُرحّل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The acquisition method applies: identify the acquirer and the date, measure the consideration, recognise assets and liabilities at fair value."
+    },
+    {
+     "type": "table",
+     "title": "Steps",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Content",
+       "Note"
+      ],
+      [
+       "Acquirer",
+       "Who controls",
+       "Not necessarily the larger"
+      ],
+      [
+       "Date",
+       "Control passes",
+       "Fixes the values"
+      ],
+      [
+       "Consideration",
+       "Cash or shares",
+       "At fair value"
+      ],
+      [
+       "Allocation",
+       "Assets and liabilities",
+       "At fair value"
+      ],
+      [
+       "Goodwill",
+       "The remainder",
+       "Or a bargain gain"
+      ],
+      [
+       "Non-controlling",
+       "Minority share",
+       "Per the chosen method"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Consideration above net fair value gives goodwill; below gives a bargain purchase gain recognised immediately."
+    },
+    {
+     "type": "note",
+     "t": "Goodwill is a remainder, and a bargain gain is immediate."
+    }
+   ]
+  },
+  {
+   "h_ar": "التابعة والزميلة والمشروع المشترك",
+   "h_en": "Subsidiary, associate and joint arrangement",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التابعة تُسيطر عليها المجموعة فتُجمّع. والزميلة ذات تأثير جوهري فتُعامل بطريقة حقوق الملكية. والترتيب المشترك يُصنف تشغيليًا أو مشروعًا مشتركًا بحسب الحقوق والالتزامات."
+    },
+    {
+     "type": "table",
+     "title": "التصنيف",
+     "head": "",
+     "rows": [
+      [
+       "التصنيف",
+       "الأساس",
+       "المعالجة"
+      ],
+      [
+       "تابعة",
+       "سيطرة",
+       "تجميع كامل"
+      ],
+      [
+       "زميلة",
+       "تأثير جوهري",
+       "حقوق ملكية"
+      ],
+      [
+       "مشروع مشترك",
+       "سيطرة مشتركة",
+       "حقوق ملكية أو تجميع نسبي بحسب الشكل"
+      ],
+      [
+       "استثمار عادي",
+       "لا تأثير",
+       "تكلفة أو قيمة عادلة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وطريقة حقوق الملكية: يُعترف بالاستثمار بالتكلفة ثم يُعدل بحصة المجموعة في الأرباح والتوزيعات، ويُختبر للاضمحلال."
+    },
+    {
+     "type": "note",
+     "t": "السيطرة قرار حكمي: حقوق تصويت، مجلس إدارة، عقود، وحقوق فعلية. النسبة وحدها لا تكفي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A subsidiary is controlled and consolidated; an associate with significant influence uses the equity method; a joint arrangement is classified by rights and obligations."
+    },
+    {
+     "type": "table",
+     "title": "Classification",
+     "head": "",
+     "rows": [
+      [
+       "Class",
+       "Basis",
+       "Treatment"
+      ],
+      [
+       "Subsidiary",
+       "Control",
+       "Full consolidation"
+      ],
+      [
+       "Associate",
+       "Significant influence",
+       "Equity method"
+      ],
+      [
+       "Joint venture",
+       "Joint control",
+       "Equity method or proportionate per form"
+      ],
+      [
+       "Plain investment",
+       "No influence",
+       "Cost or fair value"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The equity method starts at cost and adjusts for the group share of results and distributions."
+    },
+    {
+     "type": "note",
+     "t": "Control is a judgment: voting rights, board, contracts and substantive rights."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإجراءات والإلغاء والعملات",
+   "h_en": "Procedures, eliminations and currencies",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإجراءات الصحيحة: توحيد السياسات المحاسبية، وإلغاء الأرصدة والمعاملات الداخلية والأرباح غير المحققة، وحساب المنافع غير المسيطرة، وإعداد قائمة تدفقات نقدية مجمعة."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "المعالجة",
+       "ملاحظة"
+      ],
+      [
+       "سياسات",
+       "توحيد",
+       "لا استثناءات"
+      ],
+      [
+       "أرصدة داخلية",
+       "إلغاء",
+       "مبيعات ومشتريات"
+      ],
+      [
+       "أرباح غير محققة",
+       "إلغاء بحصة الملكية",
+       "في المخزون والأصول"
+      ],
+      [
+       "منافع غير مسيطرة",
+       "عرض منفصل",
+       "في حقوق الملكية"
+      ],
+      [
+       "تدفقات نقدية",
+       "مجمعة",
+       "إلغاء الداخلي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والعملات الأجنبية: تُترجم أصول والتزامات العملية الأجنبية بسعر الإقفال، ونتائجها بمتوسط الفترة، وتُعرض فروق الترجمة في الدخل الشامل. وفي الاقتصادات المتضخمة تُعاد القوائم قبل الترجمة."
+    },
+    {
+     "type": "note",
+     "t": "فروق الترجمة ليست ربحًا محققًا: مكانها الدخل الشامل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Procedures: align policies, eliminate intra-group balances and unrealised profit, compute non-controlling interest, and prepare a consolidated cash flow statement."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Treatment",
+       "Note"
+      ],
+      [
+       "Policies",
+       "Aligned",
+       "No exceptions"
+      ],
+      [
+       "Internal balances",
+       "Eliminated",
+       "Sales and purchases"
+      ],
+      [
+       "Unrealised profit",
+       "Eliminated by ownership",
+       "In inventory and assets"
+      ],
+      [
+       "Non-controlling",
+       "Separate presentation",
+       "In equity"
+      ],
+      [
+       "Cash flows",
+       "Consolidated",
+       "Eliminate internal"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Foreign operations: assets and liabilities at closing rate, results at average, translation differences in OCI; hyperinflationary statements are restated first."
+    },
+    {
+     "type": "note",
+     "t": "Translation differences sit in OCI."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإيقاف والتغيرات في الهيكل",
+   "h_en": "Discontinued operations and structural changes",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العمليات غير المستمرة تُعرض منفصلة في قائمة الدخل (نتيجة النشاط بعد الضريبة وربح أو خسارة التخلص)، مع إعادة عرض الفترات المقارنة. والتغيرات في هيكل المجموعة (فقد السيطرة، زيادة الحصة) لها معالجات محددة."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "المعالجة",
+       "ملاحظة"
+      ],
+      [
+       "فقد السيطرة",
+       "إلغاء الاعتراف وربح/خسارة",
+       "يُقاس بالقيمة العادلة المتبقية"
+      ],
+      [
+       "زيادة الحصة",
+       "معاملة ملكية",
+       "لا شهرة جديدة"
+      ],
+      [
+       "تخفيض مع بقاء السيطرة",
+       "ملكية",
+       "في حقوق الملكية"
+      ],
+      [
+       "إيقاف نشاط",
+       "عرض منفصل",
+       "إفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "زيادة الحصة مع بقاء السيطرة ليست استحواذًا جديدًا: هي معاملة بين المالكين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Discontinued operations are shown separately with restated comparatives, and changes in group structure (loss of control, increase in stake) follow specific treatments."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Treatment",
+       "Note"
+      ],
+      [
+       "Loss of control",
+       "Derecognise with a gain or loss",
+       "Remaining interest at fair value"
+      ],
+      [
+       "Increase with control",
+       "An equity transaction",
+       "No new goodwill"
+      ],
+      [
+       "Decrease with control",
+       "Equity",
+       "Within equity"
+      ],
+      [
+       "Discontinued",
+       "Separate presentation",
+       "Disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Increasing a stake while keeping control is not a new acquisition."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الشهرة = المقابل + المنافع غير المسيطرة + الحصة السابقة − صافي الأصول بالقيمة العادلة",
+       "تجميع"
+      ],
+      [
+       "ربح شراء مفضل = صافي الأصول − المقابل (يُعترف فورًا)",
+       "تجميع"
+      ],
+      [
+       "حقوق الملكية المجمعة = حقوق الأم + المنافع غير المسيطرة",
+       "عرض"
+      ],
+      [
+       "السيطرة ← تجميع، التأثير الجوهري ← حقوق ملكية",
+       "قاعدة"
+      ],
+      [
+       "الأرباح غير المحققة تُلغى بحصة الملكية",
+       "إلغاء"
+      ],
+      [
+       "فروق الترجمة في الدخل الشامل",
+       "عملات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "معادلة الشهرة هي أهم معادلة حسابية في الباب. رتب مكوناتها كما هي."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Goodwill = consideration + NCI + prior interest - net fair value of assets",
+       "Combination"
+      ],
+      [
+       "Bargain gain = net assets - consideration (immediate)",
+       "Combination"
+      ],
+      [
+       "Group equity = parent equity + non-controlling interest",
+       "Presentation"
+      ],
+      [
+       "Control means consolidation, influence means equity method",
+       "Rule"
+      ],
+      [
+       "Unrealised profit eliminated by ownership share",
+       "Elimination"
+      ],
+      [
+       "Translation differences in OCI",
+       "Currencies"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The goodwill formula carries the computation."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "القوائم المالية للمجموعة: تجميع الأعمال والتابعة والزميلة والإلغاء",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الثالث: تطبيق شروط الاعتراف والقياس على الأصول والالتزامات القابلة للتحديد والشهرة، وتجميع الأعمال، والتابعة والزميلة والمصلحة المشتركة، والإجراءات الصحيحة في إعداد القوائم المجمعة، والملكية المستمرة وغير المستمرة، والتغيرات في الهيكل، والعملات الأجنبية والتضخم.",
+  "tree": [
+   {
+    "t": "تجميع",
+    "kids": [
+     "المستحوذ",
+     "المقابل",
+     "التوزيع",
+     "الشهرة"
+    ]
+   },
+   {
+    "t": "تصنيف",
+    "kids": [
+     "تابعة",
+     "زميلة",
+     "مشروع مشترك"
+    ]
+   },
+   {
+    "t": "إجراءات",
+    "kids": [
+     "سياسات",
+     "إلغاء",
+     "منافع غير مسيطرة"
+    ]
+   },
+   {
+    "t": "عملات",
+    "kids": [
+     "ترجمة",
+     "تضخم"
+    ]
+   },
+   {
+    "t": "هيكل",
+    "kids": [
+     "فقد سيطرة",
+     "زيادة حصة",
+     "إيقاف"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الشهرة تُحسب:",
+    "opts": [
+     "المقابل + المنافع غير المسيطرة − صافي الأصول بالقيمة العادلة",
+     "المقابل − رأس المال الاسمي",
+     "الأصول − الالتزامات",
+     "الربح × مكرر"
+    ],
+    "a": 0,
+    "why": "معادلة الشهرة."
+   },
+   {
+    "q": "الزميلة تُعامل بـ:",
+    "opts": [
+     "طريقة حقوق الملكية",
+     "التجميع الكامل",
+     "التكلفة دائمًا",
+     "لا تُعترف"
+    ],
+    "a": 0,
+    "why": "تأثير جوهري."
+   },
+   {
+    "q": "ربح الشراء المفضل:",
+    "opts": [
+     "يُعترف به فورًا",
+     "يُرحّل",
+     "يُهمل",
+     "يُضاف للشهرة"
+    ],
+    "a": 0,
+    "why": "فوري."
+   },
+   {
+    "q": "الأرباح غير المحققة في المخزون:",
+    "opts": [
+     "تُلغى بحصة الملكية",
+     "تُعترف كاملة",
+     "تُهمل",
+     "تُضاف"
+    ],
+    "a": 0,
+    "why": "إلغاء."
+   },
+   {
+    "q": "فروق ترجمة العملات:",
+    "opts": [
+     "في الدخل الشامل",
+     "في الأرباح مباشرة",
+     "في رأس المال",
+     "لا تُعترف"
+    ],
+    "a": 0,
+    "why": "دخل شامل."
+   },
+   {
+    "q": "زيادة الحصة مع بقاء السيطرة:",
+    "opts": [
+     "معاملة ملكية بلا شهرة جديدة",
+     "استحواذ جديد",
+     "تجميع جديد",
+     "إلغاء التجميع"
+    ],
+    "a": 0,
+    "why": "معاملة ملكية."
+   },
+   {
+    "q": "فقد السيطرة:",
+    "opts": [
+     "إلغاء اعتراف وربح أو خسارة",
+     "استمرار التجميع",
+     "لا أثر",
+     "تأجيل"
+    ],
+    "a": 0,
+    "why": "إلغاء."
+   },
+   {
+    "q": "العمليات غير المستمرة:",
+    "opts": [
+     "تُعرض منفصلة",
+     "تُدمج في الإيراد",
+     "تُهمل",
+     "تُلغى"
+    ],
+    "a": 0,
+    "why": "عرض منفصل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Group statements: business combinations, subsidiaries, associates and eliminations",
+  "sub": "Final level, financial accounting - item three: recognition and measurement of identifiable assets and goodwill, business combinations, subsidiaries, associates and joint arrangements, consolidation procedures, continuing and discontinued interests, changes in group structure, foreign currencies and hyperinflation.",
+  "tree": [
+   {
+    "t": "Combination",
+    "kids": [
+     "Acquirer",
+     "Consideration",
+     "Allocation",
+     "Goodwill"
+    ]
+   },
+   {
+    "t": "Classification",
+    "kids": [
+     "Subsidiary",
+     "Associate",
+     "Joint"
+    ]
+   },
+   {
+    "t": "Procedures",
+    "kids": [
+     "Policies",
+     "Eliminations",
+     "NCI"
+    ]
+   },
+   {
+    "t": "Currencies",
+    "kids": [
+     "Translation",
+     "Hyperinflation"
+    ]
+   },
+   {
+    "t": "Structure",
+    "kids": [
+     "Loss of control",
+     "Increase",
+     "Discontinued"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Goodwill is computed:",
+    "opts": [
+     "consideration + NCI - net fair value of assets",
+     "consideration - nominal capital",
+     "assets - liabilities",
+     "profit x multiple"
+    ],
+    "a": 0,
+    "why": "The formula."
+   },
+   {
+    "q": "An associate is treated by:",
+    "opts": [
+     "the equity method",
+     "full consolidation",
+     "cost always",
+     "no recognition"
+    ],
+    "a": 0,
+    "why": "Significant influence."
+   },
+   {
+    "q": "A bargain purchase gain is:",
+    "opts": [
+     "recognised immediately",
+     "deferred",
+     "ignored",
+     "added to goodwill"
+    ],
+    "a": 0,
+    "why": "Immediate."
+   },
+   {
+    "q": "Unrealised profit in inventory is:",
+    "opts": [
+     "eliminated by ownership share",
+     "fully recognised",
+     "ignored",
+     "added"
+    ],
+    "a": 0,
+    "why": "Elimination."
+   },
+   {
+    "q": "Translation differences go to:",
+    "opts": [
+     "OCI",
+     "profit directly",
+     "capital",
+     "no recognition"
+    ],
+    "a": 0,
+    "why": "OCI."
+   },
+   {
+    "q": "Increasing a stake while keeping control:",
+    "opts": [
+     "an equity transaction with no new goodwill",
+     "a new acquisition",
+     "a new consolidation",
+     "deconsolidation"
+    ],
+    "a": 0,
+    "why": "Equity transaction."
+   },
+   {
+    "q": "Loss of control:",
+    "opts": [
+     "derecognition with a gain or loss",
+     "continued consolidation",
+     "no effect",
+     "deferral"
+    ],
+    "a": 0,
+    "why": "Derecognition."
+   },
+   {
+    "q": "Discontinued operations are:",
+    "opts": [
+     "shown separately",
+     "merged in revenue",
+     "ignored",
+     "void"
+    ],
+    "a": 0,
+    "why": "Separate presentation."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البند ٣ «القوائم المالية لمجموعة من المنشآت» (تطبيق شروط الاعتراف والقياس على الأصول والالتزامات القابلة للتحديد والشهرة؛ تجميع الأعمال وتكلفة الاستحواذ والهياكل المعقدة؛ المنشآت التابعة والشقيقة والمصلحة المشتركة؛ الإجراءات الصحيحة في إعداد القوائم المجمعة؛ الملكية المستمرة وغير المستمرة؛ التغيرات في هيكل المجموعة؛ العملات الأجنبية والاقتصادات المتضخمة). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, financial accounting: item 3, group financial statements (recognition and measurement of identifiable assets and goodwill; business combinations, acquisition cost and complex structures; subsidiaries, associates and joint arrangements; consolidation procedures; continuing and discontinued interests; changes in group structure; foreign currencies and hyperinflation). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
+}

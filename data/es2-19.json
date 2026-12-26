@@ -1,0 +1,747 @@
+{
+ "slug": "es2-19",
+ "crumb_ar": "المستوى النهائي · المحاسبة المالية",
+ "crumb_en": "Final level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "هدف التقارير وخصائص المعلومات",
+   "Objective and qualitative characteristics"
+  ],
+  [
+   "العناصر وأساس القياس",
+   "Elements and measurement"
+  ],
+  [
+   "تطبيقات الإطار ونقده",
+   "Application and critique"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإطار العام ليس معيارًا لحالة بعينها، بل دستور التقارير: لماذا نُعد القوائم، وما خصائص المعلومات التي تجعلها نافعة، وما عناصرها، وكيف تُقاس."
+    },
+    {
+     "type": "p",
+     "t": "والمستوى النهائي لا يسأل عن التعريفات بل عن التطبيق والنقد: أين ينجح الإطار، وأين يتعارض مع واقع المنشآت، وما ثمن كل اختيار."
+    },
+    {
+     "type": "note",
+     "t": "ثلاثة أسئلة تحكم الباب: لمن نُعد؟ ما الذي يجعل المعلومة نافعة؟ ما الذي نقيسه وبأي أساس؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The framework is the constitution of reporting rather than a standard for one case: why statements exist, what makes information useful, what the elements are and how they are measured."
+    },
+    {
+     "type": "p",
+     "t": "At final level the questions are application and critique, not definitions."
+    },
+    {
+     "type": "note",
+     "t": "For whom, what makes it useful, what is measured and on what basis."
+    }
+   ]
+  },
+  {
+   "h_ar": "هدف التقارير وخصائص المعلومات",
+   "h_en": "Objective and qualitative characteristics",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الهدف تقديم معلومات مالية عن المنشأة تنفع المستخدمين الحاليين والمرتقبين في قرارات توفير الموارد وتقييم الإدارة. والخصائص تنقسم إلى أساسية ومعززة."
+    },
+    {
+     "type": "table",
+     "title": "الخصائص",
+     "head": "",
+     "rows": [
+      [
+       "الخاصية",
+       "المعنى",
+       "أثر غيابها"
+      ],
+      [
+       "الملاءمة",
+       "قدرة المعلومة على تغيير القرار",
+       "لا نفع"
+      ],
+      [
+       "التمثيل الصادق",
+       "اكتمال وحياد وخلو من الخطأ",
+       "تضليل"
+      ],
+      [
+       "القابلية للمقارنة",
+       "عبر الزمن وبين المنشآت",
+       "لا معيار"
+      ],
+      [
+       "التوقيت",
+       "في وقته",
+       "فقدان الملاءمة"
+      ],
+      [
+       "القابلية للتحقق",
+       "يمكن تأكيدها",
+       "ضعف الثقة"
+      ],
+      [
+       "القابلية للفهم",
+       "عرض واضح",
+       "سوء استخدام"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقيدان الحاكمان: التكلفة (يجب ألا تتجاوز منفعة المعلومة تكلفتها) والموازنة بين الخصائص (الملاءمة قد تُقدَّم على التحقق في بعض التقديرات)."
+    },
+    {
+     "type": "note",
+     "t": "الملاءمة والتمثيل الصادق أساسيتان؛ الباقي معزز. والموازنة بينها قرار مهني لا قاعدة جامدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The objective is information useful to present and potential users in decisions about providing resources and assessing management; characteristics split into fundamental and enhancing."
+    },
+    {
+     "type": "table",
+     "title": "Characteristics",
+     "head": "",
+     "rows": [
+      [
+       "Characteristic",
+       "Meaning",
+       "Cost of absence"
+      ],
+      [
+       "Relevance",
+       "Can change a decision",
+       "Useless"
+      ],
+      [
+       "Faithful representation",
+       "Complete, neutral, free from error",
+       "Misleading"
+      ],
+      [
+       "Comparability",
+       "Over time and across entities",
+       "No benchmark"
+      ],
+      [
+       "Timeliness",
+       "Available when needed",
+       "Lost relevance"
+      ],
+      [
+       "Verifiability",
+       "Can be confirmed",
+       "Weak trust"
+      ],
+      [
+       "Understandability",
+       "Clear presentation",
+       "Misuse"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Two constraints govern: cost, and the balance between characteristics."
+    },
+    {
+     "type": "note",
+     "t": "Relevance and faithful representation are fundamental; the rest enhance."
+    }
+   ]
+  },
+  {
+   "h_ar": "العناصر وأساس القياس",
+   "h_en": "Elements and measurement",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العناصر: الأصول (موارد يسيطر عليها المنشأة)، الالتزامات (التزامات حالية)، حقوق الملكية (المتبقي)، الدخل (زيادة في حقوق الملكية بغير مساهمات المالكين)، المصروفات (نقص بغير توزيعات)."
+    },
+    {
+     "type": "table",
+     "title": "أساس القياس",
+     "head": "",
+     "rows": [
+      [
+       "الأساس",
+       "المعنى",
+       "الاستخدام"
+      ],
+      [
+       "التكلفة التاريخية",
+       "ما سُدد عند الاقتناء",
+       "الأكثر شيوعًا"
+      ],
+      [
+       "التكلفة الحالية",
+       "تكلفة الاستبدال الآن",
+       "أصول معينة"
+      ],
+      [
+       "القيمة القابلة للتحقق",
+       "صافي البيع",
+       "المخزون والتالف"
+      ],
+      [
+       "القيمة الحالية",
+       "خصم التدفقات",
+       "الالتزامات والتقييم"
+      ],
+      [
+       "القيمة العادلة",
+       "سعر السوق بين طرفين",
+       "الأدوات المالية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وأساس الاستحقاق هو الذي يحقق ربط الإيراد بالمصروف، والاستمرارية هي الفرض الذي يسمح بتوزيع التكلفة على الفترات."
+    },
+    {
+     "type": "note",
+     "t": "الاستحقاق والاستمرارية ليسا «تفصيلًا محاسبيًا»: بغيرهما لا معنى للمطابقة ولا للإهلاك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Elements: assets, liabilities, equity, income and expenses. Measurement bases range from historical cost to fair value."
+    },
+    {
+     "type": "table",
+     "title": "Bases",
+     "head": "",
+     "rows": [
+      [
+       "Basis",
+       "Meaning",
+       "Use"
+      ],
+      [
+       "Historical cost",
+       "What was paid",
+       "Most common"
+      ],
+      [
+       "Current cost",
+       "Replacement now",
+       "Selected assets"
+      ],
+      [
+       "Realisable value",
+       "Net selling price",
+       "Inventory and impairment"
+      ],
+      [
+       "Present value",
+       "Discounted flows",
+       "Liabilities and valuation"
+      ],
+      [
+       "Fair value",
+       "A market price between parties",
+       "Financial instruments"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Accrual matches expense with revenue; going concern allows cost allocation over periods."
+    },
+    {
+     "type": "note",
+     "t": "Without accrual and going concern, matching and depreciation mean nothing."
+    }
+   ]
+  },
+  {
+   "h_ar": "تطبيقات الإطار ونقده",
+   "h_en": "Application and critique",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإطار ينجح في الهيكلة، ويُنتقد في ثلاثة مواضع: تعدُّد أسس القياس (تكلفة وقيمة عادلة) يجعل القوائم مزيجًا، والاعتماد على التقدير يفتح باب إدارة الأرباح، وطول المعايير وتفصيلها يقلل قابلية الفهم."
+    },
+    {
+     "type": "table",
+     "title": "التطبيق",
+     "head": "",
+     "rows": [
+      [
+       "الموضع",
+       "القوة",
+       "الضعف"
+      ],
+      [
+       "تعدد الأسس",
+       "مرونة",
+       "قابلية مقارنة أقل"
+      ],
+      [
+       "التقدير",
+       "ملاءمة",
+       "تحيز محتمل"
+      ],
+      [
+       "الإفصاح",
+       "شفافية",
+       "إغراق معلوماتي"
+      ],
+      [
+       "الأحكام",
+       "حكم مهني",
+       "تفاوت تطبيق"
+      ],
+      [
+       "النطاق",
+       "يشمل الجميع",
+       "يعقد المنشآت الصغيرة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والنقد الجوهري: الإطار يصف معلومات للمستثمر أساسًا، فقد تُهمل مصالح أطراف أخرى (موظفين، دائنين، مجتمع) وهو ما دفع لتقارير الاستدامة."
+    },
+    {
+     "type": "note",
+     "t": "أقوى إجابة نقدية تربط الخلل بأثره على المستخدم، لا بوصفه لفظيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The framework succeeds in structure and is criticised for mixed measurement bases, estimation and complexity."
+    },
+    {
+     "type": "table",
+     "title": "Application",
+     "head": "",
+     "rows": [
+      [
+       "Point",
+       "Strength",
+       "Weakness"
+      ],
+      [
+       "Mixed bases",
+       "Flexibility",
+       "Less comparability"
+      ],
+      [
+       "Estimation",
+       "Relevance",
+       "Possible bias"
+      ],
+      [
+       "Disclosure",
+       "Transparency",
+       "Information overload"
+      ],
+      [
+       "Judgment",
+       "Professional skill",
+       "Inconsistent practice"
+      ],
+      [
+       "Scope",
+       "Universal",
+       "Burden on small entities"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The core critique: the framework addresses investor information primarily, which pushed sustainability reporting."
+    },
+    {
+     "type": "note",
+     "t": "Link each critique to its effect on users."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الأساسيان: الملاءمة + التمثيل الصادق",
+       "خصائص"
+      ],
+      [
+       "المعززة: مقارنة، توقيت، تحقق، فهم",
+       "خصائص"
+      ],
+      [
+       "حقوق الملكية = الأصول − الالتزامات",
+       "معادلة"
+      ],
+      [
+       "الدخل والمصروفات يغيران حقوق الملكية",
+       "عناصر"
+      ],
+      [
+       "الاستحقاق + الاستمرارية أساس التطبيق",
+       "فرض"
+      ],
+      [
+       "التكلفة قيد على الإفصاح",
+       "قيد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. معادلة الميزانية تبقى حجر الأساس، وتعدد أسس القياس هو مادة النقد."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Fundamental: relevance and faithful representation",
+       "Characteristics"
+      ],
+      [
+       "Enhancing: comparability, timeliness, verifiability, understandability",
+       "Characteristics"
+      ],
+      [
+       "Equity = assets - liabilities",
+       "Equation"
+      ],
+      [
+       "Income and expenses move equity",
+       "Elements"
+      ],
+      [
+       "Accrual and going concern underpin application",
+       "Assumption"
+      ],
+      [
+       "Cost constrains disclosure",
+       "Constraint"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الإطار العام للتقارير المالية: الهدف والخصائص والنقد",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الأول: مساهمة التقارير المالية في تلبية احتياجات المستخدمين، وتقييم الثبات والوضوح وتحليل المخاطر، وتطبيقات الإطار العام ونقاط القوة والضعف، ونقد المبادئ وتطبيقات الإطار.",
+  "tree": [
+   {
+    "t": "الهدف",
+    "kids": [
+     "المستخدمون",
+     "القرار",
+     "الموارد"
+    ]
+   },
+   {
+    "t": "الخصائص",
+    "kids": [
+     "ملاءمة",
+     "تمثيل صادق",
+     "معززة"
+    ]
+   },
+   {
+    "t": "العناصر",
+    "kids": [
+     "أصول",
+     "التزامات",
+     "حقوق",
+     "دخل",
+     "مصروف"
+    ]
+   },
+   {
+    "t": "القياس",
+    "kids": [
+     "تاريخي",
+     "حالي",
+     "قيمة عادلة"
+    ]
+   },
+   {
+    "t": "النقد",
+    "kids": [
+     "تعدد الأسس",
+     "التقدير",
+     "التعقيد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الخصائص الأساسية للمعلومة المالية:",
+    "opts": [
+     "الملاءمة والتمثيل الصادق",
+     "المقارنة والفهم",
+     "التوقيت والتحقق",
+     "التكلفة والمنفعة"
+    ],
+    "a": 0,
+    "why": "أساسيتان."
+   },
+   {
+    "q": "حقوق الملكية تساوي:",
+    "opts": [
+     "الأصول − الالتزامات",
+     "الأصول + الالتزامات",
+     "الدخل − المصروفات",
+     "رأس المال المدفوع"
+    ],
+    "a": 0,
+    "why": "معادلة الميزانية."
+   },
+   {
+    "q": "أساس الاستحقاق يهدف إلى:",
+    "opts": [
+     "ربط الإيراد بالمصروف",
+     "تأخير الاعتراف",
+     "إلغاء التقدير",
+     "تسريع التحصيل"
+    ],
+    "a": 0,
+    "why": "مطابقة."
+   },
+   {
+    "q": "القيمة العادلة تعني:",
+    "opts": [
+     "سعر بين طرفين في سوق",
+     "التكلفة التاريخية",
+     "صافي البيع الإجباري",
+     "القيمة الاسمية"
+    ],
+    "a": 0,
+    "why": "سعر سوقي."
+   },
+   {
+    "q": "تعدد أسس القياس يُنتقد لأنه:",
+    "opts": [
+     "يقلل قابلية المقارنة",
+     "يزيد الدقة",
+     "يلغي التقدير",
+     "يمنع الإفصاح"
+    ],
+    "a": 0,
+    "why": "مزيج."
+   },
+   {
+    "q": "فرض الاستمرارية يسمح بـ:",
+    "opts": [
+     "توزيع التكلفة على فترات",
+     "إلغاء الالتزامات",
+     "تقييم بالسوق",
+     "تجاهل الإهلاك"
+    ],
+    "a": 0,
+    "why": "إهلاك."
+   },
+   {
+    "q": "قيد التكلفة معناه:",
+    "opts": [
+     "ألا تتجاوز تكلفة المعلومة منفعتها",
+     "إلغاء الإفصاح",
+     "تقليل المعايير",
+     "منع التقدير"
+    ],
+    "a": 0,
+    "why": "قيد."
+   },
+   {
+    "q": "نقد الإطار الأساسي:",
+    "opts": [
+     "يركز على المستثمر وقد يهمل أطرافًا أخرى",
+     "لا يصلح للمنشآت",
+     "يمنع القياس",
+     "يلغي الإفصاح"
+    ],
+    "a": 0,
+    "why": "توجه المستخدم."
+   }
+  ]
+ },
+ "en": {
+  "title": "The general framework of financial reporting: objective, characteristics and critique",
+  "sub": "Final level, financial accounting - item one: how reporting meets user needs, consistency and clarity, risk analysis, application of the framework with its strengths and weaknesses, and the critique of the principles and the framework.",
+  "tree": [
+   {
+    "t": "Objective",
+    "kids": [
+     "Users",
+     "Decisions",
+     "Resources"
+    ]
+   },
+   {
+    "t": "Characteristics",
+    "kids": [
+     "Relevance",
+     "Faithful",
+     "Enhancing"
+    ]
+   },
+   {
+    "t": "Elements",
+    "kids": [
+     "Assets",
+     "Liabilities",
+     "Equity",
+     "Income",
+     "Expense"
+    ]
+   },
+   {
+    "t": "Measurement",
+    "kids": [
+     "Historical",
+     "Current",
+     "Fair value"
+    ]
+   },
+   {
+    "t": "Critique",
+    "kids": [
+     "Mixed bases",
+     "Estimation",
+     "Complexity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The fundamental characteristics are:",
+    "opts": [
+     "relevance and faithful representation",
+     "comparability and understandability",
+     "timeliness and verifiability",
+     "cost and benefit"
+    ],
+    "a": 0,
+    "why": "Two fundamentals."
+   },
+   {
+    "q": "Equity equals:",
+    "opts": [
+     "assets minus liabilities",
+     "assets plus liabilities",
+     "income minus expenses",
+     "paid-in capital"
+    ],
+    "a": 0,
+    "why": "The equation."
+   },
+   {
+    "q": "Accrual aims at:",
+    "opts": [
+     "matching expense with revenue",
+     "deferring recognition",
+     "removing estimates",
+     "faster collection"
+    ],
+    "a": 0,
+    "why": "Matching."
+   },
+   {
+    "q": "Fair value is:",
+    "opts": [
+     "a price between parties in a market",
+     "historical cost",
+     "forced sale value",
+     "nominal value"
+    ],
+    "a": 0,
+    "why": "A market price."
+   },
+   {
+    "q": "Mixed measurement bases are criticised for:",
+    "opts": [
+     "reducing comparability",
+     "raising accuracy",
+     "removing estimation",
+     "blocking disclosure"
+    ],
+    "a": 0,
+    "why": "A mixture."
+   },
+   {
+    "q": "Going concern allows:",
+    "opts": [
+     "allocating cost over periods",
+     "voiding liabilities",
+     "market valuation",
+     "ignoring depreciation"
+    ],
+    "a": 0,
+    "why": "Depreciation."
+   },
+   {
+    "q": "The cost constraint means:",
+    "opts": [
+     "the cost of information should not exceed its benefit",
+     "no disclosure",
+     "fewer standards",
+     "no estimation"
+    ],
+    "a": 0,
+    "why": "A constraint."
+   },
+   {
+    "q": "The core critique of the framework:",
+    "opts": [
+     "it centres on investors and may neglect others",
+     "it cannot apply",
+     "it blocks measurement",
+     "it ends disclosure"
+    ],
+    "a": 0,
+    "why": "User focus."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البند ١ «الإطار العام للتقارير المالية» (مساهمة التقارير المالية في تلبية احتياجات مستخدميها وأسواق المال والقيود الطبيعية عليها؛ تقييم الثبات والوضوح في التقارير المالية؛ تحليل المخاطر المالية والتشغيلية؛ تقييم مدى مساعدة التقارير في اتخاذ القرارات الاستثمارية؛ تطبيقات الإطار العام ونقاط القوة والضعف فيه؛ نقد المبادئ وتطبيقات الإطار العام). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, financial accounting: item 1, the general framework of financial reporting (its contribution to user needs and capital markets and its natural limits; consistency and clarity; financial and operating risk analysis; the framework application, strengths and weaknesses; the critique of the principles and the framework). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

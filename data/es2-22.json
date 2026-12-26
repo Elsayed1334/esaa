@@ -1,0 +1,719 @@
+{
+ "slug": "es2-22",
+ "crumb_ar": "المستوى النهائي · المحاسبة المالية",
+ "crumb_en": "Final level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "القطاعات ومزايا العاملين",
+   "Segments and employee benefits"
+  ],
+  [
+   "ضريبة الدخل والمخصصات",
+   "Income tax and provisions"
+  ],
+  [
+   "الأطراف ذات العلاقة والمدفوعات المبنية على أسهم",
+   "Related parties and share-based payments"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بقية بنود تقارير الأداء تجيب على أسئلة الإفصاح: كيف نعرض النشاط مقسمًا (قطاعات)، وما التزاماتنا تجاه العاملين، وما الضريبة، وما الالتزامات المحتملة، ومن الأطراف ذات العلاقة، وكيف نعامل من يعمل مقابل أسهم."
+    },
+    {
+     "type": "p",
+     "t": "والقاسم المشترك: تقدير والتزام وإفصاح. وكل بند منها يُقاس بمنطق مختلف عن الآخر."
+    },
+    {
+     "type": "note",
+     "t": "لا تخلط بين مخصص (التزام حالي مرجح) والتزام محتمل (لا يُعترف). هذا أكثر خطأ متكرر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The remaining performance items are disclosure questions: segments, employee benefits, income tax, provisions, related parties and share-based payments."
+    },
+    {
+     "type": "note",
+     "t": "Do not confuse a provision with a contingent liability."
+    }
+   ]
+  },
+  {
+   "h_ar": "القطاعات ومزايا العاملين",
+   "h_en": "Segments and employee benefits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقارير القطاعية تعرض نشاط المنشأة بحسب قطاعات تشغيلية تُحدد على أساس التقارير الداخلية التي يراجعها صانع القرار، مع الإفصاح عن الأنشطة والأسواق والعملاء الكبار."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "الطبيعة",
+       "ملاحظة"
+      ],
+      [
+       "قطاع تشغيلي",
+       "مكوّن يُراجع داخليًا",
+       "أساس التحديد"
+      ],
+      [
+       "معلومات واجبة",
+       "إيراد وأصول ونتيجة",
+       "بحسب المعيار"
+      ],
+      [
+       "تركيز",
+       "عميل كبير",
+       "إفصاح"
+      ],
+      [
+       "مزايا العاملين",
+       "نظم اشتراكات أو منافع محددة",
+       "معالجة مختلفة"
+      ],
+      [
+       "خسائر التسويات",
+       "تعديلات النظم",
+       "تُعترف فورًا عادة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ومزايا العاملين نوعان: نظم اشتراكات يُسدد فيها اشتراك ثابت فتُقفل المسؤولية، ونظم منافع محددة يبقى الالتزام فيها على المنشأة ويُقاس اكتواريًا مع الاعتراف بالفائض أو العجز."
+    },
+    {
+     "type": "note",
+     "t": "في نظام المنافع المحددة، العجز التراكمي التزام لا ملاحظة اكتوارية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Segment reporting presents the business by operating segments identified from internal reporting reviewed by the chief decision maker, with disclosure of products, markets and major customers."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Nature",
+       "Note"
+      ],
+      [
+       "Operating segment",
+       "A component reviewed internally",
+       "The basis"
+      ],
+      [
+       "Required data",
+       "Revenue, assets, result",
+       "Per the standard"
+      ],
+      [
+       "Concentration",
+       "A major customer",
+       "Disclosure"
+      ],
+      [
+       "Employee benefits",
+       "Contribution or defined benefit",
+       "Different treatment"
+      ],
+      [
+       "Settlement losses",
+       "Plan amendments",
+       "Usually immediate"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Employee benefits split into contribution plans and defined benefit plans measured actuarially."
+    },
+    {
+     "type": "note",
+     "t": "A defined benefit deficit is a liability."
+    }
+   ]
+  },
+  {
+   "h_ar": "ضريبة الدخل والمخصصات",
+   "h_en": "Income tax and provisions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ضريبة الدخل تشمل الجارية والمؤجلة، وتُعرض في القوائم مع إفصاح عن مكوناتها والتسوية بين السعر القانوني والفعلي. والمخصصات تُعترف عندما يوجد التزام حالي ناتج عن حدث سابق ويُحتمل تدفق منافع ويمكن قياسه بدرجة موثوقة."
+    },
+    {
+     "type": "table",
+     "title": "التمييز",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "الاعتراف",
+       "ملاحظة"
+      ],
+      [
+       "التزام حالي مرجح",
+       "مخصص",
+       "يُقاس بأفضل تقدير"
+      ],
+      [
+       "التزام محتمل",
+       "لا يُعترف",
+       "يُفصح عنه"
+      ],
+      [
+       "التزام بعيد",
+       "لا اعتراف ولا إفصاح عادة",
+       "استثناء"
+      ],
+      [
+       "مخصص بيئي",
+       "يُعترف بشروط",
+       "تقدير طويل"
+      ],
+      [
+       "مخصص إعادة هيكلة",
+       "بعد التزام فعلي",
+       "لا نية وحدها"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والأحداث اللاحقة نوعان: معدِّلة تُعدل بها الأرقام، وغير معدلة يُفصح عنها فقط. والاستمرارية تُقيَّم عند كل تاريخ قوائم."
+    },
+    {
+     "type": "note",
+     "t": "النية وحدها لا تُنشئ مخصص إعادة هيكلة: لا بد من التزام فعلي نشأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Income tax covers current and deferred amounts with disclosure and a rate reconciliation; provisions are recognised where a present obligation from a past event is probable and measurable."
+    },
+    {
+     "type": "table",
+     "title": "Distinction",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Recognition",
+       "Note"
+      ],
+      [
+       "Probable present obligation",
+       "A provision",
+       "Best estimate"
+      ],
+      [
+       "Contingent liability",
+       "Not recognised",
+       "Disclosed"
+      ],
+      [
+       "Remote",
+       "No recognition",
+       "Usually no disclosure"
+      ],
+      [
+       "Environmental",
+       "Recognised on conditions",
+       "Long estimate"
+      ],
+      [
+       "Restructuring",
+       "After an actual obligation",
+       "Intention alone is not enough"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Subsequent events are adjusting or non-adjusting, and going concern is assessed at each reporting date."
+    },
+    {
+     "type": "note",
+     "t": "Intention alone creates no restructuring provision."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأطراف ذات العلاقة والمدفوعات المبنية على أسهم",
+   "h_en": "Related parties and share-based payments",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإفصاح عن الأطراف ذات العلاقة يقوم على تحديد العلاقة (سيطرة أو تأثير جوهري أو إدارة رئيسية) ثم الإفصاح عن التعاملات وأرصدتها وشروطها. والمدفوعات المبنية على أسهم تُقاس بالقيمة العادلة عند منحها وتُعترف على فترة الاستحقاق."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "الأساس",
+       "ملاحظة"
+      ],
+      [
+       "تحديد الطرف",
+       "سيطرة أو تأثير أو إدارة",
+       "ليس مجرد تعامل"
+      ],
+      [
+       "الإفصاح",
+       "نوع التعامل وقيمته",
+       "شفافية"
+      ],
+      [
+       "مدفوعات بأسهم",
+       "قيمة عادلة عند المنح",
+       "تُعترف على فترة الاستحقاق"
+      ],
+      [
+       "تعديل الشروط",
+       "معالجة خاصة",
+       "قد تزيد أو تقل"
+      ],
+      [
+       "إلغاء المنحة",
+       "تسريع الاعتراف",
+       "بحسب الشروط"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإفصاح عن الأطراف ذات العلاقة ليس تفصيلًا شكليًا: هو ما يكشف تعاملات غير تجارية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Related party disclosure starts with identifying the relationship, then the transactions, balances and terms; share-based payments are measured at grant date fair value over the vesting period."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Basis",
+       "Note"
+      ],
+      [
+       "Identification",
+       "Control, influence or key management",
+       "Not just a transaction"
+      ],
+      [
+       "Disclosure",
+       "Type and amount",
+       "Transparency"
+      ],
+      [
+       "Share-based",
+       "Grant date fair value",
+       "Over the vesting period"
+      ],
+      [
+       "Modification",
+       "Special treatment",
+       "May increase or reduce"
+      ],
+      [
+       "Cancellation",
+       "Accelerated recognition",
+       "On conditions"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Related party disclosure reveals non-commercial dealings."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "مخصص = التزام حالي مرجح وقابل للقياس",
+       "اعتراف"
+      ],
+      [
+       "التزام محتمل = إفصاح لا اعتراف",
+       "تمييز"
+      ],
+      [
+       "حدث لاحق معدِّل يعدل وغير معدل يُفصح",
+       "لاحق"
+      ],
+      [
+       "القطاع من التقارير الداخلية",
+       "قطاعات"
+      ],
+      [
+       "منافع محددة تُقاس اكتواريًا",
+       "عاملين"
+      ],
+      [
+       "المدفوعات بأسهم بالقيمة العادلة عند المنح",
+       "أسهم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: المخصص مقابل الالتزام المحتمل، والأحداث اللاحقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A provision is a probable measurable present obligation",
+       "Recognition"
+      ],
+      [
+       "A contingent liability is disclosed, not recognised",
+       "Distinction"
+      ],
+      [
+       "Adjusting events adjust, non-adjusting are disclosed",
+       "Subsequent"
+      ],
+      [
+       "Segments come from internal reporting",
+       "Segments"
+      ],
+      [
+       "Defined benefit is measured actuarially",
+       "Employees"
+      ],
+      [
+       "Share-based payments at grant date fair value",
+       "Shares"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقارير الأداء المالي (٣): القطاعات ومزايا العاملين والمخصصات والأطراف ذات العلاقة",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الثاني (الجزء الثالث): التقارير القطاعية، ومزايا العاملين، وضريبة الدخل، والمخصصات والالتزامات المحتملة والأحداث اللاحقة ومشاكل الاستمرارية، والأطراف ذات العلاقة، والمدفوعات المبنية على أسهم.",
+  "tree": [
+   {
+    "t": "قطاعات",
+    "kids": [
+     "تشغيلي",
+     "إفصاح",
+     "تركيز"
+    ]
+   },
+   {
+    "t": "عاملون",
+    "kids": [
+     "اشتراكات",
+     "منافع محددة"
+    ]
+   },
+   {
+    "t": "مخصصات",
+    "kids": [
+     "مرجح",
+     "محتمل",
+     "بيئي",
+     "هيكلة"
+    ]
+   },
+   {
+    "t": "أطراف",
+    "kids": [
+     "تحديد",
+     "إفصاح"
+    ]
+   },
+   {
+    "t": "أسهم",
+    "kids": [
+     "منح",
+     "استحقاق",
+     "إلغاء"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الالتزام المحتمل:",
+    "opts": [
+     "يُفصح عنه ولا يُعترف به",
+     "يُعترف به",
+     "يُهمل دائمًا",
+     "يُقاس اكتواريًا"
+    ],
+    "a": 0,
+    "why": "إفصاح."
+   },
+   {
+    "q": "المخصص يُعترف به عند:",
+    "opts": [
+     "التزام حالي مرجح قابل للقياس",
+     "النية فقط",
+     "خسارة محتملة",
+     "طلب الإدارة"
+    ],
+    "a": 0,
+    "why": "شروط ثلاثة."
+   },
+   {
+    "q": "الحدث اللاحق المعدِّل:",
+    "opts": [
+     "يُعدل به أرقام القوائم",
+     "يُفصح عنه فقط",
+     "يُهمل",
+     "يُرحّل"
+    ],
+    "a": 0,
+    "why": "تعديل."
+   },
+   {
+    "q": "تحديد القطاعات يعتمد على:",
+    "opts": [
+     "التقارير الداخلية",
+     "تقسيم جغرافي إلزامي",
+     "رأي المراجع",
+     "حجم الإيراد فقط"
+    ],
+    "a": 0,
+    "why": "داخلي."
+   },
+   {
+    "q": "نظام المنافع المحددة:",
+    "opts": [
+     "الالتزام يبقى على المنشأة ويُقاس اكتواريًا",
+     "يُقفل بالاشتراك",
+     "لا التزام",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "منافع محددة."
+   },
+   {
+    "q": "المدفوعات المبنية على أسهم تُقاس:",
+    "opts": [
+     "بالقيمة العادلة عند المنح",
+     "بالقيمة الاسمية",
+     "عند الاستحقاق فقط",
+     "بلا قياس"
+    ],
+    "a": 0,
+    "why": "قيمة المنح."
+   },
+   {
+    "q": "الإفصاح عن الأطراف ذات العلاقة يبدأ بـ:",
+    "opts": [
+     "تحديد العلاقة",
+     "حساب الضريبة",
+     "إعداد الموازنة",
+     "تقييم الأصول"
+    ],
+    "a": 0,
+    "why": "تحديد."
+   },
+   {
+    "q": "إعادة الهيكلة بلا التزام فعلي:",
+    "opts": [
+     "لا تُنشئ مخصصًا",
+     "تُنشئ مخصصًا",
+     "تُفصح فقط",
+     "تُلغي القوائم"
+    ],
+    "a": 0,
+    "why": "التزام فعلي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Performance reporting (3): segments, employee benefits, provisions and related parties",
+  "sub": "Final level, financial accounting - item two, part three: segment reporting, employee benefits, income tax, provisions and contingent liabilities with subsequent events and going concern, related parties, and share-based payments.",
+  "tree": [
+   {
+    "t": "Segments",
+    "kids": [
+     "Operating",
+     "Disclosure",
+     "Concentration"
+    ]
+   },
+   {
+    "t": "Employees",
+    "kids": [
+     "Contribution",
+     "Defined benefit"
+    ]
+   },
+   {
+    "t": "Provisions",
+    "kids": [
+     "Probable",
+     "Contingent",
+     "Environmental",
+     "Restructuring"
+    ]
+   },
+   {
+    "t": "Related",
+    "kids": [
+     "Identify",
+     "Disclose"
+    ]
+   },
+   {
+    "t": "Shares",
+    "kids": [
+     "Grant",
+     "Vesting",
+     "Cancellation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A contingent liability:",
+    "opts": [
+     "is disclosed, not recognised",
+     "is recognised",
+     "is always ignored",
+     "is measured actuarially"
+    ],
+    "a": 0,
+    "why": "Disclosure."
+   },
+   {
+    "q": "A provision needs:",
+    "opts": [
+     "a probable measurable present obligation",
+     "intention alone",
+     "a possible loss",
+     "management request"
+    ],
+    "a": 0,
+    "why": "Three conditions."
+   },
+   {
+    "q": "An adjusting subsequent event:",
+    "opts": [
+     "adjusts the amounts",
+     "is only disclosed",
+     "is ignored",
+     "is deferred"
+    ],
+    "a": 0,
+    "why": "Adjusts."
+   },
+   {
+    "q": "Segment identification follows:",
+    "opts": [
+     "internal reporting",
+     "a mandatory geography",
+     "the auditor view",
+     "revenue size alone"
+    ],
+    "a": 0,
+    "why": "Internal."
+   },
+   {
+    "q": "A defined benefit plan:",
+    "opts": [
+     "leaves the liability with the entity, measured actuarially",
+     "closes with the contribution",
+     "has no liability",
+     "is ignored"
+    ],
+    "a": 0,
+    "why": "Defined benefit."
+   },
+   {
+    "q": "Share-based payments are measured:",
+    "opts": [
+     "at grant date fair value",
+     "at nominal value",
+     "at vesting only",
+     "without measurement"
+    ],
+    "a": 0,
+    "why": "Grant date."
+   },
+   {
+    "q": "Related party disclosure starts with:",
+    "opts": [
+     "identifying the relationship",
+     "computing tax",
+     "budgeting",
+     "valuing assets"
+    ],
+    "a": 0,
+    "why": "Identification."
+   },
+   {
+    "q": "Restructuring without an actual obligation:",
+    "opts": [
+     "creates no provision",
+     "creates one",
+     "is disclosed only",
+     "voids the statements"
+    ],
+    "a": 0,
+    "why": "Actual obligation."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البند ٢ — الجزء الثالث (التقارير القطاعية: طبيعتها ومداها والمعلومات الواجب الإفصاح عنها؛ مزايا العاملين وأنظمتها وخسائر التسويات والفائض والأرباح الاكتوارية؛ ضريبة الدخل؛ المخصصات والالتزامات المحتملة والأحداث اللاحقة ومشاكل الاستمرارية؛ الأطراف ذات العلاقة؛ المدفوعات المبنية على أسهم). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, financial accounting: item 2, part three (segment reporting; employee benefits with plan settlements and actuarial gains; income tax; provisions, contingent liabilities, subsequent events and going concern; related parties; share-based payments). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
+}
