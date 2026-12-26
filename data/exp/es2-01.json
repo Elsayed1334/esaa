@@ -1,0 +1,62 @@
+{
+ "sections": [
+  {
+   "h_ar": "التوحيد خطوة بخطوة بالأرقام",
+   "h_en": "Consolidation step by step in numbers",
+   "ar": [
+    {"type": "p", "t": "التوحيد لا يُفهم بالتعريف بل بالترتيب. خمس خطوات، كل خطوة تُغيّر رقمًا محددًا، ومن يقفز إلى النتيجة النهائية يخطئ في خطوة واحدة فيسقط الحساب كله."},
+    {"type": "calc", "title": "الخطوة ١ و٢: المقابل وحصة المجموعة", "lines": [["المقابل المدفوع مقابل ٨٠٪ من التابعة", "٨٠٠٬٠٠٠"], ["صافي الأصول العادلة للتابعة في تاريخ الاستحواذ", "٩٠٠٬٠٠٠"], ["حصة المجموعة = ٩٠٠٬٠٠٠ × ٨٠٪", "٧٢٠٬٠٠٠"], ["الشهرة = ٨٠٠٬٠٠٠ − ٧٢٠٬٠٠٠", "٨٠٬٠٠٠"], ["حقوق الأقلية = ٩٠٠٬٠٠٠ × ٢٠٪", "١٨٠٬٠٠٠"]]},
+    {"type": "calc", "title": "الخطوة ٣: إلغاء الاستثمار", "lines": [["مدين: حقوق ملكية التابعة (٨٠٪)", "٧٢٠٬٠٠٠"], ["مدين: حقوق الأقلية", "١٨٠٬٠٠٠"], ["مدين: الشهرة", "٨٠٬٠٠٠"], ["دائن: الاستثمار في التابعة", "٨٠٠٬٠٠٠"], ["دائن: حقوق الأقلية في حقوق الملكية", "١٨٠٬٠٠٠"]]},
+    {"type": "calc", "title": "الخطوة ٤: إلغاء ربح غير محقق", "lines": [["باعت التابعة للمجموعة بضاعة بـ", "١٠٠٬٠٠٠"], ["الربح المسجل داخل المجموعة", "٢٥٬٠٠٠"], ["البضاعة ما زالت في مخزون المجموعة", "نعم"], ["التسوية: تخفيض المخزون", "٢٥٬٠٠٠"], ["والتخفيض مقابل الأرباح المحتجزة", "٢٥٬٠٠٠"], ["الأثر على ربح المجموعة", "انخفاض ٢٥٬٠٠٠"]]},
+    {"type": "calc", "title": "الخطوة ٥: نتيجة الفترة وحصة الأقلية", "lines": [["ربح التابعة بعد الإلغاءات", "١٥٠٬٠٠٠"], ["حصة الأقلية ٢٠٪", "٣٠٬٠٠٠"], ["حصة المجموعة", "١٢٠٬٠٠٠"], ["العرض: صافي الربح ثم سطر «حصة الأقلية»", "منفصل"]]},
+    {"type": "table", "title": "ما يُلغى وما لا يُلغى", "head": ["البند", "يُلغى؟", "السبب"], "rows": [["مبيعات داخلية", "نعم", "لم تحدث خارج المجموعة"], ["أرصدة مدينة ودائنة داخلية", "نعم", "دين المجموعة لنفسها"], ["أرباح غير محققة في المخزون", "نعم", "لم تتحقق خارجيًا"], ["توزيعات بين الشركات", "نعم", "حركة داخلية"], ["معاملة مع طرف خارجي", "لا", "معاملة حقيقية مع الغير"]]},
+    {"type": "note", "t": "التحقق النهائي: مجموع أصول المجموعة الموحدة = مجموع أصول الشركتين − الاستثمار − الأرصدة الداخلية + الشهرة. إن لم يتوازن الرقم فابحث عن بند لم يُلغَ أو شهرة نُسيت."}
+   ],
+   "en": [
+    {"type": "p", "t": "Consolidation is understood through order rather than definition. Five steps, each changing a specific figure, and anyone who jumps to the final number errs at one step and loses the whole computation."},
+    {"type": "calc", "title": "Steps 1 and 2: consideration and the group's share", "lines": [["Consideration paid for 80% of the subsidiary", "800,000"], ["Fair value of the subsidiary's net assets at acquisition", "900,000"], ["Group share = 900,000 x 80%", "720,000"], ["Goodwill = 800,000 - 720,000", "80,000"], ["Non-controlling interest = 900,000 x 20%", "180,000"]]},
+    {"type": "calc", "title": "Step 3: eliminating the investment", "lines": [["Dr subsidiary equity (80%)", "720,000"], ["Dr non-controlling interest", "180,000"], ["Dr goodwill", "80,000"], ["Cr investment in subsidiary", "800,000"], ["Cr NCI within equity", "180,000"]]},
+    {"type": "calc", "title": "Step 4: eliminating unrealised profit", "lines": [["Subsidiary sold goods to the group for", "100,000"], ["Profit recorded inside the group", "25,000"], ["The goods remain in group inventory", "Yes"], ["Adjustment: reduce inventory", "25,000"], ["Offset against retained earnings", "25,000"], ["Effect on group profit", "Down 25,000"]]},
+    {"type": "calc", "title": "Step 5: the result and the NCI share", "lines": [["Subsidiary profit after eliminations", "150,000"], ["NCI share at 20%", "30,000"], ["Group share", "120,000"], ["Presentation: profit then a separate NCI line", "Separate"]]},
+    {"type": "table", "title": "What is eliminated and what is not", "head": ["Item", "Eliminated?", "Reason"], "rows": [["Intra-group sales", "Yes", "Did not occur outside the group"], ["Intra-group balances", "Yes", "The group owes itself"], ["Unrealised profit in inventory", "Yes", "Not realised externally"], ["Dividends between companies", "Yes", "An internal movement"], ["A transaction with an outsider", "No", "A real transaction with a third party"]]},
+    {"type": "note", "t": "The final check: consolidated assets = both companies' assets - the investment - internal balances + goodwill. If it does not reconcile, look for an item not eliminated or goodwill omitted."}
+   ]
+  },
+  {
+   "h_ar": "الأدوات المالية: التصنيف والقياس بالأرقام",
+   "h_en": "Financial instruments: classification and measurement",
+   "ar": [
+    {"type": "p", "t": "تصنيف الأداة يحدد قياسها، والقياس يحدد أثرها على الربح. والتصنيف لا يقوم على اسم الأداة بل على نموذج إدارتها وطبيعة تدفقاتها التعاقدية."},
+    {"type": "calc", "title": "أصل بالتكلفة المطفأة", "lines": [["القيمة الاسمية", "٥٠٠٬٠٠٠"], ["سعر الشراء", "٤٦٠٬٠٠٠"], ["الخصم", "٤٠٬٠٠٠"], ["العمر", "٤ سنوات"], ["التوزيع السنوي التقريبي بالقسط الثابت (للتقريب فقط)", "١٠٬٠٠٠"], ["التوزيع الصحيح: بمعدل الفائدة الفعلي", "أعلى في السنوات الأولى"]]},
+    {"type": "calc", "title": "خسائر الائتمان المتوقعة", "lines": [["إجمالي المدينين", "٢٬٠٠٠٬٠٠٠"], ["الفئة المتأخرة أكثر من ٩٠ يومًا", "٣٠٠٬٠٠٠"], ["نسبة الخسارة المتوقعة على الفئة", "٨٪"], ["الخسارة المتوقعة = ٣٠٠٬٠٠٠ × ٨٪", "٢٤٬٠٠٠"], ["صافي المدينين المعروض", "١٬٩٧٦٬٠٠٠"]]},
+    {"type": "table", "title": "التصنيف وقياسه", "head": ["نموذج الإدارة", "التدفقات", "القياس"], "rows": [["تحصيل فقط", "أصل وفوائد فقط", "التكلفة المطفأة"], ["تحصيل وبيع", "أصل وفوائد فقط", "القيمة العادلة عبر الدخل الشامل"], ["أخرى", "أي تدفقات", "القيمة العادلة عبر الربح أو الخسارة"], ["مشتقات", "أي تدفقات", "القيمة العادلة عبر الربح أو الخسارة"]]},
+    {"type": "calc", "title": "الإيراد: توزيع سعر المعاملة", "lines": [["سعر المعاملة الكلي", "١٢٠٬٠٠٠"], ["التزام أداء ١: سعر بيع مستقل ٨٠٬٠٠٠", "وزن ٦٦٫٧٪"], ["التزام أداء ٢: سعر بيع مستقل ٤٠٬٠٠٠", "وزن ٣٣٫٣٪"], ["المخصص للالتزام ١", "٨٠٬٠٠٠"], ["المخصص للالتزام ٢", "٤٠٬٠٠٠"], ["يُعترف بالإيراد عند نقل السيطرة لكل التزام", "لا عند الفاتورة"]]},
+    {"type": "note", "t": "قاعدة الفصل: اسأل هل التزام المُصدر نقدي أم متبقٍ؟ ثم اسأل هل التدفقات أصل وفوائد فقط؟ ثم اسأل كيف يُدار الأصل؟ ثلاث إجابات تحدد التصنيف والقياس معًا."}
+   ],
+   "en": [
+    {"type": "p", "t": "The classification decides the measurement, and the measurement decides the effect on profit. Classification rests not on the instrument's name but on the business model and the nature of its contractual cash flows."},
+    {"type": "calc", "title": "An asset at amortised cost", "lines": [["Nominal value", "500,000"], ["Purchase price", "460,000"], ["Discount", "40,000"], ["Life", "4 years"], ["Rough straight-line allocation (approximation only)", "10,000"], ["Correct allocation: at the effective interest rate", "Higher in the early years"]]},
+    {"type": "calc", "title": "Expected credit losses", "lines": [["Gross receivables", "2,000,000"], ["The band overdue more than 90 days", "300,000"], ["Expected loss rate for that band", "8%"], ["Expected loss = 300,000 x 8%", "24,000"], ["Net receivables presented", "1,976,000"]]},
+    {"type": "table", "title": "Classification and measurement", "head": ["Business model", "Cash flows", "Measurement"], "rows": [["Collect only", "Principal and interest only", "Amortised cost"], ["Collect and sell", "Principal and interest only", "Fair value through other comprehensive income"], ["Other", "Any cash flows", "Fair value through profit or loss"], ["Derivatives", "Any cash flows", "Fair value through profit or loss"]]},
+    {"type": "calc", "title": "Revenue: allocating the transaction price", "lines": [["Total transaction price", "120,000"], ["Obligation 1: stand-alone price 80,000", "Weight 66.7%"], ["Obligation 2: stand-alone price 40,000", "Weight 33.3%"], ["Allocated to obligation 1", "80,000"], ["Allocated to obligation 2", "40,000"], ["Revenue recognised as control transfers for each obligation", "Not on invoicing"]]},
+    {"type": "note", "t": "The separation rule: ask whether the issuer's obligation is cash or residual, then whether the flows are principal and interest only, then how the asset is managed. Three answers fix classification and measurement together."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and laws",
+   "ar": [
+    {"type": "calc", "title": "التوحيد", "lines": [["الشهرة = المقابل + حقوق الأقلية − صافي الأصول العادلة", "الأساس"], ["حصة المجموعة = صافي الأصول العادلة × نسبة الملكية", "حساب"], ["حقوق الأقلية = صافي الأصول العادلة × نسبة الأقلية", "حساب"], ["الربح غير المحقق = الربح الداخلي × نسبة البضاعة المتبقية", "إلغاء"], ["أصول المجموعة = أصول الأم + أصول التابعة − الاستثمار − الأرصدة الداخلية + الشهرة", "تحقق"]]},
+    {"type": "calc", "title": "الأدوات المالية", "lines": [["التكلفة المطفأة = المبلغ الأولي − المسدد + الفائدة الفعلية − خسائر الائتمان", "قياس"], ["معدل الفائدة الفعلي: معدل يخصم التدفقات التعاقدية إلى المبلغ الأولي", "تعريف"], ["خسائر الائتمان المتوقعة = الرصيد المعرض للخطر × نسبة الخسارة المتوقعة", "قياس"]]},
+    {"type": "calc", "title": "الإيراد", "lines": [["سعر المعاملة = المقابل الثابت + المتغير المقدر − المكون التمويلي", "تحديد"], ["التوزيع على الالتزام = سعر المعاملة × (سعر البيع المستقل ÷ مجموع الأسعار المستقلة)", "توزيع"], ["الإيراد المعترف به = المخصص للالتزام × نسبة إتمام نقل السيطرة", "اعتراف"]]},
+    {"type": "note", "t": "ثلاثة أرقام تحكم الباب كله: الشهرة، وحقوق الأقلية، والربح غير المحقق. إذا صحت هذه الثلاثة صح التوحيد، وإذا أخطأت واحدة لم ينفع أي تحليل بعدها."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Consolidation", "lines": [["Goodwill = consideration + NCI - fair net assets", "The base"], ["Group share = fair net assets x ownership percentage", "Computation"], ["NCI = fair net assets x minority percentage", "Computation"], ["Unrealised profit = internal profit x proportion of goods remaining", "Elimination"], ["Group assets = parent assets + subsidiary assets - investment - internal balances + goodwill", "Check"]]},
+    {"type": "calc", "title": "Financial instruments", "lines": [["Amortised cost = initial amount - repayments + effective interest - credit losses", "Measurement"], ["Effective interest rate: the rate that discounts contractual flows to the initial amount", "Definition"], ["Expected credit loss = exposure x expected loss rate", "Measurement"]]},
+    {"type": "calc", "title": "Revenue", "lines": [["Transaction price = fixed consideration + estimated variable - financing component", "Determination"], ["Allocation = transaction price x (stand-alone price / total stand-alone prices)", "Allocation"], ["Recognised revenue = allocated amount x progress in transferring control", "Recognition"]]},
+    {"type": "note", "t": "Three figures govern the whole area: goodwill, non-controlling interest and unrealised profit. Get them right and the consolidation holds; miss one and no later analysis can rescue it."}
+   ]
+  }
+ ]
+}
