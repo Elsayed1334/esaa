@@ -1,0 +1,821 @@
+{
+ "slug": "es1-10",
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المصادقات الخارجية وإقرارات الإدارة",
+   "External confirmations and management representations"
+  ],
+  [
+   "العينة وأرصدة أول المدة",
+   "Sampling and opening balances"
+  ],
+  [
+   "التحليل والفحص والملاحظة",
+   "Analytical procedures, inspection and observation"
+  ],
+  [
+   "التحريفات والأهمية النسبية في التنفيذ",
+   "Misstatements and materiality in practice"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأدلة هي ما يبني عليه المراجع رأيه، ولا تُجمع عشوائيًا: لكل نوع دليل إجراء معروف، وقوة مختلفة، وحد أدنى من الكفاية والملاءمة. وهذا الفصل يعرض الإجراءات الأكثر سؤالًا في الامتحان."
+    },
+    {
+     "type": "p",
+     "t": "وثلاث أدوات تتكرر: المصادقات الخارجية (دليل قوي لأنه من طرف ثالث)، وإقرارات الإدارة (دليل ضعيف لا يُعتمد وحده)، والعينة (طريقة لاختبار جزء يمثل الكل باحتمال خطأ معلوم)."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الكفاية والملاءمة: الكفاية = الكم، والملاءمة = الصلة والموثوقية. دليل كثير غير ملائم لا يكفي، ودليل ملائم واحد لا يكفي للجزم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Evidence is what the auditor builds the opinion on, and it is not gathered at random: each type has a known procedure, a different strength, and a minimum of sufficiency and appropriateness. This chapter covers the procedures the exam asks about most."
+    },
+    {
+     "type": "p",
+     "t": "Three tools recur: external confirmations, strong evidence because it comes from a third party; management representations, weak evidence that cannot stand alone; and sampling, a way to test a part that represents the whole with a known risk of error."
+    },
+    {
+     "type": "note",
+     "t": "The sufficiency and appropriateness rule: sufficiency is quantity, appropriateness is relevance and reliability. Plenty of irrelevant evidence proves nothing, and one relevant item proves little on its own."
+    }
+   ]
+  },
+  {
+   "h_ar": "المصادقات الخارجية وإقرارات الإدارة",
+   "h_en": "External confirmations and management representations",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المصادقة الخارجية رد مباشر مكتوب من طرف ثالث إلى المراجع: أرصدة بنكية، أرصدة عملاء، أرصدة موردين، عقود مع أطراف خارجية. وقوتها أنها لا تمر بإدارة العميل."
+    },
+    {
+     "type": "table",
+     "title": "الفرق بينهما",
+     "head": "",
+     "rows": [
+      [
+       "الأداة",
+       "المصدر",
+       "القوة",
+       "الاستخدام"
+      ],
+      [
+       "مصادقة خارجية",
+       "طرف ثالث مستقل",
+       "عالية",
+       "أرصدة نقدية وعملاء وقروض"
+      ],
+      [
+       "إقرارات الإدارة",
+       "الإدارة نفسها",
+       "منخفضة",
+       "تأكيد مسؤوليتها وإكمال المعلومات"
+      ],
+      [
+       "عدم الرد على المصادقة",
+       "لا دليل",
+       "يُتبع بإجراءات بديلة",
+       "فحص مستندات لاحقة أو دفع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإقرارات الإدارة تُطلب في نهاية المراجعة خطيًا: أن الإدارة أعدت القوائم وأقرت بمسؤوليتها، وأنها أفصحت عن كل المعلومات والأطراف ذات العلاقة والأحداث اللاحقة. ولا تُغني عن أي إجراء آخر."
+    },
+    {
+     "type": "note",
+     "t": "الرد على المصادقة قد يكون إلكترونيًا، لكن يجب التحقق من هوية المرسل وصلاحيته، وإلا صار الرد بلا قيمة كدليل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An external confirmation is a direct written response from a third party to the auditor: bank balances, customer balances, supplier balances, contracts with outside parties. Its strength is that it does not pass through the client management."
+    },
+    {
+     "type": "table",
+     "title": "The difference between them",
+     "head": "",
+     "rows": [
+      [
+       "Tool",
+       "Source",
+       "Strength",
+       "Use"
+      ],
+      [
+       "External confirmation",
+       "An independent third party",
+       "High",
+       "Cash, receivables, loans"
+      ],
+      [
+       "Management representation",
+       "Management itself",
+       "Low",
+       "Confirms responsibility and completeness"
+      ],
+      [
+       "Non-response",
+       "No evidence",
+       "Follow up with alternatives",
+       "Inspect later documents or payment"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Management representations are obtained in writing at the end of the audit: that management prepared the statements and acknowledges responsibility, and that it disclosed all information, related parties and subsequent events. They never replace another procedure."
+    },
+    {
+     "type": "note",
+     "t": "A confirmation may arrive electronically, but the sender identity and authority must be verified, otherwise the reply has no evidentiary value."
+    }
+   ]
+  },
+  {
+   "h_ar": "العينة وأرصدة أول المدة",
+   "h_en": "Sampling and opening balances",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العينة في المراجعة ليست اختيارًا عشوائيًا بلا منهج: هي تطبيق إجراء على أقل من ١٠٠٪ من البنود ليمكن استنتاج خصائص المجتمع، مع مخاطرة عينية معلومة ومقبولة."
+    },
+    {
+     "type": "table",
+     "title": "أنواع المخاطرة",
+     "head": "",
+     "rows": [
+      [
+       "المخاطرة",
+       "معناها",
+       "الأثر"
+      ],
+      [
+       "مخاطرة العينة",
+       "الاستنتاج يختلف عن فحص المجتمع كله",
+       "تُدار بحجم العينة والاختيار"
+      ],
+      [
+       "مخاطرة غير عينية",
+       "خطأ في التصميم أو التنفيذ",
+       "تُدار بالتدريب والإشراف"
+      ],
+      [
+       "التحيز في الاختيار",
+       "اختيار بنود سهلة",
+       "يُفسد الاستنتاج كله"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وأرصدة أول المدة تخص التكليف الأول: هل الأرصدة الافتتاحية تحتوي تحريفًا يؤثر على الفترة الحالية؟ والمراجع يفحص سجلات السنة السابقة ويراجع عمل المراجع السابق، ويطبّق إجراءات على الأرصدة الافتتاحية، وإلا فقد الأساس لمتابعة المهمة."
+    },
+    {
+     "type": "note",
+     "t": "إذا لم يستطع المراجع الحصول على أدلة كافية عن أرصدة أول المدة، يعدّل رأيه أو ينسحب، ولا يصح أن يُصدر رأيًا غير معدل بلا أساس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Audit sampling is not random picking without method: it applies a procedure to fewer than 100% of items so that conclusions can be drawn about the population, with a known and accepted sampling risk."
+    },
+    {
+     "type": "table",
+     "title": "Types of risk",
+     "head": "",
+     "rows": [
+      [
+       "Risk",
+       "Meaning",
+       "Handling"
+      ],
+      [
+       "Sampling risk",
+       "The conclusion differs from testing everything",
+       "Managed by sample size and selection"
+      ],
+      [
+       "Non-sampling risk",
+       "A design or execution error",
+       "Managed by training and supervision"
+      ],
+      [
+       "Selection bias",
+       "Picking the easy items",
+       "Corrupts the whole conclusion"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Opening balances belong to a first engagement: do they contain a misstatement that affects the current period? The auditor inspects prior year records, reviews the predecessor work and applies procedures to the opening balances; without that the basis for continuing is missing."
+    },
+    {
+     "type": "note",
+     "t": "If sufficient evidence on opening balances cannot be obtained, the opinion is modified or the engagement is withdrawn. An unmodified opinion without a basis is not acceptable."
+    }
+   ]
+  },
+  {
+   "h_ar": "التحليل والفحص والملاحظة",
+   "h_en": "Analytical procedures, inspection and observation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإجراءات المباشرة أربعة أنواع: الفحص (مستندات وسجلات)، والملاحظة (مشاهدة إجراء)، والاستفسار (سؤال)، والإجراءات التحليلية (مقارنة علاقات متوقعة). وقوة كل نوع تختلف بحسب البند."
+    },
+    {
+     "type": "table",
+     "title": "ترتيب القوة",
+     "head": "",
+     "rows": [
+      [
+       "المصدر",
+       "القوة",
+       "مثال"
+      ],
+      [
+       "الفحص المباشر من المراجع",
+       "عالية",
+       "جرد فعلي، معاينة عقد"
+      ],
+      [
+       "طرف ثالث مستقل",
+       "عالية",
+       "مصادقة بنكية"
+      ],
+      [
+       "سجلات داخلية موثقة",
+       "متوسطة",
+       "فواتير وشحن"
+      ],
+      [
+       "استفسار شفوي",
+       "منخفضة",
+       "تفسير الإدارة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والإجراءات التحليلية تُستخدم في ثلاث مراحل: عند التخطيط لتحديد المخاطر، وأثناء التنفيذ كإجراء جوهري، وفي نهاية المراجعة كمراجعة شاملة لاتساق القوائم."
+    },
+    {
+     "type": "note",
+     "t": "الاستفسار وحده لا يكفي أبدًا كدليل جوهري، لأنه كلام لا يُختبر. يُستخدم مع غيره لا بدلًا منه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Direct procedures come in four kinds: inspection of documents and records, observation of a process, inquiry, and analytical procedures comparing expected relationships. Their strength differs by item."
+    },
+    {
+     "type": "table",
+     "title": "Ranking by strength",
+     "head": "",
+     "rows": [
+      [
+       "Source",
+       "Strength",
+       "Example"
+      ],
+      [
+       "The auditor direct inspection",
+       "High",
+       "Physical count, reading a contract"
+      ],
+      [
+       "An independent third party",
+       "High",
+       "Bank confirmation"
+      ],
+      [
+       "Documented internal records",
+       "Medium",
+       "Invoices and shipping"
+      ],
+      [
+       "Oral inquiry",
+       "Low",
+       "A management explanation"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Analytical procedures are used at three stages: in planning to identify risk, during fieldwork as substantive work, and at the end as an overall review of the consistency of the statements."
+    },
+    {
+     "type": "note",
+     "t": "Inquiry alone is never sufficient as substantive evidence, because it is untested words. It is used alongside other work, not instead of it."
+    }
+   ]
+  },
+  {
+   "h_ar": "التحريفات والأهمية النسبية في التنفيذ",
+   "h_en": "Misstatements and materiality in practice",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التحريف قد يكون معروفًا (مبلغ محدد اكتشفه المراجع) أو محتملًا (تقديريًا في عينة). ويُجمع كل تحريف غير مصحح في جدول واحد، ويُقيَّم أثره المجمع لا الفردي."
+    },
+    {
+     "type": "table",
+     "title": "أنواع التحريف",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "معناه",
+       "المعالجة"
+      ],
+      [
+       "معروف",
+       "اكتُشف بمبلغ مؤكد",
+       "يُطلب تصحيحه"
+      ],
+      [
+       "محتمل",
+       "مستنتج من عينة",
+       "يُقدَّر ويُجمع"
+      ],
+      [
+       "غير مصحح",
+       "أبلغت به الإدارة ولم تصححه",
+       "يُبلَّغ للحوكمة ويُقيَّم أثره"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا اقترب الأثر المجمع من الأهمية النسبية، يطلب المراجع من الإدارة تصحيح بعضه أو توسيع الإجراءات، لأن التقييم على بند واحد يخفي الأثر الكلي."
+    },
+    {
+     "type": "note",
+     "t": "الأهمية النسبية تُحدد في التخطيط ويُعاد تقييمها عند ظهور معلومات جديدة، ولا تُثبَّت على رقم واحد من أول يوم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A misstatement is either known, a specific amount the auditor found, or likely, estimated from a sample. Every uncorrected misstatement is gathered in one schedule and judged on the combined effect, not item by item."
+    },
+    {
+     "type": "table",
+     "title": "Types of misstatement",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Meaning",
+       "Treatment"
+      ],
+      [
+       "Known",
+       "Found at a certain amount",
+       "Request correction"
+      ],
+      [
+       "Likely",
+       "Inferred from a sample",
+       "Estimate and accumulate"
+      ],
+      [
+       "Uncorrected",
+       "Reported to management but not fixed",
+       "Communicated to governance and assessed"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "When the combined effect approaches materiality, the auditor asks management to correct some of it or extends procedures, because judging item by item hides the total."
+    },
+    {
+     "type": "note",
+     "t": "Materiality is set in planning and reassessed when new information appears; it is not fixed on one number from day one."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد الفصل",
+     "lines": [
+      [
+       "الكفاية كم والملاءمة صلة وموثوقية",
+       "أساس"
+      ],
+      [
+       "المصادقة الخارجية أقوى من الإقرار",
+       "ترتيب"
+      ],
+      [
+       "الاستفسار وحده لا يكفي",
+       "قاعدة"
+      ],
+      [
+       "لا رد على المصادقة = لا دليل، مع إجراء بديل",
+       "قاعدة"
+      ],
+      [
+       "العينة تُدار بحجمها واختيارها لا بالحظ",
+       "قاعدة"
+      ],
+      [
+       "أرصدة أول المدة تُفحص أو يُعدَّل الرأي",
+       "قاعدة"
+      ],
+      [
+       "التحريفات تُقيَّم مجمعة لا فردية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سبع قواعد بلا معادلات: الفصل عن قوة الأدلة وإدارة المخاطرة العينية وتقييم التحريف."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules of the chapter",
+     "lines": [
+      [
+       "Sufficiency is quantity, appropriateness is relevance and reliability",
+       "Basis"
+      ],
+      [
+       "An external confirmation beats a representation",
+       "Ranking"
+      ],
+      [
+       "Inquiry alone is never enough",
+       "Rule"
+      ],
+      [
+       "No confirmation reply means no evidence, and an alternative follows",
+       "Rule"
+      ],
+      [
+       "Sampling is managed by size and selection, not luck",
+       "Rule"
+      ],
+      [
+       "Opening balances are tested or the opinion is modified",
+       "Rule"
+      ],
+      [
+       "Misstatements are judged in aggregate, not singly",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Seven rules and no arithmetic: the chapter is about evidence strength, sampling risk and the assessment of misstatements."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المراجعة: إجراءات الأدلة والعينة والتحريفات",
+  "sub": "المستوى المتوسط · مادة المراجعة — المصادقات الخارجية وإقرارات الإدارة، والعينة وأرصدة أول المدة، والفحص والملاحظة والاستفسار والإجراءات التحليلية، وتقييم التحريفات (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "الأدلة",
+    "kids": [
+     "كفاية",
+     "ملاءمة",
+     "ترتيب القوة"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "مصادقات",
+     "إقرارات",
+     "عينة",
+     "أرصدة أول المدة"
+    ]
+   },
+   {
+    "t": "الإجراءات",
+    "kids": [
+     "فحص",
+     "ملاحظة",
+     "استفسار",
+     "تحليلية"
+    ]
+   },
+   {
+    "t": "التقييم",
+    "kids": [
+     "تحريف معروف",
+     "محتمل",
+     "مجمع"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الكفاية والملاءمة تعنيان:",
+    "opts": [
+     "الكم والصلة والموثوقية",
+     "السرعة والدقة",
+     "الحجم والتكلفة",
+     "العدد والوقت"
+    ],
+    "a": 0,
+    "why": "الكفاية كم الأدلة والملاءمة صلتها وموثوقيتها."
+   },
+   {
+    "q": "أقوى الأدلة التالية:",
+    "opts": [
+     "مصادقة بنكية من طرف ثالث",
+     "استفسار شفوي من المدير",
+     "مذكرة داخلية",
+     "تقدير الإدارة"
+    ],
+    "a": 0,
+    "why": "المصدر المستقل الخارجي أقوى من الداخلي والشفوي."
+   },
+   {
+    "q": "إقرارات الإدارة:",
+    "opts": [
+     "لا تُغني عن إجراء آخر",
+     "تكفي وحدها",
+     "أقوى من المصادقة",
+     "بديل عن الجرد"
+    ],
+    "a": 0,
+    "why": "دليل ضعيف من داخل المنشأة ولا يُعتمد وحده."
+   },
+   {
+    "q": "عدم رد العميل على المصادقة يعني:",
+    "opts": [
+     "لا دليل، ويُتبع بإجراء بديل",
+     "تأكيد الرصيد",
+     "إلغاء الرصيد",
+     "تحريفًا مؤكدًا"
+    ],
+    "a": 0,
+    "why": "يُطبَّق إجراء بديل كفحص المستندات اللاحقة."
+   },
+   {
+    "q": "مخاطرة العينة:",
+    "opts": [
+     "أن يختلف الاستنتاج عن فحص المجتمع كله",
+     "خطأ في التصميم",
+     "تحيز الاختيار",
+     "نقص المستندات"
+    ],
+    "a": 0,
+    "why": "تُدار بحجم العينة وطريقة الاختيار."
+   },
+   {
+    "q": "مخاطرة غير عينية سببها:",
+    "opts": [
+     "خطأ في التصميم أو التنفيذ",
+     "حجم العينة",
+     "الاختيار العشوائي",
+     "طبيعة المجتمع"
+    ],
+    "a": 0,
+    "why": "تُدار بالتدريب والإشراف والمراجعة."
+   },
+   {
+    "q": "أرصدة أول المدة تُهم في:",
+    "opts": [
+     "التكليف الأول بالمراجعة",
+     "كل تكليف بنفس الدرجة",
+     "المنشآت الصغيرة فقط",
+     "التكليف الخاص"
+    ],
+    "a": 0,
+    "why": "خطرها يظهر عند أول تكليف أو تغيير المراجع."
+   },
+   {
+    "q": "إذا تعذر الحصول على أدلة كافية عن أرصدة أول المدة:",
+    "opts": [
+     "يُعدَّل الرأي أو يُنسحب",
+     "يُصدر رأي غير معدل",
+     "تُفوض الإدارة",
+     "يُلغى الجرد"
+    ],
+    "a": 0,
+    "why": "لا رأي غير معدل بلا أساس."
+   },
+   {
+    "q": "التحريفات غير المصححة:",
+    "opts": [
+     "تُجمع وتُقيَّم بأثرها الكلي",
+     "تُقيَّم كل واحدة وحدها",
+     "تُهمل إن كانت صغيرة",
+     "تُبلَّغ للجهة الرقابية مباشرة"
+    ],
+    "a": 0,
+    "why": "التقييم المجمع هو المطلوب، ويُبلَّغ للحوكمة."
+   },
+   {
+    "q": "الإجراءات التحليلية تُستخدم:",
+    "opts": [
+     "في التخطيط والتنفيذ والمراجعة النهائية",
+     "في نهاية المراجعة فقط",
+     "في التخطيط فقط",
+     "لا تُستخدم في المراجعة"
+    ],
+    "a": 0,
+    "why": "ثلاث مراحل استخدامها المقرر."
+   }
+  ]
+ },
+ "en": {
+  "title": "Auditing: evidence procedures, sampling and misstatements",
+  "sub": "Intermediate level, auditing - external confirmations and management representations, sampling and opening balances, inspection, observation, inquiry and analytical procedures, and the assessment of misstatements (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Evidence",
+    "kids": [
+     "Sufficiency",
+     "Appropriateness",
+     "Strength ranking"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "Confirmations",
+     "Representations",
+     "Sampling",
+     "Opening balances"
+    ]
+   },
+   {
+    "t": "Procedures",
+    "kids": [
+     "Inspection",
+     "Observation",
+     "Inquiry",
+     "Analytical"
+    ]
+   },
+   {
+    "t": "Assessment",
+    "kids": [
+     "Known misstatement",
+     "Likely",
+     "Aggregate"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Sufficiency and appropriateness mean:",
+    "opts": [
+     "quantity and relevance with reliability",
+     "speed and accuracy",
+     "size and cost",
+     "number and timing"
+    ],
+    "a": 0,
+    "why": "Sufficiency is quantity, appropriateness is relevance and reliability."
+   },
+   {
+    "q": "The strongest of these items of evidence:",
+    "opts": [
+     "a bank confirmation from a third party",
+     "oral inquiry of the manager",
+     "an internal memo",
+     "a management estimate"
+    ],
+    "a": 0,
+    "why": "An independent external source beats internal and oral sources."
+   },
+   {
+    "q": "Management representations:",
+    "opts": [
+     "never replace another procedure",
+     "suffice on their own",
+     "are stronger than a confirmation",
+     "replace a count"
+    ],
+    "a": 0,
+    "why": "Weak evidence from inside the entity, not relied on alone."
+   },
+   {
+    "q": "A customer non-response to a confirmation means:",
+    "opts": [
+     "no evidence, and an alternative procedure follows",
+     "the balance is confirmed",
+     "the balance is cancelled",
+     "a certain misstatement"
+    ],
+    "a": 0,
+    "why": "An alternative such as inspecting later documents is applied."
+   },
+   {
+    "q": "Sampling risk is:",
+    "opts": [
+     "the conclusion differing from testing the whole population",
+     "a design error",
+     "selection bias",
+     "missing documents"
+    ],
+    "a": 0,
+    "why": "Managed by sample size and selection method."
+   },
+   {
+    "q": "Non-sampling risk comes from:",
+    "opts": [
+     "a design or execution error",
+     "the sample size",
+     "random selection",
+     "the population nature"
+    ],
+    "a": 0,
+    "why": "Managed by training, supervision and review."
+   },
+   {
+    "q": "Opening balances matter most in:",
+    "opts": [
+     "a first-year audit",
+     "every engagement equally",
+     "small entities only",
+     "a special engagement"
+    ],
+    "a": 0,
+    "why": "The risk appears at the first engagement or a change of auditor."
+   },
+   {
+    "q": "If sufficient evidence on opening balances cannot be obtained:",
+    "opts": [
+     "the opinion is modified or the engagement withdrawn",
+     "an unmodified opinion is issued",
+     "it is left to management",
+     "the count is cancelled"
+    ],
+    "a": 0,
+    "why": "No unmodified opinion without a basis."
+   },
+   {
+    "q": "Uncorrected misstatements:",
+    "opts": [
+     "are accumulated and judged on the total effect",
+     "are judged one by one",
+     "are ignored when small",
+     "go straight to the regulator"
+    ],
+    "a": 0,
+    "why": "Aggregate assessment is required and governance is informed."
+   },
+   {
+    "q": "Analytical procedures are used:",
+    "opts": [
+     "in planning, fieldwork and the final review",
+     "only at the end",
+     "only in planning",
+     "not in an audit"
+    ],
+    "a": 0,
+    "why": "Three stages are specified."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة: أدلة المراجعة، والمصادقات الخارجية، وإقرارات الإدارة، والتكليف لأول مرة وأرصدة أول المدة، والمراجعة بالعينة ووسائل الاختبار الأخرى. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing: audit evidence, external confirmations, management representations, first-time engagements and opening balances, audit sampling and other testing means. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf - explanations and examples are our own."
+}
