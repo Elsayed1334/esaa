@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "بناء الموازنة النقدية شهريًا",
+   "h_en": "Building the monthly cash budget",
+   "ar": [
+    {"type": "p", "t": "الموازنة النقدية تُبنى من التوقيت لا من الأرقام السنوية. الشركة قد تربح وتتعثر في الشهر نفسه، والسبب أن البيع الآجل يُسجل إيرادًا ويُنتج نقدًا بعد شهرين."},
+    {"type": "table", "title": "معطيات ثلاثة أشهر", "head": ["البند", "يناير", "فبراير", "مارس"], "rows": [["مبيعات آجلة", "٣٠٠٬٠٠٠", "٣٦٠٬٠٠٠", "٣٠٠٬٠٠٠"], ["تحصيل ٥٠٪ في شهر البيع", "١٥٠٬٠٠٠", "١٨٠٬٠٠٠", "١٥٠٬٠٠٠"], ["تحصيل ٥٠٪ في الشهر التالي", "—", "١٥٠٬٠٠٠", "١٨٠٬٠٠٠"], ["مشتريات نقدية", "١٢٠٬٠٠٠", "١٤٠٬٠٠٠", "١٢٠٬٠٠٠"], ["مصروفات تشغيل نقدية", "٨٠٬٠٠٠", "٨٠٬٠٠٠", "٨٠٬٠٠٠"], ["أقساط قروض", "٣٠٬٠٠٠", "٣٠٬٠٠٠", "٣٠٬٠٠٠"]]},
+    {"type": "calc", "title": "الحركة النقدية", "lines": [["يناير: ١٥٠٬٠٠٠ − ١٢٠٬٠٠٠ − ٨٠٬٠٠٠ − ٣٠٬٠٠٠", "−٨٠٬٠٠٠"], ["فبراير: (١٨٠٬٠٠٠ + ١٥٠٬٠٠٠) − ١٤٠٬٠٠٠ − ٨٠٬٠٠٠ − ٣٠٬٠٠٠", "+٨٠٬٠٠٠"], ["مارس: (١٥٠٬٠٠٠ + ١٨٠٬٠٠٠) − ١٢٠٬٠٠٠ − ٨٠٬٠٠٠ − ٣٠٬٠٠٠", "+١٠٠٬٠٠٠"], ["الرصيد الافتتاحي ٥٠٬٠٠٠", "يناير ينتهي بـ −٣٠٬٠٠٠"], ["قرار مطلوب", "تسهيل بنكي أو تأجيل مصروف"]]},
+    {"type": "h", "t": "ماذا تفعل بالموازنة"},
+    {"type": "ul", "items": ["تحديد الشهر الذي ينشأ فيه العجز قبل حدوثه بوقت كافٍ.", "ترتيب أولويات الدفع: أجور وضرائب أولًا، ثم موردون، ثم أقساط.", "قياس أثر تأجيل التحصيل أو تقصير أجل الدفع على السيولة لا على الربح."]},
+    {"type": "note", "t": "قاعدة: لا تُقبل موازنة نقدية بلا رصيد افتتاحي وتوقيت تحصيل. الموازنة التي تبدأ بـ«الإيراد» هي قائمة دخل متنكرة في صورة موازنة."}
+   ],
+   "en": [
+    {"type": "p", "t": "A cash budget is built from timing rather than annual totals. A company can be profitable and run out of cash in the same month, because a credit sale records revenue and produces cash two months later."},
+    {"type": "table", "title": "Three months of data", "head": ["Item", "January", "February", "March"], "rows": [["Credit sales", "300,000", "360,000", "300,000"], ["50% collected in the month of sale", "150,000", "180,000", "150,000"], ["50% collected the following month", "-", "150,000", "180,000"], ["Cash purchases", "120,000", "140,000", "120,000"], ["Cash operating expenses", "80,000", "80,000", "80,000"], ["Loan instalments", "30,000", "30,000", "30,000"]]},
+    {"type": "calc", "title": "Cash movement", "lines": [["January: 150,000 - 120,000 - 80,000 - 30,000", "-80,000"], ["February: (180,000 + 150,000) - 140,000 - 80,000 - 30,000", "+80,000"], ["March: (150,000 + 180,000) - 120,000 - 80,000 - 30,000", "+100,000"], ["Opening balance 50,000", "January ends at -30,000"], ["Decision required", "A facility or a deferred payment"]]},
+    {"type": "h", "t": "What the budget is for"},
+    {"type": "ul", "items": ["Identifying the month in which the shortfall arises, early enough to act.", "Ranking payments: wages and taxes first, then suppliers, then instalments.", "Measuring the effect of slower collection or shorter payment terms on liquidity rather than on profit."]},
+    {"type": "note", "t": "The rule: no cash budget is acceptable without an opening balance and collection timing. A budget that starts from \"revenue\" is a profit statement in disguise."}
+   ]
+  },
+  {
+   "h_ar": "تحليل الانحرافات بالأرقام: ثلاث حالات",
+   "h_en": "Variance analysis in numbers: three cases",
+   "ar": [
+    {"type": "p", "t": "الانحراف يُقرأ بأربع طبقات: هل هو ملائم أم غير ملائم؟ ما مقداره؟ ما سببه؟ من يملك قراره؟ والتوقف عند الطبقة الأولى هو سبب بقاء الانحرافات بلا إصلاح."},
+    {"type": "calc", "title": "المواد", "lines": [["المعيار: ٣ كجم للوحدة بسعر ٤", "١٢ للوحدة"], ["الإنتاج الفعلي", "٢٬٠٠٠ وحدة"], ["الاستهلاك الفعلي", "٦٬٤٠٠ كجم"], ["تكلفة فعلية", "٢٦٬٨٨٠"], ["الكمية المعيارية = ٢٬٠٠٠ × ٣", "٦٬٠٠٠ كجم"], ["انحراف الكمية = (٦٬٤٠٠ − ٦٬٠٠٠) × ٤", "١٬٦٠٠ غير ملائم"], ["انحراف السعر = ٢٦٬٨٨٠ − (٦٬٤٠٠ × ٤)", "١٬٢٨٠ غير ملائم"], ["الإجمالي", "٢٬٨٨٠ غير ملائم"]]},
+    {"type": "calc", "title": "العمل", "lines": [["المعيار: ٢ ساعة للوحدة بمعدل ١٠", "٢٠ للوحدة"], ["الساعات المعيارية = ٢٬٠٠٠ × ٢", "٤٬٠٠٠ ساعة"], ["الساعات الفعلية", "٤٬٢٠٠ ساعة"], ["الأجر الفعلي", "٤٣٬٦٨٠"], ["انحراف الكفاءة = (٤٬٢٠٠ − ٤٬٠٠٠) × ١٠", "٢٬٠٠٠ غير ملائم"], ["انحراف المعدل = ٤٣٬٦٨٠ − ٤٢٬٠٠٠", "١٬٦٨٠ غير ملائم"]]},
+    {"type": "calc", "title": "المبيعات", "lines": [["المعيار: ٥٬٠٠٠ وحدة بسعر ١٠٠", "٥٠٠٬٠٠٠"], ["الفعلي: ٤٬٨٠٠ وحدة بسعر ١٠٤", "٤٩٩٬٢٠٠"], ["انحراف الحجم = (٤٬٨٠٠ − ٥٬٠٠٠) × ١٠٠", "−٢٠٬٠٠٠ غير ملائم"], ["انحراف السعر = (١٠٤ − ١٠٠) × ٤٬٨٠٠", "+١٩٬٢٠٠ ملائم"], ["الصافي", "−٨٠٠ غير ملائم"]]},
+    {"type": "note", "t": "لاحظ أن انخفاض الحجم ٤٪ لم يعوضه رفع السعر ٤٪، لأن الخسارة تُحسب على الحجم المعياري والكسب على الحجم الفعلي. هذا الفرق الصغير هو ما يُميّز المحلل عن الحاسب."}
+   ],
+   "en": [
+    {"type": "p", "t": "A variance is read in four layers: favourable or unfavourable, how much, why, and who owns the decision. Stopping at the first layer is why variances stay unfixed."},
+    {"type": "calc", "title": "Materials", "lines": [["Standard: 3 kg per unit at 4", "12 per unit"], ["Actual output", "2,000 units"], ["Actual usage", "6,400 kg"], ["Actual cost", "26,880"], ["Standard quantity = 2,000 x 3", "6,000 kg"], ["Quantity variance = (6,400 - 6,000) x 4", "1,600 unfavourable"], ["Price variance = 26,880 - (6,400 x 4)", "1,280 unfavourable"], ["Total", "2,880 unfavourable"]]},
+    {"type": "calc", "title": "Labour", "lines": [["Standard: 2 hours per unit at 10", "20 per unit"], ["Standard hours = 2,000 x 2", "4,000 hours"], ["Actual hours", "4,200 hours"], ["Actual pay", "43,680"], ["Efficiency variance = (4,200 - 4,000) x 10", "2,000 unfavourable"], ["Rate variance = 43,680 - 42,000", "1,680 unfavourable"]]},
+    {"type": "calc", "title": "Sales", "lines": [["Standard: 5,000 units at 100", "500,000"], ["Actual: 4,800 units at 104", "499,200"], ["Volume variance = (4,800 - 5,000) x 100", "-20,000 unfavourable"], ["Price variance = (104 - 100) x 4,800", "+19,200 favourable"], ["Net", "-800 unfavourable"]]},
+    {"type": "note", "t": "Note that a 4% volume fall was not offset by a 4% price rise, because the loss is computed on standard volume and the gain on actual volume. That small asymmetry is what separates the analyst from the calculator."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and laws",
+   "ar": [
+    {"type": "calc", "title": "الاستثمار", "lines": [["صافي القيمة الحالية = القيمة الحالية للتدفقات − التكلفة الأولية", "القبول إذا موجب"], ["مؤشر الربحية = القيمة الحالية للتدفقات ÷ التكلفة الأولية", "الترتيب عند التقنين"], ["فترة الاسترداد = التكلفة الأولية ÷ التدفق السنوي الثابت", "سيولة"], ["معدل العائد الداخلي: معدل يجعل الصافي صفرًا", "حذر عند تغير إشارة التدفقات"], ["معامل القسط السنوي = [١ − (١+ر)^−ن] ÷ ر", "خصم"]]},
+    {"type": "calc", "title": "الأداء", "lines": [["العائد على الاستثمار = الربح التشغيلي ÷ رأس المال المستثمر", "ROI"], ["المتبقي = الربح التشغيلي − (رأس المال × الحد الأدنى للعائد)", "RI"], ["القيمة الاقتصادية المضافة = الربح التشغيلي بعد الضريبة − (رأس المال × تكلفة رأس المال)", "EVA"], ["نسبة التغير في الربح = الرفع التشغيلي × نسبة تغير المبيعات", "حساسية"]]},
+    {"type": "calc", "title": "الانحرافات", "lines": [["انحراف السعر = (السعر الفعلي − المعياري) × الكمية الفعلية", "مواد"], ["انحراف الكمية = (الكمية الفعلية − المعيارية للناتج) × السعر المعياري", "مواد"], ["انحراف المعدل = (المعدل الفعلي − المعياري) × الساعات الفعلية", "عمل"], ["انحراف الكفاءة = (الساعات الفعلية − المعيارية) × المعدل المعياري", "عمل"], ["انحراف الحجم = (الحجم الفعلي − المعياري) × السعر المعياري", "مبيعات"]]},
+    {"type": "note", "t": "قاعدة التحقق: مجموع الانحرافات الجزئية يجب أن يساوي الانحراف الإجمالي. إذا لم يساوِ، فالخطأ في تحديد الأساس لا في الجمع."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Investment", "lines": [["Net present value = present value of flows - initial cost", "Accept if positive"], ["Profitability index = present value of flows / initial cost", "Ranking under rationing"], ["Payback = initial cost / constant annual flow", "Liquidity"], ["Internal rate of return: the rate that makes the net present value zero", "Care where flows change sign"], ["Annuity factor = [1 - (1+r)^-n] / r", "Discounting"]]},
+    {"type": "calc", "title": "Performance", "lines": [["Return on investment = operating profit / capital employed", "ROI"], ["Residual income = operating profit - (capital x minimum return)", "RI"], ["Economic value added = after-tax operating profit - (capital x cost of capital)", "EVA"], ["Percentage change in profit = operating leverage x percentage change in sales", "Sensitivity"]]},
+    {"type": "calc", "title": "Variances", "lines": [["Price variance = (actual price - standard price) x actual quantity", "Materials"], ["Quantity variance = (actual quantity - standard for output) x standard price", "Materials"], ["Rate variance = (actual rate - standard rate) x actual hours", "Labour"], ["Efficiency variance = (actual hours - standard hours) x standard rate", "Labour"], ["Volume variance = (actual volume - standard volume) x standard price", "Sales"]]},
+    {"type": "note", "t": "The reconciliation rule: the partial variances must add up to the total variance. If they do not, the error is in the base chosen rather than in the addition."}
+   ]
+  }
+ ]
+}
