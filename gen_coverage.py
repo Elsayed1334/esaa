@@ -33,7 +33,7 @@ def sec_topics(part_i, k):
 body = ['<h1><span class="ar">تغطية المنهج الرسمي</span><span class="en">Official syllabus coverage</span></h1>',
         '<p class="sub"><span class="ar">المنهج الرسمي للجمعية خمس مواد في المستوى المتوسط وخمس في المستوى النهائي. الجدول يعرض كل مادة رسمية والموضوعات المنشورة التي تغطيها حتى الآن، وكل موضوع مكتوب على بنود مادته في ملف المنهج الرسمي. والجمعية لا تنشر أوزانًا نسبية للمواد، فعمود الوزن مكتوب «غير معلن رسميًا» بدلًا من رقم من عندنا.</span>'
         '<span class="en">The official syllabus has five subjects at the intermediate level and five at the final level. The table shows each official subject and the published topics covering it so far, each written against its subject items in the official syllabus file. The Society publishes no relative weights, so the weight column says not published officially rather than a number of our own.</span></p>',
-        '<section class="sec"><h2><span class="ar">الجدول</span><span class="en">The table</span></h2><div class="tw"><table><thead><tr>'
+        '<section class="sec"><h2><span class="ar">الجدول</span><span class="en">The table</span></h2><div class="tw"><table class="covtable"><thead><tr>'
         '<th><span class="ar">المستوى</span><span class="en">Level</span></th>'
         '<th><span class="ar">المادة الرسمية</span><span class="en">Official subject</span></th>'
         '<th><span class="ar">الوزن</span><span class="en">Weight</span></th>'
@@ -64,6 +64,6 @@ body.append('<section class="sec"><h2><span class="ar">قاعدة المحتوى
             '<div class="en"><p>Every topic is written from scratch against the official subject items: explanations, examples, numbers and questions are ours, with no text copied from the Society materials or any copyrighted book, and no past exam questions republished. Any official figure appears only with a link to its official source.</p></div></section>')
 
 html = B.page('تغطية المنهج الرسمي — إتقان ESAA', 'Official ESAA syllabus coverage: every official subject mapped to the published topics that cover it.', SITE + '/coverage.html', ''.join(body))
-html = html.replace('</style>', '.cov{margin:0;padding-inline-start:1.1em}.cov li{margin:.25em 0}</style>', 1)
+html = html.replace('</style>', '.cov{margin:0;padding-inline-start:1.1em}.cov li{margin:.25em 0}@media (max-width:640px){.tw{overflow:visible}.covtable thead{display:none}.covtable,.covtable tbody,.covtable tr,.covtable td{display:block;width:auto}.covtable tr{border:1px solid #e3ddcf;border-radius:12px;margin:.7em 0;padding:.7em .8em;background:#fff}.covtable td{border:0;padding:.25em 0;text-align:start}.covtable td:empty{display:none}}</style>', 1)
 open(os.path.join(ROOT, 'coverage.html'), 'w', encoding='utf-8').write(html)
 print('coverage.html topics listed:', total)
