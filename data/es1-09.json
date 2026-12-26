@@ -1,0 +1,749 @@
+{
+ "slug": "es1-09",
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الغش: نوعاه ومثلثه",
+   "Fraud: its two types and its triangle"
+  ],
+  [
+   "القوانين واللوائح",
+   "Laws and regulations"
+  ],
+  [
+   "التواصل مع المسؤولين عن الحوكمة",
+   "Communication with those charged with governance"
+  ],
+  [
+   "السرية وحدودها",
+   "Confidentiality and its limits"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة ملفات متجاورة في المراجعة: الغش، والالتزام بالقوانين واللوائح، والتواصل مع المسؤولين عن الحوكمة. وهي متجاورة لأنها جميعًا عن حدود مسؤولية المراجع: ما هو مطلوب منه، وما يبقى على الإدارة، ومتى يصعد الأمر."
+    },
+    {
+     "type": "p",
+     "t": "والخطأ الذي يسقط المرشحين هو الاعتقاد أن المراجع مسؤول عن كشف كل غش. المسؤولية المطلوبة منه أداء إجراءات مصممة لمواجهة مخاطر التحريف الجوهري الناتج عن الغش، مع شك مهني وحذر مهني، وليست ضمانًا للكشف."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة تفتح الفصل: الإدارة تُصمم الرقابة وتمنع الغش، والمراجع يختبر ويعمل بشك مهني. ولا يُنقل هذا الواجب إلى المراجع أبدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three files sit side by side in auditing: fraud, compliance with laws and regulations, and communication with those charged with governance. They sit together because all three are about the boundary of the auditor responsibility: what is required, what stays with management, and when a matter is escalated."
+    },
+    {
+     "type": "p",
+     "t": "The error that fails candidates is believing the auditor must detect every fraud. What is required is work designed to address the risk of material misstatement due to fraud, with professional scepticism, not a guarantee of detection."
+    },
+    {
+     "type": "note",
+     "t": "The rule that opens the chapter: management designs controls and prevents fraud, the auditor tests and works with scepticism. That duty is never transferred to the auditor."
+    }
+   ]
+  },
+  {
+   "h_ar": "الغش: نوعاه ومثلثه",
+   "h_en": "Fraud: its two types and its triangle",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الغش في المراجعة نوعان: تحريف في التقارير المالية عن قصد (تضخيم إيراد، تأجيل مصروف، تقييم أصول بأعلى من قيمتها)، وسوء استخدام أصول (اختلاس، سرقة، تحويل). والثاني أخطر في المنشآت الصغيرة لأن الرقابة فيه أضعف."
+    },
+    {
+     "type": "table",
+     "title": "مثلث الغش",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "معناه",
+       "أثره على الإجراءات"
+      ],
+      [
+       "الحافز أو الضغط",
+       "مكافآت مرتبطة بالربح، ضغط ديون",
+       "زيادة فحص القيود والتقديرات"
+      ],
+      [
+       "الفرصة",
+       "ضعف رقابة، تركيز سلطة",
+       "تركيز على بنود بعينها وأطراف غير معتادة"
+      ],
+      [
+       "التبرير",
+       "«حق لي» أو «مؤقت»",
+       "يُقرأ من الثقافة والسياسات، لا يُقاس"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإجراءات المراجع تبدأ بفهم بيئة الرقابة ومدى إشراف الإدارة، ثم اختبار قيود اليومية والمبالغ المقدرة، وتحليل غير متوقع للمعاملات غير المعتادة، والانتباه للعلاقات غير العادية مع الأطراف ذات العلاقة."
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: الغش الناتج عن إدارة عليا أصعب في الكشف لأنها تستطيع تجاوز الرقابة. ولهذا تُختبر القيود والتقديرات خصيصًا، لا الرقابة وحدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Fraud in an audit has two types: intentional misstatement in the financial statements, such as inflating revenue, deferring an expense or overstating assets, and misappropriation of assets, such as embezzlement, theft or diversion. The second is more dangerous in small entities where controls are weaker."
+    },
+    {
+     "type": "table",
+     "title": "The fraud triangle",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Meaning",
+       "Effect on procedures"
+      ],
+      [
+       "Incentive or pressure",
+       "Profit-linked bonuses, debt pressure",
+       "More testing of journals and estimates"
+      ],
+      [
+       "Opportunity",
+       "Weak controls, concentrated authority",
+       "Focus on specific items and unusual parties"
+      ],
+      [
+       "Rationalisation",
+       "It is owed to me, it is temporary",
+       "Read from culture and policy, not measured"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The auditor procedures start with understanding the control environment and management oversight, then testing journal entries and estimates, performing analytical work on unusual transactions, and watching for unusual related party relationships."
+    },
+    {
+     "type": "note",
+     "t": "A repeated question: fraud by senior management is harder to detect because they can override controls. That is why journals and estimates are tested directly, not controls alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "القوانين واللوائح",
+   "h_en": "Laws and regulations",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القوانين نوعان: قوانين لها أثر مباشر على القوائم المالية (ضرائب، معاملات تجارية، رقابة على الأوراق المالية)، وقوانين أخرى لها أثر على النشاط لكن أثرها المالي غير مباشر (بيئة، سلامة مهنية، تراخيص)."
+    },
+    {
+     "type": "table",
+     "title": "المسؤولية بحسب النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "مسؤولية المراجع",
+       "الإجراء"
+      ],
+      [
+       "أثر مباشر",
+       "بحث عن الامتثال والتحقق منه",
+       "استفسار من الإدارة، فحص مراسلات الجهات الرقابية"
+      ],
+      [
+       "أثر غير مباشر",
+       "لا بحث، بل انتباه",
+       "استفسار عن الامتثال والسياسات، دون إجراءات تحقيق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا لاحظ المراجع عدم امتثال جوهريًا، يُبلغ المسؤولين عن الحوكمة، ويُقيّم أثر ذلك على القوائم وعلى التقرير. وفي حالات نادرة يلزم الإبلاغ لجهة خارجية، وهذا استثناء يُقيَّم بحذر مع الاستشارة القانونية."
+    },
+    {
+     "type": "note",
+     "t": "الخطأ الشائع: اعتبار المراجع مسؤولًا عن كشف كل مخالفة قانونية. المطلوب هو الإجراءات المقررة لكل نوع قانون، ثم تقييم الأثر على القوائم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Laws fall into two groups: those with a direct effect on the financial statements, such as tax, trading and securities regulation, and other laws whose effect on the business is real but financially indirect, such as environmental, safety and licensing rules."
+    },
+    {
+     "type": "table",
+     "title": "Responsibility by type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Auditor responsibility",
+       "Procedure"
+      ],
+      [
+       "Direct effect",
+       "Search for and verify compliance",
+       "Inquiry of management, inspect regulator correspondence"
+      ],
+      [
+       "Indirect effect",
+       "No search, only attention",
+       "Inquire about compliance and policies, no investigative work"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Where the auditor becomes aware of material non-compliance, it is reported to those charged with governance and its effect on the statements and the report is assessed. In rare cases external reporting is required, an exception weighed carefully with legal advice."
+    },
+    {
+     "type": "note",
+     "t": "The common error: treating the auditor as responsible for detecting every legal breach. What is required is the procedure set for each type of law, then an assessment of the effect on the statements."
+    }
+   ]
+  },
+  {
+   "h_ar": "التواصل مع المسؤولين عن الحوكمة",
+   "h_en": "Communication with those charged with governance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المسؤولون عن الحوكمة هم من يشرفون على الإدارة: مجلس الإدارة أو لجنة المراجعة. والمراجع يتواصل معهم في أمور محددة، لأنهم الجهة التي تعيّنه أو تُقرّ تعيينه وتحتاج المعلومات التي لا تصلها من الإدارة."
+    },
+    {
+     "type": "table",
+     "title": "أمثلة على التواصل",
+     "head": "",
+     "rows": [
+      [
+       "الموضوع",
+       "لماذا يُبلَّغ",
+       "التوقيت"
+      ],
+      [
+       "مسؤوليات المراجع ونطاق المهمة",
+       "ليعرفوا ما يُتوقع",
+       "قبل البدء"
+      ],
+      [
+       "الصعوبات الجوهرية أثناء المراجعة",
+       "قد تؤثر على النتيجة",
+       "فورًا"
+      ],
+      [
+       "الخلافات مع الإدارة",
+       "مؤشر على بيئة عمل",
+       "فورًا"
+      ],
+      [
+       "التحريفات غير المصححة",
+       "تؤثر على القوائم",
+       "قبل إصدار التقرير"
+      ],
+      [
+       "أوجه القصور الجوهرية في الرقابة",
+       "خطر مستقبلي",
+       "كتابيًا في الوقت المناسب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التواصل ليس مجاملة إدارية: هو إجراء مراجعة موثق. ويُوثَّق شكل التواصل وموضوعه وتوقيته، وقد يكون شفويًا في أمور ويُشترط كتابيًا في أخرى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Those charged with governance are the people who oversee management, such as the board or the audit committee. The auditor communicates with them on specified matters, because they appoint or confirm the auditor and need information management may not pass on."
+    },
+    {
+     "type": "table",
+     "title": "Examples of communication",
+     "head": "",
+     "rows": [
+      [
+       "Matter",
+       "Why it is communicated",
+       "Timing"
+      ],
+      [
+       "Auditor responsibilities and scope",
+       "So they know what to expect",
+       "Before the work"
+      ],
+      [
+       "Significant difficulties during the audit",
+       "They may affect the outcome",
+       "Immediately"
+      ],
+      [
+       "Disagreements with management",
+       "A signal about the environment",
+       "Immediately"
+      ],
+      [
+       "Uncorrected misstatements",
+       "They affect the statements",
+       "Before the report"
+      ],
+      [
+       "Significant control deficiencies",
+       "A future risk",
+       "In writing, in good time"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Communication is not administrative courtesy but a documented audit procedure. Its form, content and timing are documented, and some matters must be in writing."
+    }
+   ]
+  },
+  {
+   "h_ar": "السرية وحدودها",
+   "h_en": "Confidentiality and its limits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السرية واجب مهني، لكنها ليست حائطًا مطلقًا: تُرفع في حالات محددة كالالتزام القانوني، أو الإجراءات القضائية، أو مراجعة الجودة المهنية، أو الدفاع عن المراجع نفسه في نزاع، أو موافقة العميل."
+    },
+    {
+     "type": "p",
+     "t": "والموازنة العملية: الإبلاغ عن مخالفة قانونية أو عن غش للجهة المختصة قد يتعارض مع السرية، ويُحل بالرجوع إلى الإطار القانوني والاستشارة، لا بالصمت ولا بالكشف الكامل."
+    },
+    {
+     "type": "note",
+     "t": "السرية تخص معلومة العميل، لا معلومة عامة، ولا تمنع المراجع من الرد على جهة رقابية لها سلطة قانونية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Confidentiality is a professional duty but not an absolute wall: it gives way in defined cases such as a legal requirement, court proceedings, a professional quality review, defending the auditor in a dispute, or the client consent."
+    },
+    {
+     "type": "p",
+     "t": "The practical balance: reporting a legal breach or a fraud to the competent authority may conflict with confidentiality and is resolved through the legal framework and advice, not by silence and not by full disclosure."
+    },
+    {
+     "type": "note",
+     "t": "Confidentiality protects client information, not public information, and it does not stop the auditor answering a regulator with legal authority."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد الفصل",
+     "lines": [
+      [
+       "الإدارة مسؤولة عن منع الغش والمراجع عن اختباره",
+       "مسؤولية"
+      ],
+      [
+       "مثلث الغش: حافز، فرصة، تبرير",
+       "إطار"
+      ],
+      [
+       "الغش الإداري يُختبر بالقيود والتقديرات",
+       "إجراء"
+      ],
+      [
+       "قانون بأثر مباشر: بحث عن الامتثال؛ غير مباشر: انتباه",
+       "تمييز"
+      ],
+      [
+       "عدم الامتثال الجوهري يُبلَّغ للحوكمة",
+       "إبلاغ"
+      ],
+      [
+       "التواصل مع الحوكمة إجراء موثق بتوقيت محدد",
+       "توثيق"
+      ],
+      [
+       "السرية تُرفع بنص قانون أو موافقة أو دفاع",
+       "استثناء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سبع قواعد بلا معادلات رقمية: الفصل كله حكمي، والامتحان يسأل عن المسؤولية والتمييز والتوقيت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules of the chapter",
+     "lines": [
+      [
+       "Management prevents fraud, the auditor tests for it",
+       "Responsibility"
+      ],
+      [
+       "The fraud triangle: incentive, opportunity, rationalisation",
+       "Framework"
+      ],
+      [
+       "Management fraud is tested through journals and estimates",
+       "Procedure"
+      ],
+      [
+       "Direct-effect law: search for compliance; indirect: attention only",
+       "Distinction"
+      ],
+      [
+       "Material non-compliance is reported to governance",
+       "Reporting"
+      ],
+      [
+       "Communication with governance is a documented procedure with timing",
+       "Documentation"
+      ],
+      [
+       "Confidentiality gives way to law, consent or defence",
+       "Exception"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Seven rules and no arithmetic: the chapter is judgement, and the exam asks about responsibility, distinction and timing."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المراجعة: الغش والقوانين والتواصل مع الحوكمة",
+  "sub": "المستوى المتوسط · مادة المراجعة — مسؤولية المراجع عن الغش ونوعاه ومثلثه، والامتثال للقوانين واللوائح بنوعيها، والتواصل مع المسؤولين عن الحوكمة، وحدود السرية (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "الغش",
+    "kids": [
+     "تقارير احتيالية",
+     "سوء استخدام أصول",
+     "مثلث الغش",
+     "الإدارة العليا"
+    ]
+   },
+   {
+    "t": "القوانين",
+    "kids": [
+     "أثر مباشر",
+     "أثر غير مباشر",
+     "الإبلاغ"
+    ]
+   },
+   {
+    "t": "الحوكمة",
+    "kids": [
+     "من هم",
+     "ما يُبلَّغ",
+     "التوقيت"
+    ]
+   },
+   {
+    "t": "السرية",
+    "kids": [
+     "الواجب",
+     "الاستثناءات",
+     "التوازن"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مسؤولية منع الغش واكتشافه في الأساس على:",
+    "opts": [
+     "الإدارة والمسؤولين عن الحوكمة",
+     "المراجع الخارجي",
+     "الجهة الرقابية",
+     "المحاسب القانوني فقط"
+    ],
+    "a": 0,
+    "why": "الإدارة مسؤولة عن الرقابة ومنع الغش، والمراجع يختبر."
+   },
+   {
+    "q": "نوعا الغش في المراجعة:",
+    "opts": [
+     "تحريف في التقارير المالية وسوء استخدام أصول",
+     "خطأ حسابي وتقدير",
+     "سرقة وإهمال",
+     "تضخيم وتخفيض"
+    ],
+    "a": 0,
+    "why": "التصنيف المعياري: تقارير احتيالية وسوء استخدام أصول."
+   },
+   {
+    "q": "مثلث الغش يشمل:",
+    "opts": [
+     "حافز وفرصة وتبرير",
+     "خطأ وتقدير وإهمال",
+     "رقابة ومخاطرة وأثر",
+     "تخطيط وتنفيذ وتقرير"
+    ],
+    "a": 0,
+    "why": "العناصر الثلاثة: ضغط أو حافز، فرصة، تبرير."
+   },
+   {
+    "q": "الغش من الإدارة العليا يصعب كشفه لأن:",
+    "opts": [
+     "يمكنها تجاوز الرقابة",
+     "لا توجد قيود يومية",
+     "القوائم غير مراجعة",
+     "المعايير لا تُطبق"
+    ],
+    "a": 0,
+    "why": "تجاوز الرقابة (Management override) هو الخطر المحدد."
+   },
+   {
+    "q": "القوانين ذات الأثر المباشر على القوائم:",
+    "opts": [
+     "يبحث المراجع عن الامتثال ويتحقق منه",
+     "يكفي الانتباه",
+     "لا مسؤولية",
+     "تُفوض للجهة الرقابية"
+    ],
+    "a": 0,
+    "why": "الأثر المباشر يفرض إجراءات بحث وتحقق."
+   },
+   {
+    "q": "القوانين ذات الأثر غير المباشر:",
+    "opts": [
+     "مسؤولية المراجع محدودة بالانتباه والاستفسار",
+     "بحث كامل",
+     "لا شيء",
+     "إبلاغ إلزامي دائم"
+    ],
+    "a": 0,
+    "why": "لا يُطلب بحث، بل انتباه واستفسار."
+   },
+   {
+    "q": "عدم الامتثال الجوهري يُبلَّغ أولًا إلى:",
+    "opts": [
+     "المسؤولين عن الحوكمة",
+     "الجهة الرقابية",
+     "الموظفين",
+     "الصحافة"
+    ],
+    "a": 0,
+    "why": "التصعيد الأول للحوكمة، والخارجي استثناء نادر."
+   },
+   {
+    "q": "من أمور التواصل مع الحوكمة:",
+    "opts": [
+     "التحريفات غير المصححة وأوجه القصور الجوهرية",
+     "تفاصيل أوراق العمل",
+     "أسماء فريق المراجعة",
+     "قائمة العملاء"
+    ],
+    "a": 0,
+    "why": "المطلوب هو ما يؤثر على القوائم وعلى إشرافهم."
+   },
+   {
+    "q": "السرية تُرفع في:",
+    "opts": [
+     "الالتزام القانوني ومراجعة الجودة والدفاع عن المراجع",
+     "أي طلب من طرف ثالث",
+     "عند تغيير الإدارة",
+     "عند زيادة الأتعاب"
+    ],
+    "a": 0,
+    "why": "الاستثناءات محددة، وليست أي طلب."
+   },
+   {
+    "q": "التواصل مع الحوكمة:",
+    "opts": [
+     "إجراء مراجعة موثق",
+     "مجاملة اختيارية",
+     "بديل عن إجراءات المراجعة",
+     "مسؤولية الإدارة فقط"
+    ],
+    "a": 0,
+    "why": "يُوثَّق شكله وموضوعه وتوقيته كإجراء مراجعة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Auditing: fraud, laws and communication with governance",
+  "sub": "Intermediate level, auditing - the auditor responsibility for fraud, its two types and triangle, compliance with laws and regulations, communication with those charged with governance, and the limits of confidentiality (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Fraud",
+    "kids": [
+     "Fraudulent reporting",
+     "Misappropriation",
+     "The triangle",
+     "Senior management"
+    ]
+   },
+   {
+    "t": "Laws",
+    "kids": [
+     "Direct effect",
+     "Indirect effect",
+     "Reporting"
+    ]
+   },
+   {
+    "t": "Governance",
+    "kids": [
+     "Who they are",
+     "What is reported",
+     "Timing"
+    ]
+   },
+   {
+    "t": "Confidentiality",
+    "kids": [
+     "The duty",
+     "Exceptions",
+     "The balance"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Responsibility for preventing and detecting fraud rests primarily with:",
+    "opts": [
+     "management and those charged with governance",
+     "the external auditor",
+     "the regulator",
+     "the financial accountant only"
+    ],
+    "a": 0,
+    "why": "Management owns controls and prevention; the auditor tests."
+   },
+   {
+    "q": "The two types of fraud in an audit:",
+    "opts": [
+     "fraudulent financial reporting and misappropriation of assets",
+     "arithmetic error and estimate",
+     "theft and negligence",
+     "overstatement and understatement"
+    ],
+    "a": 0,
+    "why": "The standard classification is fraudulent reporting and misappropriation."
+   },
+   {
+    "q": "The fraud triangle contains:",
+    "opts": [
+     "incentive, opportunity and rationalisation",
+     "error, estimate and negligence",
+     "control, risk and effect",
+     "planning, execution and report"
+    ],
+    "a": 0,
+    "why": "Pressure or incentive, opportunity, rationalisation."
+   },
+   {
+    "q": "Fraud by senior management is harder to detect because:",
+    "opts": [
+     "they can override controls",
+     "there are no journals",
+     "the statements are unaudited",
+     "standards do not apply"
+    ],
+    "a": 0,
+    "why": "Management override is the specific risk."
+   },
+   {
+    "q": "Laws with a direct effect on the statements:",
+    "opts": [
+     "the auditor searches for and verifies compliance",
+     "attention is enough",
+     "no responsibility",
+     "delegated to the regulator"
+    ],
+    "a": 0,
+    "why": "Direct effect requires search and verification procedures."
+   },
+   {
+    "q": "Laws with an indirect effect:",
+    "opts": [
+     "the auditor responsibility is limited to attention and inquiry",
+     "full search",
+     "nothing",
+     "always external reporting"
+    ],
+    "a": 0,
+    "why": "No search is required, only attention and inquiry."
+   },
+   {
+    "q": "Material non-compliance is first reported to:",
+    "opts": [
+     "those charged with governance",
+     "the regulator",
+     "employees",
+     "the press"
+    ],
+    "a": 0,
+    "why": "Escalation goes to governance first; external reporting is a rare exception."
+   },
+   {
+    "q": "Communication with governance includes:",
+    "opts": [
+     "uncorrected misstatements and significant control deficiencies",
+     "working paper details",
+     "the audit team names",
+     "the client list"
+    ],
+    "a": 0,
+    "why": "What matters is what affects the statements and their oversight."
+   },
+   {
+    "q": "Confidentiality gives way to:",
+    "opts": [
+     "a legal requirement, quality review or the auditor defence",
+     "any third party request",
+     "a change of management",
+     "a fee increase"
+    ],
+    "a": 0,
+    "why": "The exceptions are defined, not any request."
+   },
+   {
+    "q": "Communication with governance is:",
+    "opts": [
+     "a documented audit procedure",
+     "an optional courtesy",
+     "a substitute for audit work",
+     "management responsibility only"
+    ],
+    "a": 0,
+    "why": "Its form, content and timing are documented as an audit procedure."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة: مسؤولية المراقب بشأن الغش والتدليس، ومراعاة القوانين واللوائح، والاتصال مع إدارة المنشأة والمسؤولين عن الحوكمة. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing: the auditor responsibilities relating to fraud, consideration of laws and regulations, and communication with management and those charged with governance. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf - explanations and examples are our own."
+}
