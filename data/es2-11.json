@@ -1,0 +1,679 @@
+{
+ "slug": "es2-11",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المراجعة في ظل التشغيل الإلكتروني",
+   "Auditing under electronic processing"
+  ],
+  [
+   "مراجعة البيئة",
+   "Environmental audit"
+  ],
+  [
+   "المشكلات المعاصرة",
+   "Contemporary issues"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة بنود تجمعها فكرة واحدة: أن بيئة المراجعة تغيّرت. التشغيل الإلكتروني غيّر الأدلة والرقابة، والبيئة صارت موضوعًا يُقاس ويُفصح عنه، ومشكلات المهنة المعاصرة تعيد رسم مسؤولية المراجع."
+    },
+    {
+     "type": "p",
+     "t": "والمشترك العملي: كل تغيّر في البيئة يخلق مخاطر جديدة ويستلزم أدلة جديدة، لا نفس الإجراءات القديمة."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الانتقال: تغيّرت البيئة ← تغيّر تقييم الخطر ← تغيّرت طبيعة الدليل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three items share one idea: the audit environment changed. Electronic processing changed evidence and controls, the environment became a measured and disclosed subject, and contemporary problems redraw auditor responsibility."
+    },
+    {
+     "type": "p",
+     "t": "The practical thread: every change creates new risk and requires new evidence."
+    },
+    {
+     "type": "note",
+     "t": "Environment change drives risk change and evidence change."
+    }
+   ]
+  },
+  {
+   "h_ar": "المراجعة في ظل التشغيل الإلكتروني",
+   "h_en": "Auditing under electronic processing",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في النظم الإلكترونية ينتقل الدليل من الورق إلى السجلات والملفات، وتتغير الرقابة من الفصل بين الأشخاص إلى ضبط الوصول والتشفير وسجلات التتبع. وعلى المراجع أن يفهم النظام ويختبر الرقابة العامة عليه قبل الاعتماد على مخرجاته."
+    },
+    {
+     "type": "table",
+     "title": "ما يتغير",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "في النظام الورقي",
+       "في النظام الإلكتروني"
+      ],
+      [
+       "الدليل",
+       "مستند موقّع",
+       "سجل إلكتروني وتتبع"
+      ],
+      [
+       "الرقابة",
+       "فصل مهام",
+       "ضبط وصول وصلاحيات"
+      ],
+      [
+       "الاختبار",
+       "فحص مستندات",
+       "اختبار النظام والبيانات"
+      ],
+      [
+       "الخطر",
+       "تلاعب في مستند",
+       "تلاعب في برنامج أو بيانات"
+      ],
+      [
+       "التوثيق",
+       "ملف ورقي",
+       "ملف إلكتروني مؤمّن"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا اعتمد المراجع على تقرير أعدّه نظام أو طرف آخر، فعليه تقييم موثوقية المصدر واكتمال البيانات، لا قبول المخرج كما هو."
+    },
+    {
+     "type": "note",
+     "t": "لا تُراجع مخرجات نظام لم تُختبر رقابته العامة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In electronic systems evidence moves to records and files, and control moves from segregation of people to access control, encryption and audit trails, so the auditor must understand the system and test general controls."
+    },
+    {
+     "type": "table",
+     "title": "What changes",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Paper",
+       "Electronic"
+      ],
+      [
+       "Evidence",
+       "A signed document",
+       "A record and a trail"
+      ],
+      [
+       "Control",
+       "Segregation",
+       "Access and permissions"
+      ],
+      [
+       "Testing",
+       "Vouching",
+       "Testing the system and data"
+      ],
+      [
+       "Risk",
+       "Document tampering",
+       "Program or data tampering"
+      ],
+      [
+       "Documentation",
+       "Paper file",
+       "Secured electronic file"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Relying on a system-generated report requires assessing source reliability and data completeness."
+    },
+    {
+     "type": "note",
+     "t": "Do not audit the output of an untested system."
+    }
+   ]
+  },
+  {
+   "h_ar": "مراجعة البيئة",
+   "h_en": "Environmental audit",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مراجعة البيئة تعني فحص الالتزام بالقوانين البيئية والإفصاح عن التكاليف والالتزامات البيئية (مخصصات إعادة التأهيل، الانبعاثات، النفايات). وهي تقع بين مراجعة الالتزام والإفصاح المحاسبي."
+    },
+    {
+     "type": "table",
+     "title": "المكونات",
+     "head": "",
+     "rows": [
+      [
+       "المكوّن",
+       "ما يُفحص",
+       "ملاحظة"
+      ],
+      [
+       "الالتزام",
+       "تراخيص وحدود",
+       "مخالفات ومخصصات"
+      ],
+      [
+       "المخصصات",
+       "إعادة تأهيل",
+       "تقدير طويل الأجل"
+      ],
+      [
+       "الإفصاح",
+       "تقارير الاستدامة",
+       "اتساق مع القوائم"
+      ],
+      [
+       "المخاطر",
+       "دعاوى وغرامات",
+       "التزامات محتملة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الالتزام البيئي لا يُقاس بالغرامة وحدها: تكلفة إعادة التأهيل قد تتجاوزها بمرات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An environmental audit examines compliance with environmental law and the disclosure of environmental costs and liabilities such as rehabilitation provisions, emissions and waste."
+    },
+    {
+     "type": "table",
+     "title": "Components",
+     "head": "",
+     "rows": [
+      [
+       "Component",
+       "Examined",
+       "Note"
+      ],
+      [
+       "Compliance",
+       "Licences and limits",
+       "Breaches and provisions"
+      ],
+      [
+       "Provisions",
+       "Rehabilitation",
+       "Long-term estimate"
+      ],
+      [
+       "Disclosure",
+       "Sustainability reports",
+       "Consistent with the statements"
+      ],
+      [
+       "Risk",
+       "Claims and fines",
+       "Contingent liabilities"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rehabilitation cost can exceed the fine many times."
+    }
+   ]
+  },
+  {
+   "h_ar": "المشكلات المعاصرة",
+   "h_en": "Contemporary issues",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المشكلات المعاصرة تشمل: توقعات الجمهور بعد الأزمات، وجودة المعلومات غير المالية، والتحول الرقمي والأمن السيبراني، واستقلال المراجع أمام الخدمات غير المراجعة، وتقلص عدد المكاتب الكبرى وتركّز السوق."
+    },
+    {
+     "type": "table",
+     "title": "المشكلة",
+     "head": "",
+     "rows": [
+      [
+       "المشكلة",
+       "الأثر على المهنة",
+       "الاتجاه"
+      ],
+      [
+       "فجوة التوقعات",
+       "ضغط تشريعي",
+       "توسيع التقارير"
+      ],
+      [
+       "المعلومات غير المالية",
+       "حاجة لمعايير تأكد",
+       "معايير استدامة"
+      ],
+      [
+       "الأمن السيبراني",
+       "مخاطر جديدة",
+       "تقييم واختبار"
+      ],
+      [
+       "الخدمات غير المراجعة",
+       "تهديد الاستقلال",
+       "قيود وفصل"
+      ],
+      [
+       "تركّز السوق",
+       "قدرة استيعابية",
+       "رقابة وشفافية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإجابة الجيدة تربط كل مشكلة بأثرها على الخطر والاستقلال، لا بوصفها العام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Contemporary issues include public expectations after crises, quality of non-financial information, digitalisation and cyber security, independence against non-audit services, and market concentration."
+    },
+    {
+     "type": "table",
+     "title": "Issue",
+     "head": "",
+     "rows": [
+      [
+       "Issue",
+       "Effect on the profession",
+       "Direction"
+      ],
+      [
+       "Expectation gap",
+       "Legislative pressure",
+       "Extended reporting"
+      ],
+      [
+       "Non-financial information",
+       "Need for assurance standards",
+       "Sustainability standards"
+      ],
+      [
+       "Cyber security",
+       "New risks",
+       "Assessment and testing"
+      ],
+      [
+       "Non-audit services",
+       "Independence threat",
+       "Restrictions and separation"
+      ],
+      [
+       "Concentration",
+       "Capacity",
+       "Oversight and transparency"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Link each issue to risk and independence."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "فهم النظام قبل الاعتماد على مخرجاته",
+       "تشغيل إلكتروني"
+      ],
+      [
+       "اختبار الرقابة العامة أولًا",
+       "تشغيل إلكتروني"
+      ],
+      [
+       "الالتزام البيئي + المخصص + الإفصاح",
+       "بيئة"
+      ],
+      [
+       "تكلفة إعادة التأهيل قد تتجاوز الغرامة",
+       "بيئة"
+      ],
+      [
+       "كل مشكلة معاصرة ← أثر على الخطر والاستقلال",
+       "معاصرة"
+      ],
+      [
+       "تغيّر البيئة يغيّر طبيعة الدليل",
+       "قاعدة عامة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: الرقابة العامة في النظم الإلكترونية، ومكونات المراجعة البيئية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Understand the system before relying on its output",
+       "IT"
+      ],
+      [
+       "Test general controls first",
+       "IT"
+      ],
+      [
+       "Compliance, provision and disclosure",
+       "Environment"
+      ],
+      [
+       "Rehabilitation may exceed the fine",
+       "Environment"
+      ],
+      [
+       "Every contemporary issue maps to risk and independence",
+       "Contemporary"
+      ],
+      [
+       "A changed environment changes the evidence",
+       "General"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التشغيل الإلكتروني ومراجعة البيئة والمشكلات المعاصرة",
+  "sub": "المستوى النهائي · مادة المراجعة — البنود ١٢-١٤: المراجعة في ظل نظم التشغيل الإلكتروني للبيانات، ومراجعة البيئة، والمشكلات المعاصرة في المراجعة.",
+  "tree": [
+   {
+    "t": "تشغيل إلكتروني",
+    "kids": [
+     "فهم النظام",
+     "الرقابة العامة",
+     "الدليل",
+     "التوثيق"
+    ]
+   },
+   {
+    "t": "بيئة",
+    "kids": [
+     "الالتزام",
+     "المخصصات",
+     "الإفصاح"
+    ]
+   },
+   {
+    "t": "معاصرة",
+    "kids": [
+     "الفجوة",
+     "غير المالية",
+     "سيبراني",
+     "تركّز"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قبل الاعتماد على مخرجات نظام إلكتروني:",
+    "opts": [
+     "يُختبر فهم النظام ورقابته العامة",
+     "يُقبل المخرج",
+     "يُعاد الإدخال يدويًا",
+     "تُلغى المراجعة"
+    ],
+    "a": 0,
+    "why": "رقابة عامة أولًا."
+   },
+   {
+    "q": "في النظم الإلكترونية تتحول الرقابة إلى:",
+    "opts": [
+     "ضبط الوصول والصلاحيات وسجلات التتبع",
+     "فصل المهام بين الأشخاص فقط",
+     "التوقيع اليدوي",
+     "الأرشفة الورقية"
+    ],
+    "a": 0,
+    "why": "طبيعة مختلفة."
+   },
+   {
+    "q": "مراجعة البيئة تشمل:",
+    "opts": [
+     "الالتزام والمخصصات والإفصاح",
+     "الأرباح فقط",
+     "الضرائب فقط",
+     "الرواتب"
+    ],
+    "a": 0,
+    "why": "ثلاثة مكونات."
+   },
+   {
+    "q": "تكلفة إعادة التأهيل البيئي:",
+    "opts": [
+     "قد تتجاوز الغرامة",
+     "دائمًا أقل",
+     "لا تُقدَّر",
+     "تُهمل"
+    ],
+    "a": 0,
+    "why": "مخصص طويل الأجل."
+   },
+   {
+    "q": "مشكلة الاستقلال ترتبط أساسًا بـ:",
+    "opts": [
+     "الخدمات غير المراجعة",
+     "عدد الموظفين",
+     "موقع المكتب",
+     "لغة التقرير"
+    ],
+    "a": 0,
+    "why": "تهديد استقلال."
+   },
+   {
+    "q": "تركّز سوق المراجعة يثير قلقًا على:",
+    "opts": [
+     "القدرة الاستيعابية والاختيار",
+     "الأتعاب المنخفضة",
+     "عدد الفروع",
+     "التدريب"
+    ],
+    "a": 0,
+    "why": "قدرة السوق."
+   },
+   {
+    "q": "المعلومات غير المالية تحتاج:",
+    "opts": [
+     "معايير تأكد مناسبة",
+     "لا تأكد",
+     "إلغاء الإفصاح",
+     "مراجعة ضريبية"
+    ],
+    "a": 0,
+    "why": "معايير."
+   },
+   {
+    "q": "الدليل في النظم الإلكترونية:",
+    "opts": [
+     "سجلات وملفات ومسارات تتبع",
+     "مستندات ورقية",
+     "شهادات شفهية",
+     "لا دليل"
+    ],
+    "a": 0,
+    "why": "طبيعة الدليل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Electronic processing, environmental audit and contemporary issues",
+  "sub": "Final level, auditing - items 12 to 14: auditing under electronic data processing, environmental audit, and contemporary issues in auditing.",
+  "tree": [
+   {
+    "t": "IT",
+    "kids": [
+     "Understand",
+     "General controls",
+     "Evidence",
+     "Documentation"
+    ]
+   },
+   {
+    "t": "Environment",
+    "kids": [
+     "Compliance",
+     "Provisions",
+     "Disclosure"
+    ]
+   },
+   {
+    "t": "Contemporary",
+    "kids": [
+     "Gap",
+     "Non-financial",
+     "Cyber",
+     "Concentration"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Before relying on a system output:",
+    "opts": [
+     "understand the system and test general controls",
+     "accept the output",
+     "re-enter manually",
+     "abandon the audit"
+    ],
+    "a": 0,
+    "why": "General controls first."
+   },
+   {
+    "q": "In electronic systems control becomes:",
+    "opts": [
+     "access, permissions and audit trails",
+     "segregation of people only",
+     "hand signatures",
+     "paper archiving"
+    ],
+    "a": 0,
+    "why": "A different nature."
+   },
+   {
+    "q": "An environmental audit covers:",
+    "opts": [
+     "compliance, provisions and disclosure",
+     "profits only",
+     "tax only",
+     "payroll"
+    ],
+    "a": 0,
+    "why": "Three parts."
+   },
+   {
+    "q": "Environmental rehabilitation cost:",
+    "opts": [
+     "may exceed the fine",
+     "is always lower",
+     "is not estimated",
+     "is ignored"
+    ],
+    "a": 0,
+    "why": "A long-term provision."
+   },
+   {
+    "q": "The independence issue mainly concerns:",
+    "opts": [
+     "non-audit services",
+     "staff numbers",
+     "office location",
+     "report language"
+    ],
+    "a": 0,
+    "why": "An independence threat."
+   },
+   {
+    "q": "Audit market concentration raises concern about:",
+    "opts": [
+     "capacity and choice",
+     "low fees",
+     "branch count",
+     "training"
+    ],
+    "a": 0,
+    "why": "Market capacity."
+   },
+   {
+    "q": "Non-financial information needs:",
+    "opts": [
+     "suitable assurance standards",
+     "no assurance",
+     "no disclosure",
+     "a tax review"
+    ],
+    "a": 0,
+    "why": "Standards."
+   },
+   {
+    "q": "Evidence in electronic systems is:",
+    "opts": [
+     "records, files and trails",
+     "paper documents",
+     "oral statements",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "The nature of evidence."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة: البنود ١٢-١٤: «المراجعة في ظل نظم التشغيل الإلكتروني للبيانات»، «مراجعة البيئة»، «مشكلات معاصرة في المراجعة». ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, auditing: items 12 to 14: auditing under electronic data processing systems, environmental audit, and contemporary issues in auditing. Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

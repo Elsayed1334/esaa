@@ -52,7 +52,9 @@ PARTS = [
      ('es2-06','الأهمية النسبية وخطر المراجعة','Materiality and audit risk'),
      ('es2-07','العينات في المراجعة: الأنواع والمخاطر والاختيار','Audit sampling: types, risks and selection'),
      ('es2-08','الإجراءات التحليلية في المراجعة','Analytical procedures in audit'),
-     ('es2-09','الاستمرارية والتقديرات والقيمة العادلة والمعلومات المستقبلية','Going concern, estimates, fair value and prospective information')
+     ('es2-09','الاستمرارية والتقديرات والقيمة العادلة والمعلومات المستقبلية','Going concern, estimates, fair value and prospective information'),
+     ('es2-10','مهام التأكد الأخرى والإجراءات المتفق عليها وفجوة التوقعات','Other assurance, agreed-upon procedures and the expectation gap'),
+     ('es2-11','التشغيل الإلكتروني ومراجعة البيئة والمشكلات المعاصرة','Electronic processing, environmental audit and contemporary issues')
    ]},
    {'k':'C','ar':'التمويل والإدارة المالية','en':'Finance and financial management','pct':'—','topics':[
      ('es2-03','التمويل والإدارة المالية: القرار والتمويل','Finance and financial management: decisions and funding')]},

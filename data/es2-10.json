@@ -1,0 +1,671 @@
+{
+ "slug": "es2-10",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مهام التأكد الأخرى",
+   "Other assurance engagements"
+  ],
+  [
+   "الإجراءات المتفق عليها وإعداد القوائم",
+   "Agreed-upon procedures and preparation"
+  ],
+  [
+   "فجوة التوقعات",
+   "The expectation gap"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المراجع لا يقدم خدمة واحدة. المنهج يفصل بين أربع مهام تختلف في مستوى التأكد: مهمة تأكد على معلومات غير تاريخية، وإجراءات متفق عليها، وإعداد قوائم مالية، ثم الفجوة بين ما يتوقعه الجمهور وما تقدمه المراجعة فعلًا."
+    },
+    {
+     "type": "p",
+     "t": "والمحك في كل مهمة هو مستوى التأكد: كلما ارتفع التأكد ارتفع حجم العمل ومسؤولية الرأي، وكلما انخفض اقترب العمل من خدمة محددة النطاق."
+    },
+    {
+     "type": "note",
+     "t": "رتب المهام تنازليًا في التأكد: مراجعة كاملة ← فحص ← مهمة تأكد أخرى ← إجراءات متفق عليها ← إعداد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The auditor offers more than one service. The syllabus separates four: assurance on non-historical information, agreed-upon procedures, preparing statements, and the expectation gap."
+    },
+    {
+     "type": "p",
+     "t": "The test in each is the level of assurance: higher assurance means more work and more responsibility for an opinion."
+    },
+    {
+     "type": "note",
+     "t": "Order the engagements by assurance level."
+    }
+   ]
+  },
+  {
+   "h_ar": "مهام التأكد الأخرى",
+   "h_en": "Other assurance engagements",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مهام التأكد بخلاف مراجعة أو فحص المعلومات المالية التاريخية تشمل التأكد على معلومات مستقبلية أو على نظم وممارسات (مثل الاستدامة أو الرقابة الداخلية). وهي تنتهي بتقرير يقدم تأكدًا محدودًا أو كاملًا بحسب الاتفاق والمعيار."
+    },
+    {
+     "type": "table",
+     "title": "التمييز",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "مراجعة تاريخية",
+       "مهمة تأكد أخرى"
+      ],
+      [
+       "الموضوع",
+       "قوائم مالية تاريخية",
+       "معلومات أو نظم"
+      ],
+      [
+       "المعيار",
+       "مراجعة",
+       "معايير مهام التأكد"
+      ],
+      [
+       "التأكد",
+       "معقول",
+       "محدود أو معقول"
+      ],
+      [
+       "التقرير",
+       "رأي",
+       "استنتاج"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التأكد المحدود يعني إجراءات أقل ودرجة تأكد أدنى، لا «رأيًا أخف» بلا أساس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Assurance on information other than historical financial information covers prospective information or systems and practices (sustainability, internal control), ending in a conclusion with limited or reasonable assurance."
+    },
+    {
+     "type": "table",
+     "title": "Distinction",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Historical audit",
+       "Other assurance"
+      ],
+      [
+       "Subject",
+       "Historical statements",
+       "Information or systems"
+      ],
+      [
+       "Standard",
+       "Audit standards",
+       "Assurance standards"
+      ],
+      [
+       "Assurance",
+       "Reasonable",
+       "Limited or reasonable"
+      ],
+      [
+       "Report",
+       "An opinion",
+       "A conclusion"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Limited assurance means fewer procedures, not a lighter opinion without basis."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإجراءات المتفق عليها وإعداد القوائم",
+   "h_en": "Agreed-upon procedures and preparation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الإجراءات المتفق عليها لا يقدم المراجع تأكدًا: ينفذ إجراءات محددة اتفق عليها الأطراف ويبلغ بالنتائج الواقعية. والتقرير يوزع على الأطراف المتفق عليهم فقط، لأن غيره قد يفسر النتائج تفسيرًا خاطئًا."
+    },
+    {
+     "type": "table",
+     "title": "الفرق",
+     "head": "",
+     "rows": [
+      [
+       "الوجه",
+       "إجراءات متفق عليها",
+       "إعداد القوائم"
+      ],
+      [
+       "التأكد",
+       "لا يوجد",
+       "لا يوجد"
+      ],
+      [
+       "المسؤولية",
+       "تنفيذ الإجراء والتبليغ",
+       "إعداد القوائم"
+      ],
+      [
+       "التقرير",
+       "نتائج واقعية",
+       "لا تقرير تأكد"
+      ],
+      [
+       "التوزيع",
+       "الأطراف المتفق عليهم",
+       "بحسب الاتفاق"
+      ],
+      [
+       "الاستقلالية",
+       "مطلوبة",
+       "مطلوبة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي مهمة إعداد القوائم يتحول المراجع إلى مُعِدّ، وهذا يخلق تهديدًا للمراجعة الذاتية إذا راجع بعدها نفس القوائم."
+    },
+    {
+     "type": "note",
+     "t": "من أعدّ القوائم لا يراجعها: تهديد المراجعة الذاتية لا وقاية له في الغالب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In agreed-upon procedures the auditor gives no assurance: he performs specified procedures and reports factual findings, distributed only to the agreed parties."
+    },
+    {
+     "type": "table",
+     "title": "The difference",
+     "head": "",
+     "rows": [
+      [
+       "Aspect",
+       "Agreed-upon procedures",
+       "Preparation"
+      ],
+      [
+       "Assurance",
+       "None",
+       "None"
+      ],
+      [
+       "Responsibility",
+       "Perform and report",
+       "Prepare the statements"
+      ],
+      [
+       "Report",
+       "Factual findings",
+       "No assurance report"
+      ],
+      [
+       "Distribution",
+       "Agreed parties",
+       "As agreed"
+      ],
+      [
+       "Independence",
+       "Required",
+       "Required"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In a preparation engagement the accountant becomes the preparer, creating a self-review threat if he later audits the same statements."
+    },
+    {
+     "type": "note",
+     "t": "The preparer does not audit his own statements."
+    }
+   ]
+  },
+  {
+   "h_ar": "فجوة التوقعات",
+   "h_en": "The expectation gap",
+   "ar": [
+    {
+     "type": "p",
+     "t": "فجوة التوقعات هي الفرق بين ما يعتقد الجمهور أن المراجعة تضمنه وما تضمنه فعلًا: المراجعة لا تضمن عدم وجود غش ولا سلامة الإدارة، بل تأكد معقول من خلو القوائم من تحريف جوهري."
+    },
+    {
+     "type": "table",
+     "title": "مكونات الفجوة",
+     "head": "",
+     "rows": [
+      [
+       "المكوّن",
+       "المضمون",
+       "العلاج"
+      ],
+      [
+       "فجوة المعايير",
+       "توقعات أعلى من المعايير",
+       "تطوير المعايير"
+      ],
+      [
+       "فجوة الأداء",
+       "قصور في التنفيذ",
+       "رقابة الجودة"
+      ],
+      [
+       "فجوة المسؤولية",
+       "من المسؤول عن الغش؟",
+       "إفصاح وتوعية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الغش مسؤولية الإدارة أولًا: المراجع يخطط لاكتشافه باحتمال معقول لا بضمان مطلق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The expectation gap is the difference between what the public believes an audit guarantees and what it does: not the absence of fraud, but reasonable assurance against material misstatement."
+    },
+    {
+     "type": "table",
+     "title": "Gap parts",
+     "head": "",
+     "rows": [
+      [
+       "Part",
+       "Content",
+       "Remedy"
+      ],
+      [
+       "Standards gap",
+       "Expectations above standards",
+       "Develop standards"
+      ],
+      [
+       "Performance gap",
+       "Weak execution",
+       "Quality control"
+      ],
+      [
+       "Liability gap",
+       "Who answers for fraud",
+       "Disclosure and education"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Fraud is management responsibility first."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "تأكد معقول > تأكد محدود > إجراءات متفق عليها",
+       "ترتيب"
+      ],
+      [
+       "الإجراءات المتفق عليها: نتائج لا رأي",
+       "تمييز"
+      ],
+      [
+       "الإعداد لا يجتمع مع مراجعة نفس القوائم",
+       "استقلال"
+      ],
+      [
+       "تقرير الإجراءات المتفق عليها للأطراف المتفق عليهم",
+       "توزيع"
+      ],
+      [
+       "الفجوة = توقعات الجمهور − ما تقدمه المراجعة",
+       "فجوة"
+      ],
+      [
+       "الغش مسؤولية الإدارة والمراجع يخطط لاكتشافه",
+       "مسؤولية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: ترتيب المهام بالتأكد، وحدود تقرير الإجراءات المتفق عليها."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Reasonable > limited > agreed-upon procedures",
+       "Order"
+      ],
+      [
+       "Agreed-upon procedures give findings, not an opinion",
+       "Distinction"
+      ],
+      [
+       "Preparation is incompatible with auditing the same statements",
+       "Independence"
+      ],
+      [
+       "The agreed-upon report goes to the agreed parties",
+       "Distribution"
+      ],
+      [
+       "Gap = public expectation minus what an audit gives",
+       "Gap"
+      ],
+      [
+       "Fraud is management responsibility",
+       "Responsibility"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "مهام التأكد الأخرى والإجراءات المتفق عليها وفجوة التوقعات",
+  "sub": "المستوى النهائي · مادة المراجعة — البنود ٨-١١: مهام التأكد بخلاف مراجعة المعلومات المالية التاريخية، ومهام الإجراءات المتفق عليها، ومهام إعداد القوائم المالية، وفجوة التوقعات في المراجعة.",
+  "tree": [
+   {
+    "t": "المهام",
+    "kids": [
+     "تأكد آخر",
+     "إجراءات متفق عليها",
+     "إعداد"
+    ]
+   },
+   {
+    "t": "التأكد",
+    "kids": [
+     "معقول",
+     "محدود",
+     "لا يوجد"
+    ]
+   },
+   {
+    "t": "الفجوة",
+    "kids": [
+     "المعايير",
+     "الأداء",
+     "المسؤولية"
+    ]
+   },
+   {
+    "t": "المسؤولية",
+    "kids": [
+     "الغش",
+     "الإدارة",
+     "المراجع"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الإجراءات المتفق عليها تنتهي بـ:",
+    "opts": [
+     "تقرير نتائج واقعية",
+     "رأي معقول",
+     "امتناع",
+     "رأي متحفظ"
+    ],
+    "a": 0,
+    "why": "لا تأكد."
+   },
+   {
+    "q": "تقرير الإجراءات المتفق عليها يوزع على:",
+    "opts": [
+     "الأطراف المتفق عليهم",
+     "الجمهور",
+     "الهيئة الرقابية",
+     "البنك"
+    ],
+    "a": 0,
+    "why": "توزيع محدود."
+   },
+   {
+    "q": "من أعدّ القوائم ثم راجعها يواجه تهديد:",
+    "opts": [
+     "المراجعة الذاتية",
+     "الألفة",
+     "الدعوة",
+     "الإرهاب"
+    ],
+    "a": 0,
+    "why": "عمل نفسه."
+   },
+   {
+    "q": "التأكد المحدود يعني:",
+    "opts": [
+     "إجراءات أقل ودرجة تأكد أدنى",
+     "رأيًا بلا أساس",
+     "إلغاء الاستقلال",
+     "لا تقرير"
+    ],
+    "a": 0,
+    "why": "مستوى أدنى."
+   },
+   {
+    "q": "فجوة التوقعات:",
+    "opts": [
+     "فرق بين توقعات الجمهور وما تقدمه المراجعة",
+     "خطأ في القوائم",
+     "فرق بين الأتعاب",
+     "نقص مستندات"
+    ],
+    "a": 0,
+    "why": "تعريف الفجوة."
+   },
+   {
+    "q": "مسؤولية الغش أولًا على:",
+    "opts": [
+     "الإدارة",
+     "المراجع",
+     "المستثمر",
+     "الهيئة"
+    ],
+    "a": 0,
+    "why": "إدارة أولًا."
+   },
+   {
+    "q": "مهام التأكد الأخرى تنتهي بـ:",
+    "opts": [
+     "استنتاج",
+     "رأي مراجعة",
+     "شهادة",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "استنتاج."
+   },
+   {
+    "q": "ترتيب المهام بالتأكد تنازليًا:",
+    "opts": [
+     "مراجعة ← مهمة تأكد أخرى ← إجراءات متفق عليها",
+     "إجراءات ← مراجعة ← تأكد",
+     "الكل سواء",
+     "إعداد ← مراجعة ← تأكد"
+    ],
+    "a": 0,
+    "why": "تدرج التأكد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Other assurance, agreed-upon procedures and the expectation gap",
+  "sub": "Final level, auditing - items 8 to 11: assurance engagements other than audits of historical financial information, agreed-upon procedures, preparation engagements, and the expectation gap.",
+  "tree": [
+   {
+    "t": "Engagements",
+    "kids": [
+     "Other assurance",
+     "Agreed-upon",
+     "Preparation"
+    ]
+   },
+   {
+    "t": "Assurance",
+    "kids": [
+     "Reasonable",
+     "Limited",
+     "None"
+    ]
+   },
+   {
+    "t": "Gap",
+    "kids": [
+     "Standards",
+     "Performance",
+     "Liability"
+    ]
+   },
+   {
+    "t": "Responsibility",
+    "kids": [
+     "Fraud",
+     "Management",
+     "Auditor"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Agreed-upon procedures end with:",
+    "opts": [
+     "a report of factual findings",
+     "a reasonable opinion",
+     "a disclaimer",
+     "a qualified opinion"
+    ],
+    "a": 0,
+    "why": "No assurance."
+   },
+   {
+    "q": "The agreed-upon report is distributed to:",
+    "opts": [
+     "the agreed parties",
+     "the public",
+     "the regulator",
+     "the bank"
+    ],
+    "a": 0,
+    "why": "Restricted."
+   },
+   {
+    "q": "Preparing then auditing the same statements creates:",
+    "opts": [
+     "a self-review threat",
+     "a familiarity threat",
+     "an advocacy threat",
+     "an intimidation threat"
+    ],
+    "a": 0,
+    "why": "Own work."
+   },
+   {
+    "q": "Limited assurance means:",
+    "opts": [
+     "fewer procedures and lower assurance",
+     "an opinion without basis",
+     "no independence",
+     "no report"
+    ],
+    "a": 0,
+    "why": "Lower level."
+   },
+   {
+    "q": "The expectation gap is:",
+    "opts": [
+     "the gap between public expectation and what an audit gives",
+     "an error in the statements",
+     "a fee gap",
+     "missing documents"
+    ],
+    "a": 0,
+    "why": "The definition."
+   },
+   {
+    "q": "Fraud responsibility sits first with:",
+    "opts": [
+     "management",
+     "the auditor",
+     "the investor",
+     "the regulator"
+    ],
+    "a": 0,
+    "why": "Management first."
+   },
+   {
+    "q": "Other assurance engagements end with:",
+    "opts": [
+     "a conclusion",
+     "an audit opinion",
+     "a certificate",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "A conclusion."
+   },
+   {
+    "q": "Order by assurance, high to low:",
+    "opts": [
+     "audit, other assurance, agreed-upon procedures",
+     "agreed-upon, audit, assurance",
+     "all equal",
+     "preparation, audit, assurance"
+    ],
+    "a": 0,
+    "why": "Gradation."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة: البنود ٨-١١: «مهام التأكد بخلاف مراجعة أو فحص معلومات مالية تاريخية»، «مهام تنفيذ إجراءات متفق عليها متعلقة بمعلومات مالية»، «مهام إعداد قوائم مالية»، «فجوة التوقعات في المراجعة». ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, auditing: items 8 to 11: assurance engagements other than audits or reviews of historical financial information, agreed-upon procedures engagements, preparation of financial statements engagements, and the expectation gap. Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}
