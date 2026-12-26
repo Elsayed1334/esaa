@@ -1183,8 +1183,8 @@
   }
  ],
  "ar": {
-  "title": "التقارير المالية المتقدمة: التوحيد والأدوات",
-  "sub": "السيطرة والشهرة وحقوق الأقلية، وتصنيف الأدوات المالية، والاعتراف بالإيراد عند نقل السيطرة.",
+  "title": "المحاسبة المالية (نهائي): التوحيد والأدوات",
+  "sub": "الجزء الثاني · القسم أ — موضوعات المحاسبة المالية للمستوى النهائي: التوحيد والاندماج، الأدوات المالية، الإيراد المركّب، القيمة العادلة، والإفصاح.",
   "tree": [
    {
     "t": "التوحيد",
@@ -1407,8 +1407,8 @@
   ]
  },
  "en": {
-  "title": "Advanced reporting: consolidation and instruments",
-  "sub": "Control, goodwill and NCI, classification of financial instruments, and revenue on transfer of control.",
+  "title": "Financial accounting (final): consolidation and instruments",
+  "sub": "Part 2 · Section A - final-level financial accounting: consolidation and business combinations, financial instruments, complex revenue, fair value and disclosure.",
   "tree": [
    {
     "t": "Consolidation",

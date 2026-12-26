@@ -1105,8 +1105,8 @@
   }
  ],
  "ar": {
-  "title": "محاسبة التكاليف: الأنظمة والتخصيص",
-  "sub": "من عناصر التكلفة إلى نظام التكلفة المناسب: أوامر، مراحل، أنشطة، وتحميل التكاليف غير المباشرة.",
+  "title": "محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار",
+  "sub": "الجزء الأول · القسم ج — محاسبة التكاليف (الأنظمة والتخصيص والقياس) ثم المحاسبة الإدارية (سلوك التكلفة، هامش المساهمة، التكلفة التفاضلية، الموازنات وتقييم الأداء).",
   "tree": [
    {
     "t": "العناصر",
@@ -1345,8 +1345,8 @@
   ]
  },
  "en": {
-  "title": "Cost accounting: systems and allocation",
-  "sub": "From cost elements to the right costing system: jobs, processes, activities and overhead absorption.",
+  "title": "Cost and management accounting: systems and decisions",
+  "sub": "Part 1 · Section C - cost accounting (systems, allocation, measurement) then management accounting (cost behaviour, contribution, relevant costing, budgets and performance).",
   "tree": [
    {
     "t": "Elements",

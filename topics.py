@@ -1,29 +1,29 @@
 # -*- coding: utf-8 -*-
-# خريطة شهادة ESAA (الجمعية المصرية للمحاسبين والمراجعين) — مكتوبة من الصفر وتصف المهارات لا نصوصًا من كتب الجمعية.
-# ترتيب المواد وأي تفاصيل رسمية تُراجع من موقع الجمعية esaa.org.eg.
+# خريطة شهادة ESAA (الجمعية المصرية للمحاسبين والمراجعين) — أسماء المواد كما هي على صفحة المناهج الرسمية
+# https://esaa.org.eg/trainees/المنهج/ — والمحتوى من تأليفنا، لا نصوص من كتب الجمعية.
 PARTS = [
  {'n':1,'ar':'المستوى المتوسط: خمس مواد','en':'Intermediate level: five subjects','sections':[
    {'k':'A','ar':'المحاسبة المالية','en':'Financial accounting','pct':'—','topics':[
      ('es1-01','المحاسبة المالية: القوائم والإطار','Financial accounting: statements and framework')]},
-   {'k':'B','ar':'المحاسبة الإدارية','en':'Management accounting','pct':'—','topics':[
-     ('es1-02','المحاسبة الإدارية: التكاليف والقرار','Management accounting: costs and decisions')]},
-   {'k':'C','ar':'محاسبة التكاليف','en':'Cost accounting','pct':'—','topics':[
-     ('es1-03','محاسبة التكاليف: الأنظمة والتخصيص','Cost accounting: systems and allocation')]},
+   {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
+     ('es1-02','المراجعة: الإطار والأدلة والتقرير','Auditing: framework, evidence and the report')]},
+   {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
+     ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions')]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
      ('es1-04','الضرائب: الوعاء والالتزام','Taxation: base and compliance')]},
-   {'k':'E','ar':'القانون التجاري','en':'Commercial law','pct':'—','topics':[
-     ('es1-05','القانون التجاري: العقود والشركات','Commercial law: contracts and companies')]},
+   {'k':'E','ar':'قانون وسلوكيات مزاولي مهنة المحاسبة والمراجعة','en':'Law and ethics of the accounting and auditing profession','pct':'—','topics':[
+     ('es1-05','قانون وسلوكيات مزاولي المهنة: الواجبات والمسؤولية','Law and ethics of practice: duties and liability')]},
   ]},
  {'n':2,'ar':'المستوى النهائي: خمس مواد','en':'Final level: five subjects','sections':[
-   {'k':'A','ar':'التقارير المالية المتقدمة','en':'Advanced financial reporting','pct':'—','topics':[
-     ('es2-01','التقارير المالية المتقدمة: التوحيد والأدوات','Advanced reporting: consolidation and instruments')]},
-   {'k':'B','ar':'المراجعة والتأكيد','en':'Auditing and assurance','pct':'—','topics':[
-     ('es2-02','المراجعة: المخاطر والأدلة والتقرير','Auditing: risk, evidence and the report')]},
-   {'k':'C','ar':'المحاسبة الإدارية والقرارات','en':'Management accounting and decisions','pct':'—','topics':[
-     ('es2-03','قرارات الإدارة والموازنات والأداء','Management decisions, budgets and performance')]},
-   {'k':'D','ar':'الضرائب المتقدمة','en':'Advanced taxation','pct':'—','topics':[
-     ('es2-04','الضرائب المتقدمة: الكيانات والتخطيط','Advanced tax: entities and planning')]},
-   {'k':'E','ar':'قانون الشركات والأوراق المالية','en':'Corporate and securities law','pct':'—','topics':[
-     ('es2-05','قانون الشركات والأوراق المالية','Corporate and securities law')]},
+   {'k':'A','ar':'المحاسبة المالية','en':'Financial accounting','pct':'—','topics':[
+     ('es2-01','المحاسبة المالية (نهائي): التوحيد والأدوات','Financial accounting (final): consolidation and instruments')]},
+   {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
+     ('es2-02','المراجعة (نهائي): المخاطر والأدلة والتقرير','Auditing (final): risk, evidence and the report')]},
+   {'k':'C','ar':'التمويل والإدارة المالية','en':'Finance and financial management','pct':'—','topics':[
+     ('es2-03','التمويل والإدارة المالية: القرار والتمويل','Finance and financial management: decisions and funding')]},
+   {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
+     ('es2-04','الضرائب (نهائي): الكيانات والتخطيط','Taxation (final): entities and planning')]},
+   {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
+     ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management')]},
   ]},
 ]

@@ -973,8 +973,8 @@
   }
  ],
  "ar": {
-  "title": "الضرائب المتقدمة: الكيانات والتخطيط",
-  "sub": "الممول المستقل داخل المجموعة، والأسعار التحويلية، والفرق بين التخطيط المشروع والتهرب، والضريبة المؤجلة.",
+  "title": "الضرائب (نهائي): الكيانات والتخطيط",
+  "sub": "الجزء الثاني · القسم د — ضريبة الكيانات والشراكات، الأساس والتوزيع، التخطيط الضريبي المشروع، والامتثال والمنازعات.",
   "tree": [
    {
     "t": "الكيانات",
@@ -1211,8 +1211,8 @@
   ]
  },
  "en": {
-  "title": "Advanced tax: entities and planning",
-  "sub": "The separate taxpayer within a group, transfer pricing, the line between planning and evasion, and deferred tax.",
+  "title": "Taxation (final): entities and planning",
+  "sub": "Part 2 · Section D - entity and partnership taxation, basis and allocation, legitimate tax planning, compliance and disputes.",
   "tree": [
    {
     "t": "Entities",
