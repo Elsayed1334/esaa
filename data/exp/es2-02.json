@@ -1,0 +1,62 @@
+{
+ "sections": [
+  {
+   "h_ar": "من تقييم المخاطر إلى برنامج المراجعة",
+   "h_en": "From risk assessment to the audit programme",
+   "ar": [
+    {"type": "p", "t": "تقييم المخاطر ليس ورقة تُملأ، بل قرار يحدد أين تُصرف ساعات المراجعة. وكل خطر معروف يجب أن يقابله إجراء محدد مكتوب، وإلا صار التقييم وصفًا بلا أثر."},
+    {"type": "table", "title": "خطر مقابل إجراء", "head": ["الخطر", "لماذا مرتفع", "الإجراء المقابل"], "rows": [["الاعتراف بالإيراد", "خطر مفترض في كل مراجعة، ومرتبط بالحوافز", "فحص شروط البيع، تتبع من أمر البيع إلى الفاتورة والتحصيل، تحليل هامش شهري"], ["تقدير المخصصات", "يعتمد على افتراضات الإدارة", "مراجعة منهجية التقدير ومقارنة التقديرات السابقة بالنتائج الفعلية"], ["المخزون", "قابلية التلف والتقييم", "حضور الجرد، اختبار التكلفة، فحص صافي القيمة القابلة للتحقق"], ["التحصيل من المدينين", "احتمال عدم التحصيل", "تأكيدات خارجية، فحص أعمار الديون، فحص التحصيلات اللاحقة"], ["الأطراف المرتبطة", "احتمال عدم الإفصاح", "فحص سجل المدفوعات والعلاقات، مطابقة الإفصاحات"]]},
+    {"type": "calc", "title": "بناء الأهمية النسبية والعينة", "lines": [["الإيراد", "٥٠٬٠٠٠٬٠٠٠"], ["الأهمية الكلية ٠٫٥٪", "٢٥٠٬٠٠٠"], ["أهمية الأداء ٧٥٪ منها", "١٨٧٬٥٠٠"], ["الحد التافه الواضح ٥٪ من الأهمية", "١٢٬٥٠٠"], ["مجتمع المدينين", "٤٬٠٠٠٬٠٠٠"], ["عينة تغطي ٦٠٪ من المجتمع", "٢٬٤٠٠٬٠٠٠"]]},
+    {"type": "calc", "title": "تقييم نتيجة العينة", "lines": [["خطأ مكتشف في العينة", "٣٬٠٠٠"], ["قيمة العينة", "٦٠٠٬٠٠٠"], ["نسبة الخطأ", "٠٫٥٪"], ["الخطأ المسقط على المجتمع ٤٬٠٠٠٬٠٠٠", "٢٠٬٠٠٠"], ["مقارنته بأهمية الأداء ١٨٧٬٥٠٠", "أقل بكثير"], ["النتيجة", "لا توسيع للعينة، ويُجمع مع الأخطاء الأخرى"]]},
+    {"type": "h", "t": "قاعدة التوسيع"},
+    {"type": "ul", "items": ["إذا اقترب الخطأ المسقط من الأهمية، تُوسَّع العينة أو تُستخدم إجراءات بديلة.", "إذا تجاوز الخطأ المسقط الأهمية، يُطلب التصحيح قبل إصدار الرأي.", "إذا رفضت الإدارة التصحيح، يتغير نوع الرأي لا حجم العمل."]},
+    {"type": "note", "t": "العينة ليست عددًا بل تمثيلًا. عينة من ٦٠٪ من المجتمع باختيار عشوائي أقوى من عينة من ٩٠٪ اختارها العميل، لأن الأولى تمثل والثانية تُجمّل."}
+   ],
+   "en": [
+    {"type": "p", "t": "Risk assessment is not a form to complete but a decision about where audit hours are spent. Every identified risk must have a specific written procedure against it, otherwise the assessment becomes description without effect."},
+    {"type": "table", "title": "Risk against procedure", "head": ["Risk", "Why it is elevated", "The matching procedure"], "rows": [["Revenue recognition", "Presumed in every audit and tied to incentives", "Examine sales terms, trace order to invoice to collection, analyse monthly margin"], ["Provision estimates", "Depend on management assumptions", "Review the estimation method and compare prior estimates with actual outcomes"], ["Inventory", "Susceptible to damage and valuation error", "Attend the count, test cost, examine net realisable value"], ["Collectibility of receivables", "Risk of non-collection", "External confirmations, ageing review, subsequent receipts testing"], ["Related parties", "Risk of non-disclosure", "Review payments and relationships, reconcile disclosures"]]},
+    {"type": "calc", "title": "Setting materiality and the sample", "lines": [["Revenue", "50,000,000"], ["Overall materiality at 0.5%", "250,000"], ["Performance materiality at 75% of that", "187,500"], ["Clearly trivial at 5% of materiality", "12,500"], ["Receivables population", "4,000,000"], ["A sample covering 60% of the population", "2,400,000"]]},
+    {"type": "calc", "title": "Evaluating the sample result", "lines": [["Misstatement found in the sample", "3,000"], ["Sample value", "600,000"], ["Error rate", "0.5%"], ["Projected misstatement on a 4,000,000 population", "20,000"], ["Compared with performance materiality of 187,500", "Far below"], ["Outcome", "No extension of testing, and it is aggregated with other misstatements"]]},
+    {"type": "h", "t": "The extension rule"},
+    {"type": "ul", "items": ["Where the projected misstatement approaches materiality, the sample is extended or alternative procedures are used.", "Where the projected misstatement exceeds materiality, correction is required before the opinion is issued.", "Where management refuses correction, the opinion changes rather than the amount of work."]},
+    {"type": "note", "t": "A sample is not a number but a representation. A random 60% sample is stronger than a 90% sample chosen by the client, because the first represents while the second flatters."}
+   ]
+  },
+  {
+   "h_ar": "الأدلة: القوة والترتيب",
+   "h_en": "Evidence: strength and ranking",
+   "ar": [
+    {"type": "p", "t": "ليس كل دليل متساويًا. القوة تأتي من ثلاثة عوامل: الاستقلال عن المنشأة، ومباشرة العلاقة بالبند، وموثوقية المصدر. ومن يرتب الأدلة بهذه العوامل يعرف أين يبدأ ومتى يكفيه."},
+    {"type": "table", "title": "ترتيب الأدلة", "head": ["الدليل", "الاستقلال", "القوة"], "rows": [["تأكيد بنكي مباشر", "خارجي", "الأعلى"], ["ملاحظة الجرد بنفسه", "مباشر من المراجع", "عالية"], ["فاتورة من طرف خارجي", "خارجي جزئيًا", "عالية"], ["كشف أعده العميل", "داخلي", "منخفضة"], ["مذكرة إدارية بالنية", "داخلي", "الأدنى"]]},
+    {"type": "calc", "title": "اختبار بندين بأدلة مختلفة", "lines": [["رصيد البنك ٨٠٠٬٠٠٠", "تأكيد خارجي: مؤكد"], ["رصيد المدينين ٤٬٠٠٠٬٠٠٠", "تأكيدات لعينة ٦٠٪ + فحص تحصيلات لاحقة"], ["المخزون ١٬٢٠٠٬٠٠٠", "حضور جرد + اختبار تكلفة"], ["الالتزامات المحتملة", "استعلام + فحص مراسلات المحامين"], ["الشهرة ٨٠٬٠٠٠", "مراجعة حساب الاستحواذ واختبار انخفاض القيمة"]]},
+    {"type": "h", "t": "متى يكفي الدليل"},
+    {"type": "ul", "items": ["عندما يغطي البند الجوهري بالكامل أو بعينة ممثلة موثقة.", "عندما يأتي من مصدر مستقل قادر على المعرفة.", "عندما يتسق مع أدلة أخرى من مصدر مختلف، فالتناقض يستدعي توسيعًا لا تجاهلًا."]},
+    {"type": "note", "t": "قاعدة عملية: اكتب أمام كل بند جوهري نوع الدليل ومصدره. البند الذي لا دليل له في الورقة لا يوجد له عمل، ولو كان الرصيد صحيحًا."}
+   ],
+   "en": [
+    {"type": "p", "t": "Not all evidence is equal. Strength comes from three factors: independence from the entity, directness of the link to the item, and reliability of the source. Ranking evidence on those factors tells you where to start and when you have enough."},
+    {"type": "table", "title": "Ranking evidence", "head": ["Evidence", "Independence", "Strength"], "rows": [["A direct bank confirmation", "External", "Highest"], ["Personal observation of the count", "Direct from the auditor", "High"], ["An invoice from an external party", "Partly external", "High"], ["A schedule prepared by the client", "Internal", "Low"], ["A management memo of intent", "Internal", "Lowest"]]},
+    {"type": "calc", "title": "Testing two items with different evidence", "lines": [["Bank balance 800,000", "External confirmation: confirmed"], ["Receivables 4,000,000", "Confirmations on a 60% sample plus subsequent receipts"], ["Inventory 1,200,000", "Attendance at the count plus cost testing"], ["Contingent liabilities", "Inquiry plus review of lawyers' correspondence"], ["Goodwill 80,000", "Review of the acquisition computation and impairment testing"]]},
+    {"type": "h", "t": "When evidence is sufficient"},
+    {"type": "ul", "items": ["When it covers the material item fully or through a documented representative sample.", "When it comes from an independent source capable of knowing.", "When it is consistent with other evidence from a different source, since a contradiction calls for extension rather than dismissal."]},
+    {"type": "note", "t": "A practical rule: write the type and source of evidence beside every material item. An item with no evidence on the file has no work behind it, however correct the balance looks."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقواعد",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {"type": "calc", "title": "الأهمية النسبية", "lines": [["الأهمية الكلية = الأساس المختار × النسبة المعتمدة", "الأساس"], ["أهمية الأداء = الأهمية الكلية × ٥٠٪–٧٥٪ عادة", "تخطيط"], ["الحد التافه = الأهمية الكلية × نسبة صغيرة (مثل ٥٪)", "تنظيم العمل"], ["الخطأ المسقط = نسبة الخطأ في العينة × قيمة المجتمع", "تقييم"]]},
+    {"type": "calc", "title": "قرار الرأي", "lines": [["خطأ جوهري غير منتشر", "رأي متحفظ"], ["خطأ جوهري ومنتشر", "رأي معاكس"], ["نقص أدلة جوهري غير منتشر", "رأي متحفظ"], ["نقص أدلة جوهري ومنتشر", "امتناع عن الرأي"], ["لا خطأ جوهري ولا نقص", "رأي غير معدل"]]},
+    {"type": "calc", "title": "الاستمرارية", "lines": [["عدم يقين جوهري + إفصاح كافٍ", "فقرة عدم يقين مع رأي غير معدل"], ["أساس غير مناسب لإعداد القوائم", "رأي معدل"], ["شك في القدرة على الاستمرار دون إفصاح", "رأي معدل"]]},
+    {"type": "note", "t": "قاعدتان تحلان أكثر الأسئلة: الأهمية تحدد الحجم، والانتشار يحدد النوع. من يبدأ بتحديد الاثنين يصل إلى الرأي الصحيح بلا تردد."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Materiality", "lines": [["Overall materiality = chosen base x adopted percentage", "The base"], ["Performance materiality = overall materiality x 50%-75% typically", "Planning"], ["Clearly trivial threshold = overall materiality x a small percentage (say 5%)", "Work organisation"], ["Projected misstatement = sample error rate x population value", "Evaluation"]]},
+    {"type": "calc", "title": "The opinion decision", "lines": [["Material misstatement, not pervasive", "Qualified opinion"], ["Material and pervasive misstatement", "Adverse opinion"], ["Insufficient evidence, material, not pervasive", "Qualified opinion"], ["Insufficient evidence, material and pervasive", "Disclaimer"], ["Neither material misstatement nor insufficiency", "Unmodified opinion"]]},
+    {"type": "calc", "title": "Going concern", "lines": [["Material uncertainty with adequate disclosure", "A paragraph with an unmodified opinion"], ["An inappropriate basis of preparation", "Modified opinion"], ["Doubt over continuance with no disclosure", "Modified opinion"]]},
+    {"type": "note", "t": "Two rules settle most questions: materiality fixes the size, and pervasiveness fixes the type. Start by fixing both and the opinion follows without hesitation."}
+   ]
+  }
+ ]
+}
