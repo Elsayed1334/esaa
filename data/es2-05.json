@@ -1,0 +1,184 @@
+{
+  "slug": "es2-05",
+  "crumb_ar": "المستوى النهائي · قانون الشركات والأوراق المالية",
+  "crumb_en": "Final · Corporate and securities law",
+  "chips": [["الفكرة ببساطة", "The idea"], ["حكم الشركة", "Corporate governance"], ["الأوراق المالية", "Securities"], ["المسؤولية والحوكمة", "Duties and governance"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "الشركة المساهمة تجمع أموالًا من جمهور لا يدير، وتضعها في يد إدارة تدير ولا تملك. هذا الانفصال هو مصدر قوتها ومصدر خطرها معًا: من يدير قد يخدم نفسه، ومن يملك قد لا يرى ما يحدث. وقانون الشركات والأوراق المالية هو نظام الضوابط الذي يعالج هذا الانفصال."},
+        {"type": "p", "t": "الضوابط ثلاثة: سلطة تُسأل (الجمعية والمجلس)، ومعلومة تُفصح (القوائم والإفصاح المستمر)، ومسؤولية تُطبق (واجب العناية والإخلاص، ومنع استغلال المعلومة). وإذا سقط أحد الثلاثة سقط النظام كله."},
+        {"type": "ul", "items": ["الجمعية العمومية صاحبة السلطة العليا، والمجلس ينفذ في حدود التفويض.", "الإفصاح ليس كرمًا بل التزامًا، والمعلومة الجوهرية تُعلن قبل أن تُستخدم.", "تعارض المصالح يُدار بالإفصاح والموافقة والامتناع عن التصويت، لا بالحسن النية وحده."]}
+      ],
+      "en": [
+        {"type": "p", "t": "A joint stock company raises money from a public that does not manage and places it with a management that manages without owning. That separation is both its strength and its risk: those who manage may serve themselves, and those who own may not see what happens. Corporate and securities law is the system of controls built for that separation."},
+        {"type": "p", "t": "There are three controls: an accountable authority (the assembly and the board), disclosed information (the statements and continuous disclosure), and enforceable duty (care and loyalty, and the ban on using inside information). If one fails, the system fails."},
+        {"type": "ul", "items": ["The general assembly holds ultimate authority, and the board acts within delegated power.", "Disclosure is an obligation rather than a courtesy, and material information is published before it is used.", "Conflicts of interest are managed by disclosure, approval and abstention, not by good faith alone."]}
+      ]
+    },
+    {
+      "h_ar": "حكم الشركة",
+      "h_en": "Corporate governance",
+      "ar": [
+        {"type": "h", "t": "١) الجمعية العمومية"},
+        {"type": "ul", "items": ["عادية: تعتمد القوائم، وتقرر توزيع الأرباح، وتختار المراجع، وتعزل أعضاء المجلس.", "غير عادية: تعدل النظام الأساسي أو رأس المال أو الاندماج، وتحتاج أغلبية أعلى.", "الدعوة والنصاب والإخطار شروط صحة، وبطلانها يبطل القرار نفسه لا تنفيذه فقط."]},
+        {"type": "h", "t": "٢) مجلس الإدارة"},
+        {"type": "p", "t": "المجلس مسؤول عن الاستراتيجية والرقابة على الإدارة التنفيذية، وليس عن التنفيذ اليومي. عضو المجلس مسؤول مسؤولية تضامنية عن قرارات المجلس إلا إذا اعترض وأثبت اعتراضه في المحضر."},
+        {"type": "h", "t": "٣) حقوق الأقلية"},
+        {"type": "p", "t": "حماية الأقلية ليست تفضيلًا لها، بل ضمان لسوق يستطيع فيه صاحب الحصة الصغيرة أن يضع أمواله. وتشمل الحق في المعلومة، وفي الطعن على قرارات المجلس، وفي دعوى المسؤولية، وفي عدم التصويت في الموضوعات التي تخص مصلحة خاصة."},
+        {"type": "h", "t": "٤) المراجع الخارجي"},
+        {"type": "p", "t": "يُعين من الجمعية لا من المجلس، ويقدم تقريره إليها. استقلاله شرط لعمله، وأي علاقة جوهرية مع الإدارة تُفصح وتُعالج قبل التعيين، لا بعده."},
+        {"type": "note", "t": "قاعدة الحوكمة العملية: من يقرر لا ينفذ ولا يراجع. عندما يجتمع القرار والتنفيذ والرقابة في شخص واحد، تصبح الرقابة شكلًا بلا مضمون."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) The general assembly"},
+        {"type": "ul", "items": ["Ordinary: approves the statements, decides profit distribution, appoints the auditor and removes board members.", "Extraordinary: amends the constitution, capital or a merger, and requires a higher majority.", "Notice, convening and quorum are conditions of validity, and a defective meeting invalidates the resolution itself, not merely its execution."]},
+        {"type": "h", "t": "2) The board"},
+        {"type": "p", "t": "The board is responsible for strategy and oversight of executive management, not for daily execution. A board member is jointly liable for board resolutions unless he objected and had that objection recorded in the minutes."},
+        {"type": "h", "t": "3) Minority rights"},
+        {"type": "p", "t": "Protecting the minority is not favouring it; it is what allows a market in which a small holder can place money. It includes the right to information, to challenge board resolutions, to bring a liability action, and to abstain where the matter concerns a personal interest."},
+        {"type": "h", "t": "4) The external auditor"},
+        {"type": "p", "t": "Appointed by the assembly rather than the board, and reporting to it. Independence is a condition of the work, and any material relationship with management is disclosed and dealt with before appointment, not after."},
+        {"type": "note", "t": "A practical governance rule: whoever decides does not execute and does not audit. Where decision, execution and oversight sit in one person, oversight becomes form without substance."}
+      ]
+    },
+    {
+      "h_ar": "الأوراق المالية",
+      "h_en": "Securities",
+      "ar": [
+        {"type": "h", "t": "١) الطرح والإفصاح"},
+        {"type": "p", "t": "طرح الأوراق للاكتتاب العام يمر بنشرة إصدار تُعتمد قبل الطرح، تحتوي على معلومات كافية عن المُصدر والنشاط والمخاطر والاستخدام المقصود للحصيلة. النشرة ليست دعاية، بل مستند مسؤولية."},
+        {"type": "h", "t": "٢) الإفصاح المستمر"},
+        {"type": "ul", "items": ["القوائم الدورية في مواعيدها.", "الأحداث الجوهرية فور حدوثها، ومنها تغير الإدارة أو فقد عميل رئيسي أو نزاع جوهري.", "تغيرات هيكل الملكية والمساهمين الرئيسيين.", "الإفصاح لا يُؤجل لأنه قد يؤثر في السعر، بل يُعلن لهذا السبب."]},
+        {"type": "h", "t": "٣) المعلومة الداخلية"},
+        {"type": "p", "t": "من يعلم معلومة جوهرية غير معلنة لا يجوز له التداول ولا إفشاؤها لغيره. التحريم يشمل من حصل عليها بحكم منصبه أو عمله، ويمتد إلى من تسربت إليه، لأن الضرر يقع على السوق لا على فرد بعينه."},
+        {"type": "h", "t": "٤) التلاعب في السوق"},
+        {"type": "p", "t": "العمليات المصطنعة ونشر معلومات مضللة والإجراءات التي تُعطي صورة كاذبة عن حجم التداول أو سعر الورقة كلها مخالفة، حتى لو لم يُحقق منها ربح. المعيار هو أثر السلوك على السوق لا نية الربح وحدها."},
+        {"type": "note", "t": "الاختبار السريع للمعلومة الجوهرية: هل يُتوقع أن يغيّر إعلانها سعر الورقة أو قرار المستثمر؟ إذا كان الجواب نعم فهي جوهرية، ولا يجوز استخدامها قبل الإعلان."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Offering and disclosure"},
+        {"type": "p", "t": "A public offering requires a prospectus approved before the offer, containing adequate information on the issuer, the activity, the risks and the intended use of proceeds. A prospectus is not advertising; it is a liability document."},
+        {"type": "h", "t": "2) Continuous disclosure"},
+        {"type": "ul", "items": ["Periodic statements within their deadlines.", "Material events as they occur, including a change of management, loss of a major customer or material litigation.", "Changes in ownership structure and major shareholders.", "Disclosure is not postponed because it may move the price; it is published for that very reason."]},
+        {"type": "h", "t": "3) Inside information"},
+        {"type": "p", "t": "A person who knows unpublished material information may not trade on it or pass it on. The prohibition covers those who obtain it by virtue of office or work, and extends to those it leaks to, because the harm falls on the market rather than on one individual."},
+        {"type": "h", "t": "4) Market manipulation"},
+        {"type": "p", "t": "Artificial transactions, misleading information and conduct that gives a false picture of trading volume or price are all breaches, even where no profit was made. The test is the conduct's effect on the market, not profit motive alone."},
+        {"type": "note", "t": "A quick test for materiality: would publishing this be expected to change the security's price or an investor's decision? If yes, it is material and cannot be used before publication."}
+      ]
+    },
+    {
+      "h_ar": "المسؤولية والحوكمة",
+      "h_en": "Duties and governance",
+      "ar": [
+        {"type": "h", "t": "١) واجب العناية وواجب الإخلاص"},
+        {"type": "ul", "items": ["العناية: بذل الجهد والمهارة المتوقعة من شخص في هذا الموقع، والاطلاع قبل القرار.", "الإخلاص: تقديم مصلحة الشركة على المصلحة الشخصية، وعدم استغلال المنصب لميزة.", "حسن النية وحده لا يكفي إذا لم يُبذل الجهد اللازم في الفحص والاطلاع."]},
+        {"type": "h", "t": "٢) تعارض المصالح"},
+        {"type": "p", "t": "يعالج بثلاث خطوات: الإفصاح الكامل، والامتناع عن التصويت، والحصول على موافقة الجهة المختصة عند اللزوم. المعاملة التي تُعقد دون هذه الخطوات قابلة للإبطال وللمساءلة حتى لو كانت بشروط عادلة."},
+        {"type": "h", "t": "٣) المسؤولية المدنية والجزائية"},
+        {"type": "p", "t": "المسؤولية المدنية تُصلح الضرر، والجزائية تُعاقب السلوك. وقد تجتمعان: قرار مخالف يضر بالشركة يُلزم بالتعويض، ويكون في الوقت نفسه مخالفة قانونية تستوجب العقوبة."},
+        {"type": "h", "t": "٤) دور المحاسب والمراجع"},
+        {"type": "p", "t": "المحاسب شاهد على صحة المستند، والمراجع شاهد على عدالة القوائم. وأي منهما يشارك في إخفاء معاملة مخالفة يتحول من شاهد إلى طرف، وتتغير مسؤوليته من مهنية إلى قانونية."},
+        {"type": "note", "t": "قاعدة الإفصاح عن التعارض: الإفصاح ليس إجراءً يُذكر في المحضر بعد الموافقة، بل شرط يسبق النقاش والتصويت. الإفصاح المتأخر لا يعالج التعارض، بل يوثقه."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Care and loyalty"},
+        {"type": "ul", "items": ["Care: the effort and skill expected of a person in that position, and being informed before deciding.", "Loyalty: the company's interest before personal interest, and no use of office for advantage.", "Good faith alone is not enough where the necessary effort to examine and be informed was not made."]},
+        {"type": "h", "t": "2) Conflicts of interest"},
+        {"type": "p", "t": "Handled in three steps: full disclosure, abstention from voting, and approval by the competent body where required. A transaction concluded without these steps is open to challenge and to liability even if its terms were fair."},
+        {"type": "h", "t": "3) Civil and criminal liability"},
+        {"type": "p", "t": "Civil liability repairs the damage and criminal liability punishes the conduct. They can coexist: a decision that harms the company creates an obligation to compensate and is at the same time a legal breach attracting penalty."},
+        {"type": "h", "t": "4) The accountant's and auditor's role"},
+        {"type": "p", "t": "The accountant witnesses that a document is accurate and the auditor witnesses that the statements are fair. Either one who participates in concealing a non-compliant transaction moves from witness to party, and liability shifts from professional to legal."},
+        {"type": "note", "t": "The disclosure rule for conflicts: disclosure is not a note recorded in the minutes after approval but a condition that precedes discussion and voting. Late disclosure does not cure the conflict; it records it."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "شركة مساهمة وافق مجلس إدارتها على بيع أصل بقيمة عادلة ٥٬٠٠٠٬٠٠٠ إلى شركة يملكها رئيس المجلس مقابل ٣٬٨٠٠٬٠٠٠، وصوّت رئيس المجلس على القرار دون إفصاح مسبق."},
+        {"type": "ul", "items": ["الفرق ١٬٢٠٠٬٠٠٠ ضرر مباشر على الشركة ومسؤولية على أعضاء المجلس الذين وافقوا.", "القرار معرض للإبطال لأن الإفصاح والامتناع عن التصويت شرطان، لا إجراء شكلي.", "الموافقة اللاحقة من الجمعية قد تعالج المسؤولية تجاه الشركة في الحدود التي يسمح بها القانون، ولا تُسقط المسؤولية الجزائية إن وُجدت.", "لو كان التصويت قد جرى بلا إفصاح عن الصلة، فالخلل في الإجراء نفسه لا في السعر فقط."]},
+        {"type": "p", "t": "وقبل الإعلان عن بيع أصل رئيسي، علم عضو مجلس بمعلومة جوهرية واشترى أسهمًا. المعلومة جوهرية لأن إعلانها يُتوقع أن يحرك السعر، والتداول عليها مخالفة مستقلة عن نتيجة الاستثمار، ولا يغيّر فيها أنه ربح أو خسر."},
+        {"type": "note", "t": "لو كانت الشركة المشترية طرفًا مستقلًا تمامًا والسعر مبررًا بدراسة تقييم معتمدة قبل القرار، لاختلفت النتيجة: لا تعارض، ولا مسؤولية، ولا إبطال. الحكم يتبع الوقائع والمستندات، لا الصفة وحدها."}
+      ],
+      "en": [
+        {"type": "p", "t": "A joint stock company's board approved selling an asset with a fair value of 5,000,000 to a company owned by the chairman for 3,800,000, and the chairman voted without prior disclosure."},
+        {"type": "ul", "items": ["The 1,200,000 difference is direct damage to the company and a liability for the members who approved it.", "The resolution is open to annulment because disclosure and abstention are conditions, not formalities.", "Later approval by the assembly may address liability towards the company within the limits the law allows, and does not extinguish criminal liability where it exists.", "Where voting proceeded without disclosing the relationship, the defect is in the procedure itself, not only in the price."]},
+        {"type": "p", "t": "Before a disposal of a major asset was announced, a board member learned material information and bought shares. The information is material because its publication would be expected to move the price, and trading on it is a breach independent of the investment outcome; whether it made a profit or a loss does not change that."},
+        {"type": "note", "t": "Had the buyer been fully independent and the price supported by a valuation approved before the decision, the outcome would differ: no conflict, no liability and no annulment. The judgment follows the facts and documents, not the title alone."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["الاعتقاد أن حسن النية يكفي لرفع المسؤولية عن قرار غير مدروس.", "إفصاح عضو المجلس عن تعارضه بعد التصويت بدلًا من قبله.", "اعتبار الجمعية العمومية العادية كافية لتعديل النظام الأساسي.", "تعيين المراجع من المجلس ثم الحديث عن استقلاله.", "تأجيل الإفصاح عن حدث جوهري لأنه قد يؤثر في السعر.", "الخلط بين المسؤولية المدنية والجزائية، والاكتفاء بالتعويض لإغلاق ملف مخالفة.", "اعتبار التداول بمعلومة داخلية مخالفة فقط إذا تحقق ربح."]},
+        {"type": "note", "t": "ثلاث كلمات تختصر هذا الجزء: صلاحية القرار، كفاية الإفصاح، انعدام التعارض. أي سؤال حوكمة يُختبر بهذه الثلاثة بالترتيب."}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Believing good faith alone removes liability for an uninformed decision.", "Disclosing a board member's conflict after the vote rather than before it.", "Treating an ordinary general assembly as sufficient to amend the constitution.", "Appointing the auditor through the board and then speaking of independence.", "Postponing disclosure of a material event because it may move the price.", "Confusing civil with criminal liability, and treating compensation as closing a breach file.", "Treating trading on inside information as a breach only where a profit was made."]},
+        {"type": "note", "t": "Three words summarise this area: validity of the resolution, adequacy of disclosure, absence of conflict. Any governance question is tested against them in that order."}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["الانفصال بين الملكية والإدارة هو أصل الحوكمة وسبب الحاجة إليها.", "الجمعية العمومية صاحبة السلطة، والمجلس مسؤول عن الاستراتيجية والرقابة.", "الإفصاح المستمر التزام، والمعلومة الجوهرية تُعلن قبل الاستخدام.", "التداول بمعلومة داخلية والتلاعب في السوق مخالفتان لا يشترط فيهما تحقق ربح.", "تعارض المصالح يُدار بالإفصاح والامتناع والموافقة المسبقة.", "المسؤولية المدنية والجزائية قد تجتمعان، والمراجع يُعين من الجمعية.", "أي تفصيل رسمي عن امتحانات الجمعية ورسومها يُراجع من esaa.org.eg."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["The separation of ownership and management is both the reason for governance and its subject.", "The assembly holds authority, and the board is responsible for strategy and oversight.", "Continuous disclosure is an obligation, and material information is published before use.", "Trading on inside information and market manipulation are breaches that do not require a profit.", "Conflicts are managed by disclosure, abstention and prior approval.", "Civil and criminal liability can coexist, and the auditor is appointed by the assembly.", "Any official detail about the association's exams and fees is checked on esaa.org.eg."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "قانون الشركات والأوراق المالية",
+    "sub": "سلطة الجمعية والمجلس، والإفصاح المستمر، والمعلومة الداخلية، وواجبات العناية والإخلاص.",
+    "tree": [
+      {"t": "الحكم", "kids": [{"t": "جمعية", "kids": ["عادية", "غير عادية", "نصاب"]}, {"t": "مجلس", "kids": ["استراتيجية", "رقابة", "مسؤولية تضامنية"]}, {"t": "أقلية", "kids": ["معلومة", "طعن", "دعوى"]}, {"t": "مراجع", "kids": ["تعيين من الجمعية", "استقلال"]}]},
+      {"t": "الأوراق المالية", "kids": [{"t": "طرح", "kids": ["نشرة", "موافقة"]}, {"t": "إفصاح", "kids": ["دوري", "فوري"]}, {"t": "داخلية", "kids": ["تحريم التداول", "الإفشاء"]}, {"t": "تلاعب", "kids": ["عمليات مصطنعة", "معلومات مضللة"]}]},
+      {"t": "المسؤولية", "kids": [{"t": "عناية", "kids": ["اطلاع", "جهد"]}, {"t": "إخلاص", "kids": ["مصلحة الشركة", "عدم استغلال"]}, {"t": "مدنية وجزائية", "kids": ["تعويض", "عقوبة"]}]}
+    ],
+    "mcq": [
+      {"q": "بيع أصل بقيمة عادلة ٥٬٠٠٠٬٠٠٠ بـ ٣٬٨٠٠٬٠٠٠ لشركة يملكها رئيس المجلس. الضرر المباشر:", "opts": ["٨٠٠٬٠٠٠", "١٬٢٠٠٬٠٠٠", "٣٬٨٠٠٬٠٠٠", "٥٬٠٠٠٬٠٠٠"], "a": 1, "why": "الفرق بين القيمة العادلة والسعر ١٬٢٠٠٬٠٠٠، وهو ضرر على الشركة ومسؤولية على من وافق."},
+      {"q": "الإفصاح عن تعارض المصالح يجب أن يسبق:", "opts": ["التنفيذ فقط", "النقاش والتصويت", "نشر القوائم", "انعقاد الجمعية التالية"], "a": 1, "why": "الإفصاح شرط يسبق النقاش والتصويت؛ الإفصاح المتأخر يوثق التعارض ولا يعالجه."},
+      {"q": "عضو مجلس صوّت في قرار يخصه دون إفصاح. القرار:", "opts": ["صحيح دائمًا", "معرض للإبطال وللمساءلة", "باطل بلا حاجة لدعوى", "يحتاج تصديقًا من المراجع"], "a": 1, "why": "الإفصاح والامتناع شرطان، وغيابهما يجعل القرار معرضًا للإبطال ويرتب المسؤولية."},
+      {"q": "تعديل النظام الأساسي يختص به:", "opts": ["الجمعية العمومية العادية", "الجمعية العمومية غير العادية", "مجلس الإدارة", "المراجع"], "a": 1, "why": "تعديل النظام الأساسي أو رأس المال أو الاندماج من اختصاص الجمعية غير العادية بأغلبية أعلى."},
+      {"q": "المراجع الخارجي يُعين بواسطة:", "opts": ["مجلس الإدارة", "الجمعية العمومية", "الإدارة التنفيذية", "الجهة الرقابية مباشرة"], "a": 1, "why": "التعيين من الجمعية يحفظ استقلال المراجع عن الإدارة التي يراجعها."},
+      {"q": "التداول بمعلومة جوهرية غير معلنة يُعد مخالفة:", "opts": ["فقط إذا تحقق ربح", "بغض النظر عن نتيجة التداول", "فقط إذا كان المتداول عضو مجلس", "فقط بعد الإعلان"], "a": 1, "why": "المعيار هو استغلال المعلومة قبل إعلانها، لا نتيجة الصفقة ولا الصفة وحدها."},
+      {"q": "الإفصاح عن حدث جوهري قد يؤثر في السعر:", "opts": ["يُؤجل حتى يستقر السعر", "يُعلن فورًا لهذا السبب", "يُبلغ المراجع فقط", "يُترك لتقدير المجلس بلا قيد"], "a": 1, "why": "الجوهرية هي سبب الإعلان لا سبب التأجيل؛ التأجيل يضر بالسوق ويعد مخالفة."},
+      {"q": "عضو مجلس اعترض على قرار وأثبت اعتراضه في المحضر:", "opts": ["يُسأل كغيره", "ينتفي عنه التضامن في حدود ما يقرره القانون", "يُعزل تلقائيًا", "لا أثر لاعتراضه"], "a": 1, "why": "إثبات الاعتراض في المحضر هو ما ينفي المسؤولية التضامنية عن القرار، ولهذا يُوثق لا يُذكر شفهيًا."},
+      {"q": "المسؤولية المدنية والجزائية في قرار مخالف:", "opts": ["متعارضتان", "قد تجتمعان", "الجزائية تُلغي المدنية", "المدنية تُلغي الجزائية"], "a": 1, "why": "التعويض يعالج الضرر والعقوبة تعالج السلوك، وقد يجتمعان في الواقعة نفسها."},
+      {"q": "التلاعب في السوق يشمل:", "opts": ["الشراء بسعر السوق", "العمليات المصطنعة ونشر معلومات مضللة", "البيع بخسارة", "الاحتفاظ بالورقة"], "a": 1, "why": "المعيار أثر السلوك على صورة السوق وحجم التداول، لا مجرد الربح أو الخسارة."},
+      {"q": "حماية حقوق الأقلية تخدم:", "opts": ["الأقلية وحدها", "سوقًا يستطيع فيه صغار المستثمرين المشاركة", "الإدارة", "الدائنين فقط"], "a": 1, "why": "الحماية شرط لثقة السوق، وليست تفضيلًا لطرف على آخر."},
+      {"q": "محاسب يصدر مستندًا يعلم أنه غير صحيح لمصلحة معاملة مخالفة:", "opts": ["لا مسؤولية عليه", "مسؤوليته مهنية فقط", "تتحول مسؤوليته إلى قانونية", "المسؤولية على الشركة وحدها"], "a": 2, "why": "المشاركة في إخفاء معاملة مخالفة تُخرج المحاسب من دور الشاهد إلى دور الطرف، وتغيّر نوع المسؤولية."}
+    ]
+  },
+  "en": {
+    "title": "Corporate and securities law",
+    "sub": "The authority of the assembly and board, continuous disclosure, inside information, and the duties of care and loyalty.",
+    "tree": [
+      {"t": "Governance", "kids": [{"t": "Assembly", "kids": ["Ordinary", "Extraordinary", "Quorum"]}, {"t": "Board", "kids": ["Strategy", "Oversight", "Joint liability"]}, {"t": "Minority", "kids": ["Information", "Challenge", "Action"]}, {"t": "Auditor", "kids": ["Appointed by assembly", "Independence"]}]},
+      {"t": "Securities", "kids": [{"t": "Offering", "kids": ["Prospectus", "Approval"]}, {"t": "Disclosure", "kids": ["Periodic", "Immediate"]}, {"t": "Inside information", "kids": ["Trading ban", "Passing on"]}, {"t": "Manipulation", "kids": ["Artificial trades", "Misleading information"]}]},
+      {"t": "Liability", "kids": [{"t": "Care", "kids": ["Information", "Effort"]}, {"t": "Loyalty", "kids": ["Company interest", "No exploitation"]}, {"t": "Civil and criminal", "kids": ["Compensation", "Penalty"]}]}
+    ],
+    "mcq": [
+      {"q": "An asset with fair value 5,000,000 sold for 3,800,000 to a company owned by the chairman. The direct damage is:", "opts": ["800,000", "1,200,000", "3,800,000", "5,000,000"], "a": 1, "why": "The difference between fair value and price is 1,200,000, which is damage to the company and liability for those who approved."},
+      {"q": "Disclosure of a conflict of interest must precede:", "opts": ["Execution only", "Discussion and voting", "Publication of the statements", "The next assembly"], "a": 1, "why": "Disclosure is a condition before discussion and voting; late disclosure records the conflict rather than curing it."},
+      {"q": "A board member votes on a matter affecting him without disclosure. The resolution is:", "opts": ["Always valid", "Open to annulment and to liability", "Void without any action", "Subject to auditor ratification"], "a": 1, "why": "Disclosure and abstention are conditions, and their absence exposes the resolution to annulment and creates liability."},
+      {"q": "Amending the constitution falls to:", "opts": ["The ordinary assembly", "The extraordinary assembly", "The board", "The auditor"], "a": 1, "why": "Amending the constitution, capital or a merger is reserved for the extraordinary assembly with a higher majority."},
+      {"q": "The external auditor is appointed by:", "opts": ["The board", "The general assembly", "Executive management", "The regulator directly"], "a": 1, "why": "Appointment by the assembly protects the auditor's independence from the management being audited."},
+      {"q": "Trading on unpublished material information is a breach:", "opts": ["Only if a profit was made", "Regardless of the trading outcome", "Only if the trader is a board member", "Only after publication"], "a": 1, "why": "The test is using the information before publication, not the result of the trade nor the person's title alone."},
+      {"q": "Disclosure of a material event that may move the price:", "opts": ["Is delayed until the price settles", "Is made immediately for that reason", "Is reported to the auditor only", "Is left to the board without limit"], "a": 1, "why": "Materiality is the reason to publish rather than to delay; delay harms the market and is a breach."},
+      {"q": "A board member who objects to a resolution and has it recorded in the minutes:", "opts": ["Is liable like the others", "Avoids joint liability within the limits the law sets", "Is automatically removed", "Has no effect"], "a": 1, "why": "Recording the objection is what removes joint liability, which is why it is documented rather than mentioned verbally."},
+      {"q": "Civil and criminal liability for a non-compliant resolution:", "opts": ["Are mutually exclusive", "Can coexist", "Criminal liability cancels civil", "Civil liability cancels criminal"], "a": 1, "why": "Compensation addresses the damage and penalty addresses the conduct, and both can attach to the same facts."},
+      {"q": "Market manipulation includes:", "opts": ["Buying at the market price", "Artificial transactions and misleading information", "Selling at a loss", "Holding the security"], "a": 1, "why": "The test is the conduct's effect on the market's appearance and volume, not merely profit or loss."},
+      {"q": "Protecting minority rights serves:", "opts": ["The minority alone", "A market in which small investors can participate", "Management", "Creditors only"], "a": 1, "why": "Protection is a condition for market confidence rather than a preference for one party."},
+      {"q": "An accountant issues a document he knows to be incorrect in support of a non-compliant transaction:", "opts": ["No liability", "Professional liability only", "Liability becomes legal", "Liability rests with the company alone"], "a": 2, "why": "Participating in concealment moves the accountant from witness to party and changes the nature of the liability."}
+    ]
+  }
+}
