@@ -1,0 +1,803 @@
+{
+ "slug": "es1-07",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "السياسات المحاسبية وتغييرها",
+   "Accounting policies and changes in them"
+  ],
+  [
+   "التقديرات المحاسبية",
+   "Accounting estimates"
+  ],
+  [
+   "تصحيح الأخطاء",
+   "Correcting errors"
+  ],
+  [
+   "الأصول المحتفظ بها للبيع والعمليات غير المستمرة",
+   "Assets held for sale and discontinued operations"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة أشياء تشبه بعضها في الشكل وتختلف في المعالجة، والامتحان يفصل بينها دائمًا: تغيير سياسة محاسبية، وتغيير تقدير محاسبي، وتصحيح خطأ. الأول والثالث بأثر رجعي، والثاني مستقبلي فقط."
+    },
+    {
+     "type": "p",
+     "t": "ومعها ملفان في نفس الفصل: أصل صار معروضًا للبيع فتُوقف إهلاكه ويُقاس بالأقل، وعملية صارت غير مستمرة فتُعرض منفصلة عن النشاط المستمر حتى يقرأ المستخدم الرقمين معًا."
+    },
+    {
+     "type": "note",
+     "t": "السؤال المفتاح: هل التغيير جاء لأن المعيار تغيّر أو لأن التقدير تغيّر؟ الأول سياسة، والثاني تقدير، والحكم يحدد إن كان الأثر رجعيًا أم لا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three things look alike and are treated differently, and the exam always separates them: a change in accounting policy, a change in accounting estimate, and the correction of an error. The first and third are retrospective; the second is prospective only."
+    },
+    {
+     "type": "p",
+     "t": "Two files sit in the same chapter: an asset that becomes held for sale, whose depreciation stops and which is measured at the lower amount, and an operation that becomes discontinued, presented separately from continuing activity."
+    },
+    {
+     "type": "note",
+     "t": "The key question: did the change come because the standard changed or because the estimate changed? The first is a policy and the second an estimate, and that decides whether the effect is retrospective."
+    }
+   ]
+  },
+  {
+   "h_ar": "السياسات المحاسبية وتغييرها",
+   "h_en": "Accounting policies and changes in them",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السياسة المحاسبية هي المبدأ أو الأساس أو القاعدة التي تختارها المنشأة في القياس والعرض. وتُغيَّر في حالتين فقط: أن يطلب معيار ذلك، أو أن يُنتج التغيير عرضًا أكثر ملاءمة وموثوقية للمعلومات."
+    },
+    {
+     "type": "calc",
+     "title": "كيف يُعالج تغيير السياسة",
+     "lines": [
+      [
+       "يُطبَّق بأثر رجعي كأن السياسة الجديدة مطبقة دائمًا",
+       "المبدأ"
+      ],
+      [
+       "تُعدَّل الأرصدة الافتتاحية والفترات المقارنة",
+       "التنفيذ"
+      ],
+      [
+       "يُعدَّل الرصيد الافتتاحي للأرباح المحتجزة",
+       "الأثر"
+      ],
+      [
+       "يُفصح عن السبب والأثر، وإن تعذر التحديد يُذكر",
+       "الإفصاح"
+      ],
+      [
+       "ما لا يمكن تحديد أثره رجعيًا يُطبَّق من بداية الفترة الحالية",
+       "الاستثناء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "تغيير السياسة ليس اختيارًا حرًا كل سنة. بلا سبب من المعيار أو من ملاءمة أعلى، التغيير مخالفة لا خيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An accounting policy is the principle, basis or rule the entity chooses for recognition, measurement and presentation. It changes in only two cases: a standard requires it, or the change produces information that is more relevant and reliable."
+    },
+    {
+     "type": "calc",
+     "title": "How a policy change is treated",
+     "lines": [
+      [
+       "Applied retrospectively as if the new policy had always applied",
+       "Principle"
+      ],
+      [
+       "Opening balances and comparatives are adjusted",
+       "Execution"
+      ],
+      [
+       "Opening retained earnings are adjusted",
+       "Effect"
+      ],
+      [
+       "The reason and the effect are disclosed, and any undeterminable effect is stated",
+       "Disclosure"
+      ],
+      [
+       "An effect that cannot be measured retrospectively is applied from the current period",
+       "Exception"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A policy change is not a free annual choice. Without a standard or a relevance argument, a change is a breach rather than an option."
+    }
+   ]
+  },
+  {
+   "h_ar": "التقديرات المحاسبية",
+   "h_en": "Accounting estimates",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقدير حكم مبني على أحدث معلومات متاحة: عمر الأصل، وخسائر الائتمان المتوقعة، ومخصص الضمانات، وقيمة المخزون القابلة للتحقق. وتغيّر التقدير نتيجة معلومة جديدة، لا تصحيحًا لخطأ سابق."
+    },
+    {
+     "type": "calc",
+     "title": "مثال على المعالجة المستقبلية",
+     "lines": [
+      [
+       "أصل بتكلفة ١٠٠ ألف وعمر مقدر ١٠ سنوات: الإهلاك ١٠ آلاف سنويًا",
+       "البداية"
+      ],
+      [
+       "بعد ٤ سنوات القيمة الدفترية ٦٠ ألفًا",
+       "الوضع"
+      ],
+      [
+       "تبيّن أن العمر الكلي ٨ سنوات لا ١٠",
+       "معلومة جديدة"
+      ],
+      [
+       "الباقي ٦٠ ألفًا على ٤ سنوات متبقية = ١٥ ألفًا سنويًا",
+       "المعالجة"
+      ],
+      [
+       "لا تُعاد السنوات الماضية، ويُفصح عن التغيير",
+       "القاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "العلامة الفاصلة: لو كان الرقم الصحيح معروفًا وقت إعداد القوائم فهو خطأ، ولو لم يكن معروفًا فهو تقدير. التقدير لا يُصحح رجعيًا أبدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An estimate is a judgement built on the latest information available: an asset life, expected credit losses, a warranty provision, the net realisable value of inventory. A change in estimate follows new information, not the correction of a past error."
+    },
+    {
+     "type": "calc",
+     "title": "An example of prospective treatment",
+     "lines": [
+      [
+       "An asset costing 100k with a ten-year life: depreciation of 10k a year",
+       "Start"
+      ],
+      [
+       "After four years the carrying amount is 60k",
+       "Position"
+      ],
+      [
+       "The total life turns out to be eight years, not ten",
+       "New information"
+      ],
+      [
+       "The remaining 60k is spread over four years, 15k a year",
+       "Treatment"
+      ],
+      [
+       "Earlier years are not recomputed and the change is disclosed",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The dividing line: if the right figure was knowable when the statements were prepared it is an error; if it was not, it is an estimate. An estimate is never corrected retrospectively."
+    }
+   ]
+  },
+  {
+   "h_ar": "تصحيح الأخطاء",
+   "h_en": "Correcting errors",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخطأ هو إغفال أو تحريف في القوائم، سواء كان حسابيًا أو في تطبيق سياسة أو في تفسير حقائق. ويُصحح بأثر رجعي بإعادة عرض الفترات المقارنة وتعديل الرصيد الافتتاحي، لأن القوائم المنشورة كانت خاطئة."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: مصروف رأسمالي سُجل مصروفًا",
+     "lines": [
+      [
+       "٢٠٢٤: آلة بـ١٠٠ ألف سُجلت مصروفًا كاملًا، والصحيح رسملتها وإهلاكها ٢٠٪",
+       "الخطأ"
+      ],
+      [
+       "أثر ٢٠٢٤: مصروف زائد ١٠٠ ألف ونقص إهلاك ٢٠ ألفًا = ربح أقل بـ٨٠ ألفًا",
+       "الأثر"
+      ],
+      [
+       "التصحيح: ربح ٢٠٢٤ أعلى ٨٠ ألفًا وأصل ٨٠ ألفًا في الميزانية",
+       "إعادة العرض"
+      ],
+      [
+       "٢٠٢٥: إهلاك إضافي ٢٠ ألفًا في الفترة الحالية",
+       "المتابعة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ويُفصح عن طبيعة الخطأ ومبلغ التصحيح لكل بند متأثر، وعن أثر التصحيح على الفترات السابقة إن كان جوهريًا. والخطأ غير الجوهري يمكن تصحيحه في الفترة الحالية مع الإفصاح."
+    },
+    {
+     "type": "note",
+     "t": "الأثر الرجعي لا يعني إعادة كتابة التاريخ بلا أثر: الرصيد الافتتاحي للأرباح المحتجزة يُعدَّل، والفترات المقارنة تُعرض من جديد، والإفصاح يشرح الفرق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An error is an omission or misstatement in the statements, whether arithmetic, in applying a policy or in interpreting facts. It is corrected retrospectively by restating comparatives and adjusting the opening balance, because the published statements were wrong."
+    },
+    {
+     "type": "calc",
+     "title": "Example: a capital item expensed",
+     "lines": [
+      [
+       "2024: a machine costing 100k was expensed in full, where capitalising and depreciating at 20% was right",
+       "The error"
+      ],
+      [
+       "Effect on 2024: expense higher by 100k and depreciation lower by 20k, so profit lower by 80k",
+       "The effect"
+      ],
+      [
+       "Correction: 2024 profit higher by 80k and an asset of 80k on the balance sheet",
+       "Restatement"
+      ],
+      [
+       "2025 carries an extra 20k of depreciation in the current period",
+       "Following year"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The nature of the error, the correction for each affected line and, where material, the effect on prior periods are disclosed. An immaterial error may be corrected in the current period with disclosure."
+    },
+    {
+     "type": "note",
+     "t": "Retrospective does not mean rewriting history without trace: opening retained earnings are adjusted, comparatives are restated and the disclosure explains the difference."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأصول المحتفظ بها للبيع والعمليات غير المستمرة",
+   "h_en": "Assets held for sale and discontinued operations",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأصل يُصنَّف محتفظًا به للبيع إذا كان متاحًا للبيع فورًا في حالته الحالية، والبيع محتمل جدًا خلال سنة، والإدارة ملتزمة بخطة البيع، والسعر معقول بالنسبة لقيمته العادلة."
+    },
+    {
+     "type": "calc",
+     "title": "القياس بعد التصنيف",
+     "lines": [
+      [
+       "يُقاس بالأقل من القيمة الدفترية والقيمة العادلة ناقص تكاليف البيع",
+       "القياس"
+      ],
+      [
+       "أي نقص يُحمَّل خسارة في الفترة",
+       "الخسارة"
+      ],
+      [
+       "يتوقف الإهلاك أو الإطفاء فور التصنيف",
+       "الإهلاك"
+      ],
+      [
+       "يُعرض منفصلًا في الميزانية",
+       "العرض"
+      ],
+      [
+       "إذا زالت الشروط يعود لتصنيفه السابق ويُعاد الإهلاك بأثر رجعي",
+       "التراجع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والعملية غير المستمرة هي مكوّن من النشاط استُبعد أو صُنّف كذلك، وتمثل خطًا رئيسيًا مستقلًا من العمل. وتُعرض نتيجتها بعد الضريبة في بند منفصل في قائمة الدخل، وتُعاد عرض الفترات المقارنة لتظهر على الأساس نفسه."
+    },
+    {
+     "type": "note",
+     "t": "الفرق العملي: توقف الإهلاك في المحتفظ به للبيع ليس ميزة، بل نتيجة أنه سيُباع. وإذا فشل البيع خلال سنة تُفحص الشروط من جديد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An asset is classified as held for sale when it is available for immediate sale in its present condition, the sale is highly probable within a year, management is committed to the plan, and the price is reasonable against fair value."
+    },
+    {
+     "type": "calc",
+     "title": "Measurement after classification",
+     "lines": [
+      [
+       "Measured at the lower of carrying amount and fair value less costs to sell",
+       "Measurement"
+      ],
+      [
+       "Any shortfall is charged as a loss in the period",
+       "Loss"
+      ],
+      [
+       "Depreciation or amortisation stops at classification",
+       "Depreciation"
+      ],
+      [
+       "Presented separately in the balance sheet",
+       "Presentation"
+      ],
+      [
+       "If the criteria lapse it returns to the earlier classification with depreciation resumed retrospectively",
+       "Reversal"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A discontinued operation is a component of the business that has been disposed of or classified as such and represents a separate major line of business. Its result is shown after tax in a separate line, and comparatives are restated on the same basis."
+    },
+    {
+     "type": "note",
+     "t": "The practical point: stopping depreciation on a held-for-sale asset is not a benefit but a consequence of the planned sale. If the sale fails within a year the criteria are reassessed."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الأثر الرجعي = تعديل الرصيد الافتتاحي + إعادة عرض المقارن",
+       "سياسة وخطأ"
+      ],
+      [
+       "الأثر المستقبلي = (القيمة الدفترية − المتبقية) ÷ العمر المتبقي",
+       "تقدير"
+      ],
+      [
+       "المحتفظ به للبيع = الأقل من القيمة الدفترية و(القيمة العادلة − تكاليف البيع)",
+       "قياس"
+      ],
+      [
+       "خسارة التصنيف = القيمة الدفترية − القيمة العادلة ناقص تكاليف البيع",
+       "خسارة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "تغيير السياسة رجعي، وتغيير التقدير مستقبلي، والخطأ رجعي",
+       "تمييز"
+      ],
+      [
+       "لا تغيير سياسة بلا معيار أو ملاءمة أعلى",
+       "قاعدة"
+      ],
+      [
+       "التقدير لا يُصحح رجعيًا",
+       "قاعدة"
+      ],
+      [
+       "المحتفظ به للبيع يتوقف إهلاكه",
+       "قاعدة"
+      ],
+      [
+       "العملية غير المستمرة تُعرض بعد الضريبة منفصلة",
+       "قاعدة"
+      ],
+      [
+       "الإفصاح عن الأثر في كل الحالات",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أربع معادلات وست قواعد. وأكثر ما يُسأل: التمييز بين الثلاثة، وتوقف الإهلاك عند التصنيف للبيع."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Retrospective effect = adjust the opening balance + restate comparatives",
+       "Policy and error"
+      ],
+      [
+       "Prospective effect = (carrying amount - residual) / remaining life",
+       "Estimate"
+      ],
+      [
+       "Held for sale = the lower of carrying amount and (fair value - costs to sell)",
+       "Measurement"
+      ],
+      [
+       "Classification loss = carrying amount - fair value less costs to sell",
+       "Loss"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A policy change is retrospective, an estimate prospective, an error retrospective",
+       "Distinction"
+      ],
+      [
+       "No policy change without a standard or greater relevance",
+       "Rule"
+      ],
+      [
+       "An estimate is never corrected retrospectively",
+       "Rule"
+      ],
+      [
+       "A held-for-sale asset stops being depreciated",
+       "Rule"
+      ],
+      [
+       "A discontinued operation is shown after tax and separately",
+       "Rule"
+      ],
+      [
+       "The effect is disclosed in every case",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Four formulas and six rules, and the questions turn on the three-way distinction and on stopping depreciation at classification."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المحاسبة المالية: السياسات والأخطاء والأصول المحتفظ بها للبيع",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — تغيير السياسة المحاسبية وتغيير التقدير وتصحيح الأخطاء، والأصول غير المتداولة المحتفظ بها لغرض البيع، والعمليات غير المستمرة (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "التمييز",
+    "kids": [
+     "سياسة",
+     "تقدير",
+     "خطأ"
+    ]
+   },
+   {
+    "t": "السياسة",
+    "kids": [
+     "سبب التغيير",
+     "رجعي",
+     "إفصاح"
+    ]
+   },
+   {
+    "t": "التقدير",
+    "kids": [
+     "عمر",
+     "مخصصات",
+     "مستقبلي"
+    ]
+   },
+   {
+    "t": "الأخطاء والتصنيف",
+    "kids": [
+     "إعادة عرض",
+     "محتفظ للبيع",
+     "غير مستمرة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "تغيير العمر الإنتاجي للأصل يُعالج:",
+    "opts": [
+     "مستقبلًا",
+     "بأثر رجعي",
+     "كخطأ جوهري",
+     "بإعادة عرض كل الفترات"
+    ],
+    "a": 0,
+    "why": "تغيير التقدير مستقبلي."
+   },
+   {
+    "q": "تغيير السياسة المحاسبية يُعالج:",
+    "opts": [
+     "بأثر رجعي",
+     "مستقبلًا",
+     "بلا إفصاح",
+     "بإلغاء المقارن"
+    ],
+    "a": 0,
+    "why": "يُعدَّل الرصيد الافتتاحي وتُعاد المقارنة."
+   },
+   {
+    "q": "مصروف رأسمالي ١٠٠ ألف سُجل مصروفًا وإهلاكه ٢٠٪. أثر الخطأ على ربح تلك السنة:",
+    "opts": [
+     "أقل بـ٨٠ ألفًا",
+     "أقل بـ١٠٠ ألف",
+     "أعلى بـ٢٠ ألفًا",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "مصروف زائد ١٠٠ ونقص إهلاك ٢٠ = ربح أقل ٨٠."
+   },
+   {
+    "q": "يُسمح بتغيير السياسة المحاسبية إذا:",
+    "opts": [
+     "طلب معيار ذلك أو زادت الملاءمة",
+     "أراد المدير تحسين الربح",
+     "تغير المحاسب",
+     "تغيرت السنة المالية"
+    ],
+    "a": 0,
+    "why": "السببان المقرران: نص معيار أو عرض أكثر ملاءمة وموثوقية."
+   },
+   {
+    "q": "الأصل المصنف محتفظًا به للبيع:",
+    "opts": [
+     "يتوقف إهلاكه",
+     "يستمر إهلاكه",
+     "يُهلَك مضاعفًا",
+     "يُشطب فورًا"
+    ],
+    "a": 0,
+    "why": "سيُباع لا يُستخدم، فيتوقف الإهلاك."
+   },
+   {
+    "q": "قياس المحتفظ به للبيع:",
+    "opts": [
+     "الأقل من القيمة الدفترية والقيمة العادلة ناقص تكاليف البيع",
+     "التكلفة التاريخية",
+     "القيمة الاسمية",
+     "الأعلى من الاثنين"
+    ],
+    "a": 0,
+    "why": "القياس بالأقل من الاثنين."
+   },
+   {
+    "q": "قيمة دفترية ٣٠٠ ألف وقيمة عادلة ناقص تكاليف البيع ٢٧٠. خسارة التصنيف:",
+    "opts": [
+     "٣٠ ألفًا",
+     "صفر",
+     "٥٧٠ ألفًا",
+     "٢٧٠ ألفًا"
+    ],
+    "a": 0,
+    "why": "٣٠٠ − ٢٧٠ = ٣٠ ألفًا."
+   },
+   {
+    "q": "العملية غير المستمرة تُعرض في قائمة الدخل:",
+    "opts": [
+     "بندًا منفصلًا بعد الضريبة",
+     "داخل الإيرادات",
+     "داخل مصاريف البيع",
+     "في الميزانية فقط"
+    ],
+    "a": 0,
+    "why": "تُعرض منفصلة بعد الضريبة مع إعادة عرض المقارن."
+   },
+   {
+    "q": "إذا زالت شروط التصنيف كمحتفظ به للبيع:",
+    "opts": [
+     "يعود لتصنيفه السابق ويُعاد الإهلاك بأثر رجعي",
+     "يبقى كما هو",
+     "يُشطب",
+     "يُباع إجباريًا"
+    ],
+    "a": 0,
+    "why": "العودة للتصنيف السابق مع استئناف الإهلاك."
+   },
+   {
+    "q": "الخطأ غير الجوهري:",
+    "opts": [
+     "يمكن تصحيحه في الفترة الحالية مع الإفصاح",
+     "يُهمل دائمًا",
+     "يُصحح بإعادة عرض كل الفترات",
+     "لا يُفصح عنه"
+    ],
+    "a": 0,
+    "why": "الأثر الجوهري وحده يفرض إعادة العرض الكاملة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial accounting: policies, errors and assets held for sale",
+  "sub": "Intermediate level, financial accounting - changes in accounting policy and estimate, correcting errors, non-current assets held for sale, and discontinued operations (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "The distinction",
+    "kids": [
+     "Policy",
+     "Estimate",
+     "Error"
+    ]
+   },
+   {
+    "t": "Policy",
+    "kids": [
+     "Reason",
+     "Retrospective",
+     "Disclosure"
+    ]
+   },
+   {
+    "t": "Estimate",
+    "kids": [
+     "Life",
+     "Provisions",
+     "Prospective"
+    ]
+   },
+   {
+    "t": "Errors and classification",
+    "kids": [
+     "Restatement",
+     "Held for sale",
+     "Discontinued"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A change in the estimated useful life is treated:",
+    "opts": [
+     "prospectively",
+     "retrospectively",
+     "as a material error",
+     "by restating all periods"
+    ],
+    "a": 0,
+    "why": "A change in estimate is prospective."
+   },
+   {
+    "q": "A change in accounting policy is treated:",
+    "opts": [
+     "retrospectively",
+     "prospectively",
+     "without disclosure",
+     "by dropping comparatives"
+    ],
+    "a": 0,
+    "why": "The opening balance is adjusted and comparatives restated."
+   },
+   {
+    "q": "A 100k capital item expensed, depreciated at 20%. Effect on that year profit:",
+    "opts": [
+     "lower by 80k",
+     "lower by 100k",
+     "higher by 20k",
+     "no effect"
+    ],
+    "a": 0,
+    "why": "Extra expense 100 less missing depreciation 20 gives profit lower by 80k."
+   },
+   {
+    "q": "A policy may be changed when:",
+    "opts": [
+     "a standard requires it or relevance improves",
+     "the manager wants a better profit",
+     "the accountant changes",
+     "the year end changes"
+    ],
+    "a": 0,
+    "why": "A standard or more relevant, reliable information."
+   },
+   {
+    "q": "An asset classified as held for sale:",
+    "opts": [
+     "stops being depreciated",
+     "keeps being depreciated",
+     "is depreciated twice",
+     "is written off at once"
+    ],
+    "a": 0,
+    "why": "It will be sold rather than used, so depreciation stops."
+   },
+   {
+    "q": "Measurement of a held-for-sale asset:",
+    "opts": [
+     "the lower of carrying amount and fair value less costs to sell",
+     "historical cost",
+     "nominal value",
+     "the higher of the two"
+    ],
+    "a": 0,
+    "why": "Measured at the lower of the two amounts."
+   },
+   {
+    "q": "Carrying amount 300k and fair value less costs to sell 270k. The classification loss:",
+    "opts": [
+     "30k",
+     "zero",
+     "570k",
+     "270k"
+    ],
+    "a": 0,
+    "why": "300 - 270 = 30k."
+   },
+   {
+    "q": "A discontinued operation is presented in the income statement:",
+    "opts": [
+     "as a separate line after tax",
+     "inside revenue",
+     "inside selling costs",
+     "only in the balance sheet"
+    ],
+    "a": 0,
+    "why": "Shown separately after tax with comparatives restated."
+   },
+   {
+    "q": "If the held-for-sale criteria lapse:",
+    "opts": [
+     "the asset returns to its previous classification and depreciation resumes retrospectively",
+     "it stays as it is",
+     "it is written off",
+     "it must be sold"
+    ],
+    "a": 0,
+    "why": "It goes back to the earlier classification with depreciation resumed."
+   },
+   {
+    "q": "An immaterial error:",
+    "opts": [
+     "may be corrected in the current period with disclosure",
+     "is always ignored",
+     "requires full restatement",
+     "needs no disclosure"
+    ],
+    "a": 0,
+    "why": "Only a material effect forces full restatement."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية: السياسات المحاسبية والتغييرات في التقديرات المحاسبية والأخطاء، والأصول غير المتداولة المحتفظ بها لغرض البيع والعمليات غير المستمرة. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/mohasba-maliah.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, financial accounting: accounting policies, changes in accounting estimates and errors; non-current assets held for sale and discontinued operations. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/mohasba-maliah.pdf - explanations and examples are our own."
+}
