@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "مقارنة أشكال الشركات: الجدول الحاسم",
+   "h_en": "Comparing company forms: the decisive table",
+   "ar": [
+    {"type": "p", "t": "معظم أسئلة القانون التجاري تُحل بسؤال واحد أولًا: ما شكل الشركة؟ لأن الشكل يحدد مسؤولية الشريك، وما يُعرض في القوائم، وما يجب الإفصاح عنه. والجدول التالي يُقرأ أفقيًا: كل صف يخص خاصية، وكل عمود شكل قانوني."},
+    {"type": "table", "title": "أشكال الشركات ومقارنة الخصائص", "head": ["الخاصية", "تضامن", "توصية بسيطة", "ذات مسؤولية محدودة", "مساهمة"], "rows": [["مسؤولية الشريك", "غير محدودة للمتضامن", "غير محدودة للمتضامن ومحدودة للموصي", "محدودة بالحصة", "محدودة بقيمة السهم"], ["الاعتبار الشخصي", "غالب", "غالب", "متوسط", "ضعيف"], ["تداول الحصص", "مقيّد", "مقيّد للمتضامن", "مقيّد بموافقة", "حر في البورصة إن كانت مقيدة"], ["رأس المال", "لا حد أدنى عادة", "لا حد أدنى عادة", "محدد في العقد", "مقسم إلى أسهم متساوية"], ["الإدارة", "كل الشريك المتضامن", "المتضامنون", "المديرون", "مجلس إدارة"], ["الإفصاح", "أقل", "أقل", "متوسط", "الأعلى"]]},
+    {"type": "h", "t": "كيف يُقرأ هذا الجدول في الامتحان"},
+    {"type": "ul", "items": ["سؤال عن مسؤولية دائن تجاه شريك: ابحث عن الشكل أولًا، فإن كان من شركات الأموال توقف عند حد الحصة.", "سؤال عن صحة تصرف: انظر إلى سلطة المدير وحدود الغرض، لا إلى نية الشريك.", "سؤال عن إفصاح: شركات الأموال تُفصح أكثر لأن جمهورها أوسع، ولأن فصل الملكية عن الإدارة يخلق حاجة رقابية."]},
+    {"type": "note", "t": "الشكل القانوني لا يغيّر الأرقام في قائمة الدخل، لكنه يغيّر من يتحمل الخسارة ومن يجب أن يُفصح له. ولهذا يُسأل عنه قبل أي حساب."}
+   ],
+   "en": [
+    {"type": "p", "t": "Most commercial law questions are settled by one question first: what is the company form? The form fixes the partner's liability, what appears in the statements and what must be disclosed. The table is read across: each row is a characteristic and each column a legal form."},
+    {"type": "table", "title": "Company forms compared", "head": ["Characteristic", "General partnership", "Simple limited partnership", "Limited liability company", "Joint stock company"], "rows": [["Partner liability", "Unlimited for the general partner", "Unlimited for the general partner, limited for the limited partner", "Limited to the contribution", "Limited to the share value"], ["Personal consideration", "Dominant", "Dominant", "Moderate", "Weak"], ["Transfer of interests", "Restricted", "Restricted for the general partner", "Restricted by approval", "Free on the exchange where listed"], ["Capital", "Usually no minimum", "Usually no minimum", "Fixed in the constitution", "Divided into equal shares"], ["Management", "Every general partner", "The general partners", "The managers", "A board"], ["Disclosure", "Least", "Least", "Moderate", "Most"]]},
+    {"type": "h", "t": "How to read the table in an exam"},
+    {"type": "ul", "items": ["A question about a creditor's claim against a partner: identify the form first, and stop at the contribution limit in a capital company.", "A question about the validity of an act: look at the manager's authority and the limits of the objects, not the partner's intention.", "A question about disclosure: capital companies disclose more because their public is wider and because separated ownership creates a supervisory need."]},
+    {"type": "note", "t": "The legal form does not change the figures in profit or loss, but it changes who bears the loss and who must be told. That is why it is asked before any computation."}
+   ]
+  },
+  {
+   "h_ar": "حساب الضرر والمسؤولية بالأرقام",
+   "h_en": "Quantifying damage and liability",
+   "ar": [
+    {"type": "p", "t": "القانون التجاري لا يُقاس بالأرقام كالمحاسبة، لكن أثره المالي يُقاس. وفي كل حالة تعاقدية أو شركاتية، السؤال هو: ما مقدار الضرر؟ ومن يتحمله؟ والإجابة تُبنى على المقارنة بين ما حدث وما كان يجب أن يحدث."},
+    {"type": "calc", "title": "بيع أصل بأقل من قيمته العادلة", "lines": [["القيمة العادلة للأصل", "٥٬٠٠٠٬٠٠٠"], ["سعر البيع لشركة يملكها رئيس المجلس", "٣٬٨٠٠٬٠٠٠"], ["الضرر المباشر على الشركة", "١٬٢٠٠٬٠٠٠"], ["مسؤولية أعضاء المجلس الذين وافقوا", "تضامنية في حدود القانون"], ["المعاملة", "قابلة للإبطال لغياب الإفصاح والامتناع"]]},
+    {"type": "calc", "title": "تعويض عن تأخر تنفيذ", "lines": [["قيمة العقد", "٥٠٠٬٠٠٠"], ["الخسارة الفعلية المثبتة", "٤٠٬٠٠٠"], ["المكسب الفائت المثبت", "٢٥٬٠٠٠"], ["إجمالي التعويض = ٤٠٬٠٠٠ + ٢٥٬٠٠٠", "٦٥٬٠٠٠"], ["شرط جزائي متفق عليه ٢٥٬٠٠٠ لكل شهر تأخير ولمدة شهرين", "٥٠٬٠٠٠ (يخضع لرقابة القاضي)"]]},
+    {"type": "calc", "title": "توزيع الخسارة بين الشركاء", "lines": [["خسارة الشركة", "٣٠٠٬٠٠٠"], ["شركة تضامن: الشريك المتضامن مسؤول في أمواله الشخصية", "لا حد للحصة"], ["شركة ذات مسؤولية محدودة: حصة الشريك ٤٠٪ من رأس مال ١٬٠٠٠٬٠٠٠", "حد المسؤولية ٤٠٠٬٠٠٠"], ["المبلغ الذي يتحمله الشريك في شركة الأموال", "حتى ٤٠٠٬٠٠٠ لا أكثر"]]},
+    {"type": "table", "title": "من يتحمل ماذا", "head": ["الواقعة", "المسؤول", "الأساس"], "rows": [["قرار مجلس مخالف", "الأعضاء الموافقون", "تضامن ما لم يُثبت الاعتراض في المحضر"], ["تأخر مورد", "المورد", "الإخلال بالتنفيذ"], ["إخفاء معاملة مخالفة", "المحاسب والمراجع المشاركان", "الخروج من دور الشاهد إلى الطرف"], ["استغلال معلومة داخلية", "المتداول", "تحريم التداول قبل الإعلان"]]},
+    {"type": "note", "t": "في كل حالة: حدد الواقعة، ثم المسؤول، ثم الأساس القانوني، ثم مقدار الضرر. أربع خطوات تُحوّل الإجابة من رأي إلى تحليل."}
+   ],
+   "en": [
+    {"type": "p", "t": "Commercial law is not measured in figures like accounting, but its financial effect is. In every contractual or corporate case the questions are: how much is the damage, and who bears it? The answer rests on comparing what happened with what should have happened."},
+    {"type": "calc", "title": "Selling an asset below fair value", "lines": [["Fair value of the asset", "5,000,000"], ["Sale price to a company owned by the chairman", "3,800,000"], ["Direct damage to the company", "1,200,000"], ["Liability of the board members who approved", "Joint within the limits of the law"], ["The transaction", "Open to annulment for want of disclosure and abstention"]]},
+    {"type": "calc", "title": "Compensation for late performance", "lines": [["Contract value", "500,000"], ["Proven actual loss", "40,000"], ["Proven lost profit", "25,000"], ["Total compensation = 40,000 + 25,000", "65,000"], ["Liquidated damages of 25,000 per month for two months", "50,000 (subject to review)"]]},
+    {"type": "calc", "title": "Allocating a loss among partners", "lines": [["Company loss", "300,000"], ["General partnership: the general partner is liable out of personal assets", "No contribution limit"], ["Limited liability company: a 40% holder of 1,000,000 capital", "Liability limit 400,000"], ["The amount borne in a capital company", "Up to 400,000 and no more"]]},
+    {"type": "table", "title": "Who bears what", "head": ["Event", "Responsible party", "Basis"], "rows": [["A non-compliant board resolution", "The members who approved", "Joint liability unless an objection is recorded"], ["Supplier delay", "The supplier", "Breach of performance"], ["Concealing a non-compliant transaction", "The participating accountant and auditor", "Moving from witness to party"], ["Trading on inside information", "The trader", "Prohibition before publication"]]},
+    {"type": "note", "t": "In every case: identify the event, then the responsible party, then the legal basis, then the damage. Four steps turn an answer from an opinion into analysis."}
+   ]
+  },
+  {
+   "h_ar": "القواعد الجامعة",
+   "h_en": "The governing rules",
+   "ar": [
+    {"type": "calc", "title": "قواعد العقد", "lines": [["العقد = إيجاب + قبول متطابقان", "الانعقاد"], ["التعديل الجوهري في الرد = إيجاب جديد", "قاعدة"], ["الفسخ يحتاج طلبًا أو اتفاقًا ولا يقع تلقائيًا", "قاعدة"], ["التعويض = خسارة فعلية + مكسب فائت", "قياس"]]},
+    {"type": "calc", "title": "قواعد الشركة", "lines": [["الشخصية المعنوية تُكتسب بالقيد", "قاعدة"], ["مسؤولية الشريك في شركات الأموال محدودة بالحصة", "قاعدة"], ["لا توزيع أرباح يمس رأس المال المقرر", "قاعدة"], ["تصرف المدير يُلزم الشركة في حدود السلطة وحسن نية الغير", "قاعدة"]]},
+    {"type": "calc", "title": "قواعد السجل والدفاتر", "lines": [["البيانات غير المقيدة لا تُحتج بها على الغير", "قاعدة"], ["الدفاتر منتظمة ومحفوظة لمدة يحددها القانون", "قاعدة"], ["الفاتورة الصحيحة أساس الخصم وإثبات المصروف", "قاعدة"]]},
+    {"type": "note", "t": "هذه القواعد لا تُحفظ كجُمل، بل تُحفظ كأسئلة: هل تطابق الإيجاب والقبول؟ هل الشركة ذات مسؤولية محدودة؟ هل البيانات مقيدة؟ ثلاث إجابات تُغلق معظم الحالات."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Contract rules", "lines": [["Contract = matching offer and acceptance", "Formation"], ["A material change in the reply = a new offer", "Rule"], ["Termination needs a demand or agreement and is not automatic", "Rule"], ["Compensation = actual loss + lost profit", "Measurement"]]},
+    {"type": "calc", "title": "Company rules", "lines": [["Legal personality is acquired by registration", "Rule"], ["A shareholder's liability in a capital company is limited to the contribution", "Rule"], ["No distribution may erode the stated capital", "Rule"], ["A manager's act binds the company within authority and good faith of the third party", "Rule"]]},
+    {"type": "calc", "title": "Register and records rules", "lines": [["Unregistered particulars cannot be asserted against third parties", "Rule"], ["Books are kept regularly for the period the law sets", "Rule"], ["A valid invoice is the basis of deduction and of evidencing an expense", "Rule"]]},
+    {"type": "note", "t": "Do not memorise these rules as sentences but as questions: do offer and acceptance match, is the company a capital company, and are the particulars registered? Three answers close most cases."}
+   ]
+  }
+ ]
+}
