@@ -1,0 +1,987 @@
+{
+ "slug": "es1-11",
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التخطيط وخطة المراجعة",
+   "Planning and the audit plan"
+  ],
+  [
+   "فهم المنشأة وتقييم المخاطر",
+   "Understanding the entity and assessing risk"
+  ],
+  [
+   "الاستجابة للمخاطر",
+   "Responding to the assessed risks"
+  ],
+  [
+   "مراجعة بنود الأصول",
+   "Auditing asset items"
+  ],
+  [
+   "مراجعة الالتزامات وحقوق الملكية والإيراد",
+   "Auditing liabilities, equity and revenue"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المراجعة تُبنى من أعلى إلى أسفل: تخطيط يحدد أين الخطر، ثم فهم للمنشأة ورقابتها، ثم تقييم لمخاطر التحريف، ثم إجراءات موجهة إلى تلك المخاطر. وبلا هذا الترتيب تصبح الإجراءات جهدًا بلا وجهة."
+    },
+    {
+     "type": "p",
+     "t": "وبعده يأتي الفحص بندًا بندًا: لكل بند في القوائم تأكيدات يجب تغطيتها (الوجود، الحقوق، التقييم، الاكتمال، العرض)، ولكل تأكيد إجراء يناسبه."
+    },
+    {
+     "type": "note",
+     "t": "سلسلة الفصل: خطة ← فهم ← خطر ← استجابة ← إجراء على بند. وأي قفز من الخطة إلى البند بلا تقييم خطر يُنتج مراجعة شكلية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An audit is built top down: planning that locates the risk, then understanding the entity and its controls, then an assessment of the risk of misstatement, then procedures aimed at those risks. Without that order the work becomes effort without direction."
+    },
+    {
+     "type": "p",
+     "t": "Then comes the item-by-item work: each statement line carries assertions to be covered, existence, rights, valuation, completeness and presentation, and each assertion has a procedure that fits it."
+    },
+    {
+     "type": "note",
+     "t": "The chain: plan, understand, assess risk, respond, then test the item. Jumping from the plan to the item without a risk assessment produces a cosmetic audit."
+    }
+   ]
+  },
+  {
+   "h_ar": "التخطيط وخطة المراجعة",
+   "h_en": "Planning and the audit plan",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التخطيط يبدأ بأنشطة مبدئية: قبول العميل والاستمرار معه، والاتفاق على شروط التكليف، وتكوين الفريق. ثم تُوضع الاستراتيجية العامة (النطاق والتوقيت والاتجاه) وتُترجم إلى خطة تفصيلية بطبيعة الإجراءات وتوقيتها ومداها."
+    },
+    {
+     "type": "table",
+     "title": "مكونات التخطيط",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "ما يشمله",
+       "الأثر"
+      ],
+      [
+       "الاستراتيجية العامة",
+       "خصائص المهمة والأهداف والتوقيت والموارد",
+       "تحدد اتجاه المراجعة"
+      ],
+      [
+       "الخطة التفصيلية",
+       "طبيعة وتوقيت ومدى الإجراءات",
+       "تترجم الاستراتيجية إلى عمل"
+      ],
+      [
+       "الأهمية النسبية",
+       "تُحدد في التخطيط وتُراجع",
+       "تحدد حجم الاختبار"
+      ],
+      [
+       "التوجيه والإشراف",
+       "توزيع العمل وفحصه",
+       "يضمن الجودة"
+      ],
+      [
+       "تحديث الخطة",
+       "عند تغير المخاطر أو المعلومات",
+       "يمنع خطة قديمة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتخطيط ليس خطوة تُنجز مرة: يُحدَّث كلما ظهرت معلومة جديدة تغيّر تقييم الخطر. والخطة التي لا تتغير دليل على أن الفريق لا يقرأ ما يجده."
+    },
+    {
+     "type": "note",
+     "t": "قبول العميل خطوة قبل التخطيط: إذا كانت النزاهة أو الاستقلالية موضع شك، لا يصح التخطيط لمهمة لا يجب قبولها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Planning starts with preliminary work: client acceptance and continuance, agreeing the engagement terms, and staffing the team. Then the overall strategy sets scope, timing and direction, and is translated into a detailed plan of the nature, timing and extent of procedures."
+    },
+    {
+     "type": "table",
+     "title": "Components of planning",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "What it covers",
+       "Effect"
+      ],
+      [
+       "Overall strategy",
+       "Engagement characteristics, objectives, timing, resources",
+       "Sets the direction"
+      ],
+      [
+       "Detailed plan",
+       "Nature, timing and extent of procedures",
+       "Turns strategy into work"
+      ],
+      [
+       "Materiality",
+       "Set in planning and reviewed",
+       "Sets the size of testing"
+      ],
+      [
+       "Direction and supervision",
+       "Allocating and reviewing work",
+       "Protects quality"
+      ],
+      [
+       "Updating the plan",
+       "When risk or information changes",
+       "Prevents a stale plan"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Planning is not a one-time step: it is updated whenever new information changes the risk assessment. A plan that never changes shows the team is not reading what it finds."
+    },
+    {
+     "type": "note",
+     "t": "Client acceptance comes before planning: where integrity or independence is in doubt, planning an engagement that should be declined is wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "فهم المنشأة وتقييم المخاطر",
+   "h_en": "Understanding the entity and assessing risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "فهم المنشأة يغطي خمسة جوانب: العوامل الصناعية والتنظيمية والخارجية، وطبيعة المنشأة وسياساتها المحاسبية، وأهدافها واستراتيجياتها ومخاطر نشاطها، وقياس أدائها المالي، ورقابتها الداخلية بمكوناتها الخمسة."
+    },
+    {
+     "type": "table",
+     "title": "مكونات الرقابة الداخلية",
+     "head": "",
+     "rows": [
+      [
+       "المكوّن",
+       "معناه",
+       "مثال"
+      ],
+      [
+       "بيئة الرقابة",
+       "الثقافة والالتزام والنزاهة",
+       "إشراف مجلس فعال"
+      ],
+      [
+       "تقييم المخاطر",
+       "عملية تحديد المخاطر وإدارتها",
+       "سجل مخاطر محدث"
+      ],
+      [
+       "نظام المعلومات",
+       "توليد المعلومات وتسجيلها",
+       "نظام محاسبي موثق"
+      ],
+      [
+       "أنشطة الرقابة",
+       "ضوابط تمنع أو تكشف الخطأ",
+       "فصل المهام والاعتمادات"
+      ],
+      [
+       "المتابعة",
+       "فحص الضوابط وتصحيحها",
+       "مراجعة داخلية دورية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ويُقيَّم الخطر على مستويين: مستوى القوائم ككل (خطر التجاوز الإداري وخطر البيئة العامة)، ومستوى التأكيد لكل بند. والتقييم يحدد طبيعة الإجراءات ومداها وتوقيتها."
+    },
+    {
+     "type": "note",
+     "t": "الخطر المهم هو الذي يتطلب اعتبارًا خاصًا في المراجعة، وأشهره خطر تجاوز الإدارة للرقابة، وهو موجود في كل مهمة بلا استثناء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Understanding the entity covers five areas: industry, regulatory and external factors; the entity nature and its accounting policies; its objectives, strategies and business risks; the measurement of its financial performance; and its internal control across five components."
+    },
+    {
+     "type": "table",
+     "title": "Internal control components",
+     "head": "",
+     "rows": [
+      [
+       "Component",
+       "Meaning",
+       "Example"
+      ],
+      [
+       "Control environment",
+       "Culture, commitment and integrity",
+       "Active board oversight"
+      ],
+      [
+       "Risk assessment",
+       "Identifying and managing risk",
+       "A current risk register"
+      ],
+      [
+       "Information system",
+       "Generating and recording information",
+       "A documented accounting system"
+      ],
+      [
+       "Control activities",
+       "Controls that prevent or detect error",
+       "Segregation of duties and approvals"
+      ],
+      [
+       "Monitoring",
+       "Checking controls and fixing them",
+       "Periodic internal review"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Risk is assessed at two levels: the financial statement level, covering management override and the general environment, and the assertion level for each item. The assessment sets the nature, extent and timing of procedures."
+    },
+    {
+     "type": "note",
+     "t": "A significant risk needs special attention, and the best known is management override of controls, present in every engagement."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستجابة للمخاطر",
+   "h_en": "Responding to the assessed risks",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستجابة تكون على مستويين: استجابة عامة على مستوى القوائم (زيادة الشك المهني، تعيين خبراء، تغيير توقيت الإجراءات، إشراف أكبر)، واستجابة محددة لكل تأكيد (إجراءات جوهرية أو اختبار ضوابط)."
+    },
+    {
+     "type": "table",
+     "title": "قاعدة القرار",
+     "head": "",
+     "rows": [
+      [
+       "حالة الرقابة",
+       "الاستجابة الممكنة",
+       "ملاحظة"
+      ],
+      [
+       "ضوابط فعالة",
+       "الاعتماد عليها مع اختبارها",
+       "لا اعتماد بلا اختبار"
+      ],
+      [
+       "ضوابط ضعيفة",
+       "إجراءات جوهرية أوسع",
+       "الاعتماد على المستندات"
+      ],
+      [
+       "خطر مهم",
+       "إجراءات جوهرية على البند",
+       "لا يكفي التحليل وحده"
+      ],
+      [
+       "خطر تجاوز الإدارة",
+       "اختبار القيود والتقديرات",
+       "إجراء إلزامي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والإجراءات الجوهرية نوعان: اختبار تفاصيل (فحص مستندات، مصادقات، جرد)، وإجراءات تحليلية. والاثنان يُستخدمان معًا بحسب طبيعة البند ومخاطره."
+    },
+    {
+     "type": "note",
+     "t": "إذا اعتمد المراجع على ضوابط داخلية، فعليه اختبارها. الاعتماد على ضوابط غير مختبرة خطأ يبطل الاستنتاج كله."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The response works at two levels: a general response at the statement level, such as more scepticism, specialists, changed timing and closer supervision, and a specific response per assertion, either substantive work or a test of controls."
+    },
+    {
+     "type": "table",
+     "title": "The decision rule",
+     "head": "",
+     "rows": [
+      [
+       "Control position",
+       "Possible response",
+       "Note"
+      ],
+      [
+       "Effective controls",
+       "Rely on them after testing",
+       "No reliance without a test"
+      ],
+      [
+       "Weak controls",
+       "Wider substantive work",
+       "Rely on documents"
+      ],
+      [
+       "A significant risk",
+       "Substantive work on the item",
+       "Analytical work alone is not enough"
+      ],
+      [
+       "Management override risk",
+       "Test journals and estimates",
+       "A mandatory procedure"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Substantive work has two forms: tests of detail, such as documents, confirmations and counts, and analytical procedures. Both are used according to the item and its risk."
+    },
+    {
+     "type": "note",
+     "t": "Where the auditor relies on internal controls, they must be tested. Reliance on untested controls invalidates the conclusion."
+    }
+   ]
+  },
+  {
+   "h_ar": "مراجعة بنود الأصول",
+   "h_en": "Auditing asset items",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لكل بند تأكيدات، ولكل تأكيد إجراء. والأصول تُسأل عن الوجود (هل هي موجودة فعلًا؟)، والحقوق (هل تملكها المنشأة؟)، والتقييم (هل قيمتها صحيحة؟)، والاكتمال (هل سُجلت كلها؟)."
+    },
+    {
+     "type": "table",
+     "title": "أمثلة على الربط",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "التأكيد الأخطر",
+       "الإجراء الأساسي"
+      ],
+      [
+       "النقد",
+       "الوجود والملكية",
+       "مصادقة بنكية ومطابقة كشف"
+      ],
+      [
+       "العملاء",
+       "الوجود والتقييم",
+       "مصادقة وفحص التحصيل اللاحق"
+      ],
+      [
+       "المخزون",
+       "الوجود والتقييم",
+       "جرد فعلي وفحص التكلفة وصافي القيمة"
+      ],
+      [
+       "أصول ثابتة",
+       "الوجود والتقييم",
+       "معاينة ومستندات الملكية والإهلاك"
+      ],
+      [
+       "استثمارات",
+       "التقييم والحقوق",
+       "مصادقة وتقييم مستقل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمخزون هو البند الذي يجمع أصعب ثلاثة: الوجود (يُشاهد)، والتقييم (الأقل بين التكلفة وصافي القيمة القابلة للتحقق)، والاكتمال (بضاعة في الطريق أو عند الغير). ولهذا يُسأل عنه كثيرًا."
+    },
+    {
+     "type": "note",
+     "t": "في الجرد الفعلي: الحضور إلزامي عند أهمية المخزون، والهدف ليس العدّ بل ملاحظة إجراءات العدّ واختبارها واكتشاف البضاعة القديمة أو التالفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every item carries assertions and every assertion a procedure. Assets are asked about existence, whether the item is there; rights, whether the entity owns it; valuation, whether the amount is right; and completeness, whether all of it is recorded."
+    },
+    {
+     "type": "table",
+     "title": "Examples of the link",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "The critical assertion",
+       "The core procedure"
+      ],
+      [
+       "Cash",
+       "Existence and ownership",
+       "Bank confirmation and reconciliation"
+      ],
+      [
+       "Receivables",
+       "Existence and valuation",
+       "Confirmation and later collection"
+      ],
+      [
+       "Inventory",
+       "Existence and valuation",
+       "Physical count, cost and net realisable value"
+      ],
+      [
+       "Fixed assets",
+       "Existence and valuation",
+       "Inspection, title and depreciation"
+      ],
+      [
+       "Investments",
+       "Valuation and rights",
+       "Confirmation and independent valuation"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Inventory combines the three hardest: existence, seen; valuation, the lower of cost and net realisable value; and completeness, goods in transit or held by others."
+    },
+    {
+     "type": "note",
+     "t": "At a physical count: attendance is required where inventory is material, and the aim is observing and testing the counting procedures and spotting old or damaged stock."
+    }
+   ]
+  },
+  {
+   "h_ar": "مراجعة الالتزامات وحقوق الملكية والإيراد",
+   "h_en": "Auditing liabilities, equity and revenue",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الالتزامات لها خطر معاكس للأصول: الخطر الأول هو الاكتمال (التزام لم يُسجل)، ولهذا تُفحص المستندات اللاحقة والمراسلات مع الموردين والتعهدات غير المسجلة، لا الأرصدة المسجلة وحدها."
+    },
+    {
+     "type": "table",
+     "title": "خطر كل بند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "الخطر الأساسي",
+       "الإجراء"
+      ],
+      [
+       "الدائنون",
+       "الاكتمال",
+       "فحص مدفوعات لاحقة ومصادقات موردين"
+      ],
+      [
+       "القروض",
+       "الاكتمال والتقييم",
+       "مصادقة بنكية وفحص اتفاقية القرض"
+      ],
+      [
+       "المخصصات",
+       "التقييم",
+       "فحص الأساس والتقدير"
+      ],
+      [
+       "حقوق الملكية",
+       "العرض والدقة",
+       "قرارات الجمعية وسجلات الأسهم"
+      ],
+      [
+       "الإيراد",
+       "الوجود والقطع",
+       "مستندات البيع وشروط التسليم والمرتجعات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والإيراد أكثر بند يُسأل عنه لأن الاعتراف به مرتبط بشروط العقد: متى انتقلت السيطرة؟ وهل البيع بإمكانية إرجاع؟ وهل هناك ترتيبات جانبية تغيّر الجوهر؟"
+    },
+    {
+     "type": "note",
+     "t": "خطر الإيراد مفترض في كل مهمة: لا يُفترض عدم وجود تحريف في الاعتراف بالإيراد، بل يُفترض وجوده ويُختبر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Liabilities carry the opposite risk to assets: the main risk is completeness, an unrecorded liability, so later documents, supplier correspondence and unrecorded commitments are examined rather than recorded balances alone."
+    },
+    {
+     "type": "table",
+     "title": "The risk of each item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Main risk",
+       "Procedure"
+      ],
+      [
+       "Payables",
+       "Completeness",
+       "Later payments and supplier confirmations"
+      ],
+      [
+       "Loans",
+       "Completeness and valuation",
+       "Bank confirmation and the loan agreement"
+      ],
+      [
+       "Provisions",
+       "Valuation",
+       "Test the basis and the estimate"
+      ],
+      [
+       "Equity",
+       "Presentation and accuracy",
+       "Assembly resolutions and share records"
+      ],
+      [
+       "Revenue",
+       "Existence and cut-off",
+       "Sales documents, delivery terms and returns"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Revenue is the most examined item because recognition turns on the contract: when did control transfer, is the sale returnable, and do side arrangements change the substance?"
+    },
+    {
+     "type": "note",
+     "t": "Revenue risk is presumed in every engagement: not assumed absent, but assumed present and tested."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد الفصل",
+     "lines": [
+      [
+       "الترتيب: خطة، فهم، خطر، استجابة، بند",
+       "تسلسل"
+      ],
+      [
+       "الاعتماد على الضوابط يفرض اختبارها",
+       "قاعدة"
+      ],
+      [
+       "خطر تجاوز الإدارة في كل مهمة",
+       "قاعدة"
+      ],
+      [
+       "خطر الإيراد مفترض ولا يُستبعد",
+       "قاعدة"
+      ],
+      [
+       "الالتزامات خطرها الاكتمال والأصول خطرها الوجود",
+       "تمييز"
+      ],
+      [
+       "الجرد الفعلي إلزامي عند أهمية المخزون",
+       "قاعدة"
+      ],
+      [
+       "الخطة تُحدَّث عند تغير المخاطر",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سبع قواعد بلا معادلات: الفصل عن تسلسل العمل وربط التأكيدات بالإجراءات، وهو أكثر ما يُسأل في المراجعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules of the chapter",
+     "lines": [
+      [
+       "The order is plan, understand, assess, respond, test",
+       "Sequence"
+      ],
+      [
+       "Reliance on controls requires testing them",
+       "Rule"
+      ],
+      [
+       "Management override risk exists in every engagement",
+       "Rule"
+      ],
+      [
+       "Revenue risk is presumed and never excluded",
+       "Rule"
+      ],
+      [
+       "Liabilities risk completeness and assets risk existence",
+       "Distinction"
+      ],
+      [
+       "A physical count is required where inventory is material",
+       "Rule"
+      ],
+      [
+       "The plan is updated when risk changes",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Seven rules and no arithmetic: the chapter is the sequence of work and linking assertions to procedures."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المراجعة: التخطيط وتقييم المخاطر ومراجعة البنود",
+  "sub": "المستوى المتوسط · مادة المراجعة — التخطيط والاستراتيجية والخطة التفصيلية، وفهم المنشأة ومكونات الرقابة الخمسة، وتقييم المخاطر والاستجابة لها، ومراجعة بنود الأصول والالتزامات وحقوق الملكية والإيراد (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "التخطيط",
+    "kids": [
+     "قبول العميل",
+     "الاستراتيجية",
+     "الخطة التفصيلية",
+     "الأهمية"
+    ]
+   },
+   {
+    "t": "الفهم",
+    "kids": [
+     "الصناعة",
+     "المنشأة",
+     "الرقابة الخمسة",
+     "الأداء"
+    ]
+   },
+   {
+    "t": "الخطر",
+    "kids": [
+     "مستوى القوائم",
+     "مستوى التأكيد",
+     "خطر مهم",
+     "تجاوز الإدارة"
+    ]
+   },
+   {
+    "t": "الاستجابة والبنود",
+    "kids": [
+     "ضوابط أو جوهرية",
+     "أصول",
+     "التزامات",
+     "إيراد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الترتيب الصحيح لعمل المراجعة:",
+    "opts": [
+     "تخطيط، فهم، تقييم خطر، استجابة، إجراءات",
+     "إجراءات، تخطيط، تقرير",
+     "فهم، تقرير، تخطيط",
+     "استجابة، فهم، تخطيط"
+    ],
+    "a": 0,
+    "why": "التسلسل من الخطة إلى الإجراء على البند."
+   },
+   {
+    "q": "الاعتماد على الضوابط الداخلية:",
+    "opts": [
+     "يفرض اختبارها",
+     "لا يحتاج اختبارًا",
+     "يكفي فيه الاستفسار",
+     "يُفوض للعميل"
+    ],
+    "a": 0,
+    "why": "لا اعتماد على ضوابط غير مختبرة."
+   },
+   {
+    "q": "خطر تجاوز الإدارة للرقابة:",
+    "opts": [
+     "موجود في كل مهمة",
+     "يظهر في الشركات الكبيرة فقط",
+     "يُستبعد إذا كانت الرقابة قوية",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "خطر مفترض ويُختبر بالقيود والتقديرات."
+   },
+   {
+    "q": "الخطر الأساسي في الالتزامات:",
+    "opts": [
+     "الاكتمال",
+     "الوجود",
+     "الحقوق",
+     "العرض"
+    ],
+    "a": 0,
+    "why": "التزام لم يُسجل هو الخطر الأول."
+   },
+   {
+    "q": "الخطر الأساسي في الأصول:",
+    "opts": [
+     "الوجود والتقييم",
+     "الاكتمال فقط",
+     "العرض فقط",
+     "لا خطر"
+    ],
+    "a": 0,
+    "why": "الأصول تُسأل عن وجودها وتقييمها وحقوقها."
+   },
+   {
+    "q": "حضور الجرد الفعلي للمخزون:",
+    "opts": [
+     "إلزامي عند أهمية المخزون",
+     "اختياري دائمًا",
+     "ممنوع",
+     "بديل عنه المصادقة"
+    ],
+    "a": 0,
+    "why": "الحضور مطلوب عند الأهمية لملاحظة الإجراءات واختبارها."
+   },
+   {
+    "q": "خطر الاعتراف بالإيراد:",
+    "opts": [
+     "مفترض في كل مهمة",
+     "يُستبعد إن كانت الرقابة قوية",
+     "يظهر في الشركات الصغيرة فقط",
+     "يُحدد بعد المراجعة"
+    ],
+    "a": 0,
+    "why": "يُفترض وجوده ويُختبر."
+   },
+   {
+    "q": "مكونات الرقابة الداخلية:",
+    "opts": [
+     "بيئة الرقابة وتقييم المخاطر والمعلومات وأنشطة الرقابة والمتابعة",
+     "خمسة أنواع من الضوابط المالية",
+     "الجرد والمصادقة والتحليل والتقرير",
+     "التخطيط والتنفيذ والتقرير"
+    ],
+    "a": 0,
+    "why": "المكونات الخمسة المقررة."
+   },
+   {
+    "q": "الإجراءات الجوهرية تشمل:",
+    "opts": [
+     "اختبار تفاصيل وإجراءات تحليلية",
+     "اختبار ضوابط فقط",
+     "استفسار فقط",
+     "مراجعة مستندات الإدارة فقط"
+    ],
+    "a": 0,
+    "why": "نوعان: تفاصيل وتحليلية."
+   },
+   {
+    "q": "خطة المراجعة:",
+    "opts": [
+     "تُحدَّث عند تغير المخاطر أو المعلومات",
+     "تُثبَّت بعد التخطيط",
+     "تُكتب بعد التنفيذ",
+     "لا تُوثَّق"
+    ],
+    "a": 0,
+    "why": "التخطيط مستمر ويُحدَّث مع المعلومات الجديدة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Auditing: planning, risk assessment and testing the items",
+  "sub": "Intermediate level, auditing - planning and the detailed plan, understanding the entity and the five control components, risk assessment and response, and testing asset, liability, equity and revenue items (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Planning",
+    "kids": [
+     "Acceptance",
+     "Strategy",
+     "Detailed plan",
+     "Materiality"
+    ]
+   },
+   {
+    "t": "Understanding",
+    "kids": [
+     "Industry",
+     "The entity",
+     "Five control components",
+     "Performance"
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     "Statement level",
+     "Assertion level",
+     "Significant",
+     "Override"
+    ]
+   },
+   {
+    "t": "Response and items",
+    "kids": [
+     "Controls or substantive",
+     "Assets",
+     "Liabilities",
+     "Revenue"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The correct order of audit work:",
+    "opts": [
+     "plan, understand, assess risk, respond, procedures",
+     "procedures, plan, report",
+     "understand, report, plan",
+     "respond, understand, plan"
+    ],
+    "a": 0,
+    "why": "The sequence runs from the plan to the item work."
+   },
+   {
+    "q": "Reliance on internal controls:",
+    "opts": [
+     "requires testing them",
+     "needs no testing",
+     "is satisfied by inquiry",
+     "is left to the client"
+    ],
+    "a": 0,
+    "why": "No reliance on untested controls."
+   },
+   {
+    "q": "Management override risk:",
+    "opts": [
+     "exists in every engagement",
+     "appears only in large companies",
+     "is excluded when controls are strong",
+     "is ignored"
+    ],
+    "a": 0,
+    "why": "Presumed in every engagement and tested."
+   },
+   {
+    "q": "The main risk for liabilities:",
+    "opts": [
+     "completeness",
+     "existence",
+     "rights",
+     "presentation"
+    ],
+    "a": 0,
+    "why": "An unrecorded liability is the first risk."
+   },
+   {
+    "q": "The main risk for assets:",
+    "opts": [
+     "existence and valuation",
+     "completeness only",
+     "presentation only",
+     "no risk"
+    ],
+    "a": 0,
+    "why": "Assets are asked about existence, valuation and rights."
+   },
+   {
+    "q": "Attending the physical inventory count:",
+    "opts": [
+     "is required where inventory is material",
+     "is always optional",
+     "is prohibited",
+     "is replaced by confirmation"
+    ],
+    "a": 0,
+    "why": "Required where material, to observe and test procedures."
+   },
+   {
+    "q": "Revenue recognition risk:",
+    "opts": [
+     "is presumed in every engagement",
+     "is excluded when controls are strong",
+     "appears only in small companies",
+     "is set after the audit"
+    ],
+    "a": 0,
+    "why": "Presumed present and tested."
+   },
+   {
+    "q": "Internal control components:",
+    "opts": [
+     "control environment, risk assessment, information, control activities, monitoring",
+     "five kinds of financial control",
+     "count, confirmation, analysis, report",
+     "plan, execute, report"
+    ],
+    "a": 0,
+    "why": "The five components of the framework."
+   },
+   {
+    "q": "Substantive procedures include:",
+    "opts": [
+     "tests of detail and analytical procedures",
+     "tests of controls only",
+     "inquiry only",
+     "review of management documents only"
+    ],
+    "a": 0,
+    "why": "Two forms: detail and analytical."
+   },
+   {
+    "q": "The audit plan:",
+    "opts": [
+     "is updated when risk or information changes",
+     "is frozen after planning",
+     "is written after fieldwork",
+     "is not documented"
+    ],
+    "a": 0,
+    "why": "Planning is continuous."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة: تخطيط عملية مراجعة القوائم المالية، وتفهم المنشأة وبيئتها وتقييم مخاطر التحريف الهام، وإجراءات المراقب لمواجهة المخاطر التي تم تقييمها، ومراجعة بنود القوائم المالية. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing: planning an audit of financial statements, understanding the entity and assessing the risks of material misstatement, the auditor responses to assessed risks, and auditing the statement items. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf - explanations and examples are our own."
+}
