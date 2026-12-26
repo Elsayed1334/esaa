@@ -6,7 +6,8 @@ PARTS = [
    {'k':'A','ar':'المحاسبة المالية','en':'Financial accounting','pct':'—','topics':[
      ('es1-01','المحاسبة المالية: القوائم والإطار','Financial accounting: statements and framework'),
      ('es1-06','المحاسبة المالية: الأصول طويلة الأجل والاضمحلال','Financial accounting: long-term assets and impairment'),
-     ('es1-07','المحاسبة المالية: السياسات والأخطاء والأصول المحتفظ بها للبيع','Financial accounting: policies, errors and assets held for sale')]},
+     ('es1-07','المحاسبة المالية: السياسات والأخطاء والأصول المحتفظ بها للبيع','Financial accounting: policies, errors and assets held for sale'),
+     ('es1-08','المحاسبة المالية: القوائم المالية المجمعة','Financial accounting: consolidated financial statements')]},
    {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
      ('es1-02','المراجعة: الإطار والأدلة والتقرير','Auditing: framework, evidence and the report')]},
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[

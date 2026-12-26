@@ -1,0 +1,781 @@
+{
+ "slug": "es1-08",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "خطوات التوحيد",
+   "The consolidation steps"
+  ],
+  [
+   "حقوق الأقلية",
+   "Non-controlling interest"
+  ],
+  [
+   "الشهرة من تجميع الأعمال",
+   "Goodwill from a business combination"
+  ],
+  [
+   "التوزيعات والأطراف ذات العلاقة",
+   "Dividends and related parties"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القوائم المجمعة تعرض الأم وشركاتها التابعة ككيان اقتصادي واحد، لا كشركات منفصلة. والسبب أن المستخدم يريد أن يرى ما تملكه المجموعة وما تدين به للخارج، لا معاملات بين شركاتها."
+    },
+    {
+     "type": "p",
+     "t": "والأساس ليس نسبة الملكية وحدها، بل السيطرة: القدرة على توجيه الأنشطة ذات الأثر على العوائد. ومن يسيطر يُجمّع، حتى لو ملك أقل من النصف إذا كانت له سيطرة فعلية."
+    },
+    {
+     "type": "note",
+     "t": "التوحيد ليس جمعًا: هو دمج ثم إلغاء. جمع البنود بلا إلغاء المعاملات الداخلية يُنتج قوائم مضخمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Consolidated statements present a parent and its subsidiaries as one economic entity rather than separate companies, because the reader wants to see what the group owns and owes to the outside, not the transactions between its companies."
+    },
+    {
+     "type": "p",
+     "t": "The basis is control, not the ownership percentage alone: the power to direct the activities that affect returns. Whoever controls consolidates, even below half the shares where control is effective."
+    },
+    {
+     "type": "note",
+     "t": "Consolidation is not addition: it is combination then elimination. Adding the lines without eliminating intra-group transactions produces inflated statements."
+    }
+   ]
+  },
+  {
+   "h_ar": "خطوات التوحيد",
+   "h_en": "The consolidation steps",
+   "ar": [
+    {
+     "type": "p",
+     "t": "خمس خطوات بالترتيب: اجمع البنود المتشابهة، ألغِ الاستثمار في التابعة مقابل حقوق ملكيتها، ألغِ المعاملات والأرصدة الداخلية، اعترف بحقوق الأقلية، ثم اعترف بالشهرة أو بمكسب شراء بمبلغ أقل من القيمة العادلة."
+    },
+    {
+     "type": "calc",
+     "title": "الخطوات",
+     "lines": [
+      [
+       "١) جمع الأصول والالتزامات والإيرادات والمصروفات",
+       "دمج"
+      ],
+      [
+       "٢) إلغاء الاستثمار مقابل حصة الأم من حقوق الملكية",
+       "إلغاء"
+      ],
+      [
+       "٣) إلغاء المبيعات والأرصدة والأرباح الداخلية",
+       "إلغاء"
+      ],
+      [
+       "٤) إظهار حقوق الأقلية في حقوق الملكية والنتيجة",
+       "أقلية"
+      ],
+      [
+       "٥) إثبات الشهرة أو مكسب الشراء المفضّل",
+       "شهرة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإلغاء الأرباح الداخلية هو أدق خطوة: بضاعة بيعت من التابعة للأم وما زالت في مخزون الأم تُلغى منها ومن ربح المجموعة، لأن المجموعة لم تبعها لطرف خارجي بعد."
+    },
+    {
+     "type": "note",
+     "t": "ترتيب الخطوات ليس شكلًا: إلغاء الاستثمار قبل حساب الأقلية يُنتج رقمًا صحيحًا، والعكس يُنتج شهرة وأقلية خاطئتين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Five steps in order: combine like items, eliminate the investment against the subsidiary equity, eliminate intra-group transactions and balances, recognise non-controlling interest, then recognise goodwill or a gain on a bargain purchase."
+    },
+    {
+     "type": "calc",
+     "title": "The steps",
+     "lines": [
+      [
+       "1) Add assets, liabilities, income and expenses",
+       "Combine"
+      ],
+      [
+       "2) Eliminate the investment against the parent share of equity",
+       "Eliminate"
+      ],
+      [
+       "3) Eliminate intra-group sales, balances and profits",
+       "Eliminate"
+      ],
+      [
+       "4) Present non-controlling interest in equity and in the result",
+       "Minority"
+      ],
+      [
+       "5) Recognise goodwill or a gain on a bargain purchase",
+       "Goodwill"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Eliminating intra-group profit is the sharpest step: goods sold by the subsidiary to the parent and still in the parent inventory are removed from inventory and from group profit, because the group has not sold them outside yet."
+    },
+    {
+     "type": "note",
+     "t": "The order matters: eliminating the investment before computing the minority interest gives the right figure, and reversing it gives a wrong goodwill and a wrong minority."
+    }
+   ]
+  },
+  {
+   "h_ar": "حقوق الأقلية",
+   "h_en": "Non-controlling interest",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حقوق الأقلية هي حصة المساهمين الآخرين في صافي أصول التابعة وفي نتيجتها. وتُعرض داخل حقوق الملكية منفصلة عن حقوق ملكية الأم، لأنها ليست دينًا وليست ملكًا للأم."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: الأم تملك ٨٠٪ من تابعة صافي أصولها العادلة ٩٠٠ ألف",
+     "lines": [
+      [
+       "طريقة نسبية: ٢٠٪ × ٩٠٠ = ١٨٠ ألفًا",
+       "القياس"
+      ],
+      [
+       "وبالقيمة العادلة للأقلية ٢٠٠ ألفًا تُقاس بالكامل",
+       "الطريقة الثانية"
+      ],
+      [
+       "الفرق يظهر في نصيب الأقلية من الشهرة",
+       "الأثر"
+      ],
+      [
+       "تُعرض الأقلية داخل حقوق الملكية",
+       "العرض"
+      ],
+      [
+       "حصة الأقلية من الربح تُعرض بعد ربح المجموعة",
+       "النتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي طريقة القياس النسبية تُقاس الأقلية بحصتها من صافي الأصول العادلة: ٢٠٪ × ٩٠٠ = ١٨٠ ألفًا. وفي طريقة القياس الكامل تُقاس بالقيمة العادلة للأقلية كما تُقاس في عملية الشراء، فيزيد نصيب الشهرة المنسوب إليها."
+    },
+    {
+     "type": "note",
+     "t": "الأقلية ليست مصروفًا ولا دينًا: هي جزء من حقوق الملكية، وحصتها من نتيجة السنة تُعرض بعد الربح كتوزيع للنتيجة لا كخصم مصروفي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Non-controlling interest is the other shareholders share of the subsidiary net assets and result. It sits within equity, separate from the parent shareholders equity, because it is neither a liability nor the parents property."
+    },
+    {
+     "type": "calc",
+     "title": "Example: the parent owns 80% of a subsidiary whose fair value net assets are 900k",
+     "lines": [
+      [
+       "طريقة نسبية: ٢٠٪ × ٩٠٠ = ١٨٠ ألفًا",
+       "Proportionate"
+      ],
+      [
+       "وبالقيمة العادلة للأقلية ٢٠٠ ألفًا تُقاس بالكامل",
+       "Full goodwill"
+      ],
+      [
+       "الفرق يظهر في نصيب الأقلية من الشهرة",
+       "Effect"
+      ],
+      [
+       "تُعرض الأقلية داخل حقوق الملكية",
+       "Presentation"
+      ],
+      [
+       "حصة الأقلية من الربح تُعرض بعد ربح المجموعة",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Under the proportionate method the minority is measured at its share of fair value net assets, 20% x 900 = 180k. Under the full method it is measured at fair value as in the business combination, which adds its share of goodwill."
+    },
+    {
+     "type": "note",
+     "t": "Minority interest is not an expense and not a liability: it is part of equity, and its share of the year result is presented after group profit as an allocation rather than an expense."
+    }
+   ]
+  },
+  {
+   "h_ar": "الشهرة من تجميع الأعمال",
+   "h_en": "Goodwill from a business combination",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشهرة هي الزيادة في مقابل الشراء عن حصة المشتري في صافي الأصول العادلة. وتُعترف أصلًا يُختبر للاضمحلال، ولا تُطفأ، ولا تُعترف الشهرة المتولدة داخليًا."
+    },
+    {
+     "type": "calc",
+     "title": "حساب الشهرة بطريقتين",
+     "lines": [
+      [
+       "المقابل ٨٠٠ ألف مقابل ٨٠٪ من صافي أصول عادلة ٩٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "الطريقة النسبية: ٨٠٠ − (٨٠٪ × ٩٠٠) = ٨٠ ألفًا شهرة",
+       "نسبي"
+      ],
+      [
+       "القيمة العادلة للأقلية ٢٠٠ ألف: (٨٠٠ + ٢٠٠) − ٩٠٠ = ١٠٠ ألف شهرة",
+       "كامل"
+      ],
+      [
+       "لو كان المقابل ٦٨٠ ألفًا: (٨٠٪ × ٩٠٠) − ٦٨٠ = ٤٠ ألفًا مكسب شراء",
+       "مفضّل"
+      ],
+      [
+       "مكسب الشراء يُعترف في الأرباح بعد مراجعة القياس",
+       "معالجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الشهرة ليست أصلًا يُستهلك، بل أصل يُختبر. وتراجع أداء التابعة لا يُطفئ الشهرة تدريجيًا بل يُختبر وقد يُسجل اضمحلالًا كاملًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Goodwill is the excess of the consideration over the acquirer share of fair value net assets. It is recognised as an asset tested for impairment, never amortised, and internally generated goodwill is never recognised."
+    },
+    {
+     "type": "calc",
+     "title": "Goodwill under the two methods",
+     "lines": [
+      [
+       "Consideration 800k for 80% of fair value net assets of 900k",
+       "Data"
+      ],
+      [
+       "Proportionate: 800 - (80% x 900) = 80k of goodwill",
+       "Proportionate"
+      ],
+      [
+       "With minority fair value of 200k: (800 + 200) - 900 = 100k",
+       "Full"
+      ],
+      [
+       "If the consideration were 680k: (80% x 900) - 680 = 40k bargain gain",
+       "Bargain"
+      ],
+      [
+       "A bargain gain is recognised in profit after remeasuring the amounts",
+       "Treatment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Goodwill is not an asset that is consumed but one that is tested. A decline in the subsidiary performance does not amortise it gradually; it triggers a test that may write it off."
+    }
+   ]
+  },
+  {
+   "h_ar": "التوزيعات والأطراف ذات العلاقة",
+   "h_en": "Dividends and related parties",
+   "ar": [
+    {
+     "type": "p",
+     "t": "توزيعات أرباح التابعة على الأم تُلغى بالكامل عند التوحيد لأنها حركة داخل المجموعة. أما الجزء المدفوع لمساهمي الأقلية فيُعرض توزيعًا للأرباح من نصيبهم ويقلل حقوق الأقلية."
+    },
+    {
+     "type": "p",
+     "t": "والأطراف ذات العلاقة تُفصح عن معاملاتها وأرصدتها حتى لو لم تُلغَ، لأن المستخدم يحتاج أن يعرف أن جزءًا من النشاط تم مع جهة ليست طرفًا مستقلًا. والإفصاح يشمل طبيعة العلاقة ونوع المعاملة ومبلغها والأرصدة القائمة."
+    },
+    {
+     "type": "note",
+     "t": "معياران في ذهنك: ما هو داخل المجموعة يُلغى، وما هو مع طرف ذي علاقة خارج المجموعة يُفصح عنه ولا يُلغى. الخلط بينهما يُخفي معلومة أو يضخم رقمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Dividends from a subsidiary to the parent are eliminated in full on consolidation because they are a movement inside the group. The part paid to minority shareholders is presented as a distribution of their share and reduces the minority interest."
+    },
+    {
+     "type": "p",
+     "t": "Related party transactions and balances are disclosed even when not eliminated, because the reader must know that part of the activity was with a party that is not independent. Disclosure covers the nature of the relationship, the type of transaction, its amount and the balances outstanding."
+    },
+    {
+     "type": "note",
+     "t": "Two rules to keep apart: what is inside the group is eliminated, and what is with an outside related party is disclosed and not eliminated. Confusing them hides information or inflates a figure."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "حقوق الأقلية = نسبة الأقلية × صافي الأصول العادلة (نسبي)",
+       "قياس"
+      ],
+      [
+       "الشهرة = المقابل − (نسبة الأم × صافي الأصول العادلة)",
+       "نسبي"
+      ],
+      [
+       "الشهرة (كامل) = (المقابل + القيمة العادلة للأقلية) − صافي الأصول العادلة",
+       "كامل"
+      ],
+      [
+       "مكسب الشراء = (نسبة الأم × صافي الأصول) − المقابل",
+       "مفضّل"
+      ],
+      [
+       "صافي أصول التابعة العادلة = صافي الأصول الدفترية ± تسويات القيمة العادلة",
+       "أساس"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "السيطرة أساس التوحيد لا نسبة الملكية وحدها",
+       "قاعدة"
+      ],
+      [
+       "الدمج ثم الإلغاء لا الجمع",
+       "قاعدة"
+      ],
+      [
+       "الأرباح الداخلية في المخزون تُلغى",
+       "قاعدة"
+      ],
+      [
+       "الأقلية داخل حقوق الملكية",
+       "قاعدة"
+      ],
+      [
+       "الشهرة تُختبر ولا تُطفأ",
+       "قاعدة"
+      ],
+      [
+       "معاملات الأطراف ذات العلاقة تُفصح ولا تُلغى",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس معادلات وست قواعد تغطي التوحيد الأساسي. وأكثر ما يُسأل: حساب الشهرة والأقلية وإلغاء الأرباح الداخلية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Minority interest = minority share x fair value net assets (proportionate)",
+       "Measurement"
+      ],
+      [
+       "Goodwill = consideration - (parent share x fair value net assets)",
+       "Proportionate"
+      ],
+      [
+       "Goodwill (full) = (consideration + minority fair value) - fair value net assets",
+       "Full"
+      ],
+      [
+       "Bargain gain = (parent share x net assets) - consideration",
+       "Bargain"
+      ],
+      [
+       "Fair value net assets = book net assets +/- fair value adjustments",
+       "Basis"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Control, not the ownership percentage alone, is the basis of consolidation",
+       "Rule"
+      ],
+      [
+       "Combine then eliminate, never merely add",
+       "Rule"
+      ],
+      [
+       "Intra-group profit in inventory is eliminated",
+       "Rule"
+      ],
+      [
+       "Minority interest sits inside equity",
+       "Rule"
+      ],
+      [
+       "Goodwill is tested, not amortised",
+       "Rule"
+      ],
+      [
+       "Related party transactions are disclosed, not eliminated",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five formulas and six rules cover basic consolidation, and the questions turn on goodwill, the minority and intra-group profit elimination."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المحاسبة المالية: القوائم المالية المجمعة",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — السيطرة وخطوات التوحيد، وحقوق الأقلية، والشهرة الناتجة من تجميع الأعمال، وتوزيعات التابعة والأطراف ذات العلاقة (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "السيطرة",
+    "kids": [
+     "تعريف",
+     "أقل من النصف",
+     "الاستثناءات"
+    ]
+   },
+   {
+    "t": "الخطوات",
+    "kids": [
+     "دمج",
+     "إلغاء الاستثمار",
+     "إلغاء الداخلي",
+     "أقلية",
+     "شهرة"
+    ]
+   },
+   {
+    "t": "الأقلية",
+    "kids": [
+     "نسبي",
+     "كامل",
+     "العرض"
+    ]
+   },
+   {
+    "t": "الشهرة والتوزيعات",
+    "kids": [
+     "حساب",
+     "مكسب شراء",
+     "توزيعات",
+     "أطراف ذات علاقة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الأم تملك ٨٠٪ من تابعة صافي أصولها العادلة ٩٠٠ ألف. حقوق الأقلية بالطريقة النسبية:",
+    "opts": [
+     "١٨٠ ألفًا",
+     "٢٠٠ ألف",
+     "٧٢٠ ألفًا",
+     "٩٠٠ ألف"
+    ],
+    "a": 0,
+    "why": "٢٠٪ × ٩٠٠ = ١٨٠ ألفًا."
+   },
+   {
+    "q": "المقابل ٨٠٠ ألف مقابل ٨٠٪ من ٩٠٠. الشهرة بالطريقة النسبية:",
+    "opts": [
+     "٨٠ ألفًا",
+     "١٠٠ ألف",
+     "٧٢٠ ألفًا",
+     "٢٠ ألفًا"
+    ],
+    "a": 0,
+    "why": "٨٠٠ − ٧٢٠ = ٨٠ ألفًا."
+   },
+   {
+    "q": "وبالقيمة العادلة للأقلية ٢٠٠ ألف، الشهرة بالطريقة الكاملة:",
+    "opts": [
+     "١٠٠ ألف",
+     "٨٠ ألفًا",
+     "٢٠٠ ألف",
+     "١٢٠ ألفًا"
+    ],
+    "a": 0,
+    "why": "(٨٠٠ + ٢٠٠) − ٩٠٠ = ١٠٠ ألف."
+   },
+   {
+    "q": "إذا كان المقابل ٦٨٠ ألفًا مقابل ٨٠٪ من ٩٠٠:",
+    "opts": [
+     "مكسب شراء ٤٠ ألفًا",
+     "شهرة ٤٠ ألفًا",
+     "شهرة ٢٢٠ ألفًا",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "٧٢٠ − ٦٨٠ = ٤٠ ألفًا مكسب شراء يُعترف في الأرباح."
+   },
+   {
+    "q": "بضاعة بيعت من التابعة للأم وما زالت في مخزون الأم:",
+    "opts": [
+     "يُلغى الربح الداخلي",
+     "يُعترف الربح كاملًا",
+     "يُعرض الربح في الأقلية",
+     "يُلغى المخزون كله"
+    ],
+    "a": 0,
+    "why": "المجموعة لم تبعها لطرف خارجي بعد، فيُلغى الربح الداخلي."
+   },
+   {
+    "q": "حقوق الأقلية تُعرض في الميزانية:",
+    "opts": [
+     "داخل حقوق الملكية",
+     "داخل الالتزامات",
+     "داخل الأصول",
+     "بند خارج الميزانية"
+    ],
+    "a": 0,
+    "why": "هي جزء من حقوق الملكية لا دين."
+   },
+   {
+    "q": "الشهرة بعد الاعتراف:",
+    "opts": [
+     "تُختبر للاضمحلال ولا تُطفأ",
+     "تُطفأ على ٥ سنوات",
+     "تُطفأ على ١٠ سنوات",
+     "تُحمَّل مصروفًا فورًا"
+    ],
+    "a": 0,
+    "why": "الشهرة تُختبر للاضمحلال سنويًا."
+   },
+   {
+    "q": "أساس التوحيد:",
+    "opts": [
+     "السيطرة",
+     "الملكية الكاملة",
+     "نسبة ٥٠٪ فقط",
+     "الاتفاق الإداري"
+    ],
+    "a": 0,
+    "why": "السيطرة هي الأساس وقد توجد بأقل من النصف."
+   },
+   {
+    "q": "توزيعات التابعة على الأم عند التوحيد:",
+    "opts": [
+     "تُلغى بالكامل",
+     "تُعرض إيرادًا",
+     "تُعرض في الأقلية",
+     "تُضاف للحقوق"
+    ],
+    "a": 0,
+    "why": "حركة داخل المجموعة فتُلغى."
+   },
+   {
+    "q": "معاملات الأطراف ذات العلاقة الخارجية:",
+    "opts": [
+     "تُفصح ولا تُلغى",
+     "تُلغى دائمًا",
+     "تُهمل",
+     "تُعرض في الأقلية"
+    ],
+    "a": 0,
+    "why": "الطرف خارج المجموعة، فالحاجة إلى الإفصاح لا الإلغاء."
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial accounting: consolidated financial statements",
+  "sub": "Intermediate level, financial accounting - control and the consolidation steps, non-controlling interest, goodwill from a business combination, and subsidiary dividends with related parties (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Control",
+    "kids": [
+     "Definition",
+     "Below half",
+     "Exemptions"
+    ]
+   },
+   {
+    "t": "The steps",
+    "kids": [
+     "Combine",
+     "Eliminate investment",
+     "Eliminate internal",
+     "Minority",
+     "Goodwill"
+    ]
+   },
+   {
+    "t": "Minority",
+    "kids": [
+     "Proportionate",
+     "Full",
+     "Presentation"
+    ]
+   },
+   {
+    "t": "Goodwill and dividends",
+    "kids": [
+     "Computation",
+     "Bargain",
+     "Dividends",
+     "Related parties"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The parent owns 80% of a subsidiary with fair value net assets of 900k. Minority interest, proportionate:",
+    "opts": [
+     "180k",
+     "200k",
+     "720k",
+     "900k"
+    ],
+    "a": 0,
+    "why": "20% x 900 = 180k."
+   },
+   {
+    "q": "Consideration 800k for 80% of 900k. Goodwill, proportionate:",
+    "opts": [
+     "80k",
+     "100k",
+     "720k",
+     "20k"
+    ],
+    "a": 0,
+    "why": "800 - 720 = 80k."
+   },
+   {
+    "q": "With minority fair value of 200k, goodwill on the full method:",
+    "opts": [
+     "100k",
+     "80k",
+     "200k",
+     "120k"
+    ],
+    "a": 0,
+    "why": "(800 + 200) - 900 = 100k."
+   },
+   {
+    "q": "If the consideration were 680k for 80% of 900k:",
+    "opts": [
+     "a bargain gain of 40k",
+     "goodwill of 40k",
+     "goodwill of 220k",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "720 - 680 = 40k, a bargain gain in profit."
+   },
+   {
+    "q": "Goods sold by the subsidiary to the parent and still in the parent inventory:",
+    "opts": [
+     "the internal profit is eliminated",
+     "the profit is fully recognised",
+     "the profit is shown in minority",
+     "the whole inventory is eliminated"
+    ],
+    "a": 0,
+    "why": "The group has not sold outside yet, so the internal profit is removed."
+   },
+   {
+    "q": "Minority interest is presented in the balance sheet:",
+    "opts": [
+     "within equity",
+     "within liabilities",
+     "within assets",
+     "off balance sheet"
+    ],
+    "a": 0,
+    "why": "It is part of equity, not a liability."
+   },
+   {
+    "q": "Goodwill after recognition:",
+    "opts": [
+     "is tested for impairment and not amortised",
+     "is amortised over five years",
+     "is amortised over ten years",
+     "is expensed at once"
+    ],
+    "a": 0,
+    "why": "Goodwill is tested annually."
+   },
+   {
+    "q": "The basis of consolidation:",
+    "opts": [
+     "control",
+     "full ownership",
+     "a 50% threshold only",
+     "a management agreement"
+    ],
+    "a": 0,
+    "why": "Control is the basis and can exist below half."
+   },
+   {
+    "q": "Dividends from the subsidiary to the parent on consolidation:",
+    "opts": [
+     "are eliminated in full",
+     "are shown as income",
+     "are shown in minority",
+     "are added to equity"
+    ],
+    "a": 0,
+    "why": "A movement inside the group is eliminated."
+   },
+   {
+    "q": "Transactions with an outside related party:",
+    "opts": [
+     "are disclosed and not eliminated",
+     "are always eliminated",
+     "are ignored",
+     "are shown in minority"
+    ],
+    "a": 0,
+    "why": "The party is outside the group, so disclosure rather than elimination."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية: القوائم المالية المجمعة والمستقلة، وحسابات المجموعة ومكوناتها، وحقوق الأقلية، وتوزيعات أرباح الشركات التابعة، والشهرة الناتجة من تجميع الأعمال، ومشكلات الأطراف ذات العلاقة. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/mohasba-maliah.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, financial accounting: consolidated and separate financial statements, group accounts and their components, non-controlling interest, dividends paid by subsidiaries, goodwill from a business combination, and related party issues. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/mohasba-maliah.pdf - explanations and examples are our own."
+}
