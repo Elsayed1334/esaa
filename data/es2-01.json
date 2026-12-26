@@ -1,0 +1,180 @@
+{
+  "slug": "es2-01",
+  "crumb_ar": "المستوى النهائي · التقارير المالية المتقدمة",
+  "crumb_en": "Final · Advanced financial reporting",
+  "chips": [["الفكرة ببساطة", "The idea"], ["السيطرة والتوحيد", "Control and consolidation"], ["الشهرة وحقوق الأقلية", "Goodwill and NCI"], ["الأدوات المالية", "Financial instruments"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "التقارير المتقدمة تتعامل مع الحالات التي يصبح فيها الشكل القانوني أضعف من الجوهر الاقتصادي: مجموعة شركات تبدو كيانات منفصلة، وأداة مالية تبدو قرضًا وهي في جوهرها ملكية، وعقد بيع يبقى فيه البائع ملتزمًا بمخاطر كبيرة."},
+        {"type": "p", "t": "القاعدة الحاكمة واحدة في كل هذه الحالات: اعرض الجوهر. التوحيد لا يجمع أرقامًا فحسب، بل يلغي الأثر الداخلي ليعرض المجموعة كوحدة اقتصادية واحدة أمام القارئ الخارجي."},
+        {"type": "ul", "items": ["السيطرة هي أساس التوحيد، لا نسبة الملكية وحدها.", "الشهرة هي الفرق بين المقابل وحصة المجموعة في صافي الأصول العادلة، وتُختبر سنويًا بانخفاض القيمة.", "الاستبعادات بين الشركات (مبيعات، أرصدة، أرباح غير محققة) شرط لصحة التوحيد."]}
+      ],
+      "en": [
+        {"type": "p", "t": "Advanced reporting deals with cases where legal form is weaker than economic substance: a group that looks like separate entities, an instrument that looks like a loan but is in substance ownership, and a sale in which the seller retains substantial risk."},
+        {"type": "p", "t": "One rule governs all of them: present the substance. Consolidation does more than add figures; it removes the internal effect so that the group is presented to the outside reader as a single economic unit."},
+        {"type": "ul", "items": ["Control, not the ownership percentage alone, is the basis of consolidation.", "Goodwill is the excess of consideration over the group's share of fair net assets, and it is tested annually for impairment.", "Intra-group eliminations (sales, balances, unrealised profit) are a condition of a valid consolidation."]}
+      ]
+    },
+    {
+      "h_ar": "السيطرة والتوحيد",
+      "h_en": "Control and consolidation",
+      "ar": [
+        {"type": "h", "t": "١) معنى السيطرة"},
+        {"type": "p", "t": "السيطرة هي القدرة على توجيه الأنشطة ذات الصلة، والتعرض لعوائد متغيرة، واستخدام القدرة للتأثير في تلك العوائد. قد تُوجد بأقل من نصف الأصوات عند تفتت الملكية، وقد تغيب عند ٦٠٪ إذا كانت هناك حقوق أخرى تمنع التوجيه."},
+        {"type": "h", "t": "٢) خطوات التوحيد"},
+        {"type": "ul", "items": ["جمع أصول والتزامات وإيرادات ومصروفات الأم والتابعة بندًا ببند.", "إلغاء الاستثمار في التابعة مقابل حصة الأم في حقوق ملكية التابعة.", "إلغاء الأرصدة والمعاملات الداخلية، بما فيها توزيعات الأرباح بين الشركات.", "إلغاء الأرباح غير المحققة في المخزون والأصول الثابتة الناتجة عن مبيعات داخلية.", "الاعتراف بحقوق الأقلية في صافي الأصول وفي نتيجة الفترة."]},
+        {"type": "h", "t": "٣) تاريخ الاستحواذ"},
+        {"type": "p", "t": "تُقاس الأصول والالتزامات بالقيمة العادلة في تاريخ الاستحواذ، ونتيجة التابعة تُضم من ذلك التاريخ فقط. الفترة السابقة للاستحواذ تخص البائع، وضمّها يضخم إيرادات المجموعة بلا سبب."},
+        {"type": "note", "t": "خطأ متكرر: إلغاء الأرصدة المدينة والدائنة بين الشركات دون إلغاء الربح غير المحقق. الرصيد يتوازن، لكن المخزون يبقى محمّلًا بربح لم تحققه المجموعة بعد."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) What control means"},
+        {"type": "p", "t": "Control is the power to direct the relevant activities, exposure to variable returns, and the ability to use that power to affect those returns. It can exist with less than half the votes where ownership is dispersed, and it can be absent at 60% where other rights block direction."},
+        {"type": "h", "t": "2) Consolidation steps"},
+        {"type": "ul", "items": ["Combine the parent's and subsidiary's assets, liabilities, income and expenses line by line.", "Eliminate the investment in the subsidiary against the parent's share of the subsidiary's equity.", "Eliminate intra-group balances and transactions, including dividends between companies.", "Eliminate unrealised profit in inventory and non-current assets arising from intra-group sales.", "Recognise the non-controlling interest in net assets and in the result for the period."]},
+        {"type": "h", "t": "3) Acquisition date"},
+        {"type": "p", "t": "Assets and liabilities are measured at fair value at the acquisition date, and the subsidiary's result is included only from that date. The period before acquisition belongs to the seller, and including it inflates group revenue for no reason."},
+        {"type": "note", "t": "A recurring error: eliminating intercompany receivables and payables without eliminating the unrealised profit. The balance nets to zero, but inventory still carries profit the group has not earned."}
+      ]
+    },
+    {
+      "h_ar": "الشهرة وحقوق الأقلية",
+      "h_en": "Goodwill and non-controlling interest",
+      "ar": [
+        {"type": "h", "t": "١) حساب الشهرة"},
+        {"type": "p", "t": "الشهرة = المقابل المدفوع + حقوق الأقلية − صافي الأصول العادلة للتابعة. تظهر أصلًا غير ملموس لا يُستهلك بالقسط، بل يُختبر سنويًا بانخفاض القيمة، وأي انخفاض يُعرض في النتيجة ولا يُعاد إلى قائمة المركز المالي."},
+        {"type": "h", "t": "٢) حقوق الأقلية"},
+        {"type": "p", "t": "تُعرض داخل حقوق الملكية منفصلة عن حقوق ملكية الأم، وتُقاس على حصة الأقلية في صافي الأصول العادلة أو بالقيمة العادلة بحسب الخيار المسموح. وفي النتيجة تُعرض حصة الأقلية في الربح سطرًا مستقلًا."},
+        {"type": "h", "t": "٣) الاستحواذ على مراحل"},
+        {"type": "p", "t": "الاستحواذ التدريجي يعيد قياس الحصة السابقة بالقيمة العادلة في تاريخ السيطرة، ويُعرض فرق إعادة القياس في النتيجة. أما زيادة الحصة بعد السيطرة فهي معاملة في حقوق الملكية لا تُنشئ شهرة جديدة."},
+        {"type": "h", "t": "٤) الأصول غير الملموسة في الاستحواذ"},
+        {"type": "ul", "items": ["تُعترف الأصول غير الملموسة القابلة للتحديد حتى لو لم تكن معترفًا بها في دفاتر التابعة.", "العلامة التجارية وعلاقات العملاء والحقوق التعاقدية أمثلة تُقاس بالقيمة العادلة.", "البحث والتطوير الداخلي لا يُعترف به أصلًا، لكنه قد يظهر في الاستحواذ كأصل قابل للتحديد."]}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Computing goodwill"},
+        {"type": "p", "t": "Goodwill = consideration paid + non-controlling interest - fair value of the subsidiary's net assets. It is an intangible that is not amortised but tested annually for impairment, and any impairment is reported in the result and not reversed."},
+        {"type": "h", "t": "2) Non-controlling interest"},
+        {"type": "p", "t": "Presented within equity, separate from the parent's equity, and measured at the NCI's share of fair net assets or at fair value under the permitted option. In the result, the NCI's share of profit is shown on its own line."},
+        {"type": "h", "t": "3) Step acquisitions"},
+        {"type": "p", "t": "A step acquisition remeasures the earlier holding at fair value at the date control is obtained, and the remeasurement difference goes to the result. Increasing the holding after control is an equity transaction and creates no new goodwill."},
+        {"type": "h", "t": "4) Intangibles in an acquisition"},
+        {"type": "ul", "items": ["Identifiable intangibles are recognised even where the subsidiary had not recognised them in its own books.", "Brands, customer relationships and contractual rights are examples measured at fair value.", "Internal research and development is not recognised as an asset, yet it may appear in an acquisition as an identifiable asset."]}
+      ]
+    },
+    {
+      "h_ar": "الأدوات المالية والإيراد",
+      "h_en": "Financial instruments and revenue",
+      "ar": [
+        {"type": "h", "t": "١) تصنيف الأدوات"},
+        {"type": "ul", "items": ["أصل مالي بالتكلفة المطفأة: يُدار لتحصيل التدفقات التعاقدية التي هي سداد أصل وفوائد فقط.", "أصل مالي بالقيمة العادلة عبر الدخل الشامل: يُدار لتحصيل وتداول معًا.", "أصل مالي بالقيمة العادلة عبر الربح أو الخسارة: يُدار للتداول أو يُختار قياسه كذلك.", "التزام مالي بالتكلفة المطفأة إلا ما يُصنف بالقيمة العادلة، مثل المشتقات."]},
+        {"type": "h", "t": "٢) التكلفة المطفأة"},
+        {"type": "p", "t": "المبلغ المعترف به عند البداية ناقص أصل المبلغ المسدد، معدلًا بمعدل الفائدة الفعلي بعد خصم خسائر الائتمان المتوقعة. والجوهر أن الفرق بين السعر المدفوع والقيمة الاسمية يُوزع على العمر بالأسلوب المالي الصحيح لا بالقسط الثابت."},
+        {"type": "h", "t": "٣) خسائر الائتمان المتوقعة"},
+        {"type": "p", "t": "تُعترف الخسارة المتوقعة قبل حدوث التعثر الفعلي، على أساس معلومات تاريخية وحالية وتوقعات مستقبلية. في الأصول قصيرة الأجل تُقاس على خبرة التعثر، وفي الأصول طويلة الأجل على التغير في المخاطر الائتمانية منذ البداية."},
+        {"type": "h", "t": "٤) الإيراد من العقود مع العملاء"},
+        {"type": "ul", "items": ["تحديد العقد والالتزامات المنفصلة داخله.", "تحديد سعر المعاملة، بما فيه المقابل المتغير والمكون التمويلي.", "توزيع السعر على الالتزامات بحسب أسعار البيع المستقلة.", "الاعتراف بالإيراد عند نقل السيطرة: في وقت محدد أو على مدى فترة.", "تكلفة الحصول على العقد تُرسمل إذا كانت قابلة للاسترداد."]},
+        {"type": "note", "t": "قاعدة الفصل بين الأدوات: السؤال ليس اسم الأداة بل التزامها النقدي. أداة تُلزم المُصدر بتسليم نقد مهما كانت تسميتها التزام مالي، وأداة تمنح حقًا متبقيًا في الأصول حقوق ملكية."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Classifying instruments"},
+        {"type": "ul", "items": ["Amortised cost asset: held to collect contractual cash flows that are solely principal and interest.", "Fair value through other comprehensive income: held both to collect and to sell.", "Fair value through profit or loss: held for trading or designated as such.", "Financial liability at amortised cost except those at fair value, such as derivatives."]},
+        {"type": "h", "t": "2) Amortised cost"},
+        {"type": "p", "t": "The amount recognised initially less principal repayments, adjusted by the effective interest rate and net of expected credit losses. In substance the gap between the price paid and the nominal value is spread over the life on the correct financial basis, not on a straight line."},
+        {"type": "h", "t": "3) Expected credit losses"},
+        {"type": "p", "t": "The loss is recognised before an actual default, using historical, current and forward-looking information. Short-term assets are assessed on default experience, while long-term assets are assessed on changes in credit risk since initial recognition."},
+        {"type": "h", "t": "4) Revenue from contracts with customers"},
+        {"type": "ul", "items": ["Identify the contract and the distinct performance obligations within it.", "Determine the transaction price, including variable consideration and any financing component.", "Allocate the price to the obligations on the basis of stand-alone selling prices.", "Recognise revenue when control transfers: at a point in time or over time.", "Capitalise the cost of obtaining a contract where it is recoverable."]},
+        {"type": "note", "t": "The rule for separating instruments: the question is not the instrument's name but its cash obligation. An instrument that obliges the issuer to deliver cash is a liability whatever it is called, and one that gives a residual interest in assets is equity."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "شركة «أ» اشترت ٨٠٪ من «ب» مقابل ٨٠٠٬٠٠٠. صافي الأصول العادلة لـ«ب» في تاريخ الاستحواذ ٩٠٠٬٠٠٠، وحقوق الأقلية ٢٠٪."},
+        {"type": "ul", "items": ["حصة المجموعة في صافي الأصول = ٩٠٠٬٠٠٠ × ٨٠٪ = ٧٢٠٬٠٠٠.", "الشهرة = ٨٠٠٬٠٠٠ − ٧٢٠٬٠٠٠ = ٨٠٬٠٠٠، تُعرض أصلًا غير ملموس وتُختبر سنويًا.", "حقوق الأقلية = ٩٠٠٬٠٠٠ × ٢٠٪ = ١٨٠٬٠٠٠، تُعرض داخل حقوق الملكية.", "في التوحيد يُلغى الاستثمار ٨٠٠٬٠٠٠ مقابل حقوق ملكية «ب»، وتُضاف الشهرة ٨٠٬٠٠٠."]},
+        {"type": "p", "t": "خلال السنة باعت «ب» لـ«أ» بضاعة بـ ١٠٠٬٠٠٠ بربح ٢٥٬٠٠٠، وما زالت كلها في مخزون «أ» آخر السنة. فيُلغى الإيراد والتكلفة الداخليان، ويُخصم ٢٥٬٠٠٠ من المخزون ومن الأرباح المحتجزة، لأن المجموعة لم تحقق الربح بعد."},
+        {"type": "p", "t": "ولـ«أ» أداة مالية قيمتها الاسمية ٥٠٠٬٠٠٠ مشتراة بـ ٤٦٠٬٠٠٠ وتُدار لتحصيل أصل وفوائد فقط، فتًقاس بالتكلفة المطفأة: يُوزع فرق الـ ٤٠٬٠٠٠ على عمر الأداة بمعدل الفائدة الفعلي، مع الاعتراف بخسائر ائتمان متوقعة قبل حدوث التعثر."},
+        {"type": "note", "t": "لو كانت «أ» تملك ٤٥٪ فقط مع تفتت باقي الملكية وسيطرة فعلية على مجلس الإدارة، لوجب التوحيد رغم أن النسبة أقل من النصف. النسبة دليل، والسيطرة هي الحكم."}
+      ],
+      "en": [
+        {"type": "p", "t": "Company A bought 80% of B for 800,000. B's fair net assets at acquisition were 900,000 and the non-controlling interest is 20%."},
+        {"type": "ul", "items": ["The group's share of fair net assets = 900,000 x 80% = 720,000.", "Goodwill = 800,000 - 720,000 = 80,000, shown as an intangible and tested annually.", "NCI = 900,000 x 20% = 180,000, presented within equity.", "On consolidation the 800,000 investment is eliminated against B's equity and the 80,000 goodwill is added."]},
+        {"type": "p", "t": "During the year B sold goods to A for 100,000 at a profit of 25,000, and all of it remains in A's closing inventory. The internal revenue and cost are eliminated, and 25,000 is deducted from inventory and from retained earnings, because the group has not yet earned that profit."},
+        {"type": "p", "t": "A also holds a financial instrument with a nominal value of 500,000 bought for 460,000, managed to collect principal and interest only, so it is measured at amortised cost: the 40,000 difference is spread over its life at the effective interest rate, with expected credit losses recognised before default occurs."},
+        {"type": "note", "t": "If A held only 45% with dispersed ownership and effective control of the board, consolidation would still be required even though the stake is below half. The percentage is evidence; control is the test."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["التوحيد بنسبة الملكية وحدها دون اختبار السيطرة.", "ضم نتيجة التابعة لسنة كاملة رغم أن الاستحواذ وقع في منتصفها.", "إلغاء الأرصدة الداخلية دون إلغاء الربح غير المحقق في المخزون.", "استهلاك الشهرة بالقسط الثابت بدل اختبار انخفاض القيمة.", "عرض حقوق الأقلية كالتزام أو خارج حقوق الملكية.", "تصنيف أداة مالية بحسب اسمها لا بحسب التزامها النقدي.", "الاعتراف بالإيراد عند إصدار الفاتورة بدل نقل السيطرة.", "إنشاء شهرة جديدة عند زيادة الحصة بعد السيطرة، وهي معاملة حقوق ملكية."]},
+        {"type": "note", "t": "ترتيب التوحيد في ورقة الامتحان: نسبة الملكية → صافي الأصول العادلة → الشهرة → حقوق الأقلية → الاستبعادات. أي قفز إلى النتيجة النهائية يُسقط الدرجات في كل خطوة."}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Consolidating on the ownership percentage alone without testing control.", "Including a full year of the subsidiary's result when the acquisition occurred mid-year.", "Eliminating intercompany balances without eliminating unrealised profit in inventory.", "Amortising goodwill instead of testing it for impairment.", "Presenting NCI as a liability or outside equity.", "Classifying a financial instrument by its name rather than its cash obligation.", "Recognising revenue on invoicing instead of on transfer of control.", "Creating new goodwill when increasing a holding after control, which is an equity transaction."]},
+        {"type": "note", "t": "The order of a consolidation on an exam sheet: ownership percentage, fair net assets, goodwill, NCI, then eliminations. Jumping to the final figure loses marks at every step."}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["السيطرة أساس التوحيد، وقد توجد بأقل من نصف الأصوات.", "الشهرة = المقابل + حقوق الأقلية − صافي الأصول العادلة، وتُختبر بانخفاض القيمة.", "الاستبعادات الداخلية تشمل الأرصدة والأرباح غير المحققة.", "الأدوات المالية تُصنف بحسب إدارة الأصل وتدفقاته، وتُقاس بالتكلفة المطفأة أو بالقيمة العادلة.", "خسائر الائتمان المتوقعة تُعترف قبل التعثر الفعلي.", "الإيراد يُعترف عند نقل السيطرة لا عند الفاتورة.", "أي تفصيل رسمي عن امتحانات الجمعية ورسومها يُراجع من esaa.org.eg."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Control is the basis of consolidation and can exist below half the votes.", "Goodwill = consideration + NCI - fair net assets, and it is tested for impairment.", "Intra-group eliminations cover balances and unrealised profit.", "Financial instruments are classified by the management of the asset and its cash flows, then measured at amortised cost or fair value.", "Expected credit losses are recognised before an actual default.", "Revenue is recognised on transfer of control, not on invoicing.", "Any official detail about the association's exams and fees is checked on esaa.org.eg."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "التقارير المالية المتقدمة: التوحيد والأدوات",
+    "sub": "السيطرة والشهرة وحقوق الأقلية، وتصنيف الأدوات المالية، والاعتراف بالإيراد عند نقل السيطرة.",
+    "tree": [
+      {"t": "التوحيد", "kids": [{"t": "السيطرة", "kids": ["قوة التوجيه", "عوائد متغيرة", "استخدام القوة"]}, {"t": "الخطوات", "kids": ["جمع", "إلغاء الاستثمار", "إلغاء داخلي"]}, {"t": "الشهرة", "kids": ["حساب", "انخفاض قيمة"]}, {"t": "الأقلية", "kids": ["أصول", "نتيجة"]}]},
+      {"t": "الأدوات", "kids": [{"t": "أصول", "kids": ["تكلفة مطفأة", "قيمة عادلة شامل", "قيمة عادلة ربح"]}, {"t": "التزامات", "kids": ["تكلفة مطفأة", "مشتقات"]}, {"t": "ائتمان", "kids": ["خسارة متوقعة", "تغير المخاطر"]}]},
+      {"t": "الإيراد", "kids": [{"t": "خمس خطوات", "kids": ["عقد", "التزامات", "سعر", "توزيع", "اعتراف"]}, {"t": "التوقيت", "kids": ["نقطة زمنية", "على مدى فترة"]}]}
+    ],
+    "mcq": [
+      {"q": "شركة تملك ٤٥٪ مع تفتت باقي الملكية وسيطرة فعلية على مجلس الإدارة. التوحيد:", "opts": ["غير مطلوب لأن النسبة أقل من ٥٠٪", "مطلوب لأن السيطرة موجودة", "مطلوب فقط إذا زادت النسبة", "يُستبدل بطريقة حقوق الملكية دائمًا"], "a": 1, "why": "السيطرة هي أساس التوحيد لا نسبة الملكية؛ القوة على توجيه الأنشطة مع التعرض للعوائد تكفي."},
+      {"q": "استحواذ ٨٠٪ مقابل ٨٠٠٬٠٠٠ وصافي أصول عادلة ٩٠٠٬٠٠٠. الشهرة:", "opts": ["٨٠٬٠٠٠", "١٠٠٬٠٠٠", "١٨٠٬٠٠٠", "لا شهرة"], "a": 0, "why": "حصة المجموعة ٧٢٠٬٠٠٠، والشهرة ٨٠٠٬٠٠٠ − ٧٢٠٬٠٠٠ = ٨٠٬٠٠٠."},
+      {"q": "حقوق الأقلية في نفس الحالة:", "opts": ["٩٠٬٠٠٠", "١٨٠٬٠٠٠", "٢٠٠٬٠٠٠", "٧٢٠٬٠٠٠"], "a": 1, "why": "٢٠٪ × ٩٠٠٬٠٠٠ = ١٨٠٬٠٠٠، وتُعرض داخل حقوق الملكية."},
+      {"q": "مبيعات داخلية بربح ٢٥٬٠٠٠ والمخزون ما زال عند المشتري. في التوحيد:", "opts": ["لا إجراء", "إلغاء الأرباح غير المحققة من المخزون", "إضافة الربح مرتين", "تحويله إلى إيراد مؤجل"], "a": 1, "why": "المجموعة لم تحقق الربح، فيُلغى من المخزون ومن الأرباح المحتجزة؛ إلغاء الأرصدة وحده لا يكفي."},
+      {"q": "الشهرة بعد الاعتراف تُعالج بـ:", "opts": ["استهلاك بالقسط الثابت", "اختبار انخفاض القيمة سنويًا", "إعادة تقييم سنوية بالزيادة", "إطفاء على حقوق الملكية"], "a": 1, "why": "الشهرة لا تُستهلك دوريًا، بل تُختبر بانخفاض القيمة وأي انخفاض لا يُرد."},
+      {"q": "نتيجة التابعة تُضم إلى المجموعة:", "opts": ["لكل السنة المالية", "من تاريخ الاستحواذ فقط", "من بداية الربع التالي", "من تاريخ التفاوض"], "a": 1, "why": "الفترة السابقة للاستحواذ تخص البائع، وضمّها يضخم إيرادات المجموعة بلا مبرر."},
+      {"q": "أصل مالي يُدار لتحصيل أصل وفوائد فقط يُقاس بـ:", "opts": ["القيمة العادلة عبر الربح", "التكلفة المطفأة", "القيمة الاسمية", "التكلفة التاريخية دون تعديل"], "a": 1, "why": "نموذج الإدارة وتدفقات أصل وفوائد فقط يقودان إلى التكلفة المطفأة بمعدل الفائدة الفعلي."},
+      {"q": "خسائر الائتمان المتوقعة تُعترف:", "opts": ["عند التعثر الفعلي", "قبل التعثر بناءً على معلومات وتوقعات", "عند الشطب فقط", "في نهاية عمر الأداة"], "a": 1, "why": "النموذج يعترف بالخسارة المتوقعة مبكرًا اعتمادًا على التاريخ والحاضر والتوقعات."},
+      {"q": "أداة تُلزم المُصدر بتسليم نقد تُصنف كـ:", "opts": ["حقوق ملكية", "التزام مالي", "إيراد مؤجل", "احتياطي"], "a": 1, "why": "جوهر الأداة هو التزامها النقدي لا اسمها، فالتسليم النقدي الإلزامي يجعلها التزامًا."},
+      {"q": "زيادة الحصة بعد السيطرة تُعالج كـ:", "opts": ["استحواذ جديد بشهرة", "معاملة في حقوق الملكية", "إيراد", "تخفيض شهرة"], "a": 1, "why": "بعد السيطرة تصبح الزيادة معاملة بين المالكين، فلا تُنشئ شهرة ولا تُعرض في النتيجة."},
+      {"q": "الإيراد يُعترف به:", "opts": ["عند إصدار الفاتورة", "عند نقل السيطرة على السلعة أو الخدمة", "عند التحصيل النقدي", "عند توقيع العقد"], "a": 1, "why": "المعيار يربط الاعتراف بنقل السيطرة، في وقت محدد أو على مدى فترة، لا بالفاتورة."},
+      {"q": "فرق بين سعر شراء أداة وقيمتها الاسمية يُعالج في التكلفة المطفأة بـ:", "opts": ["إيراد فوري", "توزيعه بمعدل الفائدة الفعلي على العمر", "توزيعه بالقسط الثابت", "تأجيله حتى الاستحقاق"], "a": 1, "why": "معدل الفائدة الفعلي يوزع الفرق على عمر الأداة توزيعًا ماليًا صحيحًا، بخلاف القسط الثابت."}
+    ]
+  },
+  "en": {
+    "title": "Advanced reporting: consolidation and instruments",
+    "sub": "Control, goodwill and NCI, classification of financial instruments, and revenue on transfer of control.",
+    "tree": [
+      {"t": "Consolidation", "kids": [{"t": "Control", "kids": ["Power to direct", "Variable returns", "Use of power"]}, {"t": "Steps", "kids": ["Combine", "Eliminate investment", "Eliminate intra-group"]}, {"t": "Goodwill", "kids": ["Computation", "Impairment"]}, {"t": "NCI", "kids": ["Assets", "Result"]}]},
+      {"t": "Instruments", "kids": [{"t": "Assets", "kids": ["Amortised cost", "FVOCI", "FVTPL"]}, {"t": "Liabilities", "kids": ["Amortised cost", "Derivatives"]}, {"t": "Credit", "kids": ["Expected loss", "Change in risk"]}]},
+      {"t": "Revenue", "kids": [{"t": "Five steps", "kids": ["Contract", "Obligations", "Price", "Allocation", "Recognition"]}, {"t": "Timing", "kids": ["Point in time", "Over time"]}]}
+    ],
+    "mcq": [
+      {"q": "A company holds 45% with dispersed remaining ownership and effective board control. Consolidation is:", "opts": ["Not required because the stake is below 50%", "Required because control exists", "Required only after increasing the stake", "Always replaced by the equity method"], "a": 1, "why": "Control, not the percentage, is the test; power to direct activities with exposure to returns is enough."},
+      {"q": "An 80% stake bought for 800,000 with fair net assets of 900,000. Goodwill is:", "opts": ["80,000", "100,000", "180,000", "None"], "a": 0, "why": "The group's share is 720,000, so goodwill is 800,000 - 720,000 = 80,000."},
+      {"q": "The non-controlling interest in that case is:", "opts": ["90,000", "180,000", "200,000", "720,000"], "a": 1, "why": "20% x 900,000 = 180,000, presented within equity."},
+      {"q": "Intra-group sales carrying a profit of 25,000 with the goods still in inventory means consolidation requires:", "opts": ["No adjustment", "Eliminating the unrealised profit from inventory", "Counting the profit twice", "Converting it to deferred income"], "a": 1, "why": "The group has not earned the profit, so it is removed from inventory and retained earnings; eliminating balances alone is not enough."},
+      {"q": "After initial recognition, goodwill is:", "opts": ["Amortised on a straight line", "Tested annually for impairment", "Revalued upwards each year", "Written off to equity"], "a": 1, "why": "Goodwill is not amortised but tested for impairment, and an impairment is not reversed."},
+      {"q": "A subsidiary's result is included in the group:", "opts": ["For the whole financial year", "Only from the acquisition date", "From the next quarter", "From the negotiation date"], "a": 1, "why": "The pre-acquisition period belongs to the seller, and including it inflates group revenue without basis."},
+      {"q": "A financial asset managed to collect principal and interest only is measured at:", "opts": ["Fair value through profit or loss", "Amortised cost", "Nominal value", "Unadjusted historical cost"], "a": 1, "why": "The business model and the solely payments of principal and interest test lead to amortised cost at the effective interest rate."},
+      {"q": "Expected credit losses are recognised:", "opts": ["On actual default", "Before default using information and forecasts", "Only on write-off", "At the end of the instrument's life"], "a": 1, "why": "The model recognises the expected loss early, drawing on historical, current and forward-looking information."},
+      {"q": "An instrument that obliges the issuer to deliver cash is classified as:", "opts": ["Equity", "A financial liability", "Deferred income", "A reserve"], "a": 1, "why": "The substance is the cash obligation rather than the name, so a mandatory cash delivery makes it a liability."},
+      {"q": "Increasing a holding after control is treated as:", "opts": ["A new acquisition with goodwill", "An equity transaction", "Income", "A goodwill write-down"], "a": 1, "why": "After control the increase is a transaction between owners, creating no goodwill and not passing through profit or loss."},
+      {"q": "Revenue is recognised:", "opts": ["When the invoice is issued", "When control of the good or service transfers", "When cash is collected", "When the contract is signed"], "a": 1, "why": "The standard ties recognition to transfer of control, at a point in time or over time, not to invoicing."},
+      {"q": "The difference between an instrument's purchase price and its nominal value under amortised cost is:", "opts": ["Immediate income", "Spread at the effective interest rate over its life", "Spread on a straight line", "Deferred until maturity"], "a": 1, "why": "The effective interest rate spreads the difference over the instrument's life on a proper financial basis, unlike a straight line."}
+    ]
+  }
+}
