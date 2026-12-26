@@ -1,0 +1,60 @@
+{
+ "sections": [
+  {
+   "h_ar": "حالات الحوكمة بالأرقام",
+   "h_en": "Governance cases in numbers",
+   "ar": [
+    {"type": "p", "t": "الحوكمة تُختبر بأرقام: كم مقدار الضرر؟ كم نسبة ما حصل عليه عضو المجلس؟ هل كانت الأغلبية المطلوبة موجودة؟ والأرقام تجعل الحكم قابلًا للمراجعة بدل أن يكون رأيًا في نوايا."},
+    {"type": "calc", "title": "تعارض مصالح في قرار بيع", "lines": [["القيمة العادلة للأصل", "٥٬٠٠٠٬٠٠٠"], ["السعر المتفق عليه", "٣٬٨٠٠٬٠٠٠"], ["الضرر على الشركة", "١٬٢٠٠٬٠٠٠"], ["أعضاء المجلس الذين صوّتوا بالموافقة", "٥ من ٧"], ["عضو له مصلحة صوّت", "١"], ["الأثر القانوني", "إبطال محتمل ومسؤولية تضامنية"]]},
+    {"type": "calc", "title": "أغلبية تعديل النظام الأساسي", "lines": [["رأس المال الممثل في الاجتماع", "٧٠٪"], ["الموافقون على التعديل", "٤٥٪ من رأس المال"], ["الأغلبية المطلوبة لتعديل النظام", "أعلى من الأغلبية العادية"], ["النتيجة", "القرار غير صحيح لعدم بلوغ الأغلبية"]]},
+    {"type": "calc", "title": "تداول بمعلومة داخلية", "lines": [["عدد الأسهم المتداولة قبل الإعلان", "١٠٬٠٠٠"], ["سعر الشراء", "٢٠"], ["السعر بعد الإعلان", "٢٦"], ["الربح المحقق", "٦٠٬٠٠٠"], ["لو انخفض السعر بعد الإعلان", "المخالفة قائمة رغم الخسارة"]]},
+    {"type": "table", "title": "الخطوات الصحيحة في تعارض المصالح", "head": ["الخطوة", "التوقيت", "الأثر"], "rows": [["الإفصاح الكامل", "قبل النقاش", "يُمكّن المجلس من تقييم القرار"], ["الامتناع عن التصويت", "عند التصويت", "يمنع تأثير المصلحة"], ["موافقة الجهة المختصة", "قبل التنفيذ", "تحصين القرار"], ["الإفصاح في القوائم", "عند الإعداد", "حماية القارئ الخارجي"]]},
+    {"type": "note", "t": "قاعدة الحساب في الحوكمة: ابحث عن الفرق بين ما دُفع وما كان يجب أن يُدفع، ثم عن الإجراء الذي غاب. الرقم يثبت الضرر، والإجراء يثبت المسؤولية."}
+   ],
+   "en": [
+    {"type": "p", "t": "Governance is tested with numbers: how large is the damage, what share did the board member receive, and was the required majority present? Numbers make the judgment reviewable instead of an opinion about intentions."},
+    {"type": "calc", "title": "A conflict of interest in a disposal", "lines": [["Fair value of the asset", "5,000,000"], ["Agreed price", "3,800,000"], ["Damage to the company", "1,200,000"], ["Members voting in favour", "5 of 7"], ["A member with a personal interest voted", "1"], ["Legal effect", "Possible annulment and joint liability"]]},
+    {"type": "calc", "title": "Majority for amending the constitution", "lines": [["Capital represented at the meeting", "70%"], ["Those approving the amendment", "45% of capital"], ["Majority required to amend", "Higher than the ordinary majority"], ["Outcome", "The resolution is invalid for want of the majority"]]},
+    {"type": "calc", "title": "Trading on inside information", "lines": [["Shares traded before the announcement", "10,000"], ["Purchase price", "20"], ["Price after the announcement", "26"], ["Profit made", "60,000"], ["Had the price fallen after the announcement", "The breach stands despite the loss"]]},
+    {"type": "table", "title": "The correct steps for a conflict", "head": ["Step", "Timing", "Effect"], "rows": [["Full disclosure", "Before discussion", "Lets the board evaluate the decision"], ["Abstention from voting", "At the vote", "Removes the influence of the interest"], ["Approval by the competent body", "Before execution", "Strengthens the resolution"], ["Disclosure in the statements", "At preparation", "Protects the outside reader"]]},
+    {"type": "note", "t": "The computation rule in governance: find the gap between what was paid and what should have been paid, then find the step that was missing. The figure proves the damage and the step proves the responsibility."}
+   ]
+  },
+  {
+   "h_ar": "الإفصاح المستمر: ماذا ومتى",
+   "h_en": "Continuous disclosure: what and when",
+   "ar": [
+    {"type": "p", "t": "الإفصاح ليس واجبًا موسميًا يُؤدى مع القوائم، بل حالة مستمرة. والسؤال العملي: هل هذه المعلومة، لو عُرفت، لتغيّر قرار مستثمر عادي؟ إن كانت الإجابة نعم فهي جوهرية وتُنشر قبل استخدامها."},
+    {"type": "table", "title": "أحداث جوهرية وأخرى ليست كذلك", "head": ["الحدث", "جوهرية؟", "السبب"], "rows": [["فقد عميل يمثل ٣٠٪ من الإيراد", "نعم", "أثر مباشر على التدفقات المتوقعة"], ["تغير الرئيس التنفيذي", "نعم", "أثر على الاستراتيجية والتنفيذ"], ["تعاقد بسيط بقيمة غير مؤثرة", "لا", "لا يغير التوقعات"], ["نزاع جوهري غير مخصص", "نعم", "احتمال التزام كبير"], ["إعادة هيكلة إدارية داخلية بلا أثر مالي", "غالبًا لا", "لا يغير التدفقات"]]},
+    {"type": "calc", "title": "تقدير الأثر قبل التصنيف", "lines": [["إيراد الشركة السنوي", "٥٠٬٠٠٠٬٠٠٠"], ["إيراد العميل المفقود", "١٥٬٠٠٠٬٠٠٠"], ["نسبته من الإيراد", "٣٠٪"], ["الأثر المتوقع على الربح", "جوهري"], ["القرار", "إفصاح فوري"]]},
+    {"type": "h", "t": "قواعد التوقيت"},
+    {"type": "ul", "items": ["الإفصاح الفوري عند تحقق الحدث، لا عند نهاية الربع.", "إذا كانت المعلومات غير مكتملة، يُفصح عن الجوهر ويُحدَّث لاحقًا.", "تأجيل الإفصاح لحماية السعر مخالفة، وليس إدارة معلومات."]},
+    {"type": "note", "t": "معيار الجوهرية عملي: تخيّل أن المعلومة نُشرت. هل سيتغير قرار شراء أو بيع؟ إن كان الجواب نعم، فلا يصح التداول قبل النشر ولا تأجيل الإعلان."}
+   ],
+   "en": [
+    {"type": "p", "t": "Disclosure is not a seasonal duty performed with the statements but a continuous state. The practical question: would this information, if known, change an ordinary investor's decision? If yes, it is material and is published before it is used."},
+    {"type": "table", "title": "Material and non-material events", "head": ["Event", "Material?", "Reason"], "rows": [["Loss of a customer representing 30% of revenue", "Yes", "Direct effect on expected cash flows"], ["A change of chief executive", "Yes", "Effect on strategy and execution"], ["A small contract of immaterial value", "No", "Does not change expectations"], ["Material unprovided litigation", "Yes", "Possibility of a large obligation"], ["Internal reorganisation with no financial effect", "Usually not", "Does not change cash flows"]]},
+    {"type": "calc", "title": "Assessing the effect before classifying", "lines": [["Annual revenue", "50,000,000"], ["Revenue of the lost customer", "15,000,000"], ["Share of revenue", "30%"], ["Expected effect on profit", "Material"], ["The decision", "Immediate disclosure"]]},
+    {"type": "h", "t": "Timing rules"},
+    {"type": "ul", "items": ["Immediate disclosure when the event occurs, not at quarter end.", "Where information is incomplete, disclose the substance and update later.", "Delaying disclosure to protect the price is a breach rather than information management."]},
+    {"type": "note", "t": "A practical materiality test: imagine the information published. Would a buy or sell decision change? If yes, trading before publication is improper and delaying the announcement is not an option."}
+   ]
+  },
+  {
+   "h_ar": "القواعد الجامعة",
+   "h_en": "The governing rules",
+   "ar": [
+    {"type": "calc", "title": "السلطة", "lines": [["الجمعية العادية: القوائم والتوزيعات والمراجع", "اختصاص"], ["الجمعية غير العادية: النظام الأساسي ورأس المال والاندماج", "اختصاص"], ["المجلس: الاستراتيجية والرقابة", "اختصاص"], ["الإدارة التنفيذية: التنفيذ اليومي", "اختصاص"]]},
+    {"type": "calc", "title": "المسؤولية", "lines": [["عضو مجلس وافق: مسؤولية تضامنية", "قاعدة"], ["عضو اعترض وأثبت في المحضر: ينتفي عنه التضامن", "استثناء"], ["محاسب أو مراجع شارك في إخفاء: مسؤولية قانونية", "قاعدة"], ["متداول بمعلومة داخلية: مخالفة مستقلة عن النتيجة", "قاعدة"]]},
+    {"type": "calc", "title": "الإفصاح", "lines": [["حدث جوهري: فوري", "قاعدة"], ["قوائم دورية: في مواعيدها", "قاعدة"], ["تغير ملكية رئيسي: إفصاح", "قاعدة"], ["تعارض مصالح: قبل التصويت", "قاعدة"]]},
+    {"type": "note", "t": "كل قواعد هذا الباب تُختبر بسؤال واحد: من كان يجب أن يعرف، وماذا كان يجب أن يفعل، ومتى؟ الإجابة الثلاثية تكشف المخالفة بلا حاجة إلى حفظ نصوص."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Authority", "lines": [["Ordinary assembly: statements, distributions, auditor", "Competence"], ["Extraordinary assembly: constitution, capital, merger", "Competence"], ["Board: strategy and oversight", "Competence"], ["Executive management: daily execution", "Competence"]]},
+    {"type": "calc", "title": "Liability", "lines": [["A board member who approved: joint liability", "Rule"], ["A member who objected and recorded it: joint liability removed", "Exception"], ["An accountant or auditor participating in concealment: legal liability", "Rule"], ["A trader using inside information: a breach independent of the outcome", "Rule"]]},
+    {"type": "calc", "title": "Disclosure", "lines": [["Material event: immediate", "Rule"], ["Periodic statements: within deadlines", "Rule"], ["A major ownership change: disclosed", "Rule"], ["A conflict of interest: before voting", "Rule"]]},
+    {"type": "note", "t": "Every rule here is tested by one question: who should have known, what should they have done, and when? That three-part answer exposes the breach without memorising texts."}
+   ]
+  }
+ ]
+}
