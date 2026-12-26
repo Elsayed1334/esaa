@@ -1,0 +1,757 @@
+{
+ "slug": "es1-24",
+ "crumb_ar": "المستوى المتوسط · الضرائب",
+ "crumb_en": "Intermediate level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "ضريبة العقارات المبنية",
+   "The building tax"
+  ],
+  [
+   "ضريبة الدمغة",
+   "Stamp tax"
+  ],
+  [
+   "رسم التنمية",
+   "The development fee"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة أعباء على الأصل والمحرر لا على الدخل: ضريبة العقارات المبنية على العقار ذاته، وضريبة الدمغة على المحررات والمعاملات، ورسم التنمية. وهي تُفرض بمناسبة وجود الشيء أو تحريره لا بمناسبة الربح."
+    },
+    {
+     "type": "p",
+     "t": "وخصيصتها العملية أن المكلف قد يكون مالكًا أو مستغلًا أو طرفًا في محرر، وأن الاستحقاق مرتبط بتاريخ محدد لا بميعاد الإقرار الضريبي العام."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: اسأل دائمًا عن «المكلف» قبل «المبلغ». في هذه الضرائب يختلف المكلف بحسب نوع الضريبة وبحسب الواقعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three charges fall on the asset or the document rather than on income: the building tax on the property itself, stamp tax on documents and transactions, and the development fee. They attach to the existence of the thing or its writing, not to profit."
+    },
+    {
+     "type": "p",
+     "t": "Their practical mark is that the taxpayer may be the owner, the occupier or a party to a document, and the charge is tied to a specific date rather than the general filing calendar."
+    },
+    {
+     "type": "note",
+     "t": "The rule: ask who the taxpayer is before how much."
+    }
+   ]
+  },
+  {
+   "h_ar": "ضريبة العقارات المبنية",
+   "h_en": "The building tax",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تُفرض على العقارات المبنية والمنشآت والأراضي المستغلة داخل المدن. ويُحدد المكلف (المالك أو المستغل بحسب الحالة)، وتواريخ الاستحقاق، وما يخضع وما لا يخضع."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "السؤال",
+       "ملاحظة"
+      ],
+      [
+       "المكلف",
+       "مالك أم مستغل؟",
+       "يحدده النص"
+      ],
+      [
+       "الاستحقاق",
+       "تاريخ سنوي محدد",
+       "لا يتبع الإقرار العام"
+      ],
+      [
+       "سكني وغير سكني",
+       "معاملة مختلفة",
+       "تُقرأ النسب من القانون"
+      ],
+      [
+       "أراضٍ مستغلة",
+       "هل تخضع؟",
+       "الاستغلال أساس"
+      ],
+      [
+       "الإعفاءات",
+       "حالات محددة",
+       "لا تُعمم"
+      ],
+      [
+       "الازدواج",
+       "مع ضريبة إيراد الثروة العقارية",
+       "لا يُفرض عبئان على الشيء نفسه"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والازدواج بين ضريبة العقارات المبنية وضريبة الدخل على إيراد الثروة العقارية مسألة تُسأل كثيرًا: النص يعالج التداخل، والقاعدة أن لا يُفرض عبئان على الوعاء نفسه بلا نص يسمح."
+    },
+    {
+     "type": "note",
+     "t": "المكلف ليس دائمًا المالك: في حالات الإيجار والاستغلال قد يكون المستغل هو المكلف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The tax is charged on built property, installations and exploited land inside cities. The taxpayer, owner or occupier as the case may be, the due dates and what is taxable are set by the text."
+    },
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "The question",
+       "Note"
+      ],
+      [
+       "Taxpayer",
+       "Owner or occupier",
+       "Set by the text"
+      ],
+      [
+       "Due date",
+       "A fixed annual date",
+       "Not the general calendar"
+      ],
+      [
+       "Residential and non-residential",
+       "Different treatment",
+       "Rates from the law"
+      ],
+      [
+       "Exploited land",
+       "Is it taxable",
+       "Exploitation is the basis"
+      ],
+      [
+       "Exemptions",
+       "Specific cases",
+       "Not generalised"
+      ],
+      [
+       "Overlap",
+       "With real estate income tax",
+       "No double charge on the same thing"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The overlap between building tax and income tax on real estate income is handled by the text: no double burden on the same base without a provision allowing it."
+    },
+    {
+     "type": "note",
+     "t": "The taxpayer is not always the owner: in letting and exploitation cases the occupier may be the taxpayer."
+    }
+   ]
+  },
+  {
+   "h_ar": "ضريبة الدمغة",
+   "h_en": "Stamp tax",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الدمغة نوعان: نوعية تُفرض بمبلغ محدد على واقعة معينة، ونسبية تُفرض بنسبة من قيمة المحرر أو المعاملة. وتُفرض على المحررات والعقود والحسابات البنكية وأقساط التأمين وبعض الشهادات والدفعات الحكومية."
+    },
+    {
+     "type": "table",
+     "title": "أمثلة",
+     "head": "",
+     "rows": [
+      [
+       "الوعاء",
+       "النوع",
+       "ملاحظة"
+      ],
+      [
+       "المحررات والعقود",
+       "نسبية",
+       "بحسب قيمة المحرر"
+      ],
+      [
+       "أقساط التأمين",
+       "نسبية",
+       "تُحصل مع القسط"
+      ],
+      [
+       "الحسابات البنكية",
+       "نسبية/نوعية",
+       "بحسب النص"
+      ],
+      [
+       "الشهادات الدراسية",
+       "نوعية",
+       "مبلغ محدد"
+      ],
+      [
+       "الدفعات الحكومية",
+       "نوعية",
+       "على الإيصال"
+      ],
+      [
+       "الإعلانات",
+       "استُبدلت بالقيمة المضافة",
+       "تعديل تشريعي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الدمغة على الإعلانات استُبدلت بالضريبة على القيمة المضافة، وهذا مثال على أن التشريع يتغير: لا تُقرأ ضريبة من ذاكرة قديمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Stamp tax has two kinds: a specific amount on a defined event, and a proportional charge on the value of a document or transaction, applying to documents, contracts, bank accounts, insurance premiums, some certificates and government payments."
+    },
+    {
+     "type": "table",
+     "title": "Examples",
+     "head": "",
+     "rows": [
+      [
+       "Base",
+       "Type",
+       "Note"
+      ],
+      [
+       "Documents and contracts",
+       "Proportional",
+       "On the document value"
+      ],
+      [
+       "Insurance premiums",
+       "Proportional",
+       "Collected with the premium"
+      ],
+      [
+       "Bank accounts",
+       "Specific or proportional",
+       "Per the text"
+      ],
+      [
+       "Study certificates",
+       "Specific",
+       "A set amount"
+      ],
+      [
+       "Government payments",
+       "Specific",
+       "On the receipt"
+      ],
+      [
+       "Advertising",
+       "Replaced by VAT",
+       "A legislative change"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Stamp on advertising was replaced by VAT: never quote a tax from memory."
+    }
+   ]
+  },
+  {
+   "h_ar": "رسم التنمية",
+   "h_en": "The development fee",
+   "ar": [
+    {
+     "type": "p",
+     "t": "رسم التنمية يُفرض بنسبة على بعض المعاملات والأنشطة لتمويل مشروعات التنمية، وله وعاؤه ونسبه ومستحقوه. ويُفرق بينه وبين الضريبة في الأساس القانوني والتخصيص."
+    },
+    {
+     "type": "table",
+     "title": "التمييز",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "ضريبة",
+       "رسم"
+      ],
+      [
+       "الأساس",
+       "سيادة الدولة واقتدار مالي",
+       "مقابل خدمة أو تمويل مشروع"
+      ],
+      [
+       "التخصيص",
+       "الخزانة العامة",
+       "مشروع محدد"
+      ],
+      [
+       "الوعاء",
+       "بحسب النص",
+       "بحسب النص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق بين الضريبة والرسم يُسأل عنه نظريًا: الضريبة بلا مقابل محدد، والرسم مقابل خدمة أو تخصيص."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The development fee is charged as a percentage on certain transactions and activities to fund development projects, with its own base, rates and collectors, and it differs from a tax in its legal basis and earmarking."
+    },
+    {
+     "type": "table",
+     "title": "The distinction",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Tax",
+       "Fee"
+      ],
+      [
+       "Basis",
+       "State sovereignty and fiscal power",
+       "A service or a funded project"
+      ],
+      [
+       "Earmarking",
+       "The general treasury",
+       "A specific project"
+      ],
+      [
+       "Base",
+       "Per the text",
+       "Per the text"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A tax has no specific counterpart, a fee does."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الدمغة النسبية = قيمة المحرر × النسبة المقررة",
+       "دمغة"
+      ],
+      [
+       "الدمغة النوعية = مبلغ محدد لكل واقعة",
+       "دمغة"
+      ],
+      [
+       "ضريبة العقار = الوعاء السنوي × النسبة المقررة",
+       "عقارات"
+      ],
+      [
+       "رسم التنمية = وعاء المعاملة × النسبة المقررة",
+       "رسم"
+      ],
+      [
+       "لا يُفرض عبئان على الوعاء نفسه بلا نص",
+       "ازدواج"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "حدد المكلف قبل المبلغ",
+       "قاعدة"
+      ],
+      [
+       "النسب والحدود من نص القانون",
+       "قاعدة"
+      ],
+      [
+       "الاستحقاق بتاريخ محدد لا بالإقرار العام",
+       "قاعدة"
+      ],
+      [
+       "دمغة الإعلانات استُبدلت بالقيمة المضافة",
+       "تعديل"
+      ],
+      [
+       "الضريبة بلا مقابل والرسم بمقابل",
+       "تمييز"
+      ],
+      [
+       "الازدواج يُمنع بلا نص",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس معادلات وست قواعد. وأكثر ما يُسأل: تحديد المكلف، والفرق بين الضريبة والرسم، ومعالجة الازدواج."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Proportional stamp = document value x the set rate",
+       "Stamp"
+      ],
+      [
+       "Specific stamp = a fixed amount per event",
+       "Stamp"
+      ],
+      [
+       "Property tax = annual base x the set rate",
+       "Property"
+      ],
+      [
+       "Development fee = transaction base x the set rate",
+       "Fee"
+      ],
+      [
+       "No double charge on the same base without a text",
+       "Overlap"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Identify the taxpayer before the amount",
+       "Rule"
+      ],
+      [
+       "Rates and limits come from the law text",
+       "Rule"
+      ],
+      [
+       "The charge attaches to a fixed date",
+       "Rule"
+      ],
+      [
+       "Stamp on advertising was replaced by VAT",
+       "Amendment"
+      ],
+      [
+       "A tax has no counterpart, a fee does",
+       "Distinction"
+      ],
+      [
+       "Double charging is barred without a text",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five formulas and six rules, and the questions turn on the taxpayer, the tax and fee distinction and the overlap."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الضرائب: العقارات المبنية والدمغة ورسم التنمية",
+  "sub": "المستوى المتوسط · مادة الضرائب — ضريبة العقارات المبنية ومكلفها وتواريخ استحقاقها والازدواج مع إيراد الثروة العقارية، وضريبة الدمغة بنوعيها، ورسم التنمية والفرق بينه وبين الضريبة (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "العقارات المبنية",
+    "kids": [
+     "المكلف",
+     "الاستحقاق",
+     "سكني وغير سكني",
+     "الازدواج"
+    ]
+   },
+   {
+    "t": "الدمغة",
+    "kids": [
+     "نوعية",
+     "نسبية",
+     "المحررات",
+     "البديل بالقيمة المضافة"
+    ]
+   },
+   {
+    "t": "رسم التنمية",
+    "kids": [
+     "الوعاء",
+     "التخصيص",
+     "الفرق عن الضريبة"
+    ]
+   },
+   {
+    "t": "مبادئ",
+    "kids": [
+     "المكلف أولًا",
+     "النص لا الذاكرة",
+     "منع الازدواج"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "في ضريبة العقارات المبنية يُحدد أولًا:",
+    "opts": [
+     "المكلف",
+     "المبلغ",
+     "المعدل",
+     "تاريخ التقديم"
+    ],
+    "a": 0,
+    "why": "المكلف يختلف بحسب الحالة."
+   },
+   {
+    "q": "الازدواج بين ضريبة العقارات المبنية وضريبة إيراد الثروة العقارية:",
+    "opts": [
+     "يُعالج بنص ولا يُفرض عبئان على الشيء نفسه",
+     "مسموح دائمًا",
+     "ممنوع كليًا بلا استثناء",
+     "لا علاقة بينهما"
+    ],
+    "a": 0,
+    "why": "النص يعالج التداخل."
+   },
+   {
+    "q": "الدمغة النسبية تُحسب:",
+    "opts": [
+     "قيمة المحرر × النسبة",
+     "مبلغ ثابت",
+     "الربح × النسبة",
+     "الدخل × المعدل"
+    ],
+    "a": 0,
+    "why": "النسبية على القيمة."
+   },
+   {
+    "q": "الدمغة النوعية:",
+    "opts": [
+     "مبلغ محدد لكل واقعة",
+     "نسبة من القيمة",
+     "تُحسب سنويًا",
+     "لا تُفرض"
+    ],
+    "a": 0,
+    "why": "النوعية مبلغ محدد."
+   },
+   {
+    "q": "دمغة الإعلانات:",
+    "opts": [
+     "استُبدلت بالضريبة على القيمة المضافة",
+     "ما زالت كما هي",
+     "أُلغيت بلا بديل",
+     "تُفرض مضاعفة"
+    ],
+    "a": 0,
+    "why": "تعديل تشريعي."
+   },
+   {
+    "q": "الفرق بين الضريبة والرسم:",
+    "opts": [
+     "الرسم مقابل خدمة أو تخصيص والضريبة بلا مقابل محدد",
+     "لا فرق",
+     "الرسم أعلى دائمًا",
+     "الضريبة تُخصص دائمًا"
+    ],
+    "a": 0,
+    "why": "الأساس القانوني مختلف."
+   },
+   {
+    "q": "استحقاق ضريبة العقارات:",
+    "opts": [
+     "بتاريخ سنوي محدد",
+     "بميعاد الإقرار العام",
+     "عند البيع فقط",
+     "عند التأجير فقط"
+    ],
+    "a": 0,
+    "why": "لا يتبع الإقرار العام."
+   },
+   {
+    "q": "النسب والحدود في هذه الضرائب:",
+    "opts": [
+     "تُقرأ من نص القانون",
+     "تُحسب بالعادة",
+     "تُترك للإدارة",
+     "ثابتة منذ ١٩٨٠"
+    ],
+    "a": 0,
+    "why": "التشريع يتغير."
+   }
+  ]
+ },
+ "en": {
+  "title": "Taxation: building tax, stamp tax and the development fee",
+  "sub": "Intermediate level, taxation - the building tax with its taxpayer, due dates and overlap with real estate income, stamp tax in its two kinds, and the development fee against a tax (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Building tax",
+    "kids": [
+     "Taxpayer",
+     "Due date",
+     "Residential",
+     "Overlap"
+    ]
+   },
+   {
+    "t": "Stamp",
+    "kids": [
+     "Specific",
+     "Proportional",
+     "Documents",
+     "Replaced by VAT"
+    ]
+   },
+   {
+    "t": "Development fee",
+    "kids": [
+     "Base",
+     "Earmarking",
+     "Against a tax"
+    ]
+   },
+   {
+    "t": "Principles",
+    "kids": [
+     "Taxpayer first",
+     "Text not memory",
+     "No double charge"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "In the building tax, what is identified first:",
+    "opts": [
+     "the taxpayer",
+     "the amount",
+     "the rate",
+     "the filing date"
+    ],
+    "a": 0,
+    "why": "The taxpayer changes with the case."
+   },
+   {
+    "q": "The overlap between building tax and real estate income tax:",
+    "opts": [
+     "is handled by the text, with no double burden",
+     "is always allowed",
+     "is entirely prohibited",
+     "there is no relation"
+    ],
+    "a": 0,
+    "why": "The text handles the interaction."
+   },
+   {
+    "q": "Proportional stamp is computed:",
+    "opts": [
+     "document value x rate",
+     "a fixed amount",
+     "profit x rate",
+     "income x rate"
+    ],
+    "a": 0,
+    "why": "On value."
+   },
+   {
+    "q": "Specific stamp is:",
+    "opts": [
+     "a fixed amount per event",
+     "a percentage of value",
+     "computed annually",
+     "not charged"
+    ],
+    "a": 0,
+    "why": "A fixed amount."
+   },
+   {
+    "q": "Stamp on advertising:",
+    "opts": [
+     "was replaced by VAT",
+     "remains as it was",
+     "was abolished with no substitute",
+     "is doubled"
+    ],
+    "a": 0,
+    "why": "A legislative change."
+   },
+   {
+    "q": "The difference between a tax and a fee:",
+    "opts": [
+     "a fee has a service or earmarking, a tax has no counterpart",
+     "there is none",
+     "a fee is always higher",
+     "a tax is always earmarked"
+    ],
+    "a": 0,
+    "why": "The legal basis differs."
+   },
+   {
+    "q": "The building tax is charged:",
+    "opts": [
+     "on a fixed annual date",
+     "with the general return",
+     "only on sale",
+     "only on letting"
+    ],
+    "a": 0,
+    "why": "Not the general calendar."
+   },
+   {
+    "q": "Rates and limits in these taxes:",
+    "opts": [
+     "are read from the law text",
+     "follow custom",
+     "are left to the administration",
+     "are fixed since 1980"
+    ],
+    "a": 0,
+    "why": "Legislation changes."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة الضرائب: الضريبة على العقارات المبنية وفق القانون ١٩٦ لسنة ٢٠٠٨ وتعديلاته بالقانون ١١٧ لسنة ٢٠١٤، والضريبة على الدمغة وفق القانون ١١١ لسنة ١٩٨٠ وتعديلاته، ورسم التنمية وفق القانون ١٤٧ لسنة ١٩٨٤ وتعديلاته. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf — والنسب والحدود تُقرأ من نصوص القوانين، والشرح من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, taxation: the building tax under law 196 of 2008 as amended by law 117 of 2014, stamp tax under law 111 of 1980, and the development fee under law 147 of 1984. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf - official rates and limits are read from the law texts; the explanation is our own."
+}
