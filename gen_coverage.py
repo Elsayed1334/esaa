@@ -31,8 +31,8 @@ def sec_topics(part_i, k):
     return []
 
 body = ['<h1><span class="ar">تغطية المنهج الرسمي</span><span class="en">Official syllabus coverage</span></h1>',
-        '<p class="sub"><span class="ar">المنهج الرسمي للجمعية خمس مواد في المستوى المتوسط وخمس في المستوى النهائي. الجدول يعرض كل مادة رسمية والموضوعات المنشورة التي تغطيها حتى الآن، وكل موضوع مكتوب على بنود مادته في ملف المنهج الرسمي. والجمعية لا تنشر أوزانًا نسبية للمواد، فعمود الوزن مكتوب «غير معلن رسميًا» بدلًا من رقم من عندنا.</span>'
-        '<span class="en">The official syllabus has five subjects at the intermediate level and five at the final level. The table shows each official subject and the published topics covering it so far, each written against its subject items in the official syllabus file. The Society publishes no relative weights, so the weight column says not published officially rather than a number of our own.</span></p>',
+        '<p class="sub"><span class="ar">المنهج الرسمي للجمعية خمس مواد في المستوى المتوسط وخمس في المستوى النهائي. الجدول يعرض كل مادة رسمية والموضوعات المنشورة التي تغطيها، ولكل بند في ملفات المنهج الرسمي موضوع مكتوب عليه. والجمعية لا تنشر أوزانًا نسبية للمواد، فعمود الوزن مكتوب «غير معلن رسميًا» بدلًا من رقم من عندنا.</span>'
+        '<span class="en">The official syllabus has five subjects at the intermediate level and five at the final level. The table shows each official subject and the published topics covering it, with every syllabus item covered by a written topic. The Society publishes no relative weights, so the weight column says not published officially rather than a number of our own.</span></p>',
         '<section class="sec"><h2><span class="ar">الجدول</span><span class="en">The table</span></h2><div class="tw"><table class="covtable"><thead><tr>'
         '<th><span class="ar">المستوى</span><span class="en">Level</span></th>'
         '<th><span class="ar">المادة الرسمية</span><span class="en">Official subject</span></th>'
