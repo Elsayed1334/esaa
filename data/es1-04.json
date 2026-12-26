@@ -1,0 +1,184 @@
+{
+  "slug": "es1-04",
+  "crumb_ar": "المستوى المتوسط · الضرائب",
+  "crumb_en": "Intermediate · Taxation",
+  "chips": [["الفكرة ببساطة", "The idea"], ["أنواع الضرائب", "Tax types"], ["الوعاء والتسويات", "Base and adjustments"], ["الالتزام الإجرائي", "Compliance"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "الضريبة ليست حسابًا محاسبيًا آخر، بل حساب له قاعدة قانونية مستقلة عن المعيار المحاسبي. الربح المحاسبي يصف الأداء، والوعاء الضريبي يحدد ما يقبله القانون كأساس للضريبة. ولهذا يبدأ العمل دائمًا بتسوية بين الاثنين لا بمطابقة قسرية."},
+        {"type": "p", "t": "القاعدة العملية: كل بند في قائمة الدخل يُسأل عنه سؤالان — هل يقبله القانون كخصم؟ وهل وقته الضريبي هو نفسه وقته المحاسبي؟ البند الذي يُرفض أو يُؤجل يُعالج بتسوية، ولا يُخفى داخل رقم مجمّع."},
+        {"type": "ul", "items": ["الوعاء الضريبي = الربح المحاسبي معدلًا بالتسويات التي يقررها القانون.", "المصروف غير المقبول لا يُخصم حتى لو كان حقيقيًا ومدفوعًا.", "التوقيت قد يختلف: إيراد مؤجل محاسبيًا قد يكون خاضعًا عند التحصيل، والعكس.", "الأسعار والشرائح والحدود والمواعيد الرسمية تُراجع من موقع مصلحة الضرائب المصرية eta.gov.eg ومن esaa.org.eg، ولا تُحفظ من الذاكرة."]}
+      ],
+      "en": [
+        {"type": "p", "t": "Tax is not another accounting calculation; it is a calculation with a legal base independent of the accounting standard. Accounting profit describes performance, while the taxable base is what the law accepts as a basis for tax. Work therefore starts with a reconciliation between the two, not with a forced match."},
+        {"type": "p", "t": "The working rule: for every line in profit or loss ask two questions. Does the law allow it as a deduction, and is its tax timing the same as its accounting timing? An item that is disallowed or deferred is handled through an adjustment and is never hidden inside a total."},
+        {"type": "ul", "items": ["Taxable base = accounting profit adjusted by the items the law decides.", "A disallowed expense is not deducted even when it is real and paid.", "Timing can differ: income deferred in the accounts may be taxed on receipt, and the reverse.", "Official rates, brackets, thresholds and deadlines are checked on the Egyptian Tax Authority site eta.gov.eg and on esaa.org.eg, never recalled from memory."]}
+      ]
+    },
+    {
+      "h_ar": "أنواع الضرائب",
+      "h_en": "Types of tax",
+      "ar": [
+        {"type": "h", "t": "١) الضريبة على الدخل"},
+        {"type": "p", "t": "تُفرض على صافي الدخل أو الربح بحسب طبيعة الممول: شخص طبيعي أو شخص اعتباري. وتُبنى على وعاء يُحدد بقواعد القانون، مع معالجة مستقلة للخسائر والترحيل والإعفاءات."},
+        {"type": "h", "t": "٢) ضريبة القيمة المضافة"},
+        {"type": "p", "t": "ضريبة على الاستهلاك تُحتسب على قيمة السلعة أو الخدمة في كل مرحلة، ويخصم المسجل ما سدده على مدخلاته. عبؤها النهائي على المستهلك، والمنشأة وسيط تحصيل، ولذلك تُدار بحسابات مستقلة عن الإيراد."},
+        {"type": "h", "t": "٣) الضريبة على المرتبات وما في حكمها"},
+        {"type": "p", "t": "تُحسب على الأجر وفق الشرائح القانونية، ويُلتزم صاحب العمل بالخصم والتوريد شهريًا. الخطأ فيها لا يخص المنشأة وحدها بل يمس العامل، ولهذا تُراجع كل شهر لا في نهاية السنة."},
+        {"type": "h", "t": "٤) ضرائب ورسوم أخرى"},
+        {"type": "ul", "items": ["الضريبة العقارية على الثروة العقارية بحسب قواعدها.", "دمغة ورسوم على مستندات وأنشطة معينة.", "ضريبة على أرباح الأوراق المالية والتعاملات في البورصة بقواعدها الخاصة."]},
+        {"type": "note", "t": "الفرق بين الضريبة المباشرة وغير المباشرة ليس شكليًا: المباشرة تُحسب على دخل الممول ولا تُنقل قانونًا، وغير المباشرة تُحصّل من المستهلك وتُورّد للمصلحة. الخلط بينهما في التحليل ينتج استنتاجات خاطئة عن العبء الحقيقي."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Income tax"},
+        {"type": "p", "t": "Levied on net income or profit according to the nature of the taxpayer, individual or legal person, and built on a base determined by legal rules with separate treatment for losses, carry-forward and exemptions."},
+        {"type": "h", "t": "2) Value added tax"},
+        {"type": "p", "t": "A consumption tax charged on the value of goods and services at each stage, with the registered business deducting tax paid on its inputs. The final burden rests on the consumer, so the business is a collection intermediary and manages the tax in accounts separate from revenue."},
+        {"type": "h", "t": "3) Payroll tax and amounts in its nature"},
+        {"type": "p", "t": "Computed on remuneration under the legal brackets, with the employer obliged to withhold and remit monthly. An error here harms the employee as well as the business, which is why it is reviewed monthly rather than at year end."},
+        {"type": "h", "t": "4) Other taxes and fees"},
+        {"type": "ul", "items": ["Real estate tax on property wealth under its own rules.", "Stamp duty and fees on specified documents and activities.", "Tax on securities and exchange transactions under its specific rules."]},
+        {"type": "note", "t": "The difference between direct and indirect tax is not formal. A direct tax is computed on the taxpayer's income and is not legally shifted, while an indirect tax is collected from the consumer and remitted. Mixing the two in analysis produces wrong conclusions about who carries the burden."}
+      ]
+    },
+    {
+      "h_ar": "الوعاء والتسويات",
+      "h_en": "The base and the adjustments",
+      "ar": [
+        {"type": "h", "t": "١) نقطة البداية"},
+        {"type": "p", "t": "تُبدأ من الربح المحاسبي قبل الضريبة، لأنه الرقم الذي يوثقه دفتر الأستاذ. ثم تُضاف البنود التي رفضها القانون وتُخصم البنود المعفاة، وتُعالج فروق التوقيت."},
+        {"type": "h", "t": "٢) أهم التسويات"},
+        {"type": "ul", "items": ["مصروفات غير مقبولة للخصم: تُضاف إلى الربح المحاسبي.", "إيرادات معفاة: تُخصم من الربح المحاسبي.", "فروق الإهلاك: يُضاف الإهلاك المحاسبي الزائد ويُخصم الإهلاك الضريبي المسموح.", "المخصصات: يُقبل ما يسمح به القانون فقط، والباقي يُضاف.", "الغرامات والمخالفات: تُضاف عادة لأنها لا تُعتبر تكلفة إنتاج للدخل.", "الخسائر المرحّلة: تُخصم في الحدود التي يسمح بها القانون."]},
+        {"type": "h", "t": "٣) فروق التوقيت والدائم"},
+        {"type": "p", "t": "الفرق الدائم لا ينعكس مستقبلًا، مثل الغرامة أو الإيراد المعفى، فيُعالج في السنة نفسها. وفرق التوقيت ينعكس في سنة لاحقة، مثل مخصص يُقبل عند الصرف الفعلي، فيُنشئ أصلًا أو التزامًا ضريبيًا مؤجلًا."},
+        {"type": "h", "t": "٤) الخسائر"},
+        {"type": "p", "t": "الخسارة الضريبية لا تُخلط بالخسارة المحاسبية. تُحدد قواعد ترحيلها ومدة الاستفادة منها قانونًا، وأي خصم يخالف هذه القواعد يُرفض في الفحص حتى لو بدا منطقيًا محاسبيًا."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) The starting point"},
+        {"type": "p", "t": "Start from accounting profit before tax, because that is the figure the ledger supports. Add back items the law disallows, deduct exempt items, and deal with timing differences."},
+        {"type": "h", "t": "2) The main adjustments"},
+        {"type": "ul", "items": ["Non-deductible expenses are added back to accounting profit.", "Exempt income is deducted from accounting profit.", "Depreciation differences: accounting depreciation in excess is added back and the permitted tax depreciation is deducted.", "Provisions: only what the law allows is accepted, and the rest is added back.", "Fines and penalties are usually added back because they are not treated as a cost of earning income.", "Carried-forward losses are deducted within the limits the law sets."]},
+        {"type": "h", "t": "3) Permanent and timing differences"},
+        {"type": "p", "t": "A permanent difference never reverses, such as a fine or exempt income, and is dealt with in the same year. A timing difference reverses in a later year, such as a provision accepted only when actually paid, and creates a deferred tax asset or liability."},
+        {"type": "h", "t": "4) Losses"},
+        {"type": "p", "t": "A tax loss is not the same as an accounting loss. The law sets how it is carried forward and for how long, and a deduction outside those rules is refused on examination even when it looks sensible in accounting terms."}
+      ]
+    },
+    {
+      "h_ar": "الالتزام الإجرائي",
+      "h_en": "Compliance",
+      "ar": [
+        {"type": "h", "t": "١) التسجيل"},
+        {"type": "p", "t": "المنشأة تُسجل في المصلحة عند بدء النشاط أو عند بلوغ الحد الذي يوجب التسجيل، ويُحدد ملف ضريبي لكل نشاط. التأخر في التسجيل لا يوقف الاستحقاق، بل يضيف غرامات على مبلغ كان مستحقًا أصلًا."},
+        {"type": "h", "t": "٢) الإقرارات"},
+        {"type": "ul", "items": ["إقرار دوري لضريبة القيمة المضافة بحسب الدورية المقررة.", "إقرار سنوي للدخل والربح مع القوائم والمستندات المؤيدة.", "إقرارات المرتبات والخصم والتوريد الشهري.", "إقرارات المعلومات والإقرارات السنوية المرتبطة بالمنشأة."]},
+        {"type": "h", "t": "٣) الفحص والاعتراض"},
+        {"type": "p", "t": "الفحص يقارن الإقرار بالمستندات والنشاط الفعلي، وقد ينتهي بتعديل. ثم يُفتح باب الاعتراض والطعن في المواعيد المقررة، وفوات الميعاد يُسقط حقًا لا يُستعاد بالجدل. ولهذا يُدار الملف بمستنداته لا بالذاكرة."},
+        {"type": "h", "t": "٤) الفواتير والمستندات"},
+        {"type": "p", "t": "الفاتورة الضريبية هي أساس خصم الضريبة على المدخلات وأساس إثبات المصروف. فاتورة غير صحيحة الشكل أو غير مسجلة تُسقط الخصم، ويصبح المصروف غير مثبت في الفحص."},
+        {"type": "note", "t": "أي موعد أو نسبة أو حد رسمي يتغير بالقانون ولائحته. المرجع دائمًا موقع المصلحة eta.gov.eg والجريدة الرسمية، وموقع الجمعية esaa.org.eg لتفاصيل الامتحان، ولا يُعتمد رقم محفوظ."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Registration"},
+        {"type": "p", "t": "The business registers with the authority when activity begins or when the registration threshold is reached, and a tax file is opened for each activity. Late registration does not stop the liability; it adds penalties on an amount that was owed anyway."},
+        {"type": "h", "t": "2) Returns"},
+        {"type": "ul", "items": ["A periodic value added tax return at the prescribed frequency.", "An annual income and profit return with the statements and supporting documents.", "Monthly payroll, withholding and remittance returns.", "Information returns and annual declarations attached to the business."]},
+        {"type": "h", "t": "3) Examination and objection"},
+        {"type": "p", "t": "An examination compares the return with documents and actual activity and may end in an assessment. Objection and appeal then run within fixed periods, and missing a deadline loses a right that argument cannot restore. That is why the file is managed through its documents rather than memory."},
+        {"type": "h", "t": "4) Invoices and records"},
+        {"type": "p", "t": "The tax invoice is the basis for deducting input tax and for evidencing an expense. An invoice that is incorrectly formed or unregistered removes the deduction, and the expense becomes unsupported on examination."},
+        {"type": "note", "t": "Every official date, rate or threshold changes with the law and its regulations. The reference is always the authority's site eta.gov.eg and the official gazette, and esaa.org.eg for exam details; a remembered figure is never relied on."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "شركة أظهرت ربحًا محاسبيًا قبل الضريبة ٨٠٠٬٠٠٠. المعطيات: مصروفات غير مقبولة للخصم ١٢٠٬٠٠٠، إيرادات معفاة ٥٠٬٠٠٠، إهلاك محاسبي ٦٠٬٠٠٠، وإهلاك ضريبي مسموح ٩٠٬٠٠٠."},
+        {"type": "ul", "items": ["يُضاف المصروف غير المقبول: ٨٠٠٬٠٠٠ + ١٢٠٬٠٠٠ = ٩٢٠٬٠٠٠.", "تُخصم الإيرادات المعفاة: ٩٢٠٬٠٠٠ − ٥٠٬٠٠٠ = ٨٧٠٬٠٠٠.", "فرق الإهلاك: يُضاف المحاسبي ٦٠٬٠٠٠ ويُخصم الضريبي ٩٠٬٠٠٠، أي أثر صافٍ −٣٠٬٠٠٠.", "الوعاء الضريبي = ٨٧٠٬٠٠٠ − ٣٠٬٠٠٠ = ٨٤٠٬٠٠٠."]},
+        {"type": "p", "t": "الوعاء ٨٤٠٬٠٠٠ هو الأساس. أما الضريبة المستحقة فهي الوعاء مضروبًا في السعر المطبق قانونًا على هذا النشاط وهذه السنة، وهو سعر يُراجع من eta.gov.eg ولا يُفترض."},
+        {"type": "p", "t": "مثال القيمة المضافة: مبيعات خاضعة ٤٠٠٬٠٠٠ ومشتريات خاضعة ٢٤٠٬٠٠٠ بفواتير صحيحة. ضريبة المخرجات تُحسب على ٤٠٠٬٠٠٠، وضريبة المدخلات على ٢٤٠٬٠٠٠، والمستحق للمصلحة هو الفرق بينهما. لو كانت فاتورة شراء بـ ٤٠٬٠٠٠ غير صحيحة الشكل، فلا خصم عنها ويصبح الفرق المستحق أعلى."},
+        {"type": "note", "t": "لاحظ أن كل رقم في الحالة نتج عن قرار قانوني واضح: مقبول أو مرفوض، مُعجل أو مؤجل. لا يوجد سطر «تسويات أخرى» لأنه لا يُشرح في الامتحان ولا يُقبل في الفحص."}
+      ],
+      "en": [
+        {"type": "p", "t": "A company reports accounting profit before tax of 800,000. The facts: non-deductible expenses 120,000, exempt income 50,000, accounting depreciation 60,000 and permitted tax depreciation 90,000."},
+        {"type": "ul", "items": ["Add the disallowed expense: 800,000 + 120,000 = 920,000.", "Deduct exempt income: 920,000 - 50,000 = 870,000.", "Depreciation difference: add accounting 60,000 and deduct tax 90,000, a net effect of minus 30,000.", "Taxable base = 870,000 - 30,000 = 840,000."]},
+        {"type": "p", "t": "The 840,000 base is the starting point. The tax due is that base multiplied by the rate the law applies to this activity and this year, a rate checked on eta.gov.eg and never assumed."},
+        {"type": "p", "t": "A value added tax example: taxable sales 400,000 and taxable purchases 240,000 supported by valid invoices. Output tax is computed on 400,000, input tax on 240,000, and the amount due is the difference. If a purchase invoice of 40,000 is incorrectly formed, no deduction attaches to it and the amount due rises."},
+        {"type": "note", "t": "Notice that every figure in the case came from a clear legal decision: allowed or disallowed, accelerated or deferred. There is no \"other adjustments\" line, because it cannot be explained in an exam and is not accepted on examination."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["مساواة الربح المحاسبي بالوعاء الضريبي: أشهر خطأ، ويُسقط كل التسويات.", "خصم مصروف حقيقي لكنه مرفوض قانونًا: الدفع لا يجعل المصروف مقبولًا.", "نسيان الإهلاك الضريبي المسموح، أو خصم الإهلاك المحاسبي بدلًا منه.", "الخلط بين فرق دائم وفرق توقيت، فيُنشأ أصل ضريبي مؤجل بلا سبب.", "اعتبار ضريبة القيمة المضافة إيرادًا أو مصروفًا: هي أمانة تُحصّل وتُورّد.", "الاعتماد على نسبة أو موعد محفوظ من سنة سابقة: القوانين تتغير، والمرجع eta.gov.eg."]},
+        {"type": "note", "t": "ترتيب العمل في أي سؤال ضريبي: ابدأ بالربح المحاسبي، ثم اكتب التسويات سطرًا سطرًا بجانب سببها القانوني، ثم اجمع. القفز إلى النتيجة يخفي السطر الذي يحمل الخطأ."}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Equating accounting profit with the taxable base, the most common error, which removes every adjustment.", "Deducting a real expense that the law disallows; payment does not make it deductible.", "Forgetting the permitted tax depreciation, or deducting accounting depreciation instead of it.", "Confusing a permanent difference with a timing difference and creating a deferred tax asset for no reason.", "Treating value added tax as revenue or expense when it is collected and remitted in trust.", "Relying on a rate or a date remembered from an earlier year; the law changes and the reference is eta.gov.eg."]},
+        {"type": "note", "t": "The order of work in any tax question: start from accounting profit, write each adjustment on its own line with its legal reason, then total. Jumping to the answer hides the line that carries the error."}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["الوعاء الضريبي يبدأ من الربح المحاسبي ثم يُعدّل بقواعد القانون.", "المصروف غير المقبول يُضاف، والإيراد المعفى يُخصم، وفروق الإهلاك والمخصصات تُعالج صراحة.", "فروق التوقيت تنعكس مستقبلًا، والفروق الدائمة لا تنعكس.", "ضريبة القيمة المضافة تُدار كأمانة، وأساسها الفاتورة الصحيحة.", "الالتزام الإجرائي مواعيد ومستندات، وفوات الميعاد يُسقط الحق.", "كل نسبة أو موعد رسمي يُراجع من eta.gov.eg، وتفاصيل الامتحان من esaa.org.eg."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["The taxable base starts from accounting profit and is then adjusted by legal rules.", "A disallowed expense is added, exempt income is deducted, and depreciation and provision differences are handled explicitly.", "Timing differences reverse in future years while permanent differences do not.", "Value added tax is managed as a trust, and a valid invoice is its foundation.", "Compliance is about deadlines and documents, and a missed deadline loses the right.", "Every official rate or date is checked on eta.gov.eg, and exam details on esaa.org.eg."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "الضرائب: الوعاء والالتزام",
+    "sub": "كيف يتحول الربح المحاسبي إلى وعاء ضريبي، وكيف يُدار الالتزام من التسجيل إلى الفحص.",
+    "tree": [
+      {"t": "الأنواع", "kids": [{"t": "دخل", "kids": ["أشخاص", "شركات"]}, {"t": "قيمة مضافة", "kids": ["مخرجات", "مدخلات", "فاتورة"]}, {"t": "مرتبات", "kids": ["خصم", "توريد شهري"]}, {"t": "أخرى", "kids": ["عقارية", "دمغة", "أوراق مالية"]}]},
+      {"t": "الوعاء", "kids": [{"t": "من الربح المحاسبي", "kids": ["إضافات", "خصومات"]}, {"t": "الإهلاك", "kids": ["محاسبي", "ضريبي"]}, {"t": "المخصصات", "kids": ["مقبولة", "مرفوضة"]}, {"t": "الفروق", "kids": ["دائمة", "توقيت"]}]},
+      {"t": "الالتزام", "kids": [{"t": "تسجيل", "kids": ["ملف ضريبي"]}, {"t": "إقرارات", "kids": ["دورية", "سنوية"]}, {"t": "فحص", "kids": ["تعديل", "اعتراض"]}, {"t": "مستندات", "kids": ["فاتورة", "دفاتر"]}]}
+    ],
+    "mcq": [
+      {"q": "ربح محاسبي ٨٠٠٬٠٠٠ ومصروفات غير مقبولة ١٢٠٬٠٠٠. بعد إضافة غير المقبول يصبح الرقم:", "opts": ["٦٨٠٬٠٠٠", "٨٠٠٬٠٠٠", "٩٢٠٬٠٠٠", "١٬٠٠٠٬٠٠٠"], "a": 2, "why": "المصروف المرفوض قانونًا يُضاف إلى الربح المحاسبي: ٨٠٠٬٠٠٠ + ١٢٠٬٠٠٠ = ٩٢٠٬٠٠٠."},
+      {"q": "إيرادات معفاة ٥٠٬٠٠٠ تُعالج في التسوية بـ:", "opts": ["الإضافة إلى الوعاء", "الخصم من الوعاء", "لا معالجة", "ترحيلها لسنة لاحقة"], "a": 1, "why": "الإيراد المعفى لا يدخل الوعاء، فيُخصم من الربح المحاسبي بعد إضافته محاسبيًا."},
+      {"q": "إهلاك محاسبي ٦٠٬٠٠٠ وإهلاك ضريبي مسموح ٩٠٬٠٠٠. الأثر الصافي على الوعاء:", "opts": ["زيادة ٣٠٬٠٠٠", "نقص ٣٠٬٠٠٠", "زيادة ١٥٠٬٠٠٠", "لا أثر"], "a": 1, "why": "يُضاف المحاسبي ويُخصم الضريبي، فالأثر الصافي خصم ٣٠٬٠٠٠ من الوعاء."},
+      {"q": "بالأرقام السابقة كلها (٨٠٠٬٠٠٠ + ١٢٠٬٠٠٠ − ٥٠٬٠٠٠ − ٣٠٬٠٠٠) الوعاء الضريبي:", "opts": ["٨٠٠٬٠٠٠", "٨٤٠٬٠٠٠", "٨٧٠٬٠٠٠", "٩٢٠٬٠٠٠"], "a": 1, "why": "٩٢٠٬٠٠٠ − ٥٠٬٠٠٠ = ٨٧٠٬٠٠٠، ثم − ٣٠٬٠٠٠ = ٨٤٠٬٠٠٠."},
+      {"q": "الضريبة المستحقة على الوعاء تُحسب بـ:", "opts": ["نسبة ثابتة محفوظة", "السعر المطبق قانونًا على النشاط والسنة", "متوسط أسعار السنوات السابقة", "تقدير المحاسب"], "a": 1, "why": "السعر يُحدده القانون للنشاط والسنة، ويُراجع من eta.gov.eg؛ لا يُعتمد رقم محفوظ."},
+      {"q": "غرامة تأخير في السداد تُعالج ضريبيًا عادة بـ:", "opts": ["خصمها كمصروف", "إضافتها إلى الوعاء", "ترحيلها", "إعفائها تلقائيًا"], "a": 1, "why": "الغرامات لا تُعتبر تكلفة لإنتاج الدخل، فتُضاف إلى الربح المحاسبي عند تحديد الوعاء."},
+      {"q": "الفرق الدائم في التسوية الضريبية هو:", "opts": ["فرق ينعكس في سنة لاحقة", "فرق لا ينعكس مستقبلًا", "فرق في سعر الصرف", "فرق في الجرد"], "a": 1, "why": "الدائم لا ينعكس، بخلاف فرق التوقيت الذي ينشئ أصلًا أو التزامًا ضريبيًا مؤجلًا."},
+      {"q": "ضريبة القيمة المضافة التي تُحصّل من العميل تُعرض في دفاتر المنشأة كـ:", "opts": ["إيراد", "مصروف", "التزام يُورّد للمصلحة", "حقوق ملكية"], "a": 2, "why": "المنشأة وسيط تحصيل؛ فالمبلغ المستحق للمصلحة التزام، وليس إيرادًا ولا مصروفًا."},
+      {"q": "فاتورة شراء غير صحيحة الشكل وأثرها على ضريبة القيمة المضافة:", "opts": ["لا أثر", "لا يُخصم ضريبتها فيزيد المستحق", "تُخصم مرتين", "تُحوّل إلى إيراد"], "a": 1, "why": "الخصم يقوم على الفاتورة الصحيحة، فإذا اختل شكلها سقط الخصم وارتفع الصافي المستحق."},
+      {"q": "الخسارة الضريبية تختلف عن الخسارة المحاسبية في:", "opts": ["المبلغ دائمًا", "قواعد الترحيل والاستفادة", "لا تختلف", "طريقة القيد"], "a": 1, "why": "القانون يحدد ترحيل الخسارة الضريبية ومدته، وقد تُرفض تسوية تخالف هذه القواعد في الفحص."},
+      {"q": "تأخر التسجيل في المصلحة الضريبية يعني:", "opts": ["إلغاء الاستحقاق", "استحقاق الضريبة مع غرامات", "إعفاء أول سنة", "تأجيل الفحص"], "a": 1, "why": "الاستحقاق ينشأ بالنشاط لا بالتسجيل، والتأخر يضيف غرامات على مبلغ كان مستحقًا أصلًا."},
+      {"q": "أي بند يُخصم من الربح المحاسبي عند حساب الوعاء؟", "opts": ["غرامة مخالفة", "مصروف ترفيه مرفوض", "إيراد معفى", "إهلاك محاسبي زائد"], "a": 2, "why": "الإيراد المعفى يُخصم لأنه لا يدخل الوعاء؛ أما الغرامة والمصروف المرفوض فيُضافان."}
+    ]
+  },
+  "en": {
+    "title": "Taxation: base and compliance",
+    "sub": "How accounting profit becomes a taxable base, and how compliance runs from registration to examination.",
+    "tree": [
+      {"t": "Types", "kids": [{"t": "Income", "kids": ["Individuals", "Companies"]}, {"t": "Value added", "kids": ["Output", "Input", "Invoice"]}, {"t": "Payroll", "kids": ["Withholding", "Monthly remittance"]}, {"t": "Other", "kids": ["Real estate", "Stamp", "Securities"]}]},
+      {"t": "The base", "kids": [{"t": "From accounting profit", "kids": ["Additions", "Deductions"]}, {"t": "Depreciation", "kids": ["Accounting", "Tax"]}, {"t": "Provisions", "kids": ["Allowed", "Disallowed"]}, {"t": "Differences", "kids": ["Permanent", "Timing"]}]},
+      {"t": "Compliance", "kids": [{"t": "Registration", "kids": ["Tax file"]}, {"t": "Returns", "kids": ["Periodic", "Annual"]}, {"t": "Examination", "kids": ["Assessment", "Objection"]}, {"t": "Records", "kids": ["Invoice", "Ledgers"]}]}
+    ],
+    "mcq": [
+      {"q": "Accounting profit 800,000 and non-deductible expenses 120,000. After adding the disallowed amount the figure is:", "opts": ["680,000", "800,000", "920,000", "1,000,000"], "a": 2, "why": "An expense the law disallows is added back: 800,000 + 120,000 = 920,000."},
+      {"q": "Exempt income of 50,000 is treated in the reconciliation by:", "opts": ["Adding it to the base", "Deducting it from the base", "No treatment", "Carrying it forward"], "a": 1, "why": "Exempt income does not enter the base, so it is deducted from accounting profit after having been included in it."},
+      {"q": "Accounting depreciation 60,000 and permitted tax depreciation 90,000. The net effect on the base is:", "opts": ["Increase of 30,000", "Decrease of 30,000", "Increase of 150,000", "No effect"], "a": 1, "why": "The accounting charge is added back and the tax figure deducted, giving a net deduction of 30,000."},
+      {"q": "Using all the earlier figures (800,000 + 120,000 - 50,000 - 30,000), the taxable base is:", "opts": ["800,000", "840,000", "870,000", "920,000"], "a": 1, "why": "920,000 - 50,000 = 870,000, then 870,000 - 30,000 = 840,000."},
+      {"q": "The tax due on the base is computed using:", "opts": ["A memorised fixed percentage", "The rate the law applies to the activity and year", "The average of past years", "The accountant's estimate"], "a": 1, "why": "The law sets the rate for the activity and year, and it is checked on eta.gov.eg rather than recalled."},
+      {"q": "A late-payment penalty is normally treated for tax by:", "opts": ["Deducting it as an expense", "Adding it back to the base", "Carrying it forward", "Automatically exempting it"], "a": 1, "why": "Penalties are not treated as a cost of earning income, so they are added back when computing the base."},
+      {"q": "A permanent difference in a tax reconciliation is:", "opts": ["One that reverses in a later year", "One that never reverses", "An exchange difference", "An inventory difference"], "a": 1, "why": "A permanent difference never reverses, unlike a timing difference which creates a deferred tax asset or liability."},
+      {"q": "Value added tax collected from a customer is shown in the business records as:", "opts": ["Revenue", "An expense", "A liability remitted to the authority", "Equity"], "a": 2, "why": "The business is a collection intermediary, so the amount owed to the authority is a liability, not revenue or expense."},
+      {"q": "An incorrectly formed purchase invoice affects value added tax by:", "opts": ["Having no effect", "Removing the input deduction and raising the amount due", "Being deducted twice", "Being reclassified as income"], "a": 1, "why": "The deduction rests on a valid invoice, so a defective one loses the deduction and increases the net amount payable."},
+      {"q": "A tax loss differs from an accounting loss in:", "opts": ["Its amount always", "The rules for carrying it forward and using it", "Nothing", "The journal entry"], "a": 1, "why": "The law sets how a tax loss is carried forward and for how long, and a deduction outside those rules is refused on examination."},
+      {"q": "Registering late with the tax authority means:", "opts": ["The liability is cancelled", "The tax is still due, with penalties", "A first-year exemption", "The examination is postponed"], "a": 1, "why": "The liability arises from activity rather than registration, and delay adds penalties to an amount already owed."},
+      {"q": "Which item is deducted from accounting profit when computing the base?", "opts": ["A penalty", "A disallowed entertainment expense", "Exempt income", "Excess accounting depreciation"], "a": 2, "why": "Exempt income is deducted because it does not enter the base, while penalties and disallowed expenses are added back."}
+    ]
+  }
+}
