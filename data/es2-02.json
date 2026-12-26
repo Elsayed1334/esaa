@@ -1,0 +1,186 @@
+{
+  "slug": "es2-02",
+  "crumb_ar": "المستوى النهائي · المراجعة والتأكيد",
+  "crumb_en": "Final · Auditing and assurance",
+  "chips": [["الفكرة ببساطة", "The idea"], ["تقييم المخاطر", "Risk assessment"], ["الأدلة والإجراءات", "Evidence and procedures"], ["تقرير المراجع", "The audit report"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "المراجعة ليست إعادة إعداد القوائم، بل إبداء رأي في مدى عدالتها عن جميع جوانبها الجوهرية. والمراجع يعمل بمنطق المخاطر: أين يمكن أن تُخطئ القوائم خطأً جوهريًا؟ ثم يصمم إجراءات تُقلل هذا الاحتمال إلى مستوى منخفض مقبول."},
+        {"type": "p", "t": "كل خطوة في المراجعة تُشتق من هذه الجملة: فهم المنشأة يحدد المخاطر، والمخاطر تحدد الإجراءات، والإجراءات تنتج أدلة، والأدلة تنتج الرأي. أي إجراء لا يخدم خطرًا محددًا هو جهد بلا قيمة."},
+        {"type": "ul", "items": ["الأهمية النسبية تُحدد في التخطيط وتُعاد مراجعتها في النهاية.", "الأدلة يجب أن تكون كافية ومناسبة، والكافي كمّ، والمناسب نوع.", "الرأي يتبع الأدلة، لا رغبة الإدارة."]}
+      ],
+      "en": [
+        {"type": "p", "t": "An audit is not a re-preparation of the statements; it is an opinion on whether they are fairly presented in all material respects. The auditor works on a risk logic: where could the statements be materially misstated, and which procedures reduce that possibility to an acceptably low level?"},
+        {"type": "p", "t": "Every step follows from that sentence: understanding the entity sets the risks, the risks set the procedures, the procedures produce evidence, and the evidence produces the opinion. A procedure that serves no identified risk is effort without value."},
+        {"type": "ul", "items": ["Materiality is set at planning and revisited at the end.", "Evidence must be sufficient and appropriate: sufficient is quantity, appropriate is quality.", "The opinion follows the evidence, not management's preference."]}
+      ]
+    },
+    {
+      "h_ar": "تقييم المخاطر",
+      "h_en": "Risk assessment",
+      "ar": [
+        {"type": "h", "t": "١) فهم المنشأة وبيئتها"},
+        {"type": "p", "t": "القطاع، والنظام القانوني، وطريقة تحقيق الإيراد، وأصحاب المصالح، والتمويل. المنشأة التي تعتمد على عميل واحد أو على تمويل قصير الأجل تحمل مخاطر مختلفة عن منشأة موزعة."},
+        {"type": "h", "t": "٢) الإجراءات التحليلية الأولية"},
+        {"type": "p", "t": "مقارنة النسب والاتجاهات بالتوقعات تعطي إشارات لا تُغني عن الفحص. الهامش الذي يقفز من سنة لأخرى دون تغير في السوق سؤال يجب أن يُجاب قبل قبول الرقم."},
+        {"type": "h", "t": "٣) مخاطر الاحتيال"},
+        {"type": "ul", "items": ["ضغط: أهداف ربح أو تمويل مشروط بنتائج.", "فرصة: ضعف الرقابة الداخلية أو تركيز السلطة في شخص.", "تبرير: ثقافة تسمح بتجاوز القواعد الصغيرة.", "خطر افتراضي في الاعتراف بالإيراد يُفترض دائمًا ويُختبر."]},
+        {"type": "h", "t": "٤) الأهمية النسبية"},
+        {"type": "p", "t": "تُحدد بمقياس مناسب: نسبة من الإيراد أو من إجمالي الأصول أو من الربح قبل الضريبة، ويُختار الأساس الذي يعبّر عن مستخدمي القوائم. وتُستخدم أهمية أداء أقل من الأهمية الكلية لتحديد حجم العينات."},
+        {"type": "note", "t": "الأهمية النسبية ليست حدًا للخطأ المسموح، بل مقياس لأثر الخطأ على قرار المستخدم. الخطأ الأقل من الأهمية قد يكون جوهريًا إذا كان يغيّر اتجاه الربح من خسارة إلى ربح."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Understanding the entity and its environment"},
+        {"type": "p", "t": "The sector, the legal framework, how revenue is earned, the stakeholders and the financing. An entity dependent on one customer or on short-term funding carries different risks from a diversified one."},
+        {"type": "h", "t": "2) Preliminary analytical procedures"},
+        {"type": "p", "t": "Comparing ratios and trends with expectations produces signals, not conclusions. A margin that jumps year on year with no change in the market is a question to be answered before the figure is accepted."},
+        {"type": "h", "t": "3) Fraud risks"},
+        {"type": "ul", "items": ["Pressure: profit targets or financing conditional on results.", "Opportunity: weak internal control or authority concentrated in one person.", "Rationalisation: a culture that tolerates small departures from rules.", "A presumed risk in revenue recognition, always assumed and always tested."]},
+        {"type": "h", "t": "4) Materiality"},
+        {"type": "p", "t": "Set on a suitable measure: a percentage of revenue, total assets or profit before tax, choosing the base that represents the users of the statements. Performance materiality below the overall level is used to size samples."},
+        {"type": "note", "t": "Materiality is not a tolerance for error; it measures the effect of an error on a user's decision. A misstatement below materiality can still be material if it flips a loss into a profit."}
+      ]
+    },
+    {
+      "h_ar": "الأدلة والإجراءات",
+      "h_en": "Evidence and procedures",
+      "ar": [
+        {"type": "h", "t": "١) أنواع الإجراءات"},
+        {"type": "ul", "items": ["تأكيدات خارجية: أرصدة العملاء والموردين والبنوك.", "فحص مستندي: فواتير وعقود ومستندات ملكية.", "ملاحظة: حضور الجرد ومشاهدة العمليات.", "استعلام: من الإدارة والموظفين والأطراف الخارجية.", "إجراءات تحليلية: مقارنة وتوقعات ونسب.", "إعادة أداء: إعادة حساب الإهلاك أو توزيع التكلفة.", "تتبع: من المستند إلى الدفتر ومن الدفتر إلى المستند."]},
+        {"type": "h", "t": "٢) الاختبارات الأساسية والرقابية"},
+        {"type": "p", "t": "اختبار الرقابة يقيس فعالية النظام، والاختبار الأساسي يقيس صحة الرقم نفسه. لا يجوز الاعتماد على الرقابة وحدها، ويجب دائمًا أداء اختبارات أساسية على الأرصدة الجوهرية."},
+        {"type": "h", "t": "٣) العينات"},
+        {"type": "p", "t": "العينة تُختار بطريقة إحصائية أو حكمية، ويجب أن تكون ممثلة للمجتمع، وأن تُوثق طريقة الاختيار. عينة اختارها العميل ليست عينة مراجعة."},
+        {"type": "h", "t": "٤) تقديرات المحاسبة"},
+        {"type": "p", "t": "المخصصات والإهلاك والقيمة العادلة تقديرات لا حقائق. تُراجع منهجية التقدير، وتُختبر الافتراضات، وتُقارن بالتقديرات السابقة لقياس دقة الإدارة. الخطأ في الافتراض قد يكون جوهريًا أكثر من الخطأ في الحساب."},
+        {"type": "note", "t": "الدليل الأقوى ليس الأكبر حجمًا بل الأكثر استقلالًا ومباشرة. تأكيد من عميل خارجي أقوى من فاتورة داخلية، وملاحظة الجرد أقوى من كشف مخزون أعدته الإدارة."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Types of procedures"},
+        {"type": "ul", "items": ["External confirmations: customer, supplier and bank balances.", "Documentary inspection: invoices, contracts and title documents.", "Observation: attending the count and watching processes.", "Inquiry: of management, staff and external parties.", "Analytical procedures: comparisons, expectations and ratios.", "Recalculation: recomputing depreciation or a cost allocation.", "Tracing: from document to ledger and from ledger to document."]},
+        {"type": "h", "t": "2) Tests of control and substantive tests"},
+        {"type": "p", "t": "A test of control measures whether the system works, while a substantive test measures whether the figure itself is right. Controls alone cannot be relied on, and substantive testing of material balances is always required."},
+        {"type": "h", "t": "3) Sampling"},
+        {"type": "p", "t": "A sample is selected statistically or by judgement, must represent the population, and the selection method must be documented. A sample chosen by the client is not audit sampling."},
+        {"type": "h", "t": "4) Accounting estimates"},
+        {"type": "p", "t": "Provisions, depreciation and fair values are estimates rather than facts. The method is reviewed, the assumptions tested, and prior estimates compared to gauge management's accuracy. An error in an assumption can be more material than an error in the arithmetic."},
+        {"type": "note", "t": "The strongest evidence is not the bulkiest but the most independent and direct. An external customer confirmation beats an internal invoice, and observing a count beats a stock sheet prepared by management."}
+      ]
+    },
+    {
+      "h_ar": "تقرير المراجع",
+      "h_en": "The audit report",
+      "ar": [
+        {"type": "h", "t": "١) عناصر التقرير"},
+        {"type": "ul", "items": ["العنوان والمرسل إليه: المساهمون أو من يعين المراجع.", "الرأي في المقدمة، ثم أساس الرأي.", "مسؤوليات الإدارة ثم مسؤوليات المراجع.", "بيان الاستقلال والأخلاقيات.", "التوقيع والتاريخ ومكان الإصدار."]},
+        {"type": "h", "t": "٢) أنواع الرأي"},
+        {"type": "ul", "items": ["رأي غير معدل: القوائم عادلة في جميع الجوانب الجوهرية.", "رأي متحفظ: خطأ جوهري غير منتشر، أو عدم كفاية أدلة غير منتشر.", "رأي معاكس: خطأ جوهري ومنتشر.", "الامتناع عن الرأي: عدم كفاية الأدلة وأثرها جوهري ومنتشر."]},
+        {"type": "h", "t": "٣) الفقرات الإضافية"},
+        {"type": "p", "t": "فقرة «أمور جوهرية في المراجعة» تُستخدم للشركات المسجلة لتوضيح أمور مهمة دون تعديل الرأي. وفقرة «بند آخر» تُستخدم لعرض أمر مطلوب أو موصى به دون أن يكون جوهريًا. ولا تُستخدم أي منهما لتغطية خطأ جوهري."},
+        {"type": "h", "t": "٤) الاستمرارية"},
+        {"type": "p", "t": "إذا كان هناك عدم يقين جوهري في قدرة المنشأة على الاستمرار، تُضاف فقرة «عدم يقين جوهري متعلق بالاستمرارية» ويبقى الرأي غير معدل إن كانت الإفصاحات مناسبة. أما إذا كانت القوائم معدة على أساس غير مناسب، فتغيّر الأساس يُنتج رأيًا معدلًا."},
+        {"type": "note", "t": "التاريخ على التقرير ليس تفصيلًا: هو تاريخ انتهاء عمل المراجع، ويجب ألا يسبق تاريخ اعتماد القوائم ولا تاريخ الحصول على الأدلة الجوهرية."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Report elements"},
+        {"type": "ul", "items": ["Title and addressee: the shareholders or those who appoint the auditor.", "The opinion up front, then the basis for opinion.", "Management's responsibilities, then the auditor's responsibilities.", "A statement on independence and ethics.", "Signature, date and place of issue."]},
+        {"type": "h", "t": "2) Types of opinion"},
+        {"type": "ul", "items": ["Unmodified: the statements are fairly presented in all material respects.", "Qualified: a material misstatement that is not pervasive, or insufficient evidence that is not pervasive.", "Adverse: a material and pervasive misstatement.", "Disclaimer: insufficient evidence that is material and pervasive."]},
+        {"type": "h", "t": "3) Additional paragraphs"},
+        {"type": "p", "t": "Key audit matters are used for listed entities to explain significant matters without modifying the opinion. An other matter paragraph presents something required or recommended that is not itself material. Neither is used to paper over a material misstatement."},
+        {"type": "h", "t": "4) Going concern"},
+        {"type": "p", "t": "Where there is material uncertainty over the entity's ability to continue, a material uncertainty paragraph is added and the opinion stays unmodified if disclosure is adequate. If the statements are prepared on an inappropriate basis, changing that basis produces a modified opinion."},
+        {"type": "note", "t": "The report date is not a detail: it is the date the audit work ended, and it cannot precede the date the statements were approved or the date the material evidence was obtained."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "إيرادات المنشأة ٥٠٬٠٠٠٬٠٠٠ وأُخذت الأهمية النسبية بنسبة ٠٫٥٪ منها = ٢٥٠٬٠٠٠. أهمية الأداء ٧٥٪ من ذلك = ١٨٧٬٥٠٠."},
+        {"type": "ul", "items": ["رصيد المدينون ٤٬٠٠٠٬٠٠٠ يتجاوز الأهمية، فالتأكيدات الخارجية على عينة منه إجراء ضروري.", "خطأ مكتشف في تقييم مخزون ١٨٠٬٠٠٠ أقل من الأهمية الكلية، فلا يُعدل الرأي بمفرده.", "مجموع الأخطاء غير المصححة ٢٩٠٬٠٠٠ يتجاوز ٢٥٠٬٠٠٠، فيُطلب التصحيح، فإن رُفض كان الرأي متحفظًا لأن الأثر جوهري غير منتشر.", "لو ظهر أن الخطأ في الاعتراف بالإيراد يمتد لكل الفروع والأشهر، فالأثر منتشر ويصبح الرأي معاكسًا."]},
+        {"type": "p", "t": "مؤشرات خطر في الحالة: نمو الإيراد ٣٠٪ مع ثبات السوق، وعمولة بيع مرتبطة بالربح، وتركيز التقديرات في شخص واحد. هذه المؤشرات ترفع تقييم المخاطر وتوسع حجم العينات في الاعتراف بالإيراد والمخصصات."},
+        {"type": "note", "t": "لو رفضت الإدارة تصحيح الأخطاء ولم تقدم أدلة كافية على تقدير المخصص، فالنتيجة قد تكون امتناعًا عن الرأي لا تحفظًا، لأن نقص الأدلة يختلف عن وجود خطأ معروف."}
+      ],
+      "en": [
+        {"type": "p", "t": "Revenue is 50,000,000 and materiality was set at 0.5% of it = 250,000, with performance materiality at 75% of that = 187,500."},
+        {"type": "ul", "items": ["Receivables of 4,000,000 exceed materiality, so external confirmation of a sample is a necessary procedure.", "A misstatement of 180,000 in inventory valuation is below overall materiality, so it does not modify the opinion on its own.", "Uncorrected misstatements total 290,000, above 250,000, so correction is requested; if refused, the opinion is qualified because the effect is material but not pervasive.", "If the revenue recognition error extends across every branch and every month, the effect is pervasive and the opinion becomes adverse."]},
+        {"type": "p", "t": "Risk indicators in this case: revenue growth of 30% in a flat market, sales commission tied to profit, and estimates concentrated in one person. These raise the risk assessment and widen sample sizes over revenue recognition and provisions."},
+        {"type": "note", "t": "If management refuses to correct the misstatements and provides no adequate evidence for the provision estimate, the outcome may be a disclaimer rather than a qualification, because insufficient evidence differs from a known misstatement."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["الخلط بين الاختبار الرقابي والاختبار الأساسي: الأول يقيس النظام والثاني يقيس الرقم.", "الاعتماد على عينة اختارها العميل أو على كشف أعدته الإدارة كدليل كافٍ.", "تحديد الأهمية النسبية مرة واحدة في التخطيط وعدم مراجعتها قبل الرأي.", "اعتبار الخطأ الأقل من الأهمية غير مهم دائمًا، وإغفال أثره المجمع أو أثره على اتجاه النتيجة.", "إصدار رأي معاكس عند نقص الأدلة: نقص الأدلة يؤدي إلى تحفظ أو امتناع.", "استخدام فقرة أمور جوهرية أو بند آخر لتفادي تعديل الرأي.", "تأريخ التقرير قبل الحصول على الأدلة الجوهرية أو قبل اعتماد القوائم."]},
+        {"type": "note", "t": "قاعدة القرار: اسأل أولًا هل المشكلة خطأ معروف أم نقص أدلة، ثم هل الأثر جوهري، ثم هل هو منتشر. إجابتان تحددان نوع الرأي في أربع حالات."}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Confusing a test of control with a substantive test: the first tests the system, the second the figure.", "Relying on a client-selected sample or a management-prepared sheet as sufficient evidence.", "Setting materiality once at planning and never revisiting it before the opinion.", "Assuming a misstatement below materiality is always immaterial, ignoring its aggregate effect or its effect on the direction of the result.", "Issuing an adverse opinion for insufficient evidence; insufficiency leads to qualification or disclaimer.", "Using key audit matters or an other matter paragraph to avoid modifying the opinion.", "Dating the report before the material evidence was obtained or before the statements were approved."]},
+        {"type": "note", "t": "The decision rule: first ask whether the problem is a known misstatement or insufficient evidence, then whether it is material, then whether it is pervasive. Two answers place the opinion in one of four outcomes."}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["المراجعة مبنية على المخاطر: فهم، ثم مخاطر، ثم إجراءات، ثم أدلة، ثم رأي.", "مخاطر الاحتيال تُقيّم بضغط وفرصة وتبرير، والاعتراف بالإيراد خطر مفترض.", "الأهمية النسبية مقياس لأثر الخطأ على قرار المستخدم، وتُستخدم أهمية أداء أقل.", "الأدلة الكافية والمناسبة تُجمع بإجراءات متنوعة، والأقوى أكثرها استقلالًا ومباشرة.", "أنواع الرأي أربعة، ويحددها وجود الخطأ أو نقص الأدلة مع درجة الانتشار.", "التقرير يُؤرخ في نهاية العمل لا في بدايته.", "أي تفصيل رسمي عن امتحانات الجمعية ورسومها يُراجع من esaa.org.eg."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["An audit is risk based: understanding, then risks, then procedures, then evidence, then opinion.", "Fraud risk is assessed through pressure, opportunity and rationalisation, and revenue recognition is a presumed risk.", "Materiality measures the effect of an error on a user's decision, and lower performance materiality is used for testing.", "Sufficient appropriate evidence is gathered through varied procedures, strongest where most independent and direct.", "There are four opinion types, decided by misstatement or insufficient evidence together with pervasiveness.", "The report is dated at the end of the work, not the beginning.", "Any official detail about the association's exams and fees is checked on esaa.org.eg."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "المراجعة: المخاطر والأدلة والتقرير",
+    "sub": "من فهم المنشأة وتقييم المخاطر إلى تصميم الإجراءات واختيار نوع الرأي وتاريخ التقرير.",
+    "tree": [
+      {"t": "المخاطر", "kids": [{"t": "فهم المنشأة", "kids": ["قطاع", "تمويل", "عملاء"]}, {"t": "تحليلي أولي", "kids": ["نسب", "اتجاهات"]}, {"t": "احتيال", "kids": ["ضغط", "فرصة", "تبرير", "إيراد مفترض"]}]},
+      {"t": "الأهمية", "kids": [{"t": "الأساس", "kids": ["إيراد", "أصول", "ربح"]}, {"t": "المستويات", "kids": ["كلية", "أداء", "واضحة التافهة"]}]},
+      {"t": "الأدلة", "kids": [{"t": "الإجراءات", "kids": ["تأكيد", "فحص", "ملاحظة", "استعلام", "تحليلي", "إعادة أداء"]}, {"t": "العينات", "kids": ["إحصائية", "حكمية", "تمثيل"]}, {"t": "التقديرات", "kids": ["منهجية", "افتراضات"]}]},
+      {"t": "التقرير", "kids": [{"t": "الأنواع", "kids": ["غير معدل", "متحفظ", "معاكس", "امتناع"]}, {"t": "فقرات", "kids": ["أمور جوهرية", "بند آخر", "استمرارية"]}]}
+    ],
+    "mcq": [
+      {"q": "إيرادات ٥٠٬٠٠٠٬٠٠٠ وأهمية نسبية ٠٫٥٪. الأهمية الكلية:", "opts": ["٥٠٬٠٠٠", "١٢٥٬٠٠٠", "٢٥٠٬٠٠٠", "٥٠٠٬٠٠٠"], "a": 2, "why": "٠٫٥٪ × ٥٠٬٠٠٠٬٠٠٠ = ٢٥٠٬٠٠٠، وتُستخدم أهمية أداء أقل منها في تحديد حجم العينات."},
+      {"q": "أهمية الأداء ٧٥٪ من الأهمية الكلية (٢٥٠٬٠٠٠):", "opts": ["١٢٥٬٠٠٠", "١٨٧٬٥٠٠", "٢٠٠٬٠٠٠", "٢٥٠٬٠٠٠"], "a": 1, "why": "٠٫٧٥ × ٢٥٠٬٠٠٠ = ١٨٧٬٥٠٠، وهي المستخدمة في تصميم الاختبارات لا في تقييم الرأي."},
+      {"q": "خطأ ١٨٠٬٠٠٠ أقل من الأهمية الكلية، ومجموع الأخطاء غير المصححة ٢٩٠٬٠٠٠. الأثر على الرأي:", "opts": ["لا أثر لأن كل خطأ أقل من الأهمية", "جوهري بسبب المجموع، فيُطلب التصحيح", "تلقائيًا رأي معاكس", "امتناع عن الرأي"], "a": 1, "why": "الأخطاء تُجمع، والمجموع يتجاوز الأهمية، فالتصحيح مطلوب وإن رُفض كان الرأي متحفظًا."},
+      {"q": "خطأ في الاعتراف بالإيراد يمتد لكل الفروع والأشهر. الرأي الأنسب:", "opts": ["غير معدل", "متحفظ", "معاكس", "امتناع"], "a": 2, "why": "الأثر جوهري ومنتشر، وهو ما يوجب الرأي المعاكس."},
+      {"q": "عدم كفاية الأدلة على تقدير مخصص جوهري ومنتشر يؤدي إلى:", "opts": ["رأي معاكس", "امتناع عن الرأي", "رأي غير معدل مع فقرة", "لا شيء"], "a": 1, "why": "نقص الأدلة الجوهري والمنتشر يوجب الامتناع، وليس الرأي المعاكس الذي يخص وجود خطأ معروف."},
+      {"q": "الفرق بين اختبار الرقابة والاختبار الأساسي:", "opts": ["لا فرق", "الأول يقيس فعالية النظام والثاني صحة الرقم", "الثاني يُستخدم في التخطيط فقط", "الأول إلزامي والثاني اختياري"], "a": 1, "why": "اختبار الرقابة يحكم على النظام، والاختبار الأساسي يتحقق من الرقم؛ ولا يُغني أحدهما عن الآخر."},
+      {"q": "أقوى الأدلة عادة:", "opts": ["كشف مخزون أعدته الإدارة", "تأكيد من عميل خارجي", "مذكرة داخلية", "تقدير مدير المبيعات"], "a": 1, "why": "الاستقلال والمباشرة يرفعان قوة الدليل، والتأكيد الخارجي أقوى من مستند داخلي."},
+      {"q": "مخاطر الاحتيال تُقيّم من خلال:", "opts": ["الرقابة فقط", "الضغط والفرصة والتبرير", "حجم المنشأة", "عدد الموظفين"], "a": 1, "why": "الإطار الثلاثي يفسر دوافع الاحتيال وإمكانيته وتبريره، ويُضاف إليه خطر الاعتراف بالإيراد المفترض."},
+      {"q": "تاريخ تقرير المراجع يجب ألا يسبق:", "opts": ["تاريخ اعتماد القوائم والحصول على الأدلة الجوهرية", "تاريخ الجمعية العمومية", "تاريخ نشر القوائم", "تاريخ إقرار الميزانية"], "a": 0, "why": "التاريخ يمثل نهاية عمل المراجع، فلا يمكن أن يسبق اعتماد القوائم أو الحصول على الأدلة الجوهرية."},
+      {"q": "فقرة «أمور جوهرية في المراجعة» تُستخدم:", "opts": ["لتعديل الرأي", "لتوضيح أمور مهمة دون تعديل الرأي", "بدلًا من الإفصاح", "عند نقص الأدلة"], "a": 1, "why": "هي فقرة توضيحية للشركات المسجلة، ولا تُستخدم لتغطية خطأ جوهري أو نقص أدلة."},
+      {"q": "عدم يقين جوهري في الاستمرارية مع إفصاح مناسب في القوائم يعني:", "opts": ["رأيًا معاكسًا", "فقرة عدم يقين مع رأي غير معدل", "امتناعًا عن الرأي", "تحفظًا إلزاميًا"], "a": 1, "why": "الإفصاح الكافي يحفظ الرأي غير المعدل، وتُضاف فقرة عدم يقين جوهري متعلق بالاستمرارية."},
+      {"q": "الأهمية النسبية تُراجع:", "opts": ["مرة واحدة في التخطيط", "في التخطيط وقبل إصدار الرأي", "بعد النشر", "من الإدارة"], "a": 1, "why": "التغير في الأرقام أو المعلومات أثناء العمل قد يوجب تعديل الأهمية، فتُراجع قبل الرأي."}
+    ]
+  },
+  "en": {
+    "title": "Auditing: risk, evidence and the report",
+    "sub": "From understanding the entity and assessing risk to designing procedures, choosing the opinion and dating the report.",
+    "tree": [
+      {"t": "Risk", "kids": [{"t": "Understanding", "kids": ["Sector", "Financing", "Customers"]}, {"t": "Preliminary analytics", "kids": ["Ratios", "Trends"]}, {"t": "Fraud", "kids": ["Pressure", "Opportunity", "Rationalisation", "Presumed revenue risk"]}]},
+      {"t": "Materiality", "kids": [{"t": "Base", "kids": ["Revenue", "Assets", "Profit"]}, {"t": "Levels", "kids": ["Overall", "Performance", "Clearly trivial"]}]},
+      {"t": "Evidence", "kids": [{"t": "Procedures", "kids": ["Confirmation", "Inspection", "Observation", "Inquiry", "Analytical", "Recalculation"]}, {"t": "Sampling", "kids": ["Statistical", "Judgemental", "Representative"]}, {"t": "Estimates", "kids": ["Method", "Assumptions"]}]},
+      {"t": "Report", "kids": [{"t": "Opinions", "kids": ["Unmodified", "Qualified", "Adverse", "Disclaimer"]}, {"t": "Paragraphs", "kids": ["Key audit matters", "Other matter", "Going concern"]}]}
+    ],
+    "mcq": [
+      {"q": "Revenue is 50,000,000 and materiality 0.5%. Overall materiality is:", "opts": ["50,000", "125,000", "250,000", "500,000"], "a": 2, "why": "0.5% x 50,000,000 = 250,000, and performance materiality is set below it for testing."},
+      {"q": "Performance materiality at 75% of the 250,000 overall figure is:", "opts": ["125,000", "187,500", "200,000", "250,000"], "a": 1, "why": "0.75 x 250,000 = 187,500, used to design tests rather than to judge the opinion."},
+      {"q": "A misstatement of 180,000 is below materiality but uncorrected misstatements total 290,000. The effect on the opinion is:", "opts": ["None, since each item is below materiality", "Material through the aggregate, so correction is requested", "Automatically adverse", "A disclaimer"], "a": 1, "why": "Misstatements are aggregated, the total exceeds materiality, and refusal to correct leads to a qualified opinion."},
+      {"q": "A revenue recognition error extends across all branches and months. The appropriate opinion is:", "opts": ["Unmodified", "Qualified", "Adverse", "Disclaimer"], "a": 2, "why": "The effect is material and pervasive, which requires an adverse opinion."},
+      {"q": "Insufficient evidence on a material and pervasive provision estimate leads to:", "opts": ["An adverse opinion", "A disclaimer of opinion", "An unmodified opinion with a paragraph", "No action"], "a": 1, "why": "Insufficient evidence that is material and pervasive requires a disclaimer, not an adverse opinion which concerns a known misstatement."},
+      {"q": "The difference between a test of control and a substantive test is that:", "opts": ["There is none", "The first tests whether the system works and the second whether the figure is right", "The second is used only in planning", "The first is mandatory and the second optional"], "a": 1, "why": "A control test judges the system and a substantive test verifies the figure; neither replaces the other."},
+      {"q": "The strongest evidence is usually:", "opts": ["A stock sheet prepared by management", "A confirmation from an external customer", "An internal memo", "The sales manager's estimate"], "a": 1, "why": "Independence and directness raise evidential strength, so an external confirmation beats an internal document."},
+      {"q": "Fraud risk is assessed through:", "opts": ["Controls alone", "Pressure, opportunity and rationalisation", "The size of the entity", "Headcount"], "a": 1, "why": "The three-part frame explains motive, capability and justification, with presumed revenue recognition risk added."},
+      {"q": "The audit report date must not precede:", "opts": ["The date the statements were approved and the material evidence obtained", "The general assembly date", "The publication date", "The budget approval date"], "a": 0, "why": "The date marks the end of the audit work, so it cannot come before approval of the statements or the material evidence."},
+      {"q": "Key audit matters are used:", "opts": ["To modify the opinion", "To explain significant matters without modifying the opinion", "Instead of disclosure", "When evidence is insufficient"], "a": 1, "why": "They are explanatory for listed entities and cannot be used to cover a material misstatement or an evidence gap."},
+      {"q": "Material uncertainty over going concern with adequate disclosure results in:", "opts": ["An adverse opinion", "A material uncertainty paragraph with an unmodified opinion", "A disclaimer", "A mandatory qualification"], "a": 1, "why": "Adequate disclosure preserves the unmodified opinion, and a material uncertainty paragraph is added."},
+      {"q": "Materiality is revisited:", "opts": ["Once at planning", "At planning and before the opinion is issued", "After publication", "By management"], "a": 1, "why": "Changes in figures or information during the audit may require adjusting materiality, so it is revisited before the opinion."}
+    ]
+  }
+}
