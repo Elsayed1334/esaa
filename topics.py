@@ -18,7 +18,10 @@ PARTS = [
      ('es1-14','المراجعة: واجبات المراجع ومسؤولياته والآداب المهنية','Auditing: auditor duties, liability and professional ethics')
    ]},
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
-     ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions')]},
+     ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions'),
+     ('es1-15','التكاليف: طرق التكاليف — المراحل والأوامر والمقاولات والمشتركة','Costing methods: process, job order, contracts and joint products'),
+     ('es1-16','التكاليف: التكاليف المعيارية والانحرافات والموازنات','Standard costing, variances and budgets')
+   ]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
      ('es1-04','الضرائب: الوعاء والالتزام','Taxation: base and compliance')]},
    {'k':'E','ar':'قانون وسلوكيات مزاولي مهنة المحاسبة والمراجعة','en':'Law and ethics of the accounting and auditing profession','pct':'—','topics':[

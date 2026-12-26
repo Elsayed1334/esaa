@@ -1,0 +1,767 @@
+{
+ "slug": "es1-15",
+ "crumb_ar": "المستوى المتوسط · محاسبة التكاليف والمحاسبة الإدارية",
+ "crumb_en": "Intermediate level · Cost and management accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "تكاليف المراحل والوحدات المكافئة",
+   "Process costing and equivalent units"
+  ],
+  [
+   "الفقد الطبيعي وغير الطبيعي",
+   "Normal and abnormal loss"
+  ],
+  [
+   "الأوامر والمقاولات",
+   "Job order and contract costing"
+  ],
+  [
+   "المنتجات المشتركة والفرعية",
+   "Joint and by-products"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنشأة لا تنتج كل شيء بنفس الطريقة: مصنع ينتج بالمراحل، وورشة تنتج بأوامر، ومقاول ينفذ مشروعًا، ومصفاة تنتج منتجات مشتركة من مادة واحدة. ولكل حالة طريقة تجميع تكلفة تناسبها."
+    },
+    {
+     "type": "p",
+     "t": "والسؤال المشترك: كيف نوزع التكلفة على ما أنتجناه فعلًا؟ والجواب يختلف بحسب وجود إنتاج تحت التشغيل، أو فقد طبيعي، أو منتجات مشتركة تحتاج توزيعًا."
+    },
+    {
+     "type": "note",
+     "t": "اختيار الطريقة يتبع طبيعة الإنتاج لا رغبة المحاسب: إنتاج مستمر ← مراحل، إنتاج حسب الطلب ← أوامر، مشروع طويل ← مقاولات، مادة واحدة بمنتجات متعددة ← مشتركة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Not every plant produces the same way: a factory produces by process, a workshop by job order, a contractor by project, and a refinery makes joint products from one input. Each case needs a cost accumulation method that fits."
+    },
+    {
+     "type": "p",
+     "t": "The common question is how to allocate cost to what was actually produced. The answer shifts with work in progress, normal loss, or joint products that need allocation."
+    },
+    {
+     "type": "note",
+     "t": "The method follows the production nature, not the accountant preference: continuous output means process costing, custom orders mean job costing, a long project means contract costing, and one input with several outputs means joint costing."
+    }
+   ]
+  },
+  {
+   "h_ar": "تكاليف المراحل والوحدات المكافئة",
+   "h_en": "Process costing and equivalent units",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الإنتاج المستمر تُجمع التكلفة على المرحلة، ثم تُقسم على الإنتاج المكافئ: الوحدات التامة زائد نسبة إتمام الوحدات تحت التشغيل. وهذا هو جوهر الطريقة."
+    },
+    {
+     "type": "p",
+     "t": "الطريقة المتوسطة تخلط تكلفة أول المدة مع تكلفة الفترة، وطريقة الوارد أولًا يصرف أولًا تفصلهما. والامتحان يحدد الطريقة، والاختيار الخاطئ يغيّر تكلفة الوحدة لا المجموع."
+    },
+    {
+     "type": "note",
+     "t": "الوحدات المكافئة تُحسب لكل عنصر تكلفة على حدة: المواد قد تكون ١٠٠٪ مكتملة والتحويل ٥٠٪، فلا يصح استخدام نسبة واحدة للجميع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In continuous production cost is gathered per process and divided by equivalent production: completed units plus the proportion of completion of work in progress. That is the heart of the method."
+    },
+    {
+     "type": "p",
+     "t": "The weighted average method blends opening work in progress with the period cost, while first in first out keeps them apart. The exam states the method, and the wrong choice changes unit cost rather than the total."
+    },
+    {
+     "type": "note",
+     "t": "Equivalent units are computed for each cost element separately: materials may be 100% complete while conversion is 50%, so one percentage for both is wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفقد الطبيعي وغير الطبيعي",
+   "h_en": "Normal and abnormal loss",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفقد الطبيعي متوقع في العمل العادي، ويُحمَّل على الوحدات السليمة فترتفع تكلفتها. والفقد غير الطبيعي ناتج عن خلل، فيُعرض كخسارة مستقلة لا تُحمَّل على الإنتاج."
+    },
+    {
+     "type": "table",
+     "title": "الفرق",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "المعالجة",
+       "أثره على تكلفة الوحدة"
+      ],
+      [
+       "طبيعي",
+       "يُحمَّل على الوحدات السليمة",
+       "يرفع تكلفة الوحدة"
+      ],
+      [
+       "غير طبيعي",
+       "يُعرض كخسارة في الفترة",
+       "لا يرفع تكلفة الوحدة"
+      ],
+      [
+       "إنتاج تالف قابل للإصلاح",
+       "تكلفة الإصلاح تُضاف للوحدة",
+       "يُعاد تقييمه"
+      ],
+      [
+       "إنتاج تالف غير قابل للإصلاح",
+       "يُعامل كفقد",
+       "يُستبعد من المكافئ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا كان للفقد قيمة بيعية (خردة)، تُخصم من التكلفة قبل التوزيع، لأن ما استُرد يقلل صافي التكلفة. وإهمال هذه القيمة يُبالغ في تكلفة الوحدة."
+    },
+    {
+     "type": "note",
+     "t": "سؤال متكرر: هل يُحمَّل الفقد غير الطبيعي على الإنتاج؟ لا. يُعرض منفصلًا، وإلا أخفى الخلل داخل تكلفة الوحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Normal loss is expected in ordinary operations and is absorbed by the good units, raising their unit cost. Abnormal loss comes from a fault and is shown as a separate loss rather than loaded onto production."
+    },
+    {
+     "type": "table",
+     "title": "The difference",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Treatment",
+       "Effect on unit cost"
+      ],
+      [
+       "Normal",
+       "Absorbed by good units",
+       "Raises unit cost"
+      ],
+      [
+       "Abnormal",
+       "Shown as a period loss",
+       "Does not raise unit cost"
+      ],
+      [
+       "Reworkable spoiled",
+       "Rework cost added to the unit",
+       "Remeasured"
+      ],
+      [
+       "Irrecoverable spoiled",
+       "Treated as a loss",
+       "Excluded from equivalents"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Where the loss has a disposal value, scrap proceeds are deducted from cost before allocation, because what is recovered reduces net cost. Ignoring that value overstates unit cost."
+    },
+    {
+     "type": "note",
+     "t": "A repeated question: is abnormal loss charged to production? No, it is shown separately, otherwise the fault hides inside unit cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأوامر والمقاولات",
+   "h_en": "Job order and contract costing",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في الأوامر تُجمع التكلفة على الأمر الإنتاجي: مواد وأجور وتكاليف غير مباشرة محمّلة بمعدل. ويُعرف ربح الأمر عند إتمامه وتسليمه، لا عند بدئه."
+    },
+    {
+     "type": "p",
+     "t": "وفي المقاولات تُجمع التكلفة على المشروع، ويُعترف بالإيراد على أساس نسبة الإتمام، وتُحسب نتيجة الأعمال: الإيراد المعترف به ناقص التكلفة الفعلية. والفروق بين التكلفة المحملة والفعلية تُعالج في نهاية الفترة."
+    },
+    {
+     "type": "note",
+     "t": "الفرق بين الأمر والمقاول في المدة والاعتراف: الأمر قصير ويُعترف به عند التسليم، والمقاول طويل ويُعترف به تدريجيًا بنسبة الإتمام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In job costing cost is gathered per job: materials, labour and overhead absorbed at a rate. The job profit is known when it is completed and delivered, not when it starts."
+    },
+    {
+     "type": "p",
+     "t": "In contract costing cost is gathered per project, revenue is recognised on the percentage of completion, and the contract result is recognised revenue less actual cost. Differences between absorbed and actual overhead are cleared at period end."
+    },
+    {
+     "type": "note",
+     "t": "The difference between a job and a contract is duration and recognition: a job is short and recognised on delivery, a contract is long and recognised gradually by completion."
+    }
+   ]
+  },
+  {
+   "h_ar": "المنتجات المشتركة والفرعية",
+   "h_en": "Joint and by-products",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنتجات المشتركة تخرج من عملية واحدة بنسب قيمة متقاربة، وتكلفتها مشتركة حتى نقطة الانفصال، فتحتاج أساس توزيع. والمنتج الفرعي أقل قيمة بكثير فيُعالج بخصم صافي قيمته من تكلفة المنتج الرئيسي."
+    },
+    {
+     "type": "table",
+     "title": "أسس التوزيع",
+     "head": "",
+     "rows": [
+      [
+       "الأساس",
+       "متى يُستخدم",
+       "ملاحظة"
+      ],
+      [
+       "القيمة البيعية عند الانفصال",
+       "الأفضل عمومًا",
+       "يعتمد على السوق"
+      ],
+      [
+       "القيمة البيعية الافتراضية",
+       "عند الحاجة لمعالجة بعد الانفصال",
+       "أكثر تعقيدًا"
+      ],
+      [
+       "كميات الوحدات",
+       "منتجات متجانسة القيمة",
+       "قد يكون غير عادل"
+      ],
+      [
+       "الأوزان المرجحة",
+       "اختلاف الأوزان والجودة",
+       "يحتاج معامل وزن"
+      ],
+      [
+       "ساعات العمل المباشر",
+       "العمل هو المورد الأساسي",
+       "يُستخدم في الخدمات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة العملية: أساس التوزيع يُختار بما يعكس المنفعة، ويُفصح عنه، لأن تغييره يغيّر ربح كل منتج لا ربح الشركة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Joint products emerge from one process with comparable values, so their cost is common up to the split-off point and needs an allocation basis. A by-product is far lower in value and is handled by deducting its net realisable value from the main product cost."
+    },
+    {
+     "type": "table",
+     "title": "Allocation bases",
+     "head": "",
+     "rows": [
+      [
+       "Basis",
+       "When it is used",
+       "Note"
+      ],
+      [
+       "Sales value at split-off",
+       "Generally the best",
+       "Market based"
+      ],
+      [
+       "Notional sales value",
+       "Where further processing exists",
+       "More complex"
+      ],
+      [
+       "Physical units",
+       "Products of similar value",
+       "Can be unfair"
+      ],
+      [
+       "Weighted units",
+       "Different weights and grades",
+       "Needs weights"
+      ],
+      [
+       "Direct labour hours",
+       "Labour is the main resource",
+       "Used in services"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The basis is chosen to reflect benefit and is disclosed, because changing it moves profit between products but not the company total."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الوحدات المكافئة = الوحدات التامة + (تحت التشغيل × نسبة الإتمام)",
+       "مراحل"
+      ],
+      [
+       "تكلفة الوحدة المكافئة = إجمالي التكلفة ÷ الوحدات المكافئة",
+       "مراحل"
+      ],
+      [
+       "تكلفة الفقد الطبيعي تُحمَّل على الوحدات السليمة",
+       "فقد"
+      ],
+      [
+       "معدل التحميل = التكلفة غير المباشرة التقديرية ÷ أساس التحميل التقديري",
+       "أوامر"
+      ],
+      [
+       "الإيراد المعترف به = قيمة العقد × نسبة الإتمام",
+       "مقاولات"
+      ],
+      [
+       "صافي قيمة المنتج الفرعي تُخصم من تكلفة الرئيسي",
+       "مشتركة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الوحدات المكافئة لكل عنصر تكلفة على حدة",
+       "قاعدة"
+      ],
+      [
+       "الفقد غير الطبيعي لا يُحمَّل على الإنتاج",
+       "قاعدة"
+      ],
+      [
+       "القيمة البيعية للخردة تُخصم قبل التوزيع",
+       "قاعدة"
+      ],
+      [
+       "الأمر يُعترف به عند التسليم والمقاول بنسبة الإتمام",
+       "تمييز"
+      ],
+      [
+       "أساس توزيع المشتركة يُفصح عنه",
+       "قاعدة"
+      ],
+      [
+       "اختيار الطريقة يتبع طبيعة الإنتاج",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد تغطي طرق التكاليف. وأكثر ما يُسأل: الوحدات المكافئة والفقد غير الطبيعي وأساس التوزيع."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Equivalent units = completed units + (work in progress x completion %)",
+       "Process"
+      ],
+      [
+       "Cost per equivalent unit = total cost / equivalent units",
+       "Process"
+      ],
+      [
+       "Normal loss is absorbed by good units",
+       "Loss"
+      ],
+      [
+       "Absorption rate = estimated overhead / estimated base",
+       "Job"
+      ],
+      [
+       "Recognised revenue = contract value x completion %",
+       "Contract"
+      ],
+      [
+       "By-product net value is deducted from the main cost",
+       "Joint"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Equivalent units are computed per cost element",
+       "Rule"
+      ],
+      [
+       "Abnormal loss is not charged to production",
+       "Rule"
+      ],
+      [
+       "Scrap value is deducted before allocation",
+       "Rule"
+      ],
+      [
+       "A job is recognised on delivery and a contract by completion",
+       "Distinction"
+      ],
+      [
+       "The joint cost basis is disclosed",
+       "Rule"
+      ],
+      [
+       "The method follows the production nature",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules, and the questions turn on equivalent units, abnormal loss and the allocation basis."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التكاليف: طرق التكاليف — المراحل والأوامر والمقاولات والمشتركة",
+  "sub": "المستوى المتوسط · مادة محاسبة التكاليف والمحاسبة الإدارية — الوحدات المكافئة والفقد الطبيعي وغير الطبيعي، وتكاليف الأوامر والمقاولات، والمنتجات المشتركة والفرعية وأسس توزيعها (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "المراحل",
+    "kids": [
+     "وحدات مكافئة",
+     "متوسط أو وارد أولًا",
+     "فقد طبيعي",
+     "فقد غير طبيعي"
+    ]
+   },
+   {
+    "t": "الأوامر",
+    "kids": [
+     "تجميع التكلفة",
+     "معدل التحميل",
+     "فروق التحميل"
+    ]
+   },
+   {
+    "t": "المقاولات",
+    "kids": [
+     "نسبة الإتمام",
+     "نتيجة الأعمال",
+     "المستخلصات"
+    ]
+   },
+   {
+    "t": "المشتركة",
+    "kids": [
+     "نقطة الانفصال",
+     "أسس التوزيع",
+     "المنتج الفرعي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "وحدات تامة ٩٠٠٠ وتحت التشغيل ١٠٠٠ بإتمام ٥٠٪. الوحدات المكافئة:",
+    "opts": [
+     "٩٥٠٠",
+     "١٠٠٠٠",
+     "٩٠٠٠",
+     "٨٥٠٠"
+    ],
+    "a": 0,
+    "why": "٩٠٠٠ + (١٠٠٠ × ٥٠٪) = ٩٥٠٠."
+   },
+   {
+    "q": "إجمالي التكلفة ١٩٠ ألفًا و٩٥٠٠ وحدة مكافئة. تكلفة الوحدة:",
+    "opts": [
+     "٢٠",
+     "١٩",
+     "٢١",
+     "٢٥"
+    ],
+    "a": 0,
+    "why": "١٩٠٠٠٠ ÷ ٩٥٠٠ = ٢٠."
+   },
+   {
+    "q": "الفقد الطبيعي:",
+    "opts": [
+     "يُحمَّل على الوحدات السليمة",
+     "يُعرض خسارة مستقلة",
+     "يُهمل",
+     "يُضاف للإيراد"
+    ],
+    "a": 0,
+    "why": "متوقع فيُحمَّل على السليم فترتفع تكلفته."
+   },
+   {
+    "q": "الفقد غير الطبيعي:",
+    "opts": [
+     "يُعرض كخسارة في الفترة",
+     "يُحمَّل على الإنتاج",
+     "يُضاف لتكلفة الوحدة",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "ناتج عن خلل فلا يُحمَّل على الإنتاج."
+   },
+   {
+    "q": "قيمة الخردة تُعالج:",
+    "opts": [
+     "تُخصم من التكلفة قبل التوزيع",
+     "تُضاف للتكلفة",
+     "تُهمل",
+     "تُعرض إيرادًا آخر"
+    ],
+    "a": 0,
+    "why": "المسترد يقلل صافي التكلفة."
+   },
+   {
+    "q": "معدل التحميل =",
+    "opts": [
+     "التكلفة غير المباشرة التقديرية ÷ أساس التحميل التقديري",
+     "التكلفة الفعلية ÷ الوحدات",
+     "الإيراد ÷ التكلفة",
+     "المواد ÷ الأجور"
+    ],
+    "a": 0,
+    "why": "المعدل المخطط يُستخدم للتحميل."
+   },
+   {
+    "q": "في المقاولات يُعترف بالإيراد:",
+    "opts": [
+     "بنسبة الإتمام",
+     "عند التوقيع",
+     "عند التحصيل الكامل",
+     "عند التسليم فقط"
+    ],
+    "a": 0,
+    "why": "المشروع طويل فيُعترف تدريجيًا."
+   },
+   {
+    "q": "المنتج الفرعي يُعالج بـ:",
+    "opts": [
+     "خصم صافي قيمته من تكلفة الرئيسي",
+     "توزيع كامل مثل المشترك",
+     "إهماله",
+     "إضافته للإيرادات الأخرى دائمًا"
+    ],
+    "a": 0,
+    "why": "قيمته أقل بكثير فتُخصم من تكلفة الرئيسي."
+   },
+   {
+    "q": "أفضل أساس لتوزيع التكاليف المشتركة عمومًا:",
+    "opts": [
+     "القيمة البيعية عند الانفصال",
+     "عدد الوحدات",
+     "الوزن",
+     "ساعات العمل"
+    ],
+    "a": 0,
+    "why": "يعكس المنفعة الاقتصادية."
+   },
+   {
+    "q": "الوحدات المكافئة تُحسب:",
+    "opts": [
+     "لكل عنصر تكلفة على حدة",
+     "مرة واحدة للجميع",
+     "للمواد فقط",
+     "للتحويل فقط"
+    ],
+    "a": 0,
+    "why": "نسب الإتمام تختلف بين المواد والتحويل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Costing methods: process, job order, contracts and joint products",
+  "sub": "Intermediate level, cost and management accounting - equivalent units, normal and abnormal loss, job order and contract costing, and joint and by-product allocation bases (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Process",
+    "kids": [
+     "Equivalent units",
+     "Weighted average or FIFO",
+     "Normal loss",
+     "Abnormal loss"
+    ]
+   },
+   {
+    "t": "Job order",
+    "kids": [
+     "Cost accumulation",
+     "Absorption rate",
+     "Overhead variances"
+    ]
+   },
+   {
+    "t": "Contracts",
+    "kids": [
+     "Completion %",
+     "Contract result",
+     "Certificates"
+    ]
+   },
+   {
+    "t": "Joint products",
+    "kids": [
+     "Split-off",
+     "Allocation bases",
+     "By-product"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "9,000 completed units and 1,000 in progress at 50%. Equivalent units:",
+    "opts": [
+     "9,500",
+     "10,000",
+     "9,000",
+     "8,500"
+    ],
+    "a": 0,
+    "why": "9,000 + (1,000 x 50%) = 9,500."
+   },
+   {
+    "q": "Total cost 190k over 9,500 equivalent units. Unit cost:",
+    "opts": [
+     "20",
+     "19",
+     "21",
+     "25"
+    ],
+    "a": 0,
+    "why": "190,000 / 9,500 = 20."
+   },
+   {
+    "q": "Normal loss:",
+    "opts": [
+     "is absorbed by the good units",
+     "is shown as a separate loss",
+     "is ignored",
+     "is added to revenue"
+    ],
+    "a": 0,
+    "why": "Expected loss raises good unit cost."
+   },
+   {
+    "q": "Abnormal loss:",
+    "opts": [
+     "is shown as a period loss",
+     "is charged to production",
+     "is added to unit cost",
+     "is ignored"
+    ],
+    "a": 0,
+    "why": "Caused by a fault, so not loaded onto production."
+   },
+   {
+    "q": "Scrap value is treated:",
+    "opts": [
+     "deducted from cost before allocation",
+     "added to cost",
+     "ignored",
+     "shown as other income"
+    ],
+    "a": 0,
+    "why": "Recovery reduces net cost."
+   },
+   {
+    "q": "The absorption rate is:",
+    "opts": [
+     "estimated overhead / estimated base",
+     "actual cost / units",
+     "revenue / cost",
+     "materials / labour"
+    ],
+    "a": 0,
+    "why": "The planned rate is used for absorption."
+   },
+   {
+    "q": "In contract costing revenue is recognised:",
+    "opts": [
+     "by percentage of completion",
+     "on signing",
+     "on full collection",
+     "only on delivery"
+    ],
+    "a": 0,
+    "why": "A long project is recognised gradually."
+   },
+   {
+    "q": "A by-product is handled by:",
+    "opts": [
+     "deducting its net value from the main cost",
+     "allocating it like a joint product",
+     "ignoring it",
+     "always adding it to other income"
+    ],
+    "a": 0,
+    "why": "Its value is far lower, so it reduces the main cost."
+   },
+   {
+    "q": "The best general basis for joint cost allocation:",
+    "opts": [
+     "sales value at split-off",
+     "number of units",
+     "weight",
+     "labour hours"
+    ],
+    "a": 0,
+    "why": "It reflects economic benefit."
+   },
+   {
+    "q": "Equivalent units are computed:",
+    "opts": [
+     "per cost element separately",
+     "once for all",
+     "for materials only",
+     "for conversion only"
+    ],
+    "a": 0,
+    "why": "Completion differs between materials and conversion."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة محاسبة التكاليف والمحاسبة الإدارية: طريقة تكاليف المراحل الإنتاجية ومعالجة الوحدات التالفة والمفقودة، وطريقة تكاليف الأوامر الإنتاجية، وطريقة تكاليف المقاولات، وطريقة تكاليف المنتجات المشتركة والفرعية وطرق توزيع التكاليف المشتركة. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, cost and management accounting: process costing with spoiled and lost units, job order costing, contract costing, and joint and by-product costing with allocation methods. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf - explanations and examples are our own."
+}

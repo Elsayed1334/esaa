@@ -1,0 +1,823 @@
+{
+ "slug": "es1-16",
+ "crumb_ar": "المستوى المتوسط · محاسبة التكاليف والمحاسبة الإدارية",
+ "crumb_en": "Intermediate level · Cost and management accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "إعداد المعايير",
+   "Setting the standards"
+  ],
+  [
+   "انحرافات المواد والأجور",
+   "Material and labour variances"
+  ],
+  [
+   "انحرافات التكاليف غير المباشرة",
+   "Overhead variances"
+  ],
+  [
+   "تسلسل الموازنات بالأرقام",
+   "The budget sequence in numbers"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التكلفة المعيارية مرجع مكتوب لما يجب أن تكون عليه التكلفة، والانحراف هو الفرق بين الفعلي والمعياري. والقيمة ليست في الرقم بل في تحليله: هل الفرق في السعر أم في الكمية؟"
+    },
+    {
+     "type": "p",
+     "t": "والموازنات هي الوجه التخطيطي للفكرة نفسها: تقديرات مكتوبة قبل الحدث تُقارن بالفعلي بعده. والانحراف بلا تحليل مجرد رقم يفتح نقاشًا بلا قرار."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الإشارة: زيادة التكلفة عن المعيار انحراف غير مناسب، ونقصها انحراف مناسب. والإشارة تُحدد بعد المقارنة لا قبلها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A standard cost is a written reference for what cost should be, and a variance is the gap between actual and standard. The value is not in the number but in the analysis: is the gap in price or in quantity?"
+    },
+    {
+     "type": "p",
+     "t": "Budgets are the planning face of the same idea: written estimates before the event compared with actual after it. A variance without analysis opens a discussion with no decision."
+    },
+    {
+     "type": "note",
+     "t": "The sign rule: cost above standard is unfavourable and below is favourable. The sign is decided after the comparison."
+    }
+   ]
+  },
+  {
+   "h_ar": "إعداد المعايير",
+   "h_en": "Setting the standards",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعيار يُبنى من دراسة الوقت والحركة، أو من بيانات تاريخية، أو من هندسة القيمة. وتُحدد كميات قياسية لكل عنصر: كيلو مواد للوحدة، وساعات عمل، ومعدل تحميل."
+    },
+    {
+     "type": "table",
+     "title": "أنواع المعايير",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "معناه",
+       "أثره"
+      ],
+      [
+       "مثالي",
+       "أفضل أداء ممكن",
+       "انحرافات دائمة غير مناسبة"
+      ],
+      [
+       "عملي متوقع",
+       "أداء جيد قابل للتحقيق",
+       "أكثر فائدة للرقابة"
+      ],
+      [
+       "تاريخي",
+       "مبني على الماضي",
+       "ينقل عيوب الماضي"
+      ],
+      [
+       "هندسي",
+       "مبني على دراسة العمل",
+       "أدق لكنه مكلف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعيار المثالي يُنتج انحرافات لا تنتهي، والمتساهل يُخفي المشكلة. والعملي هو المستخدم في الرقابة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A standard is built from time and motion study, historical data, or value engineering. Standard quantities are set per element: kilos per unit, labour hours, and an absorption rate."
+    },
+    {
+     "type": "table",
+     "title": "Types of standard",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Meaning",
+       "Effect"
+      ],
+      [
+       "Ideal",
+       "The best achievable",
+       "Permanent unfavourable variances"
+      ],
+      [
+       "Attainable",
+       "Good but achievable",
+       "Most useful for control"
+      ],
+      [
+       "Historical",
+       "Based on the past",
+       "Carries past faults forward"
+      ],
+      [
+       "Engineered",
+       "Based on work study",
+       "Accurate but costly"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "An ideal standard gives endless variances and a loose one hides the problem. The attainable standard is used for control."
+    }
+   ]
+  },
+  {
+   "h_ar": "انحرافات المواد والأجور",
+   "h_en": "Material and labour variances",
+   "ar": [
+    {
+     "type": "p",
+     "t": "انحراف المواد ينقسم إلى سعر (فرق السعر × الكمية الفعلية) وكمية (فرق الكمية × السعر المعياري). وانحراف الأجور ينقسم إلى معدل (فرق المعدل × الساعات الفعلية) وكفاءة (فرق الساعات × المعدل المعياري)."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: معيار الوحدة ٢ كجم × ١٠ = ٢٠، والإنتاج ١٠٠٠ وحدة، والفعلي ١٩٠٠ كجم × ١١",
+     "lines": [
+      [
+       "انحراف السعر = (١١ − ١٠) × ١٩٠٠ = ١٩٠٠ غير مناسب",
+       "سعر"
+      ],
+      [
+       "انحراف الكمية = (١٩٠٠ − ٢٠٠٠) × ١٠ = ١٠٠٠ مناسب",
+       "كمية"
+      ],
+      [
+       "صافي الانحراف = ٩٠٠ غير مناسب",
+       "صافي"
+      ],
+      [
+       "التحقق: الفعلي ٢٠٩٠٠ والمعياري ٢٠٠٠٠ = ٩٠٠",
+       "تحقق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والاختيار بين ضرب فرق السعر في الكمية الفعلية أو المعيارية مسألة اتفاق، لكن الاتساق مطلوب: مجموع الانحرافين يجب أن يساوي الفرق الكلي."
+    },
+    {
+     "type": "note",
+     "t": "اختبار الاتساق: (الفعلي − المعياري) للمجموع = مجموع الانحرافات الجزئية. إن لم يتساوَ فالحساب خطأ مهما بدت الخطوات صحيحة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The material variance splits into price, the price gap times actual quantity, and usage, the quantity gap times the standard price. Labour splits into rate, the rate gap times actual hours, and efficiency, the hours gap times the standard rate."
+    },
+    {
+     "type": "calc",
+     "title": "Example: standard 2 kg at 10 = 20 per unit, output 1,000 units, actual 1,900 kg at 11",
+     "lines": [
+      [
+       "Price variance = (11 - 10) x 1,900 = 1,900 unfavourable",
+       "Price"
+      ],
+      [
+       "Usage variance = (1,900 - 2,000) x 10 = 1,000 favourable",
+       "Usage"
+      ],
+      [
+       "Net variance = 900 unfavourable",
+       "Net"
+      ],
+      [
+       "Check: actual 20,900 against standard 20,000 = 900",
+       "Check"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Whether the price gap is multiplied by actual or standard quantity is a convention, but consistency is required: the parts must add to the total."
+    },
+    {
+     "type": "note",
+     "t": "Consistency check: total actual minus standard equals the sum of the parts."
+    }
+   ]
+  },
+  {
+   "h_ar": "انحرافات التكاليف غير المباشرة",
+   "h_en": "Overhead variances",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التكاليف غير المباشرة تُحمَّل بمعدل مخطط، والفرق بين المحمَّل والفعلي يُحلَّل إلى انحراف موازنة (فعلي مقابل مخطط عند النشاط الفعلي) وانحراف طاقة أو حجم (نشاط فعلي مقابل مخطط)."
+    },
+    {
+     "type": "table",
+     "title": "الانحرافات الثلاثة",
+     "head": "",
+     "rows": [
+      [
+       "الانحراف",
+       "المقارنة",
+       "المسؤول عنه"
+      ],
+      [
+       "الموازنة",
+       "فعلي مقابل مخطط",
+       "الإدارة التنفيذية"
+      ],
+      [
+       "الطاقة/الحجم",
+       "نشاط فعلي مقابل طاقة",
+       "قرارات الطاقة"
+      ],
+      [
+       "الكفاءة المتغيرة",
+       "ساعات فعلية مقابل معيارية",
+       "إدارة التشغيل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي الموازنات التشغيلية يكون التسلسل هو المهم: مبيعات، ثم إنتاج، ثم مواد، ثم أجور، ثم تكاليف غير مباشرة، ثم موازنة نقدية."
+    },
+    {
+     "type": "note",
+     "t": "انحراف الموازنة ليس دائمًا سوء إدارة: قد يكون بسبب انخفاض النشاط، ولهذا يُفصل انحراف الحجم عن انحراف الإنفاق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Overhead is absorbed at a planned rate, and the gap between absorbed and actual splits into a budget variance, actual against plan at actual activity, and a volume variance, actual activity against planned."
+    },
+    {
+     "type": "table",
+     "title": "The three variances",
+     "head": "",
+     "rows": [
+      [
+       "Variance",
+       "Comparison",
+       "Owner"
+      ],
+      [
+       "Budget",
+       "Actual against plan",
+       "Operating management"
+      ],
+      [
+       "Volume",
+       "Actual activity against capacity",
+       "Capacity decisions"
+      ],
+      [
+       "Variable efficiency",
+       "Actual against standard hours",
+       "Operations management"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In operating budgets the sequence matters: sales, production, materials, labour, overhead, then cash."
+    },
+    {
+     "type": "note",
+     "t": "A budget variance may come from lower activity, which is why volume is separated from spending."
+    }
+   ]
+  },
+  {
+   "h_ar": "تسلسل الموازنات بالأرقام",
+   "h_en": "The budget sequence in numbers",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "من المبيعات إلى المشتريات",
+     "lines": [
+      [
+       "الإنتاج = ٥٠٠٠ + ٦٠٠ − ٤٠٠ = ٥٢٠٠ وحدة",
+       "إنتاج"
+      ],
+      [
+       "المواد = ٥٢٠٠ × ٢ + ٧٠٠ − ٥٠٠ = ١٠٦٠٠ كجم",
+       "مواد"
+      ],
+      [
+       "الأجور = ٥٢٠٠ × ٣ × ٨ = ١٢٤٨٠٠",
+       "أجور"
+      ],
+      [
+       "الموازنة النقدية تُبنى على شروط التحصيل والدفع",
+       "نقدية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أشهر خطأ في الامتحان: حساب المشتريات من المبيعات مباشرة بدل الإنتاج. المشتريات تتبع الإنتاج، والإنتاج يتبع المبيعات."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "From sales to purchases",
+     "lines": [
+      [
+       "Production = 5,000 + 600 - 400 = 5,200 units",
+       "Production"
+      ],
+      [
+       "Materials = 5,200 x 2 + 700 - 500 = 10,600 kg",
+       "Materials"
+      ],
+      [
+       "Labour = 5,200 x 3 x 8 = 124,800",
+       "Labour"
+      ],
+      [
+       "The cash budget follows the collection and payment terms",
+       "Cash"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The classic exam error: computing purchases from sales instead of production."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "انحراف السعر = (السعر الفعلي − المعياري) × الكمية الفعلية",
+       "مواد"
+      ],
+      [
+       "انحراف الكمية = (الكمية الفعلية − المعيارية) × السعر المعياري",
+       "مواد"
+      ],
+      [
+       "انحراف المعدل = (المعدل الفعلي − المعياري) × الساعات الفعلية",
+       "أجور"
+      ],
+      [
+       "انحراف الكفاءة = (الساعات الفعلية − المعيارية) × المعدل المعياري",
+       "أجور"
+      ],
+      [
+       "المحمَّل = المعدل المخطط × النشاط الفعلي",
+       "غير مباشرة"
+      ],
+      [
+       "الإنتاج = المبيعات + مخزون آخر − مخزون أول",
+       "موازنة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "مجموع الانحرافات الجزئية = الفرق الكلي",
+       "تحقق"
+      ],
+      [
+       "المعيار العملي للرقابة لا المثالي",
+       "قاعدة"
+      ],
+      [
+       "انحراف الموازنة يُفصل عن انحراف الحجم",
+       "قاعدة"
+      ],
+      [
+       "المشتريات تتبع الإنتاج",
+       "قاعدة"
+      ],
+      [
+       "الإشارة تُحدد بعد المقارنة",
+       "قاعدة"
+      ],
+      [
+       "كل انحراف يُفسَّر بسببه لا برقمه",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد. وأكثر ما يُسأل: تفكيك الانحراف والتحقق من مجموعه، وتسلسل الموازنات."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Price variance = (actual price - standard) x actual quantity",
+       "Material"
+      ],
+      [
+       "Usage variance = (actual quantity - standard) x standard price",
+       "Material"
+      ],
+      [
+       "Rate variance = (actual rate - standard) x actual hours",
+       "Labour"
+      ],
+      [
+       "Efficiency variance = (actual hours - standard) x standard rate",
+       "Labour"
+      ],
+      [
+       "Absorbed = planned rate x actual activity",
+       "Overhead"
+      ],
+      [
+       "Production = sales + closing stock - opening stock",
+       "Budget"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The parts sum to the total",
+       "Check"
+      ],
+      [
+       "Use the attainable standard for control",
+       "Rule"
+      ],
+      [
+       "Separate the budget variance from the volume variance",
+       "Rule"
+      ],
+      [
+       "Purchases follow production",
+       "Rule"
+      ],
+      [
+       "The sign is decided after the comparison",
+       "Rule"
+      ],
+      [
+       "Every variance is explained by its cause, not its size",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules, and the questions turn on splitting a variance, checking the total, and the budget sequence."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التكاليف: التكاليف المعيارية والانحرافات والموازنات",
+  "sub": "المستوى المتوسط · مادة محاسبة التكاليف والمحاسبة الإدارية — إعداد المعايير، وتحليل انحرافات المواد والأجور والتكاليف غير المباشرة، وتسلسل الموازنات التخطيطية التشغيلية (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "المعايير",
+    "kids": [
+     "أنواع",
+     "إعداد",
+     "مثالي أو عملي"
+    ]
+   },
+   {
+    "t": "انحرافات",
+    "kids": [
+     "سعر",
+     "كمية",
+     "معدل",
+     "كفاءة"
+    ]
+   },
+   {
+    "t": "غير مباشرة",
+    "kids": [
+     "موازنة",
+     "حجم",
+     "كفاءة"
+    ]
+   },
+   {
+    "t": "الموازنات",
+    "kids": [
+     "مبيعات",
+     "إنتاج",
+     "مواد",
+     "أجور",
+     "نقدية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "معيار ٢ كجم × ١٠، والفعلي ١٩٠٠ كجم × ١١. انحراف السعر:",
+    "opts": [
+     "١٩٠٠ غير مناسب",
+     "١٠٠٠ مناسب",
+     "٩٠٠ غير مناسب",
+     "١٩٠٠ مناسب"
+    ],
+    "a": 0,
+    "why": "(١١ − ١٠) × ١٩٠٠ = ١٩٠٠ غير مناسب."
+   },
+   {
+    "q": "وانحراف الكمية لنفس البيانات (معياري ٢٠٠٠ كجم):",
+    "opts": [
+     "١٠٠٠ مناسب",
+     "١٩٠٠ غير مناسب",
+     "٩٠٠ مناسب",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "(١٩٠٠ − ٢٠٠٠) × ١٠ = ١٠٠٠ مناسب."
+   },
+   {
+    "q": "مجموع الانحرافين يجب أن يساوي:",
+    "opts": [
+     "الفرق بين الفعلي والمعياري",
+     "الانحراف المعياري",
+     "الإيراد",
+     "هامش المساهمة"
+    ],
+    "a": 0,
+    "why": "اختبار الاتساق."
+   },
+   {
+    "q": "المعيار الأنسب للرقابة:",
+    "opts": [
+     "العملي المتوقع",
+     "المثالي",
+     "التاريخي",
+     "الأقصى"
+    ],
+    "a": 0,
+    "why": "المثالي يُنتج انحرافات دائمة."
+   },
+   {
+    "q": "الإنتاج في الموازنة =",
+    "opts": [
+     "المبيعات + مخزون آخر − مخزون أول",
+     "المبيعات فقط",
+     "المشتريات + المخزون",
+     "المبيعات − المخزون"
+    ],
+    "a": 0,
+    "why": "يُضاف المستهدف ويُخصم الافتتاحي."
+   },
+   {
+    "q": "مبيعات ٥٠٠٠ ومخزون آخر ٦٠٠ وأول ٤٠٠. الإنتاج:",
+    "opts": [
+     "٥٢٠٠",
+     "٥٠٠٠",
+     "٤٨٠٠",
+     "٦٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٠٠٠ + ٦٠٠ − ٤٠٠ = ٥٢٠٠."
+   },
+   {
+    "q": "المشتريات تتبع:",
+    "opts": [
+     "الإنتاج",
+     "المبيعات",
+     "التحصيلات",
+     "الأجور"
+    ],
+    "a": 0,
+    "why": "المواد تُشترى لما يُنتج."
+   },
+   {
+    "q": "انحراف الموازنة في التكاليف غير المباشرة يقارن:",
+    "opts": [
+     "الفعلي بالمخطط عند النشاط الفعلي",
+     "المحمَّل بالفعلي",
+     "الساعات الفعلية بالمعيارية",
+     "الإيراد بالتكلفة"
+    ],
+    "a": 0,
+    "why": "تعريف انحراف الموازنة."
+   },
+   {
+    "q": "الانحراف غير المناسب يعني:",
+    "opts": [
+     "التكلفة أعلى من المعيار",
+     "التكلفة أقل",
+     "لا فرق",
+     "خطأ في الحساب"
+    ],
+    "a": 0,
+    "why": "الزيادة عن المعيار غير مناسبة."
+   },
+   {
+    "q": "انحراف الكفاءة في الأجور =",
+    "opts": [
+     "(ساعات فعلية − معيارية) × المعدل المعياري",
+     "(معدل فعلي − معياري) × ساعات فعلية",
+     "الفعلي − المحمَّل",
+     "الساعات × الإنتاج"
+    ],
+    "a": 0,
+    "why": "فرق الساعات بسعر معياري."
+   }
+  ]
+ },
+ "en": {
+  "title": "Standard costing, variances and budgets",
+  "sub": "Intermediate level, cost and management accounting - setting standards, analysing material, labour and overhead variances, and the sequence of operating budgets (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Standards",
+    "kids": [
+     "Types",
+     "Setting",
+     "Ideal or attainable"
+    ]
+   },
+   {
+    "t": "Variances",
+    "kids": [
+     "Price",
+     "Usage",
+     "Rate",
+     "Efficiency"
+    ]
+   },
+   {
+    "t": "Overhead",
+    "kids": [
+     "Budget",
+     "Volume",
+     "Efficiency"
+    ]
+   },
+   {
+    "t": "Budgets",
+    "kids": [
+     "Sales",
+     "Production",
+     "Materials",
+     "Labour",
+     "Cash"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Standard 2 kg at 10, actual 1,900 kg at 11. The price variance:",
+    "opts": [
+     "1,900 unfavourable",
+     "1,000 favourable",
+     "900 unfavourable",
+     "1,900 favourable"
+    ],
+    "a": 0,
+    "why": "(11 - 10) x 1,900 = 1,900 unfavourable."
+   },
+   {
+    "q": "The usage variance for the same data (standard 2,000 kg):",
+    "opts": [
+     "1,000 favourable",
+     "1,900 unfavourable",
+     "900 favourable",
+     "zero"
+    ],
+    "a": 0,
+    "why": "(1,900 - 2,000) x 10 = 1,000 favourable."
+   },
+   {
+    "q": "The two variances must sum to:",
+    "opts": [
+     "the total actual minus standard",
+     "the standard variance",
+     "revenue",
+     "contribution"
+    ],
+    "a": 0,
+    "why": "The consistency check."
+   },
+   {
+    "q": "The standard best used for control:",
+    "opts": [
+     "attainable",
+     "ideal",
+     "historical",
+     "maximum"
+    ],
+    "a": 0,
+    "why": "Ideal gives permanent variances."
+   },
+   {
+    "q": "The production budget equals:",
+    "opts": [
+     "sales + closing stock - opening stock",
+     "sales only",
+     "purchases + stock",
+     "sales - stock"
+    ],
+    "a": 0,
+    "why": "Target stock added, opening deducted."
+   },
+   {
+    "q": "Sales 5,000, closing 600, opening 400. Production:",
+    "opts": [
+     "5,200",
+     "5,000",
+     "4,800",
+     "6,000"
+    ],
+    "a": 0,
+    "why": "5,000 + 600 - 400 = 5,200."
+   },
+   {
+    "q": "Purchases follow:",
+    "opts": [
+     "production",
+     "sales",
+     "collections",
+     "labour"
+    ],
+    "a": 0,
+    "why": "Materials are bought for production."
+   },
+   {
+    "q": "The overhead budget variance compares:",
+    "opts": [
+     "actual with plan at actual activity",
+     "absorbed with actual",
+     "actual hours with standard",
+     "revenue with cost"
+    ],
+    "a": 0,
+    "why": "The budget variance definition."
+   },
+   {
+    "q": "An unfavourable variance means:",
+    "opts": [
+     "cost above standard",
+     "cost below standard",
+     "no difference",
+     "an arithmetic error"
+    ],
+    "a": 0,
+    "why": "Above standard is unfavourable."
+   },
+   {
+    "q": "The labour efficiency variance equals:",
+    "opts": [
+     "(actual hours - standard hours) x standard rate",
+     "(actual rate - standard) x actual hours",
+     "actual - absorbed",
+     "hours x output"
+    ],
+    "a": 0,
+    "why": "The hours gap at the standard rate."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة محاسبة التكاليف والمحاسبة الإدارية: التكاليف المعيارية وأساليب إعداد المعايير وتحليل انحرافات عناصر التكاليف، والموازنات التخطيطية كأداة للتخطيط والرقابة وأساليب إعدادها التشغيلية وتحليل انحرافاتها. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, cost and management accounting: standard costing with standard setting and variance analysis, and budgets as a planning and control tool with their operating preparation and variance analysis. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf - explanations and examples are our own."
+}
