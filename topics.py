@@ -65,7 +65,18 @@ PARTS = [
      ('es2-11','التشغيل الإلكتروني ومراجعة البيئة والمشكلات المعاصرة','Electronic processing, environmental audit and contemporary issues')
    ]},
    {'k':'C','ar':'التمويل والإدارة المالية','en':'Finance and financial management','pct':'—','topics':[
-     ('es2-03','التمويل والإدارة المالية: القرار والتمويل','Finance and financial management: decisions and funding')]},
+     ('es2-03','التمويل والإدارة المالية: القرار والتمويل','Finance and financial management: decisions and funding'),
+     ('es2-30','أسواق رأس المال: الأنواع والأدوات والمؤسسات','Capital markets: types, instruments and institutions'),
+     ('es2-31','كفاءة أسواق رأس المال','Capital market efficiency'),
+     ('es2-32','إصدارات أسهم رأس المال وحقوق الاكتتاب','Equity issuance and rights issues'),
+     ('es2-33','تقييم الأسهم: الطرق العادية والزمنية والسوقية','Share valuation: simple, time value and market methods'),
+     ('es2-34','إصدارات السندات وصكوك التمويل','Bond and sukuk issuance'),
+     ('es2-35','تقييم السندات والعائد والمخاطر','Bond valuation, yield and risk'),
+     ('es2-36','هيكل رأس المال الأمثل وتكلفة التمويل المرجحة','Optimal capital structure and the weighted average cost of capital'),
+     ('es2-37','قرارات التمويل بالاستئجار الرأسمالي للأصول','Lease financing decisions'),
+     ('es2-38','قراءة وتحليل القوائم والتقارير المالية','Reading and analysing financial statements and reports'),
+     ('es2-39','نموذج تسعير الأصول الرأسمالية CAPM','The capital asset pricing model')
+   ]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
      ('es2-04','الضرائب (نهائي): الكيانات والتخطيط','Taxation (final): entities and planning'),
      ('es2-12','الضريبة على أرباح الأشخاص الاعتبارية: النطاق وقياس الوعاء','Tax on corporate profits: scope and measuring the base'),

@@ -1,0 +1,567 @@
+{
+ "slug": "es2-39",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المخاطرة والبيتا",
+   "Risk and beta"
+  ],
+  [
+   "النموذج وخط سوق الأوراق",
+   "The model and the security market line"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نموذج تسعير الأصول الرأسمالية (CAPM) يجيب على سؤال: ما العائد الذي يستحقه مستثمر يحمل هذه المخاطرة؟ والإجابة: عائد بلا مخاطرة + علاوة مقابل المخاطرة المنتظمة (بيتا)."
+    },
+    {
+     "type": "p",
+     "t": "والمخاطرة نوعان: منتظمة (سوقية لا تُنوَّع) وغير منتظمة (خاصة بالشركة تُنوَّع بالمحفظة). والنموذج يعوّض المنتظمة فقط، لأن الأخرى تُلغى بالتنويع."
+    },
+    {
+     "type": "note",
+     "t": "التنويع يلغي المخاطرة الخاصة، ولا يلغي مخاطرة السوق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "CAPM answers what return a given systematic risk deserves: risk-free rate plus a premium for beta risk."
+    },
+    {
+     "type": "note",
+     "t": "Diversification removes specific risk, not market risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "المخاطرة والبيتا",
+   "h_en": "Risk and beta",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بيتا تقيس حساسية السهم لحركة السوق: بيتا ١ يتحرك مع السوق، وأكبر من ١ أكثر حساسية، وأقل من ١ أقل. والسهم الدفاعي بيتاه أقل من الواحد."
+    },
+    {
+     "type": "table",
+     "title": "البيتا",
+     "head": "",
+     "rows": [
+      [
+       "البيتا",
+       "المعنى",
+       "المخاطرة"
+      ],
+      [
+       "أكبر من ١",
+       "أكثر تقلبًا من السوق",
+       "أعلى"
+      ],
+      [
+       "يساوي ١",
+       "مثل السوق",
+       "متوسطة"
+      ],
+      [
+       "أقل من ١",
+       "أقل تقلبًا",
+       "أقل"
+      ],
+      [
+       "صفر",
+       "لا حساسية للسوق",
+       "خالية من مخاطرة السوق"
+      ],
+      [
+       "سالبة",
+       "تتحرك عكس السوق",
+       "تحصين"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمحفظة المتنوعة جيدًا تبقى معرضة لمخاطرة السوق فقط، وهذا ما يجعل بيتا هي المقياس المناسب للتسعير."
+    },
+    {
+     "type": "note",
+     "t": "بيتا سالبة نادرة لكنها تعني تحصينًا: تتحرك عكس السوق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Beta measures sensitivity to the market: 1 moves with it, above 1 is more sensitive, below 1 less."
+    },
+    {
+     "type": "table",
+     "title": "Beta",
+     "head": "",
+     "rows": [
+      [
+       "Beta",
+       "Meaning",
+       "Risk"
+      ],
+      [
+       "Above 1",
+       "More volatile than the market",
+       "Higher"
+      ],
+      [
+       "Equal 1",
+       "Like the market",
+       "Average"
+      ],
+      [
+       "Below 1",
+       "Less volatile",
+       "Lower"
+      ],
+      [
+       "Zero",
+       "No market sensitivity",
+       "No market risk"
+      ],
+      [
+       "Negative",
+       "Moves against the market",
+       "A hedge"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A negative beta hedges."
+    }
+   ]
+  },
+  {
+   "h_ar": "النموذج وخط سوق الأوراق",
+   "h_en": "The model and the security market line",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعادلة: العائد المطلوب = العائد الخالي من المخاطرة + بيتا × (عائد السوق − العائد الخالي من المخاطرة). والفرق بين عائد السوق والخالي من المخاطرة هو علاوة مخاطرة السوق."
+    },
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "المعنى",
+       "ملاحظة"
+      ],
+      [
+       "العائد الخالي من المخاطرة",
+       "عائد أداة آمنة",
+       "أساس"
+      ],
+      [
+       "علاوة السوق",
+       "عائد السوق − الخالي من المخاطرة",
+       "لكل وحدة بيتا"
+      ],
+      [
+       "بيتا",
+       "حساسية السهم",
+       "معامل"
+      ],
+      [
+       "خط سوق الأوراق",
+       "العلاقة الخطية",
+       "فوق الخط = مقيَّم بأقل من قيمته"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والسهم الذي يقع فوق خط سوق الأوراق يقدم عائدًا متوقعًا أعلى من العائد المستحق لمخاطرته، أي أنه مقيَّم بأقل من قيمته."
+    },
+    {
+     "type": "note",
+     "t": "فوق الخط = فرصة، تحت الخط = مبالغ في تقييمه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Required return = risk-free rate + beta x (market return - risk-free rate)."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Meaning",
+       "Note"
+      ],
+      [
+       "Risk-free rate",
+       "A safe instrument return",
+       "The base"
+      ],
+      [
+       "Market premium",
+       "Market return minus risk-free",
+       "Per unit of beta"
+      ],
+      [
+       "Beta",
+       "Share sensitivity",
+       "The coefficient"
+      ],
+      [
+       "Security market line",
+       "The linear relation",
+       "Above the line means undervalued"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Above the line is a bargain."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "Ke = Rf + β × (Rm − Rf)",
+       "CAPM"
+      ],
+      [
+       "مثال: Rf=٦٪، β=١٫٢، علاوة السوق=٨٪ ⇒ ٦ + (١٫٢ × ٨) = ٦ + ٩٫٦ = ١٥٫٦٪",
+       "مثال"
+      ],
+      [
+       "علاوة مخاطرة السهم = β × علاوة السوق",
+       "حساب"
+      ],
+      [
+       "بيتا ١ = مخاطرة السوق",
+       "تعريف"
+      ],
+      [
+       "فوق خط سوق الأوراق ⇒ مقيَّم بأقل من قيمته",
+       "قاعدة"
+      ],
+      [
+       "التنويع يلغي المخاطرة الخاصة فقط",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مثال CAPM محسوب: ١٥٫٦٪. راقب ترتيب الضرب: بيتا × علاوة السوق قبل الجمع."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Ke = Rf + beta x (Rm - Rf)",
+       "CAPM"
+      ],
+      [
+       "Example: Rf=6%, beta=1.2, market premium=8% gives 6 + (1.2 x 8) = 6 + 9.6 = 15.6%",
+       "Example"
+      ],
+      [
+       "Share premium = beta x market premium",
+       "Computation"
+      ],
+      [
+       "Beta of 1 equals market risk",
+       "Definition"
+      ],
+      [
+       "Above the SML means undervalued",
+       "Rule"
+      ],
+      [
+       "Diversification removes only specific risk",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The computed example is 15.6%."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "نموذج تسعير الأصول الرأسمالية CAPM",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع العاشر: مفهوم النموذج ومعادلته، واستخداماته في تسعير المنتجات وكيفية تكوين المحافظ المالية في ظل النموذج، بأمثلة رقمية محسوبة.",
+  "tree": [
+   {
+    "t": "المخاطرة",
+    "kids": [
+     "منتظمة",
+     "غير منتظمة",
+     "بيتا"
+    ]
+   },
+   {
+    "t": "النموذج",
+    "kids": [
+     "Rf",
+     "علاوة السوق",
+     "Ke"
+    ]
+   },
+   {
+    "t": "الخط",
+    "kids": [
+     "فوق",
+     "تحت"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "CAPM: العائد المطلوب =",
+    "opts": [
+     "Rf + β × علاوة السوق",
+     "Rf + علاوة السوق",
+     "β × Rf",
+     "علاوة السوق ÷ β"
+    ],
+    "a": 0,
+    "why": "معادلة."
+   },
+   {
+    "q": "في المثال (Rf=٦٪، β=١٫٢، علاوة=٨٪):",
+    "opts": [
+     "١٥٫٦٪",
+     "١٤٪",
+     "١٤٫٤٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "٦+٩٫٦."
+   },
+   {
+    "q": "بيتا ١ تعني:",
+    "opts": [
+     "مخاطرة مثل السوق",
+     "مخاطرة صفر",
+     "ضعف السوق",
+     "عكس السوق"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "التنويع يلغي:",
+    "opts": [
+     "المخاطرة الخاصة",
+     "مخاطرة السوق",
+     "كل المخاطرة",
+     "العائد"
+    ],
+    "a": 0,
+    "why": "قاعدة."
+   },
+   {
+    "q": "سهم فوق خط سوق الأوراق:",
+    "opts": [
+     "مقيَّم بأقل من قيمته",
+     "مبالغ في تقييمه",
+     "متعادل",
+     "لا معنى"
+    ],
+    "a": 0,
+    "why": "فرصة."
+   },
+   {
+    "q": "بيتا سالبة تعني:",
+    "opts": [
+     "تتحرك عكس السوق",
+     "مخاطرة أعلى",
+     "مخاطرة صفر",
+     "خطأ حسابي"
+    ],
+    "a": 0,
+    "why": "تحصين."
+   },
+   {
+    "q": "علاوة مخاطرة السهم =",
+    "opts": [
+     "β × علاوة السوق",
+     "علاوة السوق",
+     "Rf × β",
+     "Rm"
+    ],
+    "a": 0,
+    "why": "حساب."
+   },
+   {
+    "q": "السهم الدفاعي:",
+    "opts": [
+     "بيتاه أقل من الواحد",
+     "بيتاه أكبر من الواحد",
+     "بيتا سالبة دائمًا",
+     "بيتا صفر دائمًا"
+    ],
+    "a": 0,
+    "why": "دفاعي."
+   }
+  ]
+ },
+ "en": {
+  "title": "The capital asset pricing model",
+  "sub": "Final level, finance - topic ten: the model concept and equation, its uses in pricing and how portfolios are built under the model, with computed numeric examples.",
+  "tree": [
+   {
+    "t": "Risk",
+    "kids": [
+     "Systematic",
+     "Unsystematic",
+     "Beta"
+    ]
+   },
+   {
+    "t": "Model",
+    "kids": [
+     "Rf",
+     "Market premium",
+     "Ke"
+    ]
+   },
+   {
+    "t": "Line",
+    "kids": [
+     "Above",
+     "Below"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "CAPM: required return =",
+    "opts": [
+     "Rf + beta x market premium",
+     "Rf + market premium",
+     "beta x Rf",
+     "market premium / beta"
+    ],
+    "a": 0,
+    "why": "The formula."
+   },
+   {
+    "q": "In the example (Rf=6%, beta=1.2, premium=8%):",
+    "opts": [
+     "15.6%",
+     "14%",
+     "14.4%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "6+9.6."
+   },
+   {
+    "q": "A beta of 1 means:",
+    "opts": [
+     "market risk",
+     "no risk",
+     "twice the market",
+     "against the market"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Diversification removes:",
+    "opts": [
+     "specific risk",
+     "market risk",
+     "all risk",
+     "return"
+    ],
+    "a": 0,
+    "why": "Rule."
+   },
+   {
+    "q": "A share above the SML is:",
+    "opts": [
+     "undervalued",
+     "overvalued",
+     "fair",
+     "meaningless"
+    ],
+    "a": 0,
+    "why": "A bargain."
+   },
+   {
+    "q": "A negative beta means:",
+    "opts": [
+     "it moves against the market",
+     "higher risk",
+     "no risk",
+     "a calculation error"
+    ],
+    "a": 0,
+    "why": "A hedge."
+   },
+   {
+    "q": "A share risk premium =",
+    "opts": [
+     "beta x market premium",
+     "the market premium",
+     "Rf x beta",
+     "Rm"
+    ],
+    "a": 0,
+    "why": "Computation."
+   },
+   {
+    "q": "A defensive share:",
+    "opts": [
+     "has a beta below 1",
+     "above 1",
+     "always negative",
+     "always zero"
+    ],
+    "a": 0,
+    "why": "Defensive."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع العاشر «نموذج تسعير الأصل الرأسمالي» (مفهوم النموذج ومعادلته واستخدامات النموذج في تسعير المنتجات وكيفية تكوين المحافظ المالية في ظل النموذج). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والأمثلة الرقمية من تأليفنا ومحسوبة بأرقامها.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic ten, the capital asset pricing model (concept, equation, uses in pricing and portfolio construction under the model). Official syllabus file: https://esaa.org.eg/trainees/ - numeric examples are our own and computed. "
+}

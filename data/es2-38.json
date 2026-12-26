@@ -1,0 +1,591 @@
+{
+ "slug": "es2-38",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مجموعات المؤشرات",
+   "Ratio groups"
+  ],
+  [
+   "حدود التحليل",
+   "Limits of analysis"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تحليل القوائم يحوّل الأرقام إلى قرار: هل الشركة قادرة على السداد؟ وهل تربح؟ وهل تدير أصولها بكفاءة؟ وهل هيكلها المالي آمن؟"
+    },
+    {
+     "type": "p",
+     "t": "والأداة النسب والمؤشرات، وشرطها المقارنة: بفترة سابقة، أو بقطاع، أو بموازنة. والنسبة وحدها بلا مرجع لا تقول شيئًا."
+    },
+    {
+     "type": "note",
+     "t": "سؤال التحليل دائمًا: مقارنة بماذا؟ بلا مرجع لا استنتاج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Statement analysis turns numbers into a decision on payment, profit, asset use and financial safety, through ratios compared with a prior period, a sector or a budget."
+    },
+    {
+     "type": "note",
+     "t": "Compared with what?"
+    }
+   ]
+  },
+  {
+   "h_ar": "مجموعات المؤشرات",
+   "h_en": "Ratio groups",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المؤشرات خمس مجموعات: السيولة، والربحية، والنشاط (الكفاءة)، والمديونية (الهيكل)، والسوقية. وتُقرأ معًا لا منفردة."
+    },
+    {
+     "type": "table",
+     "title": "المجموعة",
+     "head": "",
+     "rows": [
+      [
+       "المجموعة",
+       "مؤشر نموذجي",
+       "ما تقيسه"
+      ],
+      [
+       "السيولة",
+       "التداول والسريعة",
+       "السداد القريب"
+      ],
+      [
+       "الربحية",
+       "هامش الربح والعائد على الأصول",
+       "كفاءة الربح"
+      ],
+      [
+       "النشاط",
+       "دوران المخزون والذمم",
+       "استخدام الأصول"
+      ],
+      [
+       "المديونية",
+       "الالتزامات ÷ الأصول وغطاء الفائدة",
+       "المخاطرة المالية"
+      ],
+      [
+       "السوقية",
+       "ربحية السهم وP/E وعائد التوزيع",
+       "نظرة السوق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتحليل الجيد يربط المجموعات: هامش ربح مرتفع مع دوران مخزون بطيء قد يعني ربحية على ورق ومخزونًا راكدًا."
+    },
+    {
+     "type": "note",
+     "t": "نسبة واحدة لا تُحكم: الربط بين مجموعتين هو الذي يكشف الحقيقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Five groups: liquidity, profitability, activity, leverage and market ratios, read together."
+    },
+    {
+     "type": "table",
+     "title": "Group",
+     "head": "",
+     "rows": [
+      [
+       "Group",
+       "A typical ratio",
+       "What it measures"
+      ],
+      [
+       "Liquidity",
+       "Current and quick",
+       "Near-term payment"
+      ],
+      [
+       "Profitability",
+       "Margin and return on assets",
+       "Profit efficiency"
+      ],
+      [
+       "Activity",
+       "Inventory and receivable turnover",
+       "Asset use"
+      ],
+      [
+       "Leverage",
+       "Liabilities / assets and interest cover",
+       "Financial risk"
+      ],
+      [
+       "Market",
+       "EPS, P/E, dividend yield",
+       "Market view"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "One ratio decides nothing."
+    }
+   ]
+  },
+  {
+   "h_ar": "حدود التحليل",
+   "h_en": "Limits of analysis",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحدود: التكلفة التاريخية، واختلاف السياسات المحاسبية، والتقديرات، والتجميع، والموسمية، وتجميل القوائم قبل تاريخ الإقفال، وتضخم الأسعار."
+    },
+    {
+     "type": "table",
+     "title": "الحد",
+     "head": "",
+     "rows": [
+      [
+       "الحد",
+       "الأثر",
+       "العلاج"
+      ],
+      [
+       "تكلفة تاريخية",
+       "قيم غير محدثة",
+       "تعديل بالقيمة السوقية"
+      ],
+      [
+       "سياسات",
+       "مقارنة مضللة",
+       "توحيد السياسات"
+      ],
+      [
+       "تقديرات",
+       "تحيز",
+       "فحص الافتراضات"
+      ],
+      [
+       "موسمية",
+       "نسب غير ممثلة",
+       "متوسط سنوي"
+      ],
+      [
+       "تجميل",
+       "أرقام مؤقتة",
+       "قراءة التدفقات"
+      ],
+      [
+       "تضخم",
+       "تضخيم الأرقام",
+       "تعديل بالتضخم"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتدفقات النقدية هي المضاد الأقوى لتجميل القوائم: الربح يمكن أن يُدار بالتوقيت، والنقد أصعب في التزوير."
+    },
+    {
+     "type": "note",
+     "t": "إذا اختلف الربح مع التدفق النقدي التشغيلي، فاقرأ التدفق أولًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Limits: historical cost, differing policies, estimates, aggregation, seasonality, window dressing and inflation."
+    },
+    {
+     "type": "table",
+     "title": "Limit",
+     "head": "",
+     "rows": [
+      [
+       "Limit",
+       "Effect",
+       "Remedy"
+      ],
+      [
+       "Historical cost",
+       "Outdated values",
+       "Market adjustment"
+      ],
+      [
+       "Policies",
+       "Misleading comparison",
+       "Align policies"
+      ],
+      [
+       "Estimates",
+       "Bias",
+       "Test assumptions"
+      ],
+      [
+       "Seasonality",
+       "Unrepresentative ratios",
+       "Annual average"
+      ],
+      [
+       "Window dressing",
+       "Temporary figures",
+       "Read cash flows"
+      ],
+      [
+       "Inflation",
+       "Inflated figures",
+       "Inflation adjustment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "If profit diverges from operating cash flow, read the cash flow first."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "التداول = المتداول ÷ الالتزامات المتداولة",
+       "سيولة"
+      ],
+      [
+       "العائد على الأصول = صافي الربح ÷ إجمالي الأصول",
+       "ربحية"
+      ],
+      [
+       "دوران الذمم = المبيعات ÷ متوسط الذمم",
+       "نشاط"
+      ],
+      [
+       "غطاء الفائدة = الربح قبل الفوائد والضرائب ÷ الفوائد",
+       "مديونية"
+      ],
+      [
+       "ربحية السهم = صافي الربح ÷ عدد الأسهم",
+       "سوقية"
+      ],
+      [
+       "كل نسبة تُقرأ بمقارنة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست علاقات. غطاء الفائدة أكثر ما يُسأل عنه في مجموعة المديونية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Current = current assets / current liabilities",
+       "Liquidity"
+      ],
+      [
+       "Return on assets = net profit / total assets",
+       "Profitability"
+      ],
+      [
+       "Receivable turnover = sales / average receivables",
+       "Activity"
+      ],
+      [
+       "Interest cover = EBIT / interest",
+       "Leverage"
+      ],
+      [
+       "EPS = net profit / shares",
+       "Market"
+      ],
+      [
+       "Every ratio needs a comparison",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six relations."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قراءة وتحليل القوائم والتقارير المالية",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع التاسع: مؤشرات هيكل التمويل وهيكل رأس المال، ومؤشرات استخدام الأصول، ومؤشرات السيولة والربحية، ومؤشرات الأداء لأسهم الشركات المقيدة وحدود التحليل.",
+  "tree": [
+   {
+    "t": "مجموعات",
+    "kids": [
+     "سيولة",
+     "ربحية",
+     "نشاط",
+     "مديونية",
+     "سوقية"
+    ]
+   },
+   {
+    "t": "حدود",
+    "kids": [
+     "تاريخية",
+     "سياسات",
+     "تقدير",
+     "تجميل"
+    ]
+   },
+   {
+    "t": "مضاد",
+    "kids": [
+     "التدفقات النقدية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "غطاء الفائدة =",
+    "opts": [
+     "الربح قبل الفوائد والضرائب ÷ الفوائد",
+     "الربح ÷ الإيراد",
+     "الأصول ÷ الالتزامات",
+     "الفوائد ÷ الربح"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "دوران الذمم يقيس:",
+    "opts": [
+     "سرعة تحصيل المبيعات",
+     "السيولة الفورية",
+     "الرفع المالي",
+     "الربحية"
+    ],
+    "a": 0,
+    "why": "نشاط."
+   },
+   {
+    "q": "ربحية السهم =",
+    "opts": [
+     "صافي الربح ÷ عدد الأسهم",
+     "السعر ÷ الربح",
+     "الربح ÷ الأصول",
+     "التوزيع ÷ السعر"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "تجميل القوائم يُكتشف أساسًا من:",
+    "opts": [
+     "التدفقات النقدية",
+     "نسبة السيولة",
+     "عدد الفروع",
+     "رأس المال"
+    ],
+    "a": 0,
+    "why": "مضاد."
+   },
+   {
+    "q": "اختلاف السياسات المحاسبية:",
+    "opts": [
+     "يُضلل المقارنة",
+     "لا أثر له",
+     "يزيد الدقة",
+     "خاص بالبنوك"
+    ],
+    "a": 0,
+    "why": "حد."
+   },
+   {
+    "q": "نسبة سيولة مرتفعة مع دوران مخزون بطيء تعني:",
+    "opts": [
+     "مخزونًا راكدًا",
+     "كفاءة عالية",
+     "ربحية مرتفعة",
+     "مديونية مرتفعة"
+    ],
+    "a": 0,
+    "why": "ربط."
+   },
+   {
+    "q": "العائد على الأصول =",
+    "opts": [
+     "صافي الربح ÷ إجمالي الأصول",
+     "الإيراد ÷ الأصول",
+     "الربح ÷ حقوق الملكية",
+     "الأصول ÷ الربح"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "النسبة بلا مقارنة:",
+    "opts": [
+     "لا تقول شيئًا",
+     "دقيقة دائمًا",
+     "تُقبل كحكم",
+     "تُحسب مرتين"
+    ],
+    "a": 0,
+    "why": "مرجع."
+   }
+  ]
+ },
+ "en": {
+  "title": "Reading and analysing financial statements and reports",
+  "sub": "Final level, finance - topic nine: financing and capital structure indicators, asset use indicators, liquidity and profitability indicators, performance indicators for listed shares, and the limits of analysis.",
+  "tree": [
+   {
+    "t": "Groups",
+    "kids": [
+     "Liquidity",
+     "Profitability",
+     "Activity",
+     "Leverage",
+     "Market"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Historical",
+     "Policies",
+     "Estimates",
+     "Window dressing"
+    ]
+   },
+   {
+    "t": "Antidote",
+    "kids": [
+     "Cash flows"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Interest cover =",
+    "opts": [
+     "EBIT / interest",
+     "profit / revenue",
+     "assets / liabilities",
+     "interest / profit"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Receivable turnover measures:",
+    "opts": [
+     "speed of collecting sales",
+     "immediate liquidity",
+     "leverage",
+     "profitability"
+    ],
+    "a": 0,
+    "why": "Activity."
+   },
+   {
+    "q": "EPS =",
+    "opts": [
+     "net profit / shares",
+     "price / profit",
+     "profit / assets",
+     "dividend / price"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Window dressing is detected mainly from:",
+    "opts": [
+     "cash flows",
+     "the liquidity ratio",
+     "branch count",
+     "capital"
+    ],
+    "a": 0,
+    "why": "The antidote."
+   },
+   {
+    "q": "Differing accounting policies:",
+    "opts": [
+     "distort comparison",
+     "have no effect",
+     "raise accuracy",
+     "are a banking matter"
+    ],
+    "a": 0,
+    "why": "A limit."
+   },
+   {
+    "q": "High liquidity with slow inventory turnover means:",
+    "opts": [
+     "idle inventory",
+     "high efficiency",
+     "high profit",
+     "high debt"
+    ],
+    "a": 0,
+    "why": "Linkage."
+   },
+   {
+    "q": "Return on assets =",
+    "opts": [
+     "net profit / total assets",
+     "revenue / assets",
+     "profit / equity",
+     "assets / profit"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "A ratio without comparison:",
+    "opts": [
+     "says nothing",
+     "is always precise",
+     "stands as a verdict",
+     "is computed twice"
+    ],
+    "a": 0,
+    "why": "A benchmark."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع التاسع «قراءة وفهم وتحليل القوائم والتقارير المالية لشركات الأعمال» (مؤشرات هيكل التمويل وهيكل رأس المال؛ مؤشرات استخدام الأصول؛ مؤشرات السيولة؛ مؤشرات الربحية؛ مؤشرات الأداء لأسهم الشركات المقيدة لأوراقها المالية بالأسواق). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic nine, reading and analysing financial statements (financing and capital structure indicators; asset use; liquidity; profitability; performance indicators for listed shares). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
+}

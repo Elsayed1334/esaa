@@ -1,0 +1,687 @@
+{
+ "slug": "es2-33",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الطرق العادية والزمنية",
+   "Simple and time value methods"
+  ],
+  [
+   "الطرق المعتمدة على السوق",
+   "Market based methods"
+  ],
+  [
+   "الأسهم الممتازة",
+   "Preferred shares"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقييم السهم يجيب على سؤال: ما قيمته اليوم؟ والإجابة تختلف بحسب المنهج: قيمة دفترية من القوائم، أو قيمة سوقية من التداول، أو قيمة حالية للتدفقات المتوقعة."
+    },
+    {
+     "type": "p",
+     "t": "والمنهج الأقوى نظريًا هو التدفقات المخصومة، والأسهل عمليًا هو مضاعفات السوق. والجمع بينهما يعطي صورة أفضل من الاعتماد على واحد."
+    },
+    {
+     "type": "note",
+     "t": "أي تقييم بلا معدل خصم معلوم وأساس توقع واضح هو رقم بلا معنى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Valuing a share answers: what is it worth today? Methods use book value, market price, or discounted expected flows."
+    },
+    {
+     "type": "note",
+     "t": "Any valuation without a stated discount rate and forecast basis is meaningless."
+    }
+   ]
+  },
+  {
+   "h_ar": "الطرق العادية والزمنية",
+   "h_en": "Simple and time value methods",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القيمة الاسمية والقيمة الدفترية والقيمة السوقية طرق بسيطة، لكنها لا تعكس التوقعات. والطريقة الزمنية تخصم التوزيعات المتوقعة بمعدل يعكس مخاطر السهم."
+    },
+    {
+     "type": "table",
+     "title": "الطريقة",
+     "head": "",
+     "rows": [
+      [
+       "الطريقة",
+       "الأساس",
+       "حدها"
+      ],
+      [
+       "اسمية",
+       "القيمة المعلنة للسهم",
+       "لا تعكس القيمة"
+      ],
+      [
+       "دفترية",
+       "حقوق الملكية ÷ عدد الأسهم",
+       "تاريخية"
+      ],
+      [
+       "سوقية",
+       "سعر التداول",
+       "قد تكون مبالغة"
+      ],
+      [
+       "توزيعات بدون نمو",
+       "التوزيع ÷ معدل العائد",
+       "تفترض ثباتًا"
+      ],
+      [
+       "نمو ثابت",
+       "D1 ÷ (r − g)",
+       "تفترض نموًا دائمًا"
+      ],
+      [
+       "نمو متغير",
+       "مراحل نمو مختلفة",
+       "أدق وأصعب"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ونموذج النمو الثابت لا يصلح إذا كان معدل النمو مساويًا أو أكبر من معدل العائد، لأن المقام يصبح صفرًا أو سالبًا."
+    },
+    {
+     "type": "note",
+     "t": "شرط النموذج: g < r. وبدون هذا الشرط لا نتيجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Par, book and market values are simple but ignore expectations; time value methods discount expected dividends at a risk-adjusted rate."
+    },
+    {
+     "type": "table",
+     "title": "Method",
+     "head": "",
+     "rows": [
+      [
+       "Method",
+       "Basis",
+       "Limit"
+      ],
+      [
+       "Par",
+       "Stated share value",
+       "Ignores value"
+      ],
+      [
+       "Book",
+       "Equity / shares",
+       "Historical"
+      ],
+      [
+       "Market",
+       "Trading price",
+       "May be exaggerated"
+      ],
+      [
+       "No growth",
+       "Dividend / required return",
+       "Assumes constancy"
+      ],
+      [
+       "Constant growth",
+       "D1 / (r - g)",
+       "Assumes perpetual growth"
+      ],
+      [
+       "Variable growth",
+       "Staged growth",
+       "Better but harder"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The constant growth model fails when growth equals or exceeds the required return."
+    },
+    {
+     "type": "note",
+     "t": "The model needs g < r."
+    }
+   ]
+  },
+  {
+   "h_ar": "الطرق المعتمدة على السوق",
+   "h_en": "Market based methods",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مضاعف الربحية (P/E) يقارن سعر السهم بربحية السهم، ومضاعف القيمة الدفترية يقارن السعر بحقوق الملكية للسهم. وهي سريعة لكنها تعتمد على مقارنة بقطاع مشابه."
+    },
+    {
+     "type": "table",
+     "title": "المضاعف",
+     "head": "",
+     "rows": [
+      [
+       "المضاعف",
+       "المعادلة",
+       "ملاحظة"
+      ],
+      [
+       "P/E",
+       "السعر ÷ ربحية السهم",
+       "شائع"
+      ],
+      [
+       "P/BV",
+       "السعر ÷ القيمة الدفترية للسهم",
+       "للبنوك"
+      ],
+      [
+       "P/S",
+       "السعر ÷ المبيعات للسهم",
+       "لشركات الخسارة"
+      ],
+      [
+       "عائد التوزيع",
+       "التوزيع ÷ السعر",
+       "للدخل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مضاعف مرتفع ليس مبالغة دائمًا: قد يعكس نموًا متوقعًا أعلى من القطاع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Price to earnings compares price with earnings per share; price to book compares price with book value per share."
+    },
+    {
+     "type": "table",
+     "title": "Multiple",
+     "head": "",
+     "rows": [
+      [
+       "Multiple",
+       "Formula",
+       "Note"
+      ],
+      [
+       "P/E",
+       "Price / EPS",
+       "Common"
+      ],
+      [
+       "P/BV",
+       "Price / book value per share",
+       "For banks"
+      ],
+      [
+       "P/S",
+       "Price / sales per share",
+       "For loss makers"
+      ],
+      [
+       "Dividend yield",
+       "Dividend / price",
+       "For income"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A high multiple may reflect expected growth."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأسهم الممتازة",
+   "h_en": "Preferred shares",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السهم الممتاز له حق أول في التوزيعات وفي التصفية قبل العادي، وغالبًا بتوزيع ثابت، وقد يكون تراكميًا أو قابلًا للاستدعاء أو للتحويل. ويُقيَّم كسند دائم: التوزيع ÷ معدل العائد المطلوب."
+    },
+    {
+     "type": "table",
+     "title": "الخاصية",
+     "head": "",
+     "rows": [
+      [
+       "الخاصية",
+       "المعنى",
+       "أثر التقييم"
+      ],
+      [
+       "توزيع ثابت",
+       "مبلغ محدد",
+       "كسند دائم"
+      ],
+      [
+       "تراكمي",
+       "تُستحق التوزيعات الفائتة",
+       "قيمة أعلى"
+      ],
+      [
+       "قابل للاستدعاء",
+       "يجوز استرداده",
+       "سقف للسعر"
+      ],
+      [
+       "قابل للتحويل",
+       "يُحوَّل لأسهم عادية",
+       "قيمة خيار إضافية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السهم الممتاز وسط بين السهم والسند: أولوية في التوزيع، لكن بلا حق تصويت عادة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A preferred share ranks ahead of ordinary shares for dividends and liquidation, usually with a fixed dividend, possibly cumulative, callable or convertible."
+    },
+    {
+     "type": "table",
+     "title": "Feature",
+     "head": "",
+     "rows": [
+      [
+       "Feature",
+       "Meaning",
+       "Valuation effect"
+      ],
+      [
+       "Fixed dividend",
+       "A set amount",
+       "Like a perpetuity"
+      ],
+      [
+       "Cumulative",
+       "Arrears accrue",
+       "Higher value"
+      ],
+      [
+       "Callable",
+       "May be redeemed",
+       "Caps the price"
+      ],
+      [
+       "Convertible",
+       "Converts to ordinary",
+       "Adds option value"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Preferred sits between share and bond."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "بدون نمو: P = D ÷ r — مثال: ٨ ÷ ٠٫١٠ = ٨٠",
+       "تقييم"
+      ],
+      [
+       "نمو ثابت: P = D1 ÷ (r − g) — مثال: ٥ ÷ (٠٫١٠ − ٠٫٠٤) = ٨٣٫٣٣",
+       "تقييم"
+      ],
+      [
+       "P/E: السعر = ربحية السهم × المضاعف — مثال: ١٠ × ١٢ = ١٢٠",
+       "سوق"
+      ],
+      [
+       "قيمة دفترية للسهم = حقوق الملكية ÷ عدد الأسهم",
+       "دفترية"
+      ],
+      [
+       "ممتاز: P = التوزيع ÷ العائد المطلوب — مثال: ٨ ÷ ٠٫١٠ = ٨٠",
+       "ممتاز"
+      ],
+      [
+       "شرط النمو الثابت: g < r",
+       "قيد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس معادلات محسوبة بأرقامها. راجع الحساب قبل الحفظ: كل مثال مضبوط حسابيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "No growth: P = D / r, e.g. 8 / 0.10 = 80",
+       "Valuation"
+      ],
+      [
+       "Constant growth: P = D1 / (r - g), e.g. 5 / (0.10 - 0.04) = 83.33",
+       "Valuation"
+      ],
+      [
+       "P/E: price = EPS x multiple, e.g. 10 x 12 = 120",
+       "Market"
+      ],
+      [
+       "Book value per share = equity / shares",
+       "Book"
+      ],
+      [
+       "Preferred: P = dividend / required return, e.g. 8 / 0.10 = 80",
+       "Preferred"
+      ],
+      [
+       "Constant growth needs g < r",
+       "Condition"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five computed formulas."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقييم الأسهم: الطرق العادية والزمنية والسوقية",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع الرابع: طرق تقييم الأسهم العادية، والطرق التي تعتمد على القيمة الزمنية للنقود، والطرق التي تعتمد على أسعار التداول بالأسواق المالية، وطرق تقييم الأسهم الممتازة بأنواعها، بأمثلة رقمية محسوبة.",
+  "tree": [
+   {
+    "t": "طرق",
+    "kids": [
+     "اسمية",
+     "دفترية",
+     "سوقية"
+    ]
+   },
+   {
+    "t": "زمنية",
+    "kids": [
+     "بدون نمو",
+     "نمو ثابت",
+     "نمو متغير"
+    ]
+   },
+   {
+    "t": "مضاعفات",
+    "kids": [
+     "P/E",
+     "P/BV",
+     "عائد التوزيع"
+    ]
+   },
+   {
+    "t": "ممتاز",
+    "kids": [
+     "ثابت",
+     "تراكمي",
+     "قابل للتحويل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "سهم توزيعه ٨ ومعدل العائد المطلوب ١٠٪ بلا نمو:",
+    "opts": [
+     "٨٠",
+     "٦٤",
+     "١٠٠",
+     "٨٨"
+    ],
+    "a": 0,
+    "why": "٨ ÷ ٠٫١٠."
+   },
+   {
+    "q": "نموذج النمو الثابت D1=٥ وr=١٠٪ وg=٤٪:",
+    "opts": [
+     "٨٣٫٣٣",
+     "٥٠",
+     "١٢٥",
+     "٧١٫٤٣"
+    ],
+    "a": 0,
+    "why": "٥ ÷ ٠٫٠٦."
+   },
+   {
+    "q": "شرط نموذج النمو الثابت:",
+    "opts": [
+     "g < r",
+     "g > r",
+     "g = r",
+     "لا شرط"
+    ],
+    "a": 0,
+    "why": "وإلا فشل."
+   },
+   {
+    "q": "ربحية السهم ١٠ ومضاعف ١٢:",
+    "opts": [
+     "١٢٠",
+     "٢٢",
+     "١٢٠٠",
+     "٨٣"
+    ],
+    "a": 0,
+    "why": "١٠ × ١٢."
+   },
+   {
+    "q": "القيمة الدفترية للسهم:",
+    "opts": [
+     "حقوق الملكية ÷ عدد الأسهم",
+     "السعر السوقي",
+     "الربح ÷ السهم",
+     "التوزيع ÷ السعر"
+    ],
+    "a": 0,
+    "why": "دفترية."
+   },
+   {
+    "q": "السهم الممتاز التراكمي:",
+    "opts": [
+     "تُستحق توزيعاته الفائتة",
+     "يُلغى توزيعه",
+     "لا أولوية له",
+     "يساوي العادي"
+    ],
+    "a": 0,
+    "why": "تراكم."
+   },
+   {
+    "q": "مضاعف مرتفع قد يعكس:",
+    "opts": [
+     "نموًا متوقعًا أعلى",
+     "خسارة مؤكدة",
+     "خطأ حسابيًا دائمًا",
+     "انخفاض المخاطر فقط"
+    ],
+    "a": 0,
+    "why": "توقع نمو."
+   },
+   {
+    "q": "تقييم بلا معدل خصم معلوم:",
+    "opts": [
+     "رقم بلا معنى",
+     "تقييم دقيق",
+     "تقييم محافظ",
+     "إلزامي"
+    ],
+    "a": 0,
+    "why": "شرط أساسي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Share valuation: simple, time value and market methods",
+  "sub": "Final level, finance - topic four: valuing ordinary shares, methods based on the time value of money, methods based on market trading prices, and valuing preferred shares, with computed numeric examples.",
+  "tree": [
+   {
+    "t": "Methods",
+    "kids": [
+     "Par",
+     "Book",
+     "Market"
+    ]
+   },
+   {
+    "t": "Time value",
+    "kids": [
+     "No growth",
+     "Constant growth",
+     "Variable"
+    ]
+   },
+   {
+    "t": "Multiples",
+    "kids": [
+     "P/E",
+     "P/BV",
+     "Yield"
+    ]
+   },
+   {
+    "t": "Preferred",
+    "kids": [
+     "Fixed",
+     "Cumulative",
+     "Convertible"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A share with an 8 dividend and 10% required return, no growth:",
+    "opts": [
+     "80",
+     "64",
+     "100",
+     "88"
+    ],
+    "a": 0,
+    "why": "8/0.10."
+   },
+   {
+    "q": "Constant growth with D1=5, r=10% and g=4%:",
+    "opts": [
+     "83.33",
+     "50",
+     "125",
+     "71.43"
+    ],
+    "a": 0,
+    "why": "5/0.06."
+   },
+   {
+    "q": "The constant growth condition:",
+    "opts": [
+     "g < r",
+     "g > r",
+     "g = r",
+     "no condition"
+    ],
+    "a": 0,
+    "why": "Otherwise it fails."
+   },
+   {
+    "q": "EPS 10 with a multiple of 12:",
+    "opts": [
+     "120",
+     "22",
+     "1200",
+     "83"
+    ],
+    "a": 0,
+    "why": "10 x 12."
+   },
+   {
+    "q": "Book value per share:",
+    "opts": [
+     "equity / shares",
+     "market price",
+     "profit per share",
+     "dividend / price"
+    ],
+    "a": 0,
+    "why": "Book."
+   },
+   {
+    "q": "A cumulative preferred share:",
+    "opts": [
+     "accrues unpaid dividends",
+     "loses its dividend",
+     "has no priority",
+     "equals ordinary"
+    ],
+    "a": 0,
+    "why": "Cumulative."
+   },
+   {
+    "q": "A high multiple may reflect:",
+    "opts": [
+     "higher expected growth",
+     "a certain loss",
+     "always an error",
+     "only lower risk"
+    ],
+    "a": 0,
+    "why": "Growth expectation."
+   },
+   {
+    "q": "A valuation without a stated discount rate:",
+    "opts": [
+     "is a meaningless number",
+     "is precise",
+     "is conservative",
+     "is mandatory"
+    ],
+    "a": 0,
+    "why": "A basic condition."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع الرابع «تقييم الأسهم» (طرق تقييم الأسهم العادية؛ الطرق التي تعتمد على القيمة الزمنية للنقود؛ الطرق التي تعتمد على أسعار تداول الأسهم بالأسواق المالية؛ طرق تقييم الأسهم الممتازة بكافة أنواعها). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والأمثلة الرقمية من تأليفنا ومحسوبة بأرقامها.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic four, share valuation (ordinary share methods; time value methods; market price methods; preferred share valuation). Official syllabus file: https://esaa.org.eg/trainees/ - numeric examples are our own and computed. "
+}

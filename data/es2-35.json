@@ -1,0 +1,595 @@
+{
+ "slug": "es2-35",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "حساب القيمة والعائد",
+   "Value and yield"
+  ],
+  [
+   "مخاطر السند",
+   "Bond risks"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قيمة السند هي القيمة الحالية لكل ما سيدفعه: كوبونات دورية + قيمة اسمية عند الاستحقاق، مخصومة بمعدل العائد المطلوب في السوق."
+    },
+    {
+     "type": "p",
+     "t": "والعلاقة الحاكمة عكسية: إذا ارتفع العائد المطلوب انخفض السعر، وإذا انخفض ارتفع السعر. والسند الذي يُباع بأقل من الاسمية عائده الفعلي أعلى من كوبونه."
+    },
+    {
+     "type": "note",
+     "t": "ثلاث حالات فقط: سعر = الاسمية ⇒ العائد = الكوبون. سعر < الاسمية ⇒ العائد > الكوبون. سعر > الاسمية ⇒ العائد < الكوبون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A bond value is the present value of its coupons and face amount discounted at the required market yield."
+    },
+    {
+     "type": "note",
+     "t": "Price and yield move inversely."
+    }
+   ]
+  },
+  {
+   "h_ar": "حساب القيمة والعائد",
+   "h_en": "Value and yield",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تُحسب القيمة بخصم كل تدفق بمعدله: القيمة = مجموع (الكوبون ÷ (١+ر)^ن) + (القيمة الاسمية ÷ (١+ر)^ن). والعائد حتى الاستحقاق هو المعدل الذي يجعل القيمة الحالية مساوية للسعر السوقي."
+    },
+    {
+     "type": "table",
+     "title": "المصطلح",
+     "head": "",
+     "rows": [
+      [
+       "المصطلح",
+       "المعنى",
+       "ملاحظة"
+      ],
+      [
+       "الكوبون",
+       "الفائدة السنوية المعلنة",
+       "نسبة من الاسمية"
+      ],
+      [
+       "العائد الحالي",
+       "الكوبون ÷ السعر",
+       "تقريبي"
+      ],
+      [
+       "العائد حتى الاستحقاق",
+       "معدل الخصم الذي يساوي السعر",
+       "الأدق"
+      ],
+      [
+       "السند الصفري",
+       "بلا كوبون",
+       "قيمته = الاسمية مخصومة"
+      ],
+      [
+       "المدة (Duration)",
+       "متوسط زمني مرجح للتدفقات",
+       "مقياس حساسية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمدة تقيس حساسية السعر لتغير العائد: كلما طال أجل السند زادت حساسيته، وكلما كبر الكوبون قلت الحساسية."
+    },
+    {
+     "type": "note",
+     "t": "السند طويل الأجل منخفض الكوبون هو الأكثر حساسية لتغير الفائدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Value discounts each flow: coupons plus face at the required rate; yield to maturity is the rate equating present value with the market price."
+    },
+    {
+     "type": "table",
+     "title": "Term",
+     "head": "",
+     "rows": [
+      [
+       "Term",
+       "Meaning",
+       "Note"
+      ],
+      [
+       "Coupon",
+       "The stated annual interest",
+       "A share of par"
+      ],
+      [
+       "Current yield",
+       "Coupon / price",
+       "Approximate"
+      ],
+      [
+       "Yield to maturity",
+       "The discount rate matching price",
+       "Accurate"
+      ],
+      [
+       "Zero coupon",
+       "No coupon",
+       "Face discounted"
+      ],
+      [
+       "Duration",
+       "Weighted average timing",
+       "A sensitivity measure"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Duration measures price sensitivity to yield: longer maturity and lower coupon mean more sensitivity."
+    },
+    {
+     "type": "note",
+     "t": "Long, low coupon bonds are the most sensitive."
+    }
+   ]
+  },
+  {
+   "h_ar": "مخاطر السند",
+   "h_en": "Bond risks",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حامل السند يواجه: مخاطر سعر الفائدة (تغير السعر)، ومخاطر إعادة الاستثمار (إعادة توظيف الكوبونات بمعدل أقل)، ومخاطر الائتمان (تعثر المصدر)، ومخاطر التضخم، ومخاطر السيولة."
+    },
+    {
+     "type": "table",
+     "title": "الخطر",
+     "head": "",
+     "rows": [
+      [
+       "الخطر",
+       "المضمون",
+       "الأثر"
+      ],
+      [
+       "سعر الفائدة",
+       "تغير العائد المطلوب",
+       "سعر السند"
+      ],
+      [
+       "إعادة استثمار",
+       "معدل إعادة توظيف الكوبون",
+       "العائد الفعلي"
+      ],
+      [
+       "ائتمان",
+       "تعثر أو تخفيض تصنيف",
+       "قيمة السند"
+      ],
+      [
+       "تضخم",
+       "تآكل القوة الشرائية",
+       "العائد الحقيقي"
+      ],
+      [
+       "سيولة",
+       "صعوبة البيع",
+       "فرق سعري"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مخاطر إعادة الاستثمار ومخاطر السعر تتحرك في اتجاهين متعاكسين: هذا هو أساس التحصين (Immunization)."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Bond holders face interest rate risk, reinvestment risk, credit risk, inflation risk and liquidity risk."
+    },
+    {
+     "type": "table",
+     "title": "Risk",
+     "head": "",
+     "rows": [
+      [
+       "Risk",
+       "Content",
+       "Effect"
+      ],
+      [
+       "Interest rate",
+       "Required yield changes",
+       "Bond price"
+      ],
+      [
+       "Reinvestment",
+       "Coupon reinvestment rate",
+       "Actual return"
+      ],
+      [
+       "Credit",
+       "Default or downgrade",
+       "Bond value"
+      ],
+      [
+       "Inflation",
+       "Purchasing power loss",
+       "Real return"
+      ],
+      [
+       "Liquidity",
+       "Hard to sell",
+       "Spread"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Reinvestment and price risk move in opposite directions."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "قيمة السند = Σ الكوبون ÷ (١+ر)^ن + الاسمية ÷ (١+ر)^ن",
+       "تقييم"
+      ],
+      [
+       "مثال: كوبون ٨٠ على ١٠٠٠ لثلاث سنوات ور=١٠٪ ⇒ ٧٢٫٧٣ + ٦٦٫١٢ + ٨١١٫٤٢ = ٩٥٠٫٢٧",
+       "مثال"
+      ],
+      [
+       "سند صفري: ١٠٠٠ ÷ (١٫١)^٣ = ٧٥١٫٣١",
+       "مثال"
+      ],
+      [
+       "العائد الحالي = ٨٠ ÷ ٩٥٠٫٢٧ = ٨٫٤٢٪",
+       "مثال"
+      ],
+      [
+       "سعر < الاسمية ⇒ العائد حتى الاستحقاق > الكوبون",
+       "قاعدة"
+      ],
+      [
+       "المدة تقيس حساسية السعر",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "كل الأمثلة محسوبة: ٩٥٠٫٢٧ و٧٥١٫٣١ و٨٫٤٢٪. راجع خطوات الخصم قبل الحفظ."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Value = sum of coupons / (1+r)^n + face / (1+r)^n",
+       "Valuation"
+      ],
+      [
+       "Example: coupon 80 on 1000 for 3 years at 10% gives 72.73 + 66.12 + 811.42 = 950.27",
+       "Example"
+      ],
+      [
+       "Zero coupon: 1000 / (1.1)^3 = 751.31",
+       "Example"
+      ],
+      [
+       "Current yield = 80 / 950.27 = 8.42%",
+       "Example"
+      ],
+      [
+       "Price below par means YTM above the coupon",
+       "Rule"
+      ],
+      [
+       "Duration measures price sensitivity",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "All examples are computed."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تقييم السندات والعائد والمخاطر",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع السادس: أنواع التدفقات النقدية من سندات الشركات، وطرق تقييم كافة أنواع السندات المتداولة بالأسواق وتطبيقاتها العملية، وتقييم السندات غير المتداولة بالبورصات، ومخاطر السندات، بأمثلة رقمية محسوبة.",
+  "tree": [
+   {
+    "t": "التقييم",
+    "kids": [
+     "كوبونات",
+     "اسمية",
+     "خصم"
+    ]
+   },
+   {
+    "t": "العائد",
+    "kids": [
+     "حالي",
+     "حتى الاستحقاق"
+    ]
+   },
+   {
+    "t": "المخاطر",
+    "kids": [
+     "فائدة",
+     "إعادة استثمار",
+     "ائتمان",
+     "تضخم"
+    ]
+   },
+   {
+    "t": "الحساسية",
+    "kids": [
+     "المدة",
+     "الأجل",
+     "الكوبون"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قيمة سند كوبونه ٨٠ واسميته ١٠٠٠ لثلاث سنوات بعائد ١٠٪:",
+    "opts": [
+     "٩٥٠٫٢٧",
+     "١٠٠٠",
+     "٨٨٠",
+     "١٠٨٠"
+    ],
+    "a": 0,
+    "why": "خصم التدفقات."
+   },
+   {
+    "q": "سند صفري اسميته ١٠٠٠ لثلاث سنوات بعائد ١٠٪:",
+    "opts": [
+     "٧٥١٫٣١",
+     "١٠٠٠",
+     "٨٠٠",
+     "٩٠٩٫٠٩"
+    ],
+    "a": 0,
+    "why": "١٠٠٠÷١٫٣٣١."
+   },
+   {
+    "q": "إذا ارتفع العائد المطلوب:",
+    "opts": [
+     "انخفض سعر السند",
+     "ارتفع السعر",
+     "لا تغيير",
+     "ارتفع الكوبون"
+    ],
+    "a": 0,
+    "why": "علاقة عكسية."
+   },
+   {
+    "q": "سند يُباع بأقل من الاسمية:",
+    "opts": [
+     "عائده حتى الاستحقاق أعلى من الكوبون",
+     "أقل",
+     "مساوٍ",
+     "معدوم"
+    ],
+    "a": 0,
+    "why": "قاعدة."
+   },
+   {
+    "q": "العائد الحالي =",
+    "opts": [
+     "الكوبون ÷ السعر",
+     "السعر ÷ الكوبون",
+     "الربح ÷ السهم",
+     "الكوبون ÷ الاسمية"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "مخاطر إعادة الاستثمار تتحرك مع مخاطر السعر:",
+    "opts": [
+     "في اتجاهين متعاكسين",
+     "معًا دائمًا",
+     "لا علاقة",
+     "بالتحصين تُلغى"
+    ],
+    "a": 0,
+    "why": "تعاكس."
+   },
+   {
+    "q": "أعلى حساسية لتغير الفائدة:",
+    "opts": [
+     "سند طويل الأجل منخفض الكوبون",
+     "سند قصير عالي الكوبون",
+     "سند صفري قصير",
+     "كلها سواء"
+    ],
+    "a": 0,
+    "why": "المدة."
+   },
+   {
+    "q": "المدة (Duration) تقيس:",
+    "opts": [
+     "حساسية السعر لتغير العائد",
+     "قيمة الكوبون",
+     "تصنيف المصدر",
+     "سيولة السوق"
+    ],
+    "a": 0,
+    "why": "حساسية."
+   }
+  ]
+ },
+ "en": {
+  "title": "Bond valuation, yield and risk",
+  "sub": "Final level, finance - topic six: cash flow types from corporate bonds, valuation methods for bonds traded in markets with practical applications, valuation of non-traded bonds, and bond risks, with computed numeric examples.",
+  "tree": [
+   {
+    "t": "Valuation",
+    "kids": [
+     "Coupons",
+     "Face",
+     "Discount"
+    ]
+   },
+   {
+    "t": "Yield",
+    "kids": [
+     "Current",
+     "YTM"
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     "Rate",
+     "Reinvestment",
+     "Credit",
+     "Inflation"
+    ]
+   },
+   {
+    "t": "Sensitivity",
+    "kids": [
+     "Duration",
+     "Maturity",
+     "Coupon"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Value of a bond with an 80 coupon, 1000 face, 3 years at 10%:",
+    "opts": [
+     "950.27",
+     "1000",
+     "880",
+     "1080"
+    ],
+    "a": 0,
+    "why": "Discounting."
+   },
+   {
+    "q": "A zero coupon bond, face 1000, 3 years at 10%:",
+    "opts": [
+     "751.31",
+     "1000",
+     "800",
+     "909.09"
+    ],
+    "a": 0,
+    "why": "1000/1.331."
+   },
+   {
+    "q": "If the required yield rises:",
+    "opts": [
+     "the bond price falls",
+     "the price rises",
+     "no change",
+     "the coupon rises"
+    ],
+    "a": 0,
+    "why": "Inverse."
+   },
+   {
+    "q": "A bond selling below par:",
+    "opts": [
+     "has a YTM above the coupon",
+     "below",
+     "equal",
+     "nil"
+    ],
+    "a": 0,
+    "why": "Rule."
+   },
+   {
+    "q": "Current yield =",
+    "opts": [
+     "coupon / price",
+     "price / coupon",
+     "profit / share",
+     "coupon / par"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Reinvestment risk and price risk:",
+    "opts": [
+     "move in opposite directions",
+     "always together",
+     "are unrelated",
+     "vanish with immunization"
+    ],
+    "a": 0,
+    "why": "Opposite."
+   },
+   {
+    "q": "Most sensitive to rate changes:",
+    "opts": [
+     "a long, low coupon bond",
+     "a short high coupon bond",
+     "a short zero coupon",
+     "all equal"
+    ],
+    "a": 0,
+    "why": "Duration."
+   },
+   {
+    "q": "Duration measures:",
+    "opts": [
+     "price sensitivity to yield",
+     "the coupon value",
+     "issuer rating",
+     "market liquidity"
+    ],
+    "a": 0,
+    "why": "Sensitivity."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع السادس «تقييم السندات» (أنواع التدفقات النقدية من سندات الشركات؛ طرق تقييم كافة أنواع السندات المتداولة بالأسواق وتطبيقاتها العملية؛ تقييم السندات غير المتداولة بالبورصات؛ مخاطر السندات). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والأمثلة الرقمية من تأليفنا ومحسوبة بأرقامها.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic six, bond valuation (cash flow types from corporate bonds; valuation of traded bonds with applications; valuation of non-traded bonds; bond risks). Official syllabus file: https://esaa.org.eg/trainees/ - numeric examples are our own and computed. "
+}

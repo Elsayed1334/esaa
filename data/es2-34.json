@@ -1,0 +1,675 @@
+{
+ "slug": "es2-34",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع السندات",
+   "Types of bonds"
+  ],
+  [
+   "صكوك التمويل",
+   "Sukuk"
+  ],
+  [
+   "الإصدار والتسعير الأولي",
+   "Issuance and initial pricing"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إصدار السندات تمويل بدين: الشركة تقترض من جمهور المستثمرين وتدفع فائدة دورية وتسدد الأصل في الاستحقاق. والصكوك تمويل بملكية في أصل أو مشروع بعائد متغير، لا بدين بفائدة."
+    },
+    {
+     "type": "p",
+     "t": "والفرق ليس لفظيًا: السند التزام ثابت، والصك يرتبط بأداء الأصل أو المشروع ومخاطره."
+    },
+    {
+     "type": "note",
+     "t": "سؤال التصنيف: هل هو دين ثابت أم ملكية في أصل؟ الإجابة تحدد التصنيف والمعالجة والتقييم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Bond issuance is debt financing: periodic interest and principal at maturity. Sukuk are ownership in an asset or project with a variable return, not interest-bearing debt."
+    },
+    {
+     "type": "note",
+     "t": "Debt or ownership of an asset?"
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع السندات",
+   "h_en": "Types of bonds",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنهج يذكر: سندات الشركات، وسندات التوريق، وسندات الكوبون الصفرية، وعلاوة الإصدار وخصمه ومعدل الفائدة الحقيقي، والتصنيف الائتماني، والسندات الحكومية، وإصدارات اليوروبوند."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "الخاصية",
+       "ملاحظة"
+      ],
+      [
+       "سندات شركات",
+       "دين على الشركة",
+       "مخاطر ائتمان أعلى"
+      ],
+      [
+       "سندات توريق",
+       "مدعومة بتدفقات أصول",
+       "هيكلة خاصة"
+      ],
+      [
+       "كوبون صفري",
+       "بلا فائدة دورية",
+       "يُباع بخصم"
+      ],
+      [
+       "علاوة/خصم إصدار",
+       "فرق عن القيمة الاسمية",
+       "يُطفأ على العمر"
+      ],
+      [
+       "حكومية",
+       "مخاطر سيادية",
+       "مرجعية للسوق"
+      ],
+      [
+       "يوروبوند",
+       "مصدرة خارج بلد المصدر",
+       "بعملة قابلة للتحويل"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتصنيف الائتماني ليس ضمانًا: هو رأي في احتمالية السداد، ويتغير، ويؤثر في العائد المطلوب وفي سعر السند."
+    },
+    {
+     "type": "note",
+     "t": "التصنيف الأدنى يعني عائدًا مطلوبًا أعلى وسعرًا أدنى عند نفس التدفقات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The syllabus names corporate bonds, securitisation bonds, zero coupon bonds, issue premium and discount with the effective rate, credit rating, government bonds and Eurobonds."
+    },
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Feature",
+       "Note"
+      ],
+      [
+       "Corporate",
+       "Debt on the company",
+       "Higher credit risk"
+      ],
+      [
+       "Securitisation",
+       "Backed by asset flows",
+       "Special structure"
+      ],
+      [
+       "Zero coupon",
+       "No periodic interest",
+       "Sold at a discount"
+      ],
+      [
+       "Premium/discount",
+       "Difference from par",
+       "Amortised over life"
+      ],
+      [
+       "Government",
+       "Sovereign risk",
+       "A market benchmark"
+      ],
+      [
+       "Eurobond",
+       "Issued outside the issuer country",
+       "In a convertible currency"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A credit rating is an opinion on repayment, and it changes."
+    },
+    {
+     "type": "note",
+     "t": "A lower rating means a higher required return and a lower price."
+    }
+   ]
+  },
+  {
+   "h_ar": "صكوك التمويل",
+   "h_en": "Sukuk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الصكوك أدوات تمويل إسلامية تمثل حصصًا في ملكية أصل أو مشروع أو منفعة، ويعود حاملها بعائد مرتبط بأداء ذلك الأصل. وتختلف هيكلتها بحسب نوع العقد (إجارة، مشاركة، مضاربة، مرابحة)."
+    },
+    {
+     "type": "table",
+     "title": "الفرق",
+     "head": "",
+     "rows": [
+      [
+       "الوجه",
+       "سند",
+       "صك"
+      ],
+      [
+       "الطبيعة",
+       "دين",
+       "ملكية في أصل"
+      ],
+      [
+       "العائد",
+       "فائدة ثابتة",
+       "عائد متغير/إيجار"
+      ],
+      [
+       "المخاطرة",
+       "ائتمان المصدر",
+       "أداء الأصل"
+      ],
+      [
+       "التقييم",
+       "تدفقات ثابتة",
+       "تدفقات مرتبطة بالأصل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الصك ليس سندًا باسم آخر: اختلاف الطبيعة يغيّر المخاطر والتقييم والمعالجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Sukuk are Islamic financing instruments representing ownership in an asset, project or usufruct, with a return linked to that asset performance."
+    },
+    {
+     "type": "table",
+     "title": "Difference",
+     "head": "",
+     "rows": [
+      [
+       "Aspect",
+       "Bond",
+       "Sukuk"
+      ],
+      [
+       "Nature",
+       "Debt",
+       "Ownership in an asset"
+      ],
+      [
+       "Return",
+       "Fixed interest",
+       "Variable or rental"
+      ],
+      [
+       "Risk",
+       "Issuer credit",
+       "Asset performance"
+      ],
+      [
+       "Valuation",
+       "Fixed flows",
+       "Asset-linked flows"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Sukuk are not bonds under another name."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإصدار والتسعير الأولي",
+   "h_en": "Issuance and initial pricing",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند الإصدار يُسعَّر السند بمعدل عائد يتناسب مع مخاطرة المصدر وأجل الاستحقاق وظروف السوق. وإذا كان سعر الإصدار أقل من القيمة الاسمية فهو إصدار بخصم، وإن زاد فعلاوة، ويُطفأ الفرق على عمر السند بمعدل الفائدة الحقيقي."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "سعر الإصدار",
+       "العائد الفعلي"
+      ],
+      [
+       "خصم",
+       "أقل من الاسمية",
+       "أعلى من الكوبون"
+      ],
+      [
+       "علاوة",
+       "أعلى من الاسمية",
+       "أقل من الكوبون"
+      ],
+      [
+       "بالقيمة الاسمية",
+       "يساوي",
+       "يساوي الكوبون"
+      ],
+      [
+       "كوبون صفري",
+       "خصم كبير",
+       "العائد من فرق السعر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "العائد الفعلي يختلف عن الكوبون إذا اختلف سعر الإصدار عن القيمة الاسمية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "At issue the bond is priced at a yield matching issuer risk, maturity and market conditions; a price below par means a discount issue, above par a premium, amortised over the life at the effective rate."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Issue price",
+       "Effective yield"
+      ],
+      [
+       "Discount",
+       "Below par",
+       "Above the coupon"
+      ],
+      [
+       "Premium",
+       "Above par",
+       "Below the coupon"
+      ],
+      [
+       "At par",
+       "Equal",
+       "Equals the coupon"
+      ],
+      [
+       "Zero coupon",
+       "A deep discount",
+       "From the price difference"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The effective yield differs from the coupon when the issue price differs from par."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "السند دين والصك ملكية في أصل",
+       "تصنيف"
+      ],
+      [
+       "خصم الإصدار يرفع العائد الفعلي",
+       "علاقة"
+      ],
+      [
+       "علاوة الإصدار تخفض العائد الفعلي",
+       "علاقة"
+      ],
+      [
+       "الكوبون الصفري: العائد من فرق السعر",
+       "حالة"
+      ],
+      [
+       "تصنيف أدنى ⇒ عائد مطلوب أعلى",
+       "علاقة"
+      ],
+      [
+       "اليوروبوند يُصدر خارج بلد المصدر",
+       "تعريف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: الفرق بين السند والصك، وأثر الخصم والعلاوة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A bond is debt, sukuk are asset ownership",
+       "Classification"
+      ],
+      [
+       "An issue discount raises the effective yield",
+       "Relation"
+      ],
+      [
+       "An issue premium lowers it",
+       "Relation"
+      ],
+      [
+       "Zero coupon: the return is the price difference",
+       "Case"
+      ],
+      [
+       "Lower rating means a higher required return",
+       "Relation"
+      ],
+      [
+       "A Eurobond is issued outside the issuer country",
+       "Definition"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "إصدارات السندات وصكوك التمويل",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع الخامس: إصدارات سندات الشركات وسندات التوريق وسندات الكوبون الصفرية وعلاوة الإصدار وخصمه ومعدل الفائدة الحقيقي والتصنيف الائتماني وإصدارات السندات الحكومية وإصدارات اليوروبوند، وصكوك التمويل وأنواعها.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "شركات",
+     "توريق",
+     "كوبون صفري",
+     "حكومية",
+     "يوروبوند"
+    ]
+   },
+   {
+    "t": "صكوك",
+    "kids": [
+     "إجارة",
+     "مشاركة",
+     "مضاربة"
+    ]
+   },
+   {
+    "t": "تسعير",
+    "kids": [
+     "خصم",
+     "علاوة",
+     "عائد فعلي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الصك يمثل:",
+    "opts": [
+     "ملكية في أصل أو مشروع",
+     "دينًا بفائدة ثابتة",
+     "أداة سوق نقد",
+     "حق اكتتاب"
+    ],
+    "a": 0,
+    "why": "ملكية."
+   },
+   {
+    "q": "سند الكوبون الصفري:",
+    "opts": [
+     "يُباع بخصم كبير بلا فائدة دورية",
+     "يدفع فائدة سنوية",
+     "يُباع بعلاوة دائمًا",
+     "لا استحقاق له"
+    ],
+    "a": 0,
+    "why": "خصم."
+   },
+   {
+    "q": "إصدار السند بخصم يعني أن العائد الفعلي:",
+    "opts": [
+     "أعلى من الكوبون",
+     "أقل من الكوبون",
+     "يساوي الكوبون",
+     "معدوم"
+    ],
+    "a": 0,
+    "why": "علاقة عكسية."
+   },
+   {
+    "q": "تصنيف ائتماني أدنى يؤدي إلى:",
+    "opts": [
+     "عائد مطلوب أعلى",
+     "عائد أقل",
+     "سعر أعلى",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "مخاطرة."
+   },
+   {
+    "q": "اليوروبوند يُصدر:",
+    "opts": [
+     "خارج بلد المصدر",
+     "داخل بلد المصدر فقط",
+     "بلا عملة",
+     "بضمان حكومي دائمًا"
+    ],
+    "a": 0,
+    "why": "تعريف."
+   },
+   {
+    "q": "سندات التوريق مدعومة بـ:",
+    "opts": [
+     "تدفقات أصول",
+     "ضمان حكومي",
+     "أسهم",
+     "ودائع"
+    ],
+    "a": 0,
+    "why": "أصول."
+   },
+   {
+    "q": "علاوة الإصدار:",
+    "opts": [
+     "تخفض العائد الفعلي",
+     "ترفعه",
+     "لا أثر لها",
+     "خاصة بالصكوك"
+    ],
+    "a": 0,
+    "why": "علاقة."
+   },
+   {
+    "q": "التصنيف الائتماني:",
+    "opts": [
+     "رأي في احتمالية السداد يتغير",
+     "ضمان قانوني",
+     "سعر إلزامي",
+     "خاص بالأسهم"
+    ],
+    "a": 0,
+    "why": "رأي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Bond and sukuk issuance",
+  "sub": "Final level, finance - topic five: corporate bonds, securitisation bonds, zero coupon bonds, issue premium and discount, the effective rate, credit rating, government bonds and Eurobonds, and the types of sukuk.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "Corporate",
+     "Securitisation",
+     "Zero coupon",
+     "Government",
+     "Eurobond"
+    ]
+   },
+   {
+    "t": "Sukuk",
+    "kids": [
+     "Ijarah",
+     "Musharakah",
+     "Mudarabah"
+    ]
+   },
+   {
+    "t": "Pricing",
+    "kids": [
+     "Discount",
+     "Premium",
+     "Effective yield"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Sukuk represent:",
+    "opts": [
+     "ownership in an asset or project",
+     "fixed interest debt",
+     "a money market tool",
+     "a subscription right"
+    ],
+    "a": 0,
+    "why": "Ownership."
+   },
+   {
+    "q": "A zero coupon bond:",
+    "opts": [
+     "sells at a deep discount with no periodic interest",
+     "pays annual interest",
+     "always sells at a premium",
+     "has no maturity"
+    ],
+    "a": 0,
+    "why": "Discount."
+   },
+   {
+    "q": "Issuing at a discount means the effective yield is:",
+    "opts": [
+     "above the coupon",
+     "below the coupon",
+     "equal",
+     "nil"
+    ],
+    "a": 0,
+    "why": "Inverse."
+   },
+   {
+    "q": "A lower credit rating leads to:",
+    "opts": [
+     "a higher required return",
+     "a lower return",
+     "a higher price",
+     "no effect"
+    ],
+    "a": 0,
+    "why": "Risk."
+   },
+   {
+    "q": "A Eurobond is issued:",
+    "opts": [
+     "outside the issuer country",
+     "inside only",
+     "without currency",
+     "always government guaranteed"
+    ],
+    "a": 0,
+    "why": "Definition."
+   },
+   {
+    "q": "Securitisation bonds are backed by:",
+    "opts": [
+     "asset cash flows",
+     "a government guarantee",
+     "shares",
+     "deposits"
+    ],
+    "a": 0,
+    "why": "Assets."
+   },
+   {
+    "q": "An issue premium:",
+    "opts": [
+     "lowers the effective yield",
+     "raises it",
+     "has no effect",
+     "is for sukuk only"
+    ],
+    "a": 0,
+    "why": "Relation."
+   },
+   {
+    "q": "A credit rating is:",
+    "opts": [
+     "an opinion on repayment that changes",
+     "a legal guarantee",
+     "a mandatory price",
+     "for shares only"
+    ],
+    "a": 0,
+    "why": "An opinion."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع الخامس «إصدارات السندات وصكوك التمويل» (إصدارات سندات الشركات؛ إصدارات سندات التوريق؛ السندات صفرية الكوبون وعلاوة الإصدار وخصمه ومعدل الفائدة الحقيقي؛ التصنيف الائتماني لإصدارات الشركات؛ إصدارات السندات الحكومية؛ إصدارات اليوروبوند). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic five, bond and sukuk issuance (corporate bonds; securitisation bonds; zero coupon bonds with issue premium, discount and the effective rate; credit rating; government bond issues; Eurobonds). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
+}

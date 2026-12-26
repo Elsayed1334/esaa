@@ -1,0 +1,715 @@
+{
+ "slug": "es2-30",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع الأسواق والأدوات",
+   "Market types and instruments"
+  ],
+  [
+   "مؤسسات السوق والوسطاء",
+   "Market institutions and intermediaries"
+  ],
+  [
+   "جودة السوق ومؤشراته",
+   "Market quality and indices"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أسواق رأس المال مكان انتقال الأموال من من لديه فائض إلى من لديه مشروع. وتنقسم بحسب مرحلة الورقة: سوق إصدار (أولية) ثم سوق تداول (ثانوية)."
+    },
+    {
+     "type": "p",
+     "t": "والفرق بينهما ليس شكليًا: في الأول تذهب الأموال للشركة، وفي الثاني تنتقل بين المستثمرين ولا تدخل الشركة."
+    },
+    {
+     "type": "note",
+     "t": "سؤال أول في كل حالة: هل الأموال تذهب للشركة أم لمستثمر آخر؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Capital markets move funds from surplus units to projects: a primary market for issuance, then a secondary market for trading."
+    },
+    {
+     "type": "note",
+     "t": "Does the money go to the company or to another investor?"
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع الأسواق والأدوات",
+   "h_en": "Market types and instruments",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأسواق أنواع: سوق إصدار وسوق تداول، وسوق نقد وسوق رأسمال، وسوق منظم وسوق خارج المقصورة. والأدوات: أسهم، سندات، صكوك، أدوات سوق نقد، وصناديق استثمار."
+    },
+    {
+     "type": "table",
+     "title": "الأداة",
+     "head": "",
+     "rows": [
+      [
+       "الأداة",
+       "الطبيعة",
+       "عائد"
+      ],
+      [
+       "سهم",
+       "ملكية",
+       "توزيعات ونمو سعر"
+      ],
+      [
+       "سند",
+       "دين",
+       "فائدة ثابتة"
+      ],
+      [
+       "صكوك",
+       "ملكية في أصل أو مشروع",
+       "عائد دوري متغير"
+      ],
+      [
+       "أداة سوق نقد",
+       "استحقاق قصير",
+       "خصم"
+      ],
+      [
+       "صندوق استثمار",
+       "محفظة مُدارة",
+       "بحسب أداء المحفظة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وكل أداة تحمل مخاطر مختلفة: مخاطر السوق، ومخاطر الائتمان، ومخاطر السيولة، ومخاطر السعر."
+    },
+    {
+     "type": "note",
+     "t": "السهم أعلى مخاطرة وأعلى عائد متوقع من السند في المتوسط، والسبب أن صاحبه آخر من يُسدَّد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Markets split into primary and secondary, money and capital, organised and off-market; instruments include shares, bonds, sukuk, money market instruments and funds."
+    },
+    {
+     "type": "table",
+     "title": "Instrument",
+     "head": "",
+     "rows": [
+      [
+       "Instrument",
+       "Nature",
+       "Return"
+      ],
+      [
+       "Share",
+       "Ownership",
+       "Dividends and price growth"
+      ],
+      [
+       "Bond",
+       "Debt",
+       "Fixed interest"
+      ],
+      [
+       "Sukuk",
+       "Ownership in an asset",
+       "Variable periodic return"
+      ],
+      [
+       "Money market",
+       "Short maturity",
+       "Discount"
+      ],
+      [
+       "Fund",
+       "A managed portfolio",
+       "Portfolio performance"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A share is riskier and expected to return more than a bond on average."
+    }
+   ]
+  },
+  {
+   "h_ar": "مؤسسات السوق والوسطاء",
+   "h_en": "Market institutions and intermediaries",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السوق يحتاج مؤسسات: بورصة تنظم التداول، وشركة إيداع وتسوية، وشركات سمسرة، ومديرو محافظ، وبنوك أمينة، ووكالات تصنيف. والوساطة المالية هي التي تربط المدخر بالمصدر."
+    },
+    {
+     "type": "table",
+     "title": "المؤسسة",
+     "head": "",
+     "rows": [
+      [
+       "المؤسسة",
+       "الدور",
+       "ملاحظة"
+      ],
+      [
+       "البورصة",
+       "تنظيم التداول",
+       "قواعد القيد"
+      ],
+      [
+       "شركة الإيداع",
+       "حفظ وتسوية",
+       "ملكية مسجلة"
+      ],
+      [
+       "السمسار",
+       "تنفيذ الأوامر",
+       "عمولة"
+      ],
+      [
+       "مدير المحفظة",
+       "إدارة استثمارات",
+       "بموجب تفويض"
+      ],
+      [
+       "أمين الحفظ",
+       "حيازة أصول",
+       "فصل"
+      ],
+      [
+       "وكالة التصنيف",
+       "تقييم مخاطر",
+       "دليل لا ضمان"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أمين الحفظ والوسيط أدوار مختلفة: الأول يحفظ، والثاني ينفذ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Markets need institutions: an exchange, a depository and settlement company, brokers, portfolio managers, custodians and rating agencies."
+    },
+    {
+     "type": "table",
+     "title": "Institution",
+     "head": "",
+     "rows": [
+      [
+       "Institution",
+       "Role",
+       "Note"
+      ],
+      [
+       "Exchange",
+       "Trading organisation",
+       "Listing rules"
+      ],
+      [
+       "Depository",
+       "Safekeeping and settlement",
+       "Registered ownership"
+      ],
+      [
+       "Broker",
+       "Order execution",
+       "Commission"
+      ],
+      [
+       "Portfolio manager",
+       "Investment management",
+       "By mandate"
+      ],
+      [
+       "Custodian",
+       "Asset holding",
+       "Segregation"
+      ],
+      [
+       "Rating agency",
+       "Risk assessment",
+       "A guide, not a guarantee"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Custody and brokerage are different roles."
+    }
+   ]
+  },
+  {
+   "h_ar": "جودة السوق ومؤشراته",
+   "h_en": "Market quality and indices",
+   "ar": [
+    {
+     "type": "p",
+     "t": "جودة السوق تُقاس بالسيولة والعمق والشفافية وكفاءة التسعير وحماية المستثمر. والمؤشرات تقيس الأداء: مؤشر سعري، ومؤشر عائد كلي، ومؤشر قطاعي."
+    },
+    {
+     "type": "table",
+     "title": "المقياس",
+     "head": "",
+     "rows": [
+      [
+       "المقياس",
+       "المعنى",
+       "ملاحظة"
+      ],
+      [
+       "السيولة",
+       "سهولة التداول دون تغيير السعر",
+       "عمق"
+      ],
+      [
+       "العمق",
+       "حجم الأوامر",
+       "قدرة الاستيعاب"
+      ],
+      [
+       "الشفافية",
+       "الإفصاح",
+       "ثقة"
+      ],
+      [
+       "المؤشر السعري",
+       "تغير الأسعار",
+       "لا يشمل التوزيعات"
+      ],
+      [
+       "العائد الكلي",
+       "سعر + توزيعات",
+       "أدق للمستثمر"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمستثمر الذي يقارن مؤشرًا سعريًا بعائده الفعلي يخطئ إن أهمل التوزيعات: المؤشر السعري لا يقيس ما حصل عليه فعلًا."
+    },
+    {
+     "type": "note",
+     "t": "العائد الكلي = تغير السعر + التوزيعات. أي مقارنة بغيره مضللة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Market quality is measured by liquidity, depth, transparency, pricing efficiency and investor protection; indices measure price or total return."
+    },
+    {
+     "type": "table",
+     "title": "Measure",
+     "head": "",
+     "rows": [
+      [
+       "Measure",
+       "Meaning",
+       "Note"
+      ],
+      [
+       "Liquidity",
+       "Trading without moving the price",
+       "Depth"
+      ],
+      [
+       "Depth",
+       "Order volume",
+       "Absorption"
+      ],
+      [
+       "Transparency",
+       "Disclosure",
+       "Trust"
+      ],
+      [
+       "Price index",
+       "Price change",
+       "Excludes dividends"
+      ],
+      [
+       "Total return",
+       "Price plus dividends",
+       "Accurate for investors"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Total return equals price change plus dividends."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "العائد الكلي = (السعر النهائي − السعر الأولي + التوزيعات) ÷ السعر الأولي",
+       "عائد"
+      ],
+      [
+       "مثال: سهم من ١٠٠ إلى ١١٠ مع توزيع ٥ ⇒ (١١٠ − ١٠٠ + ٥) ÷ ١٠٠ = ١٥٪",
+       "مثال"
+      ],
+      [
+       "سعر الفائدة يتحدد بالطلب والعرض على الأموال",
+       "سوق"
+      ],
+      [
+       "سوق الإصدار: الأموال للشركة، السوق الثانوي: بين المستثمرين",
+       "تقسيم"
+      ],
+      [
+       "السهم ملكية والسند دين",
+       "تصنيف"
+      ],
+      [
+       "المؤشر السعري لا يشمل التوزيعات",
+       "مؤشر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "معادلة العائد الكلي هي أكثر معادلة تُسأل في هذا البند. تدرّب على اتجاه الجمع والطرح."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Total return = (end price - start price + dividends) / start price",
+       "Return"
+      ],
+      [
+       "Example: 100 to 110 with a 5 dividend gives (110 - 100 + 5) / 100 = 15%",
+       "Example"
+      ],
+      [
+       "Interest is set by supply and demand for funds",
+       "Market"
+      ],
+      [
+       "Primary market: funds to the company; secondary: between investors",
+       "Division"
+      ],
+      [
+       "A share is ownership, a bond is debt",
+       "Classification"
+      ],
+      [
+       "A price index excludes dividends",
+       "Index"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The total return formula carries the item."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "أسواق رأس المال: الأنواع والأدوات والمؤسسات",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع الأول: أنواع الأسواق المالية (الإصدار والتداول) والأوراق المالية وأنواع وخصائص الأدوات المالية ومؤسسات الأسواق والشركات العاملة في الوساطة وجودة الأسواق ومؤشرات أدائها وصناديق الاستثمار وتقييم الوثائق.",
+  "tree": [
+   {
+    "t": "الأسواق",
+    "kids": [
+     "إصدار",
+     "تداول",
+     "نقد",
+     "رأسمال"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "سهم",
+     "سند",
+     "صكوك",
+     "صندوق"
+    ]
+   },
+   {
+    "t": "المؤسسات",
+    "kids": [
+     "بورصة",
+     "إيداع",
+     "سمسار",
+     "أمين حفظ"
+    ]
+   },
+   {
+    "t": "الجودة",
+    "kids": [
+     "سيولة",
+     "عمق",
+     "شفافية",
+     "مؤشر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "في سوق الإصدار تذهب الأموال إلى:",
+    "opts": [
+     "الشركة المصدرة",
+     "مستثمر آخر",
+     "الوسيط",
+     "البورصة"
+    ],
+    "a": 0,
+    "why": "إصدار جديد."
+   },
+   {
+    "q": "السند يمثل:",
+    "opts": [
+     "دينًا على المصدر",
+     "ملكية",
+     "حق اكتتاب",
+     "عمولة"
+    ],
+    "a": 0,
+    "why": "دين."
+   },
+   {
+    "q": "العائد الكلي لسهم من ١٠٠ إلى ١١٠ مع توزيع ٥:",
+    "opts": [
+     "١٥٪",
+     "١٠٪",
+     "٥٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "(١١٠−١٠٠+٥)÷١٠٠."
+   },
+   {
+    "q": "أمين الحفظ دوره:",
+    "opts": [
+     "حيازة الأصول",
+     "تنفيذ الأوامر",
+     "التصنيف",
+     "تنظيم السوق"
+    ],
+    "a": 0,
+    "why": "حيازة."
+   },
+   {
+    "q": "المؤشر السعري:",
+    "opts": [
+     "لا يشمل التوزيعات",
+     "يشمل التوزيعات",
+     "يساوي العائد الكلي",
+     "يقيس السيولة"
+    ],
+    "a": 0,
+    "why": "سعري."
+   },
+   {
+    "q": "الصكوك:",
+    "opts": [
+     "ملكية في أصل أو مشروع",
+     "دين بفائدة ثابتة",
+     "أداة سوق نقد",
+     "عمولة وسيط"
+    ],
+    "a": 0,
+    "why": "ملكية."
+   },
+   {
+    "q": "عمق السوق يعني:",
+    "opts": [
+     "قدرة السوق على استيعاب أوامر كبيرة",
+     "عدد الشركات",
+     "عدد الوسطاء",
+     "حجم الإفصاح"
+    ],
+    "a": 0,
+    "why": "استيعاب."
+   },
+   {
+    "q": "أعلى مخاطرة في المتوسط:",
+    "opts": [
+     "السهم",
+     "السند",
+     "أداة سوق النقد",
+     "الوديعة"
+    ],
+    "a": 0,
+    "why": "آخر من يُسدَّد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Capital markets: types, instruments and institutions",
+  "sub": "Final level, finance - topic one: financial market types (primary and secondary), securities, the types and features of financial instruments, market institutions and intermediaries, market quality and performance indices, and investment funds and unit valuation.",
+  "tree": [
+   {
+    "t": "Markets",
+    "kids": [
+     "Primary",
+     "Secondary",
+     "Money",
+     "Capital"
+    ]
+   },
+   {
+    "t": "Instruments",
+    "kids": [
+     "Share",
+     "Bond",
+     "Sukuk",
+     "Fund"
+    ]
+   },
+   {
+    "t": "Institutions",
+    "kids": [
+     "Exchange",
+     "Depository",
+     "Broker",
+     "Custodian"
+    ]
+   },
+   {
+    "t": "Quality",
+    "kids": [
+     "Liquidity",
+     "Depth",
+     "Transparency",
+     "Index"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "In the primary market money goes to:",
+    "opts": [
+     "the issuing company",
+     "another investor",
+     "the broker",
+     "the exchange"
+    ],
+    "a": 0,
+    "why": "New issue."
+   },
+   {
+    "q": "A bond represents:",
+    "opts": [
+     "debt on the issuer",
+     "ownership",
+     "a subscription right",
+     "a commission"
+    ],
+    "a": 0,
+    "why": "Debt."
+   },
+   {
+    "q": "Total return for a share from 100 to 110 with a 5 dividend:",
+    "opts": [
+     "15%",
+     "10%",
+     "5%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "(110-100+5)/100."
+   },
+   {
+    "q": "The custodian role is:",
+    "opts": [
+     "holding assets",
+     "executing orders",
+     "rating",
+     "regulating"
+    ],
+    "a": 0,
+    "why": "Custody."
+   },
+   {
+    "q": "A price index:",
+    "opts": [
+     "excludes dividends",
+     "includes dividends",
+     "equals total return",
+     "measures liquidity"
+    ],
+    "a": 0,
+    "why": "Price only."
+   },
+   {
+    "q": "Sukuk are:",
+    "opts": [
+     "ownership in an asset or project",
+     "fixed interest debt",
+     "a money market tool",
+     "a broker fee"
+    ],
+    "a": 0,
+    "why": "Ownership."
+   },
+   {
+    "q": "Market depth means:",
+    "opts": [
+     "capacity to absorb large orders",
+     "number of companies",
+     "number of brokers",
+     "disclosure size"
+    ],
+    "a": 0,
+    "why": "Absorption."
+   },
+   {
+    "q": "Highest average risk:",
+    "opts": [
+     "a share",
+     "a bond",
+     "a money market tool",
+     "a deposit"
+    ],
+    "a": 0,
+    "why": "Last to be paid."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع الأول «أسواق رأس المال» (أنواع الأسواق المالية: أسواق الإصدار وأسواق التداول؛ الأوراق المالية وأنواع وخصائص الأدوات المالية؛ مؤسسات الأسواق المالية والشركات العاملة في الوساطة؛ جودة الأسواق المالية ومؤشرات أداء الأسواق؛ صناديق الاستثمار وتقييم الوثائق). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic one, capital markets (primary and secondary markets; securities and the types and features of instruments; market institutions and intermediaries; market quality and performance indices; investment funds and unit valuation). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

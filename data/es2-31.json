@@ -1,0 +1,679 @@
+{
+ "slug": "es2-31",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع الكفاءة",
+   "Forms of efficiency"
+  ],
+  [
+   "شروط الكفاءة والمخاطر والعائد",
+   "Conditions, risk and return"
+  ],
+  [
+   "تسعير الأوراق وقرارات التمويل",
+   "Pricing and financing decisions"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كفاءة السوق تعني أن الأسعار تعكس المعلومات المتاحة بسرعة. فإذا كان السوق كفئًا، لا يمكن تحقيق عائد غير عادي بمعلومة معروفة للجميع."
+    },
+    {
+     "type": "p",
+     "t": "وللكفاءة ثلاث درجات بحسب نوع المعلومات: تاريخية الأسعار، ثم كل المعلومات المعلنة، ثم كل المعلومات حتى الخاصة."
+    },
+    {
+     "type": "note",
+     "t": "الكفاءة ليست «ذكاء السوق» بل سرعة انعكاس المعلومة في السعر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Market efficiency means prices reflect available information quickly, so no abnormal return can be earned from public information."
+    },
+    {
+     "type": "note",
+     "t": "Efficiency is speed of price adjustment, not market intelligence."
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع الكفاءة",
+   "h_en": "Forms of efficiency",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الكفاءة الضعيفة: الأسعار تعكس بيانات الأسعار التاريخية. نصف القوية: تعكس كل المعلومات المعلنة. القوية: تعكس كل المعلومات بما فيها الخاصة."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "المعلومات المنعكسة",
+       "الأثر"
+      ],
+      [
+       "ضعيفة",
+       "أسعار تاريخية",
+       "التحليل الفني لا ينفع"
+      ],
+      [
+       "نصف قوية",
+       "كل المعلومات المعلنة",
+       "التحليل الأساسي لا ينفع بعد الإعلان"
+      ],
+      [
+       "قوية",
+       "كل المعلومات حتى الخاصة",
+       "لا تداول بمعلومة داخلية"
+      ],
+      [
+       "غير كفء",
+       "لا انعكاس كامل",
+       "فرص عائد غير عادي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والاختبار العملي: إذا كانت السوق نصف قوية، فإن الإعلان يُسعَّر فورًا، فلا معنى لشراء السهم بعد الإعلان مباشرة للاستفادة منه."
+    },
+    {
+     "type": "note",
+     "t": "ترتيب الأنواع تصاعدي: ضعيفة ← نصف قوية ← قوية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Weak form: prices reflect historical price data. Semi-strong: all public information. Strong: all information including private."
+    },
+    {
+     "type": "table",
+     "title": "Form",
+     "head": "",
+     "rows": [
+      [
+       "Form",
+       "Information reflected",
+       "Effect"
+      ],
+      [
+       "Weak",
+       "Historical prices",
+       "Technical analysis fails"
+      ],
+      [
+       "Semi-strong",
+       "All public information",
+       "Fundamental analysis fails after announcement"
+      ],
+      [
+       "Strong",
+       "All information",
+       "No insider trading gain"
+      ],
+      [
+       "Inefficient",
+       "Incomplete reflection",
+       "Abnormal return opportunities"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Weak to semi-strong to strong."
+    }
+   ]
+  },
+  {
+   "h_ar": "شروط الكفاءة والمخاطر والعائد",
+   "h_en": "Conditions, risk and return",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شروط الكفاءة: توافر المعلومات للجميع بتكلفة منخفضة، وحرية التداول، وسيولة، وغياب تكاليف معاملات كبيرة، وسلوك عقلاني للمستثمرين. وإذا اختل شرط، ضعفت الكفاءة."
+    },
+    {
+     "type": "table",
+     "title": "الشرط",
+     "head": "",
+     "rows": [
+      [
+       "الشرط",
+       "الأثر عند غيابه",
+       "ملاحظة"
+      ],
+      [
+       "الإفصاح",
+       "معلومات غير متماثلة",
+       "تفاوت تسعير"
+      ],
+      [
+       "حرية التداول",
+       "قيود تحد من التسعير",
+       "سيولة أقل"
+      ],
+      [
+       "السيولة",
+       "فروق سعرية كبيرة",
+       "كلفة تداول"
+      ],
+      [
+       "تكاليف",
+       "عوائق للمراجحة",
+       "استمرار الشذوذ"
+      ],
+      [
+       "العقلانية",
+       "مبالغة في التفاؤل",
+       "فقاعات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي ظل الكفاءة، العلاقة بين المخاطر والعائد علاقة إيجابية: العائد الأعلى المتوقع لا يُنال إلا بمخاطرة أعلى، ولا توجد «علاوة مجانية»."
+    },
+    {
+     "type": "note",
+     "t": "في سوق كفء لا توجد صفقة خالية من المخاطرة بعائد أعلى من العائد الخالي من المخاطرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Efficiency needs cheap information access, free trading, liquidity, low transaction costs and rational investors."
+    },
+    {
+     "type": "table",
+     "title": "Condition",
+     "head": "",
+     "rows": [
+      [
+       "Condition",
+       "Effect if absent",
+       "Note"
+      ],
+      [
+       "Disclosure",
+       "Asymmetric information",
+       "Uneven pricing"
+      ],
+      [
+       "Free trading",
+       "Pricing constraints",
+       "Less liquidity"
+      ],
+      [
+       "Liquidity",
+       "Wide spreads",
+       "Trading cost"
+      ],
+      [
+       "Costs",
+       "Arbitrage barriers",
+       "Persistent anomalies"
+      ],
+      [
+       "Rationality",
+       "Over-optimism",
+       "Bubbles"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Under efficiency the risk-return relation is positive."
+    },
+    {
+     "type": "note",
+     "t": "No free lunch in an efficient market."
+    }
+   ]
+  },
+  {
+   "h_ar": "تسعير الأوراق وقرارات التمويل",
+   "h_en": "Pricing and financing decisions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في السوق الكفء يُسعَّر الورق بقيمته الحالية المتوقعة: سعر السهم يساوي القيمة الحالية للتدفقات المتوقعة مخصومة بمعدل يعكس مخاطرها. وفي السوق غير الكفء قد تكون فرصة إصدار في وقت يكون فيه السهم مبالغًا في تقييمه أو مقللًا."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "قرار التمويل",
+       "ملاحظة"
+      ],
+      [
+       "سهم مبالغ في تقييمه",
+       "إصدار أسهم",
+       "تكلفة أقل للتمويل"
+      ],
+      [
+       "سهم مقلل التقييم",
+       "إصدار دين أو تأجيل",
+       "حماية المساهمين"
+      ],
+      [
+       "سوق كفء",
+       "لا توقيت ذكي",
+       "القرار حسب الحاجة"
+      ],
+      [
+       "سوق غير كفء",
+       "توقيت الإصدار مهم",
+       "فرصة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "في سوق كفء لا يوجد «توقيت ذكي للإصدار»: السعر عادل بالفعل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In an efficient market a security is priced at its expected present value; in an inefficient one, timing an issue can matter."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Financing decision",
+       "Note"
+      ],
+      [
+       "Overvalued share",
+       "Issue equity",
+       "Lower cost"
+      ],
+      [
+       "Undervalued share",
+       "Issue debt or wait",
+       "Protect shareholders"
+      ],
+      [
+       "Efficient market",
+       "No clever timing",
+       "Decide on need"
+      ],
+      [
+       "Inefficient market",
+       "Timing matters",
+       "An opportunity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "No clever issue timing in an efficient market."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "كفاءة ضعيفة: أسعار تاريخية فقط",
+       "أنواع"
+      ],
+      [
+       "نصف قوية: كل المعلومات المعلنة",
+       "أنواع"
+      ],
+      [
+       "قوية: كل المعلومات حتى الخاصة",
+       "أنواع"
+      ],
+      [
+       "الكفاءة تعني سرعة انعكاس المعلومة",
+       "تعريف"
+      ],
+      [
+       "عائد أعلى متوقع مقابل مخاطرة أعلى",
+       "علاقة"
+      ],
+      [
+       "في سوق كفء لا توقيت ذكي للإصدار",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: تمييز الأنواع الثلاثة، وأثر الكفاءة على قرار التمويل."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Weak form: historical prices only",
+       "Forms"
+      ],
+      [
+       "Semi-strong: all public information",
+       "Forms"
+      ],
+      [
+       "Strong: all information including private",
+       "Forms"
+      ],
+      [
+       "Efficiency is speed of adjustment",
+       "Definition"
+      ],
+      [
+       "Higher expected return for higher risk",
+       "Relation"
+      ],
+      [
+       "No clever issue timing if efficient",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "كفاءة أسواق رأس المال",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع الثاني: أنواع الكفاءة وشروطها، والعلاقة بين المخاطر والعائد في ظل الكفاءة، وتسعير الأوراق المالية في الأسواق الكفء، وقرارات التمويل في الأسواق غير الكفء.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "ضعيفة",
+     "نصف قوية",
+     "قوية"
+    ]
+   },
+   {
+    "t": "شروط",
+    "kids": [
+     "إفصاح",
+     "سيولة",
+     "تكاليف",
+     "عقلانية"
+    ]
+   },
+   {
+    "t": "العلاقة",
+    "kids": [
+     "مخاطرة",
+     "عائد"
+    ]
+   },
+   {
+    "t": "قرارات",
+    "kids": [
+     "إصدار",
+     "توقيت"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الكفاءة الضعيفة تعني أن الأسعار تعكس:",
+    "opts": [
+     "بيانات الأسعار التاريخية",
+     "كل المعلومات المعلنة",
+     "المعلومات الخاصة",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "تاريخية."
+   },
+   {
+    "q": "الكفاءة القوية تعني:",
+    "opts": [
+     "انعكاس كل المعلومات حتى الخاصة",
+     "الأسعار التاريخية فقط",
+     "المعلومات المعلنة فقط",
+     "غياب الكفاءة"
+    ],
+    "a": 0,
+    "why": "كل المعلومات."
+   },
+   {
+    "q": "في سوق نصف قوية، الإعلان:",
+    "opts": [
+     "يُسعَّر فورًا",
+     "لا يؤثر",
+     "يؤثر بعد شهر",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "فوري."
+   },
+   {
+    "q": "من شروط الكفاءة:",
+    "opts": [
+     "الإفصاح والسيولة وتكاليف منخفضة",
+     "قيود التداول",
+     "معلومات غير متماثلة",
+     "منع المراجحة"
+    ],
+    "a": 0,
+    "why": "شروط."
+   },
+   {
+    "q": "العلاقة بين المخاطرة والعائد المتوقع:",
+    "opts": [
+     "إيجابية",
+     "سلبية",
+     "معدومة",
+     "عشوائية"
+    ],
+    "a": 0,
+    "why": "إيجابية."
+   },
+   {
+    "q": "في سوق كفء، توقيت الإصدار:",
+    "opts": [
+     "لا يمنح ميزة",
+     "مهم جدًا",
+     "يحدد السعر",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "سعر عادل."
+   },
+   {
+    "q": "التحليل الفني يُضعف جدواه:",
+    "opts": [
+     "الكفاءة الضعيفة",
+     "الكفاءة القوية فقط",
+     "لا علاقة",
+     "غياب الكفاءة"
+    ],
+    "a": 0,
+    "why": "أسعار تاريخية."
+   },
+   {
+    "q": "غياب العقلانية في السوق قد يؤدي إلى:",
+    "opts": [
+     "فقاعات",
+     "كفاءة أعلى",
+     "سيولة أكبر",
+     "تكاليف أقل"
+    ],
+    "a": 0,
+    "why": "فقاعات."
+   }
+  ]
+ },
+ "en": {
+  "title": "Capital market efficiency",
+  "sub": "Final level, finance - topic two: the forms of efficiency and their conditions, the risk-return relation under efficiency, pricing securities in efficient markets, and financing decisions in inefficient markets.",
+  "tree": [
+   {
+    "t": "Forms",
+    "kids": [
+     "Weak",
+     "Semi-strong",
+     "Strong"
+    ]
+   },
+   {
+    "t": "Conditions",
+    "kids": [
+     "Disclosure",
+     "Liquidity",
+     "Costs",
+     "Rationality"
+    ]
+   },
+   {
+    "t": "Relation",
+    "kids": [
+     "Risk",
+     "Return"
+    ]
+   },
+   {
+    "t": "Decisions",
+    "kids": [
+     "Issue",
+     "Timing"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Weak efficiency means prices reflect:",
+    "opts": [
+     "historical price data",
+     "all public information",
+     "private information",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Historical."
+   },
+   {
+    "q": "Strong efficiency means:",
+    "opts": [
+     "all information including private is reflected",
+     "only historical prices",
+     "only public information",
+     "no efficiency"
+    ],
+    "a": 0,
+    "why": "All information."
+   },
+   {
+    "q": "In a semi-strong market an announcement is:",
+    "opts": [
+     "priced immediately",
+     "without effect",
+     "priced after a month",
+     "ignored"
+    ],
+    "a": 0,
+    "why": "Immediate."
+   },
+   {
+    "q": "Efficiency conditions include:",
+    "opts": [
+     "disclosure, liquidity and low costs",
+     "trading restrictions",
+     "asymmetric information",
+     "blocking arbitrage"
+    ],
+    "a": 0,
+    "why": "Conditions."
+   },
+   {
+    "q": "Risk and expected return are:",
+    "opts": [
+     "positively related",
+     "negatively related",
+     "unrelated",
+     "random"
+    ],
+    "a": 0,
+    "why": "Positive."
+   },
+   {
+    "q": "In an efficient market, issue timing:",
+    "opts": [
+     "gives no advantage",
+     "matters greatly",
+     "sets the price",
+     "is banned"
+    ],
+    "a": 0,
+    "why": "Fair price."
+   },
+   {
+    "q": "Technical analysis loses value under:",
+    "opts": [
+     "weak efficiency",
+     "strong efficiency only",
+     "no relation",
+     "inefficiency"
+    ],
+    "a": 0,
+    "why": "Historical prices."
+   },
+   {
+    "q": "Irrationality can lead to:",
+    "opts": [
+     "bubbles",
+     "higher efficiency",
+     "more liquidity",
+     "lower costs"
+    ],
+    "a": 0,
+    "why": "Bubbles."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع الثاني «كفاءة أسواق رأس المال» (أنواع الكفاءة وشروطها؛ العلاقة بين المخاطر والعائد في ظل الكفاءة؛ تسعير الأوراق المالية في الأسواق الكفء؛ قرارات التمويل في الأسواق غير الكفء). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic two, capital market efficiency (forms and conditions; risk and return under efficiency; pricing in efficient markets; financing decisions in inefficient markets). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

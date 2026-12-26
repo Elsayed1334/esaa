@@ -1,0 +1,553 @@
+{
+ "slug": "es2-37",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "قرار المستأجر",
+   "The lessee decision"
+  ],
+  [
+   "قرار المؤجر والبيع وإعادة الاستئجار",
+   "Lessor decision and sale-leaseback"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستئجار الرأسمالي بديل عن الشراء: تحصل على الأصل بدفعات إيجارية بدل دفع ثمنه نقدًا. والقرار قرار تمويلي: أي الطريقين أقل تكلفة بعد الضريبة؟"
+    },
+    {
+     "type": "p",
+     "t": "ويُحل بمقارنة القيمة الحالية للتدفقات بعد الضريبة في البديلين، لا بمقارنة مجموع الدفعات بالثمن."
+    },
+    {
+     "type": "note",
+     "t": "مقارنة مجموع الإيجارات بالثمن خطأ شائع: المقارنة بالقيمة الحالية بعد الضريبة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A finance lease replaces purchase: the asset is obtained for rentals. The decision compares the after-tax present value of both routes."
+    },
+    {
+     "type": "note",
+     "t": "Compare present values, not totals."
+    }
+   ]
+  },
+  {
+   "h_ar": "قرار المستأجر",
+   "h_en": "The lessee decision",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المستأجر يقارن: القيمة الحالية لدفعات الإيجار بعد الضريبة، مقابل تكلفة الشراء ناقص القيمة الحالية لوفورات الإهلاك الضريبية والقيمة الحالية لقيمة الإنقاذ بعد الضريبة."
+    },
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "في بديل الشراء",
+       "في بديل الإيجار"
+      ],
+      [
+       "التدفق الأولي",
+       "ثمن الأصل",
+       "لا شيء"
+      ],
+      [
+       "تدفقات دورية",
+       "لا (سداد تمويل إن وُجد)",
+       "إيجار"
+      ],
+      [
+       "ميزة ضريبية",
+       "إهلاك وفوائد",
+       "الإيجار مصروف"
+      ],
+      [
+       "قيمة الإنقاذ",
+       "للمشتري",
+       "للمؤجر عادة"
+      ],
+      [
+       "معدل الخصم",
+       "تكلفة الاقتراض بعد الضريبة",
+       "نفس المعدل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "معدل الخصم المناسب هو تكلفة الاقتراض بعد الضريبة، لأن القرار تمويلي منخفض المخاطرة نسبيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The lessee compares the after-tax present value of rentals against the purchase cost less the present value of depreciation tax savings and after-tax salvage."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Purchase",
+       "Lease"
+      ],
+      [
+       "Initial flow",
+       "Asset price",
+       "None"
+      ],
+      [
+       "Periodic flows",
+       "None (or loan service)",
+       "Rentals"
+      ],
+      [
+       "Tax benefit",
+       "Depreciation and interest",
+       "Rent is an expense"
+      ],
+      [
+       "Salvage",
+       "To the buyer",
+       "Usually to the lessor"
+      ],
+      [
+       "Discount rate",
+       "After-tax borrowing cost",
+       "The same"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Discount at the after-tax borrowing rate."
+    }
+   ]
+  },
+  {
+   "h_ar": "قرار المؤجر والبيع وإعادة الاستئجار",
+   "h_en": "Lessor decision and sale-leaseback",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المؤجر يشتري الأصل ويؤجره: صافي القيمة الحالية = القيمة الحالية للإيجارات بعد الضريبة + القيمة الحالية لوفورات الإهلاك + قيمة الإنقاذ − ثمن الأصل. والقرار مربح إذا كان صافي القيمة الحالية موجبًا."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "الفكرة",
+       "ملاحظة"
+      ],
+      [
+       "المؤجر",
+       "يشتري ويؤجر",
+       "عائد من الإيجار والإنقاذ"
+      ],
+      [
+       "البيع وإعادة الاستئجار",
+       "بيع أصل ثم استئجاره",
+       "توفير سيولة مع الاحتفاظ بالاستخدام"
+      ],
+      [
+       "الربح من البيع",
+       "يُعترف به محاسبيًا بشروط",
+       "لا نقد مجاني"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي البيع وإعادة الاستئجار تحصل الشركة على سيولة من بيع أصل وتستمر في استخدامه بإيجار، لكنها تفقد ملكية الأصل ومزاياها الضريبية."
+    },
+    {
+     "type": "note",
+     "t": "البيع وإعادة الاستئجار ليس تمويلًا مجانيًا: تفقد الملكية والإنقاذ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The lessor buys and leases: NPV = PV of after-tax rentals + PV of depreciation savings + salvage - asset cost; positive NPV means a profitable deal."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Idea",
+       "Note"
+      ],
+      [
+       "Lessor",
+       "Buys and leases",
+       "Return from rentals and salvage"
+      ],
+      [
+       "Sale and leaseback",
+       "Sell then lease back",
+       "Liquidity while keeping use"
+      ],
+      [
+       "Gain on sale",
+       "Recognised on conditions",
+       "Not free cash"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Sale and leaseback costs ownership and salvage."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "قرار المستأجر = PV الإيجار بعد الضريبة مقابل (الثمن − PV وفر الإهلاك − PV الإنقاذ بعد الضريبة)",
+       "قرار"
+      ],
+      [
+       "الإيجار بعد الضريبة = الإيجار × (١ − معدل الضريبة)",
+       "حساب"
+      ],
+      [
+       "مثال: إيجار ٣٠٠ سنويًا وضريبة ٢٥٪ ⇒ ٢٢٥ سنويًا؛ بقيمة حالية لمدة ٤ سنوات بمعدل ٨٪ = ٢٢٥ × ٣٫٣١٢١ = ٧٤٥٫٢٢",
+       "مثال"
+      ],
+      [
+       "صافي القيمة الحالية للمؤجر = PV الإيجارات + وفر الإهلاك + الإنقاذ − الثمن",
+       "مؤجر"
+      ],
+      [
+       "معدل الخصم = تكلفة الاقتراض بعد الضريبة",
+       "قاعدة"
+      ],
+      [
+       "البيع وإعادة الاستئجار يفقد الملكية والإنقاذ",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مثال القيمة الحالية محسوب: ٧٤٥٫٢٢ (٢٢٥ × ٣٫٣١٢١). راجع معامل القيمة الحالية قبل الحفظ."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Lessee decision = PV of after-tax rentals versus (price - PV depreciation saving - PV after-tax salvage)",
+       "Decision"
+      ],
+      [
+       "After-tax rental = rental x (1 - tax rate)",
+       "Computation"
+      ],
+      [
+       "Example: a 300 annual rental at 25% tax gives 225; present value over 4 years at 8% = 225 x 3.3121 = 745.22",
+       "Example"
+      ],
+      [
+       "Lessor NPV = PV rentals + depreciation saving + salvage - price",
+       "Lessor"
+      ],
+      [
+       "Discount at the after-tax borrowing rate",
+       "Rule"
+      ],
+      [
+       "Sale and leaseback loses ownership and salvage",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The computed present value is 745.22."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قرارات التمويل بالاستئجار الرأسمالي للأصول",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع الثامن: قرارات التمويل من خلال إبرام عقود الاستئجار الرأسمالي للأصول من وجهة نظر الشركة المستأجرة ومن وجهة نظر شركة التأجير، وقرارات الاستثمار في عقود التأجير التمويلي، وقرارات التمويل عن طريق عقود البيع وإعادة الاستئجار، وتكلفة التمويل في عقود التأجير.",
+  "tree": [
+   {
+    "t": "المستأجر",
+    "kids": [
+     "إيجار بعد الضريبة",
+     "وفر الإهلاك",
+     "الإنقاذ"
+    ]
+   },
+   {
+    "t": "المؤجر",
+    "kids": [
+     "NPV",
+     "الإنقاذ",
+     "الإيجار"
+    ]
+   },
+   {
+    "t": "بيع وإعادة استئجار",
+    "kids": [
+     "سيولة",
+     "فقد الملكية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قرار الاستئجار يُحل بـ:",
+    "opts": [
+     "مقارنة القيمة الحالية بعد الضريبة",
+     "مقارنة مجموع الإيجارات بالثمن",
+     "مقارنة الأتعاب",
+     "مقارنة الأقساط"
+    ],
+    "a": 0,
+    "why": "قيمة حالية."
+   },
+   {
+    "q": "معدل الخصم المناسب في قرار الاستئجار:",
+    "opts": [
+     "تكلفة الاقتراض بعد الضريبة",
+     "معدل العائد على حقوق الملكية",
+     "معدل التضخم",
+     "معدل الإهلاك"
+    ],
+    "a": 0,
+    "why": "قرار تمويلي."
+   },
+   {
+    "q": "إيجار ٣٠٠ وضريبة ٢٥٪ ⇒ الإيجار بعد الضريبة:",
+    "opts": [
+     "٢٢٥",
+     "٣٠٠",
+     "٣٧٥",
+     "١٥٠"
+    ],
+    "a": 0,
+    "why": "٣٠٠×٠٫٧٥."
+   },
+   {
+    "q": "القيمة الحالية لـ٢٢٥ لمدة ٤ سنوات بمعدل ٨٪ (معامل ٣٫٣١٢١):",
+    "opts": [
+     "٧٤٥٫٢٢",
+     "٩٠٠",
+     "٦٧٥",
+     "٨١٠"
+    ],
+    "a": 0,
+    "why": "٢٢٥×٣٫٣١٢١."
+   },
+   {
+    "q": "في البيع وإعادة الاستئجار تفقد الشركة:",
+    "opts": [
+     "الملكية والإنقاذ",
+     "الاستخدام",
+     "السيولة",
+     "الإيراد"
+    ],
+    "a": 0,
+    "why": "فقد ملكية."
+   },
+   {
+    "q": "المؤجر يربح إذا كان:",
+    "opts": [
+     "صافي القيمة الحالية موجبًا",
+     "الإيجار مرتفعًا فقط",
+     "الثمن منخفضًا فقط",
+     "الضريبة صفرًا"
+    ],
+    "a": 0,
+    "why": "NPV."
+   },
+   {
+    "q": "ميزة الإيجار الضريبية:",
+    "opts": [
+     "الإيجار مصروف قابل للخصم",
+     "إهلاك مضاعف",
+     "إعفاء دائم",
+     "لا ميزة"
+    ],
+    "a": 0,
+    "why": "مصروف."
+   },
+   {
+    "q": "في بديل الشراء يظهر:",
+    "opts": [
+     "وفر ضريبي من الإهلاك",
+     "إيجار سنوي",
+     "لا تدفق أولي",
+     "لا إنقاذ"
+    ],
+    "a": 0,
+    "why": "إهلاك."
+   }
+  ]
+ },
+ "en": {
+  "title": "Lease financing decisions",
+  "sub": "Final level, finance - topic eight: financing through finance leases from the lessee and lessor perspectives, investment decisions in finance lease contracts, financing through sale and leaseback, and the cost of lease financing.",
+  "tree": [
+   {
+    "t": "Lessee",
+    "kids": [
+     "After-tax rental",
+     "Depreciation saving",
+     "Salvage"
+    ]
+   },
+   {
+    "t": "Lessor",
+    "kids": [
+     "NPV",
+     "Salvage",
+     "Rentals"
+    ]
+   },
+   {
+    "t": "Sale and leaseback",
+    "kids": [
+     "Liquidity",
+     "Loss of ownership"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The lease decision is solved by:",
+    "opts": [
+     "comparing after-tax present values",
+     "comparing total rentals with price",
+     "comparing fees",
+     "comparing instalments"
+    ],
+    "a": 0,
+    "why": "Present values."
+   },
+   {
+    "q": "The suitable discount rate:",
+    "opts": [
+     "the after-tax borrowing cost",
+     "the equity return",
+     "inflation",
+     "depreciation rate"
+    ],
+    "a": 0,
+    "why": "A financing decision."
+   },
+   {
+    "q": "A 300 rental at 25% tax gives an after-tax rental of:",
+    "opts": [
+     "225",
+     "300",
+     "375",
+     "150"
+    ],
+    "a": 0,
+    "why": "300 x 0.75."
+   },
+   {
+    "q": "Present value of 225 for 4 years at 8% (factor 3.3121):",
+    "opts": [
+     "745.22",
+     "900",
+     "675",
+     "810"
+    ],
+    "a": 0,
+    "why": "225 x 3.3121."
+   },
+   {
+    "q": "In a sale and leaseback the company loses:",
+    "opts": [
+     "ownership and salvage",
+     "use",
+     "liquidity",
+     "revenue"
+    ],
+    "a": 0,
+    "why": "Ownership."
+   },
+   {
+    "q": "The lessor profits when:",
+    "opts": [
+     "NPV is positive",
+     "the rental is high only",
+     "the price is low only",
+     "tax is zero"
+    ],
+    "a": 0,
+    "why": "NPV."
+   },
+   {
+    "q": "The tax benefit of leasing:",
+    "opts": [
+     "rent is a deductible expense",
+     "double depreciation",
+     "a permanent exemption",
+     "none"
+    ],
+    "a": 0,
+    "why": "Expense."
+   },
+   {
+    "q": "The purchase route includes:",
+    "opts": [
+     "a depreciation tax saving",
+     "an annual rental",
+     "no initial flow",
+     "no salvage"
+    ],
+    "a": 0,
+    "why": "Depreciation."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع الثامن «تحليل قرارات تمويل شركات الأعمال بالاستئجار الرأسمالي للأصول» (قرارات التمويل من خلال إبرام عقود الاستئجار الرأسمالي من وجهة نظر الشركة المستأجرة ومن وجهة نظر شركة التأجير؛ قرارات الاستثمار في عقود التأجير التمويلي؛ قرارات التمويل عن طريق عقود البيع وإعادة الاستئجار للأصول المملوكة للمستأجر؛ تكلفة التمويل في عقود التأجير). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والأمثلة الرقمية من تأليفنا ومحسوبة بأرقامها.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic eight, lease financing decisions (from the lessee and lessor perspectives; investment decisions in finance leases; sale and leaseback financing; the cost of lease financing). Official syllabus file: https://esaa.org.eg/trainees/ - numeric examples are our own and computed. "
+}

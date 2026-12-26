@@ -1,0 +1,659 @@
+{
+ "slug": "es2-36",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "دوراند وميلر-موديجلياني",
+   "Durand and Modigliani-Miller"
+  ],
+  [
+   "الإفلاس والوكالة والمقايضة",
+   "Bankruptcy, agency and the trade-off"
+  ],
+  [
+   "تكلفة التمويل المرجحة",
+   "Weighted average cost of capital"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هيكل رأس المال هو مزيج الدين وحقوق الملكية. والسؤال: هل يوجد مزيج أمثل يقلل تكلفة التمويل ويزيد قيمة الشركة؟"
+    },
+    {
+     "type": "p",
+     "t": "ثلاث محطات نظرية: دوراند قال نعم بدرجة أولى، وميلر-موديجلياني قال لا في عالم بلا ضرائب، ثم عاد الدين مفيدًا بسبب الدرع الضريبي مع تكاليف الإفلاس والوكالة."
+    },
+    {
+     "type": "note",
+     "t": "ترتيب الإجابة: دوراند ← MM بلا ضرائب ← MM بضرائب ← تكاليف الإفلاس والوكالة ← المقايضة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Capital structure is the mix of debt and equity: is there an optimal mix that lowers cost and raises value?"
+    },
+    {
+     "type": "note",
+     "t": "Durand, MM without tax, MM with tax, bankruptcy and agency costs, trade-off."
+    }
+   ]
+  },
+  {
+   "h_ar": "دوراند وميلر-موديجلياني",
+   "h_en": "Durand and Modigliani-Miller",
+   "ar": [
+    {
+     "type": "p",
+     "t": "دوراند (١٩٥٢) عرض ثلاث درجات: صافي الدخل، وصافي التشغيل، والدرجة التقليدية. والدرجة التقليدية ترى أن هناك مزيجًا يصل بتكلفة التمويل المرجحة إلى أدنى مستوى لها فتزيد قيمة الشركة."
+    },
+    {
+     "type": "table",
+     "title": "النظرية",
+     "head": "",
+     "rows": [
+      [
+       "النظرية",
+       "الفكرة",
+       "النتيجة"
+      ],
+      [
+       "صافي الدخل",
+       "الدين أرخص دائمًا",
+       "أقصى دين أفضل"
+      ],
+      [
+       "صافي التشغيل",
+       "تكلفة التمويل ثابتة",
+       "لا هيكل أمثل"
+      ],
+      [
+       "التقليدية",
+       "تكلفة الدين ترتفع بعد حد",
+       "هيكل أمثل"
+      ],
+      [
+       "MM بلا ضرائب",
+       "لا أثر للهيكل",
+       "القيمة لا تتغير"
+      ],
+      [
+       "MM بضرائب",
+       "الدرع الضريبي",
+       "الدين يرفع القيمة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "و MM بلا ضرائب تفترض سوقًا كاملًا: بلا ضرائب ولا تكاليف إفلاس ولا تكاليف وكالة ولا معلومات غير متماثلة. ورفع أي افتراض يغيّر النتيجة."
+    },
+    {
+     "type": "note",
+     "t": "MM ليست وصفًا للواقع، بل مرجع: بمجرد إدخال الضرائب والتكاليف تتغير النتيجة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Durand (1952) presented net income, net operating income and the traditional view, the last holding that a mix minimises WACC and raises value."
+    },
+    {
+     "type": "table",
+     "title": "Theory",
+     "head": "",
+     "rows": [
+      [
+       "Theory",
+       "Idea",
+       "Result"
+      ],
+      [
+       "Net income",
+       "Debt is always cheaper",
+       "Maximum debt"
+      ],
+      [
+       "Net operating",
+       "Cost of capital constant",
+       "No optimal mix"
+      ],
+      [
+       "Traditional",
+       "Debt cost rises after a point",
+       "An optimal mix"
+      ],
+      [
+       "MM without tax",
+       "No effect",
+       "Value unchanged"
+      ],
+      [
+       "MM with tax",
+       "The tax shield",
+       "Debt raises value"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "MM without taxes assumes perfect markets: no taxes, bankruptcy or agency costs, no asymmetric information."
+    },
+    {
+     "type": "note",
+     "t": "MM is a benchmark, not a description."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإفلاس والوكالة والمقايضة",
+   "h_en": "Bankruptcy, agency and the trade-off",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مع زيادة الدين تزيد احتمالية الإفلاس وتكاليفه: مباشرة (رسوم قانونية وإدارية) وغير مباشرة (فقد عملاء وموردين وكفاءات). وتظهر تكاليف الوكالة بين المساهمين والدائنين (مثل تفضيل مشروعات عالية المخاطر)."
+    },
+    {
+     "type": "table",
+     "title": "التكلفة",
+     "head": "",
+     "rows": [
+      [
+       "التكلفة",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "إفلاس مباشرة",
+       "رسوم قانونية",
+       "تُقاس نسبيًا"
+      ],
+      [
+       "إفلاس غير مباشرة",
+       "فقد ثقة السوق",
+       "أكبر من المباشرة عادة"
+      ],
+      [
+       "وكالة",
+       "تعارض مساهمين/دائنين",
+       "قيود تعاقدية"
+      ],
+      [
+       "ضريبة",
+       "درع ضريبي",
+       "ميزة الدين"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ونظرية المقايضة توازن بين منفعة الدرع الضريبي وتكلفة الضائقة المالية: الهيكل الأمثل هو النقطة التي تتساوى فيها المنفعة الحدية للدين مع تكلفته الحدية."
+    },
+    {
+     "type": "note",
+     "t": "الدين مفيد إلى حد، ثم يصبح مكلفًا: الأمثل نقطة توازن لا حدًا أقصى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "More debt raises bankruptcy probability and its costs, direct and indirect, plus agency costs between shareholders and creditors."
+    },
+    {
+     "type": "table",
+     "title": "Cost",
+     "head": "",
+     "rows": [
+      [
+       "Cost",
+       "Content",
+       "Note"
+      ],
+      [
+       "Direct bankruptcy",
+       "Legal and administrative fees",
+       "Relative"
+      ],
+      [
+       "Indirect",
+       "Loss of confidence",
+       "Usually larger"
+      ],
+      [
+       "Agency",
+       "Shareholder-creditor conflict",
+       "Covenants"
+      ],
+      [
+       "Tax",
+       "The tax shield",
+       "The benefit of debt"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The trade-off theory balances the tax shield against financial distress cost."
+    },
+    {
+     "type": "note",
+     "t": "Debt helps to a point, then costs more than it saves."
+    }
+   ]
+  },
+  {
+   "h_ar": "تكلفة التمويل المرجحة",
+   "h_en": "Weighted average cost of capital",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تكلفة التمويل المرجحة (WACC) هي متوسط تكلفة مصادر التمويل موزونًا بأوزانها السوقية، مع تعديل تكلفة الدين بالضريبة لأن الفائدة تُخصم ضريبيًا."
+    },
+    {
+     "type": "table",
+     "title": "العنصر",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "الوزن",
+       "التكلفة"
+      ],
+      [
+       "حقوق ملكية",
+       "القيمة السوقية ÷ إجمالي التمويل",
+       "معدل العائد المطلوب للمساهمين"
+      ],
+      [
+       "دين",
+       "القيمة السوقية للدين ÷ الإجمالي",
+       "الفائدة × (١ − الضريبة)"
+      ],
+      [
+       "الوزن",
+       "بالقيمة السوقية لا الدفترية",
+       "أدق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الوزن بالقيمة السوقية: الوزن الدفتري يشوه النتيجة إذا كانت القيم السوقية مختلفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "WACC is the average cost of financing weighted by market values, with debt cost adjusted for tax."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Weight",
+       "Cost"
+      ],
+      [
+       "Equity",
+       "Market value / total",
+       "Shareholder required return"
+      ],
+      [
+       "Debt",
+       "Debt market value / total",
+       "Interest x (1 - tax)"
+      ],
+      [
+       "Weights",
+       "Market values, not book",
+       "More accurate"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Use market weights."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "WACC = (E÷V)×Ke + (D÷V)×Kd×(1−t)",
+       "تكلفة مرجحة"
+      ],
+      [
+       "مثال: E=٦٠٠، D=٤٠٠، Ke=١٥٪، Kd=٨٪، t=٢٥٪ ⇒ (٠٫٦×١٥) + (٠٫٤×٨×٠٫٧٥) = ٩ + ٢٫٤ = ١١٫٤٪",
+       "مثال"
+      ],
+      [
+       "MM بلا ضرائب: قيمة الشركة لا تتغير بالهيكل",
+       "نظرية"
+      ],
+      [
+       "MM بضرائب: قيمة الشركة = قيمة بلا دين + الدرع الضريبي",
+       "نظرية"
+      ],
+      [
+       "المقايضة: درع ضريبي مقابل ضائقة مالية",
+       "نظرية"
+      ],
+      [
+       "الأوزان بالقيمة السوقية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "مثال WACC محسوب: ١١٫٤٪. تأكد من ضرب تكلفة الدين في (١ − الضريبة) قبل الوزن."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "WACC = (E/V) x Ke + (D/V) x Kd x (1 - t)",
+       "Weighted cost"
+      ],
+      [
+       "Example: E=600, D=400, Ke=15%, Kd=8%, t=25% gives (0.6 x 15) + (0.4 x 8 x 0.75) = 9 + 2.4 = 11.4%",
+       "Example"
+      ],
+      [
+       "MM without tax: value is unchanged",
+       "Theory"
+      ],
+      [
+       "MM with tax: value = unlevered value + tax shield",
+       "Theory"
+      ],
+      [
+       "Trade-off: shield against distress cost",
+       "Theory"
+      ],
+      [
+       "Use market value weights",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The computed example gives 11.4%."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "هيكل رأس المال الأمثل وتكلفة التمويل المرجحة",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع السابع: كيف يتم تعظيم قيمة الشركة من خلال اللجوء إلى الاقتراض، ونماذج دوراند وميلر-موديجلياني وحساب قيمة المنشأة مع التغير في هيكل التمويل، وإدخال متغيرات الضرائب وتكلفة الإفلاس وتكلفة الوكالة وتكلفة التمويل من كل مصدر والتكلفة المرجحة لرأس المال.",
+  "tree": [
+   {
+    "t": "نظريات",
+    "kids": [
+     "دوراند",
+     "MM بلا ضرائب",
+     "MM بضرائب"
+    ]
+   },
+   {
+    "t": "تكاليف",
+    "kids": [
+     "إفلاس",
+     "وكالة",
+     "ضريبة"
+    ]
+   },
+   {
+    "t": "WACC",
+    "kids": [
+     "أوزان",
+     "تكلفة ملكية",
+     "تكلفة دين بعد الضريبة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "WACC في المثال (E=٦٠٠، D=٤٠٠، Ke=١٥٪، Kd=٨٪، t=٢٥٪):",
+    "opts": [
+     "١١٫٤٪",
+     "١٢٫٢٪",
+     "١٠٪",
+     "١٣٪"
+    ],
+    "a": 0,
+    "why": "٩ + ٢٫٤."
+   },
+   {
+    "q": "MM بلا ضرائب ترى أن الهيكل:",
+    "opts": [
+     "لا يؤثر على القيمة",
+     "يزيد القيمة دائمًا",
+     "يخفضها دائمًا",
+     "يحدد التوزيعات"
+    ],
+    "a": 0,
+    "why": "سوق كامل."
+   },
+   {
+    "q": "ميزة الدين في MM بضرائب:",
+    "opts": [
+     "الدرع الضريبي",
+     "انخفاض المخاطرة",
+     "زيادة التوزيعات",
+     "إلغاء الإفلاس"
+    ],
+    "a": 0,
+    "why": "درع ضريبي."
+   },
+   {
+    "q": "الهيكل الأمثل في نظرية المقايضة:",
+    "opts": [
+     "توازن منفعة الدرع وتكلفة الضائقة",
+     "أقصى دين",
+     "لا دين",
+     "تساوي الدين بالملكية دائمًا"
+    ],
+    "a": 0,
+    "why": "مقايضة."
+   },
+   {
+    "q": "تكلفة الدين في WACC تُعدل بـ:",
+    "opts": [
+     "(١ − معدل الضريبة)",
+     "معدل التضخم",
+     "معدل الإهلاك",
+     "علاوة المخاطرة"
+    ],
+    "a": 0,
+    "why": "ضريبة."
+   },
+   {
+    "q": "الأوزان في WACC تُحسب بـ:",
+    "opts": [
+     "القيمة السوقية",
+     "القيمة الدفترية",
+     "القيمة الاسمية",
+     "عدد الأسهم"
+    ],
+    "a": 0,
+    "why": "سوقية."
+   },
+   {
+    "q": "تكاليف الإفلاس غير المباشرة:",
+    "opts": [
+     "فقد ثقة العملاء والموردين",
+     "رسوم المحكمة",
+     "أتعاب المحامي",
+     "ضرائب مؤجلة"
+    ],
+    "a": 0,
+    "why": "غير مباشرة."
+   },
+   {
+    "q": "تكاليف الوكالة تنشأ أساسًا بين:",
+    "opts": [
+     "المساهمين والدائنين",
+     "المساهمين والعاملين",
+     "الدائنين والضرائب",
+     "المراجع والإدارة"
+    ],
+    "a": 0,
+    "why": "تعارض."
+   }
+  ]
+ },
+ "en": {
+  "title": "Optimal capital structure and the weighted average cost of capital",
+  "sub": "Final level, finance - topic seven: maximising value through debt, the Durand and Modigliani-Miller models, firm value under changing structure, and taxes, bankruptcy cost, agency cost, the cost of each source and the weighted average cost of capital.",
+  "tree": [
+   {
+    "t": "Theories",
+    "kids": [
+     "Durand",
+     "MM no tax",
+     "MM with tax"
+    ]
+   },
+   {
+    "t": "Costs",
+    "kids": [
+     "Bankruptcy",
+     "Agency",
+     "Tax"
+    ]
+   },
+   {
+    "t": "WACC",
+    "kids": [
+     "Weights",
+     "Equity cost",
+     "After-tax debt"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "WACC in the example (E=600, D=400, Ke=15%, Kd=8%, t=25%):",
+    "opts": [
+     "11.4%",
+     "12.2%",
+     "10%",
+     "13%"
+    ],
+    "a": 0,
+    "why": "9 + 2.4."
+   },
+   {
+    "q": "MM without taxes holds that structure:",
+    "opts": [
+     "does not affect value",
+     "always raises value",
+     "always lowers it",
+     "sets dividends"
+    ],
+    "a": 0,
+    "why": "Perfect markets."
+   },
+   {
+    "q": "The benefit of debt under MM with taxes:",
+    "opts": [
+     "the tax shield",
+     "lower risk",
+     "higher dividends",
+     "no bankruptcy"
+    ],
+    "a": 0,
+    "why": "Tax shield."
+   },
+   {
+    "q": "The optimal structure in trade-off theory:",
+    "opts": [
+     "balances shield benefit against distress cost",
+     "maximum debt",
+     "no debt",
+     "debt equal to equity"
+    ],
+    "a": 0,
+    "why": "Trade-off."
+   },
+   {
+    "q": "The cost of debt in WACC is adjusted by:",
+    "opts": [
+     "(1 - tax rate)",
+     "inflation",
+     "depreciation",
+     "a risk premium"
+    ],
+    "a": 0,
+    "why": "Tax."
+   },
+   {
+    "q": "WACC weights use:",
+    "opts": [
+     "market values",
+     "book values",
+     "par values",
+     "share count"
+    ],
+    "a": 0,
+    "why": "Market."
+   },
+   {
+    "q": "Indirect bankruptcy costs:",
+    "opts": [
+     "loss of customer and supplier confidence",
+     "court fees",
+     "lawyer fees",
+     "deferred tax"
+    ],
+    "a": 0,
+    "why": "Indirect."
+   },
+   {
+    "q": "Agency costs arise mainly between:",
+    "opts": [
+     "shareholders and creditors",
+     "shareholders and staff",
+     "creditors and tax",
+     "auditor and management"
+    ],
+    "a": 0,
+    "why": "Conflict."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع السابع «هيكل رأس المال الأمثل لشركات الأعمال» (كيف يتم تعظيم قيمة الشركة من خلال اللجوء إلى الاقتراض؛ نماذج دوراند وميلر-موديجلياني وحساب قيمة المنشأة مع التغير في هيكل التمويل وما تم عليها من تعديلات بإدخال متغيرات الضرائب وتكلفة الإفلاس وتكلفة الوكالة؛ تكلفة التمويل من كل مصدر؛ التكلفة المرجحة لرأس المال). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والأمثلة الرقمية من تأليفنا ومحسوبة بأرقامها.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic seven, optimal capital structure (maximising value through debt; Durand and Modigliani-Miller models and firm value under changing structure with taxes, bankruptcy and agency cost adjustments; the cost of each source; and the weighted average cost of capital). Official syllabus file: https://esaa.org.eg/trainees/ - numeric examples are our own and computed. "
+}

@@ -1,0 +1,681 @@
+{
+ "slug": "es2-32",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع الإصدارات",
+   "Types of issues"
+  ],
+  [
+   "حقوق الاكتتاب وقيمتها",
+   "Rights issues and their value"
+  ],
+  [
+   "تجميع وتجزئة الأسهم وتخفيض رأس المال",
+   "Splits, consolidation and capital reduction"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إصدار الأسهم هو زيادة رأس المال. وقد يكون عند التأسيس، أو زيادة لاحقة بطرح نقدي، أو إصدارًا مجانيًا من الاحتياطيات، أو تحويل أرباح محتجزة إلى أسهم."
+    },
+    {
+     "type": "p",
+     "t": "والمحك في كل حالة: هل دخلت أموال جديدة للشركة؟ وهل تغيّر نصيب المساهم من الملكية والأرباح؟"
+    },
+    {
+     "type": "note",
+     "t": "الإصدار المجاني لا يدخل نقدًا: يعيد تصنيف حقوق الملكية فقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Issuing shares increases capital: at formation, a later cash issue, a bonus issue from reserves, or capitalising retained earnings."
+    },
+    {
+     "type": "note",
+     "t": "A bonus issue brings no cash."
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع الإصدارات",
+   "h_en": "Types of issues",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإصدار عند التأسيس يُغطى المؤسسون، والإصدار اللاحق قد يكون طرحًا خاصًا أو عامًا. والإصدار المجاني يُمنح للمساهمين من الاحتياطيات بلا مقابل نقدي."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "المصدر",
+       "الأثر النقدي"
+      ],
+      [
+       "عند التأسيس",
+       "المؤسسون",
+       "يدخل نقد"
+      ],
+      [
+       "زيادة نقدية",
+       "مساهمون أو جمهور",
+       "يدخل نقد"
+      ],
+      [
+       "إصدار مجاني",
+       "احتياطيات",
+       "لا نقد"
+      ],
+      [
+       "تحويل أرباح محتجزة",
+       "حقوق ملكية",
+       "لا نقد"
+      ],
+      [
+       "أسهم ممتازة",
+       "مستثمرون",
+       "يدخل نقد مع حقوق خاصة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وأسهم الخزينة أسهم أعادت الشركة شراءها، فلا تُحسب في الأسهم القائمة ولا تُمنح توزيعات ولا حق تصويت عادة."
+    },
+    {
+     "type": "note",
+     "t": "أسهم الخزينة تُطرح من حقوق الملكية، ولا تُعامل كأصل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Formation issues go to founders; later issues may be private or public; a bonus issue is granted from reserves with no cash."
+    },
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Source",
+       "Cash effect"
+      ],
+      [
+       "Formation",
+       "Founders",
+       "Cash in"
+      ],
+      [
+       "Cash increase",
+       "Shareholders or public",
+       "Cash in"
+      ],
+      [
+       "Bonus issue",
+       "Reserves",
+       "No cash"
+      ],
+      [
+       "Capitalising retained earnings",
+       "Equity",
+       "No cash"
+      ],
+      [
+       "Preferred shares",
+       "Investors",
+       "Cash in with special rights"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Treasury shares are bought back, excluded from shares outstanding, and carry no dividend or vote."
+    },
+    {
+     "type": "note",
+     "t": "Treasury shares reduce equity and are not an asset."
+    }
+   ]
+  },
+  {
+   "h_ar": "حقوق الاكتتاب وقيمتها",
+   "h_en": "Rights issues and their value",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في زيادة نقدية بحقوق اكتتاب، يحصل المساهم القديم على حق شراء أسهم جديدة بسعر أقل من السوق، فيقل سعر السهم بعد الإصدار إلى سعر نظري يُسمى سعر ما بعد الحق."
+    },
+    {
+     "type": "table",
+     "title": "المصطلح",
+     "head": "",
+     "rows": [
+      [
+       "المصطلح",
+       "المعنى",
+       "ملاحظة"
+      ],
+      [
+       "سعر الاكتتاب",
+       "سعر الأسهم الجديدة",
+       "أقل من السوق"
+      ],
+      [
+       "سعر ما بعد الحق",
+       "السعر النظري بعد الإصدار",
+       "متوسط مرجح"
+      ],
+      [
+       "قيمة الحق",
+       "فرق السعر",
+       "لكل سهم قديم"
+      ],
+      [
+       "التداول",
+       "الحق قابل للتداول عادة",
+       "بحسب القواعد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمساهم لا يخسر من الإصدار في ذاته: قيمة حقه تعوّض انخفاض سعر سهمه. ومن لا يكتتب ولا يبيع حقه يتعرض لتخفيف نصيبه."
+    },
+    {
+     "type": "note",
+     "t": "الإصدار بحقوق الاكتتاب لا ينقل ثروة من المساهم القديم إن مارس حقه أو باعه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In a rights issue the old shareholder may buy new shares below market, so the price falls to a theoretical ex-rights price."
+    },
+    {
+     "type": "table",
+     "title": "Term",
+     "head": "",
+     "rows": [
+      [
+       "Term",
+       "Meaning",
+       "Note"
+      ],
+      [
+       "Subscription price",
+       "Price of the new shares",
+       "Below market"
+      ],
+      [
+       "Ex-rights price",
+       "The theoretical price after issue",
+       "Weighted average"
+      ],
+      [
+       "Right value",
+       "The price difference",
+       "Per old share"
+      ],
+      [
+       "Trading",
+       "Rights are usually tradable",
+       "Per the rules"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A shareholder does not lose from the issue itself: the right value offsets the price fall."
+    },
+    {
+     "type": "note",
+     "t": "Rights issues transfer no wealth if the right is used or sold."
+    }
+   ]
+  },
+  {
+   "h_ar": "تجميع وتجزئة الأسهم وتخفيض رأس المال",
+   "h_en": "Splits, consolidation and capital reduction",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تجميع الأسهم يقلل العدد ويرفع القيمة الاسمية، والتجزئة تزيد العدد وتخفض القيمة الاسمية. وكلاهما لا يغيّر حقوق الملكية، لكنه قد يؤثر على السيولة وسعر السهم."
+    },
+    {
+     "type": "table",
+     "title": "العملية",
+     "head": "",
+     "rows": [
+      [
+       "العملية",
+       "الأثر على العدد",
+       "الأثر على حقوق الملكية"
+      ],
+      [
+       "تجميع",
+       "يقل العدد",
+       "لا تغيير"
+      ],
+      [
+       "تجزئة",
+       "يزيد العدد",
+       "لا تغيير"
+      ],
+      [
+       "إصدار مجاني",
+       "يزيد العدد",
+       "إعادة تصنيف داخلي"
+      ],
+      [
+       "تخفيض رأس المال",
+       "يقل أو يُلغى جزء",
+       "يُعاد للخسائر أو للمساهمين"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وتخفيض رأس المال المدفوع له طرق: إطفاء خسائر متراكمة، أو رد جزء من رأس المال للمساهمين، أو تخفيض القيمة الاسمية، ويُشترط إجراءات قانونية لحماية الدائنين."
+    },
+    {
+     "type": "note",
+     "t": "تخفيض رأس المال ليس عملية دفترية حرة: حماية الدائنين شرط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A consolidation cuts the number and raises par value; a split does the opposite; neither changes equity."
+    },
+    {
+     "type": "table",
+     "title": "Operation",
+     "head": "",
+     "rows": [
+      [
+       "Operation",
+       "Effect on number",
+       "Effect on equity"
+      ],
+      [
+       "Consolidation",
+       "Fewer shares",
+       "No change"
+      ],
+      [
+       "Split",
+       "More shares",
+       "No change"
+      ],
+      [
+       "Bonus issue",
+       "More shares",
+       "Internal reclassification"
+      ],
+      [
+       "Capital reduction",
+       "Fewer or cancelled",
+       "To losses or to shareholders"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reducing paid-in capital can absorb accumulated losses, return capital, or cut par value, subject to legal procedures protecting creditors."
+    },
+    {
+     "type": "note",
+     "t": "Creditor protection is a condition."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "سعر ما بعد الحق = (عدد الأسهم القديمة × السعر السوقي + عدد الأسهم الجديدة × سعر الاكتتاب) ÷ إجمالي الأسهم",
+       "حقوق"
+      ],
+      [
+       "مثال: ٤ أسهم بسعر ١٠٠ + سهم جديد بسعر ٦٠ ⇒ (٤٠٠ + ٦٠) ÷ ٥ = ٩٢",
+       "مثال"
+      ],
+      [
+       "قيمة الحق لكل سهم قديم = (السعر السوقي − سعر الاكتتاب) ÷ (عدد القديمة لكل جديد + ١) = (١٠٠ − ٦٠) ÷ ٥ = ٨",
+       "مثال"
+      ],
+      [
+       "الإصدار المجاني لا يغيّر حقوق الملكية",
+       "قاعدة"
+      ],
+      [
+       "أسهم الخزينة تُطرح من حقوق الملكية",
+       "قاعدة"
+      ],
+      [
+       "تخفيض رأس المال بحماية الدائنين",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أمثلة هذا البند رقمية: تدرّب على سعر ما بعد الحق وقيمة الحق بالأرقام نفسها."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Ex-rights price = (old shares x market price + new shares x subscription price) / total shares",
+       "Rights"
+      ],
+      [
+       "Example: 4 shares at 100 plus 1 new at 60 gives (400 + 60) / 5 = 92",
+       "Example"
+      ],
+      [
+       "Right value per old share = (market - subscription) / (old per new + 1) = (100 - 60) / 5 = 8",
+       "Example"
+      ],
+      [
+       "A bonus issue does not change equity",
+       "Rule"
+      ],
+      [
+       "Treasury shares reduce equity",
+       "Rule"
+      ],
+      [
+       "Capital reduction needs creditor protection",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The numeric examples are exam material."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "إصدارات أسهم رأس المال وحقوق الاكتتاب",
+  "sub": "المستوى النهائي · مادة التمويل — الموضوع الثالث: أنواع إصدارات أسهم رأس المال، والإصدار في السوق الأولية عند التأسيس وما بعده، والإصدارات المجانية وتجميع وتجزئة الأسهم وأسهم الخزينة وطرق تخفيض رأس المال المدفوع، وقيم وأسعار وتداولات حقوق الاكتتاب وأثر الإصدارات على السعر السوقي، والأسهم الممتازة وحقوقها.",
+  "tree": [
+   {
+    "t": "أنواع",
+    "kids": [
+     "تأسيس",
+     "نقدي",
+     "مجاني",
+     "ممتازة"
+    ]
+   },
+   {
+    "t": "حقوق",
+    "kids": [
+     "سعر ما بعد الحق",
+     "قيمة الحق",
+     "تخفيف"
+    ]
+   },
+   {
+    "t": "عمليات",
+    "kids": [
+     "تجميع",
+     "تجزئة",
+     "خزينة",
+     "تخفيض"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "سعر ما بعد الحق في إصدار ١ مقابل ٤ بسعر سوق ١٠٠ واكتتاب ٦٠:",
+    "opts": [
+     "٩٢",
+     "٨٠",
+     "٩٠",
+     "٩٦"
+    ],
+    "a": 0,
+    "why": "(٤٠٠+٦٠)÷٥."
+   },
+   {
+    "q": "قيمة الحق لكل سهم قديم في نفس المثال:",
+    "opts": [
+     "٨",
+     "٣٢",
+     "١٠",
+     "٤٠"
+    ],
+    "a": 0,
+    "why": "(١٠٠−٦٠)÷٥."
+   },
+   {
+    "q": "الإصدار المجاني:",
+    "opts": [
+     "لا يغيّر حقوق الملكية",
+     "يزيد النقد",
+     "يخفض حقوق الملكية",
+     "يُلغي التوزيعات"
+    ],
+    "a": 0,
+    "why": "إعادة تصنيف."
+   },
+   {
+    "q": "أسهم الخزينة:",
+    "opts": [
+     "تُطرح من حقوق الملكية",
+     "تُعامل كأصل",
+     "تحصل على توزيعات",
+     "تُحسب في الأسهم القائمة"
+    ],
+    "a": 0,
+    "why": "طرح."
+   },
+   {
+    "q": "تجزئة الأسهم:",
+    "opts": [
+     "تزيد العدد وتخفض القيمة الاسمية",
+     "تقلل العدد",
+     "تغيّر حقوق الملكية",
+     "تُلغي الحقوق"
+    ],
+    "a": 0,
+    "why": "تجزئة."
+   },
+   {
+    "q": "تخفيض رأس المال المدفوع:",
+    "opts": [
+     "يحتاج إجراءات لحماية الدائنين",
+     "حر بلا قيود",
+     "ممنوع",
+     "يُعالج كإيراد"
+    ],
+    "a": 0,
+    "why": "حماية."
+   },
+   {
+    "q": "من لا يكتتب ولا يبيع حقه:",
+    "opts": [
+     "يتعرض لتخفيف نصيبه",
+     "لا يتأثر",
+     "يكسب",
+     "يزيد نصيبه"
+    ],
+    "a": 0,
+    "why": "تخفيف."
+   },
+   {
+    "q": "الإصدار النقدي اللاحق:",
+    "opts": [
+     "يدخل أموالًا جديدة للشركة",
+     "لا يدخل نقدًا",
+     "يعيد تصنيف احتياطيات",
+     "يُلغى"
+    ],
+    "a": 0,
+    "why": "نقد جديد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Equity issuance and rights issues",
+  "sub": "Final level, finance - topic three: types of equity issues, the primary market at formation and later, bonus issues, splits and consolidations, treasury shares and methods of reducing paid-in capital, the value and price of rights, the effect of issues on market price, and preferred shares and their rights.",
+  "tree": [
+   {
+    "t": "Types",
+    "kids": [
+     "Formation",
+     "Cash",
+     "Bonus",
+     "Preferred"
+    ]
+   },
+   {
+    "t": "Rights",
+    "kids": [
+     "Ex-rights price",
+     "Right value",
+     "Dilution"
+    ]
+   },
+   {
+    "t": "Operations",
+    "kids": [
+     "Consolidation",
+     "Split",
+     "Treasury",
+     "Reduction"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Ex-rights price for a 1-for-4 issue with market 100 and subscription 60:",
+    "opts": [
+     "92",
+     "80",
+     "90",
+     "96"
+    ],
+    "a": 0,
+    "why": "(400+60)/5."
+   },
+   {
+    "q": "Right value per old share in the same example:",
+    "opts": [
+     "8",
+     "32",
+     "10",
+     "40"
+    ],
+    "a": 0,
+    "why": "(100-60)/5."
+   },
+   {
+    "q": "A bonus issue:",
+    "opts": [
+     "does not change equity",
+     "brings cash",
+     "reduces equity",
+     "cancels dividends"
+    ],
+    "a": 0,
+    "why": "Reclassification."
+   },
+   {
+    "q": "Treasury shares:",
+    "opts": [
+     "are deducted from equity",
+     "are an asset",
+     "receive dividends",
+     "count as outstanding"
+    ],
+    "a": 0,
+    "why": "Deduction."
+   },
+   {
+    "q": "A share split:",
+    "opts": [
+     "raises the number and cuts par value",
+     "cuts the number",
+     "changes equity",
+     "voids rights"
+    ],
+    "a": 0,
+    "why": "Split."
+   },
+   {
+    "q": "Reducing paid-in capital:",
+    "opts": [
+     "needs creditor protection procedures",
+     "is free",
+     "is banned",
+     "is treated as income"
+    ],
+    "a": 0,
+    "why": "Protection."
+   },
+   {
+    "q": "A holder who neither subscribes nor sells the right:",
+    "opts": [
+     "suffers dilution",
+     "is unaffected",
+     "gains",
+     "increases the stake"
+    ],
+    "a": 0,
+    "why": "Dilution."
+   },
+   {
+    "q": "A later cash issue:",
+    "opts": [
+     "brings new money to the company",
+     "brings no cash",
+     "reclassifies reserves",
+     "is void"
+    ],
+    "a": 0,
+    "why": "New cash."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية: الموضوع الثالث «إصدارات أسهم رأس مال شركات الأعمال» (أنواع إصدارات أسهم رأس المال؛ الإصدار في السوق الأولية عند التأسيس وما بعد التأسيس؛ الإصدارات المجانية وتجميع وتجزئة الأسهم وأسهم الخزينة وطرق تخفيض رأس المال المدفوع؛ قيم وأسعار وتداولات حقوق الاكتتاب؛ أثر الإصدارات المجانية على السعر السوقي؛ إصدارات الأسهم الممتازة وحقوقها). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والأمثلة الرقمية من تأليفنا ومحسوبة بأرقامها.",
+ "source_en": "Official ESAA syllabus, final level, finance and financial management: topic three, equity issuance (types of issues; the primary market at and after formation; bonus issues, splits and consolidations, treasury shares and capital reduction; the value and price of rights; the effect of bonus issues on market price; preferred shares and their rights). Official syllabus file: https://esaa.org.eg/trainees/ - numeric examples are our own and computed. "
+}
