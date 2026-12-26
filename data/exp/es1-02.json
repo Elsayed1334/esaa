@@ -1,0 +1,72 @@
+{
+ "sections": [
+  {
+   "h_ar": "فصل التكاليف المختلطة: من الفاتورة إلى معادلة التكلفة",
+   "h_en": "Splitting mixed costs: from invoice to a cost equation",
+   "ar": [
+    {"type": "p", "t": "كثير من التكاليف ليست متغيرة تمامًا ولا ثابتة تمامًا: فاتورة كهرباء، واتصالات، وصيانة، وأجور مع حوافز. وقبل أي تحليل تعادل أو قرار، يجب فصل الجزء الثابت عن المتغير، وإلا نسبت إلى الوحدة تكلفة لا تخصها."},
+    {"type": "h", "t": "١) طريقة أعلى وأدنى مستوى نشاط"},
+    {"type": "p", "t": "تُختار فترة أعلى نشاط وفترة أدنى نشاط، ويُحسب التغير في التكلفة مقسومًا على التغير في النشاط. الناتج هو التكلفة المتغيرة للوحدة، ثم يُستخرج الجزء الثابت بالطرح من أي من الفترتين."},
+    {"type": "table", "title": "بيانات ستة أشهر", "head": ["الشهر", "ساعات آلة", "تكلفة الصيانة"], "rows": [["يناير", "١٠٬٠٠٠", "٨٢٬٠٠٠"], ["فبراير", "١٢٬٠٠٠", "٩٢٬٠٠٠"], ["مارس", "١٤٬٠٠٠", "١٠٠٬٠٠٠"], ["أبريل", "١٦٬٠٠٠", "١١٠٬٠٠٠"], ["مايو", "١٨٬٠٠٠", "١٢٢٬٠٠٠"], ["يونيو", "٢٠٬٠٠٠", "١٣٠٬٠٠٠"]]},
+    {"type": "calc", "title": "الفصل بطريقة أعلى وأدنى مستوى", "lines": [["أعلى مستوى: ٢٠٬٠٠٠ ساعة بتكلفة ١٣٠٬٠٠٠", "أعلى"], ["أدنى مستوى: ١٠٬٠٠٠ ساعة بتكلفة ٨٢٬٠٠٠", "أدنى"], ["التغير في التكلفة = ٤٨٬٠٠٠ والتغير في الساعات = ١٠٬٠٠٠", "الفرق"], ["التكلفة المتغيرة للساعة = ٤٨٬٠٠٠ ÷ ١٠٬٠٠٠", "٤٫٨"], ["الجزء الثابت = ١٣٠٬٠٠٠ − (٢٠٬٠٠٠ × ٤٫٨)", "٣٤٬٠٠٠"], ["معادلة التكلفة = ٣٤٬٠٠٠ + ٤٫٨ × ساعات الآلة", "النموذج"]]},
+    {"type": "h", "t": "٢) حدود الطريقة"},
+    {"type": "ul", "items": ["تعتمد على نقطتين فقط، فأي شذوذ في إحداهما يفسد النتيجة.", "تفترض خطية العلاقة داخل النطاق الملائم، وقد تكون العلاقة درجية.", "لا تصلح للتنبؤ خارج النطاق الذي أُخذت منه البيانات."]},
+    {"type": "note", "t": "تحقق دائمًا: هل النقطتان ممثلتان للشهر العادي؟ لو كانت أعلى نقطة شهرًا استثنائيًا بإنتاج طارئ، فالنتيجة تصف شهرًا لا نمطًا."}
+   ],
+   "en": [
+    {"type": "p", "t": "Many costs are neither purely variable nor purely fixed: electricity, telecoms, maintenance, wages with incentives. Before any break-even or decision analysis the fixed element must be separated from the variable one, otherwise a cost is charged to the unit that does not belong to it."},
+    {"type": "h", "t": "1) The high-low method"},
+    {"type": "p", "t": "Take the highest-activity period and the lowest, then divide the change in cost by the change in activity. The result is the variable cost per unit, and the fixed element follows by subtraction from either period."},
+    {"type": "table", "title": "Six months of data", "head": ["Month", "Machine hours", "Maintenance cost"], "rows": [["January", "10,000", "82,000"], ["February", "12,000", "92,000"], ["March", "14,000", "100,000"], ["April", "16,000", "110,000"], ["May", "18,000", "122,000"], ["June", "20,000", "130,000"]]},
+    {"type": "calc", "title": "High-low separation", "lines": [["High: 20,000 hours at 130,000", "High"], ["Low: 10,000 hours at 82,000", "Low"], ["Cost change 48,000 over 10,000 hours", "Difference"], ["Variable cost per hour = 48,000 / 10,000", "4.8"], ["Fixed element = 130,000 - (20,000 x 4.8)", "34,000"], ["Cost equation = 34,000 + 4.8 x machine hours", "The model"]]},
+    {"type": "h", "t": "2) Limits of the method"},
+    {"type": "ul", "items": ["It rests on two points only, so an outlier in either distorts the result.", "It assumes linearity within the relevant range, where the relation may be step-fixed.", "It cannot forecast outside the range from which the data came."]},
+    {"type": "note", "t": "Always check: are the two points representative of a normal month? If the high point is an exceptional month with emergency production, the result describes that month rather than a pattern."}
+   ]
+  },
+  {
+   "h_ar": "قرارات متعددة الخيارات: ثلاث حالات بالأرقام",
+   "h_en": "Multi-option decisions: three worked cases",
+   "ar": [
+    {"type": "p", "t": "القرار الإداري نادرًا ما يكون «نعم أو لا». غالبًا يكون: نصنع أم نشتري، نستمر أم نتوقف، وأي منتج نقدّم عند طاقة محدودة. وفي كل حالة، المبدأ واحد: التكاليف المتجنبة والتكاليف الملائمة وتكلفة الفرصة."},
+    {"type": "h", "t": "١) الصنع أو الشراء"},
+    {"type": "calc", "title": "تصنيع ١٠٬٠٠٠ وحدة داخليًا", "lines": [["مواد مباشرة", "١٢٠٬٠٠٠"], ["أجور مباشرة", "٨٠٬٠٠٠"], ["تكاليف متغيرة أخرى", "٤٠٬٠٠٠"], ["تكاليف ثابتة متجنبة عند الشراء", "٣٠٬٠٠٠"], ["إجمالي التكلفة المتجنبة بالتصنيع", "٢٧٠٬٠٠٠"], ["عرض الشراء الخارجي = ١٠٬٠٠٠ × ٢٦", "٢٦٠٬٠٠٠"], ["فرق لصالح التصنيع", "١٠٬٠٠٠"]]},
+    {"type": "p", "t": "لو كانت التكاليف الثابتة ٣٠٬٠٠٠ غير متجنبة (تبقى سواء صنعنا أو اشترينا)، لكانت التكلفة المتجنبة ٢٤٠٬٠٠٠ فقط، ولأصبح الشراء أوفر بـ٢٠٬٠٠٠. الفرق بين الحالتين ليس رقمًا بل سؤال: هل التكلفة الثابتة تختفي فعلًا؟"},
+    {"type": "h", "t": "٢) الإضافة أو الإيقاف"},
+    {"type": "table", "title": "منتج بخسارة محاسبية", "head": ["البند", "المبلغ"], "rows": [["إيراد المنتج", "٣٠٠٬٠٠٠"], ["تكاليف متغيرة", "٢٢٠٬٠٠٠"], ["هامش المساهمة", "٨٠٬٠٠٠"], ["تكاليف ثابتة موزعة", "١١٠٬٠٠٠"], ["النتيجة المحاسبية", "−٣٠٬٠٠٠"], ["تكاليف ثابتة متجنبة بالإيقاف", "٢٠٬٠٠٠"]]},
+    {"type": "calc", "title": "مقارنة الاستمرار بالإيقاف", "lines": [["أثر الاستمرار على الربح = هامش المساهمة − التكاليف المتجنبة", "٨٠٬٠٠٠ − ٢٠٬٠٠٠"], ["صافي أثر الاستمرار", "+٦٠٬٠٠٠"], ["أثر الإيقاف على الربح", "−٦٠٬٠٠٠"], ["القرار", "الاستمرار"]]},
+    {"type": "h", "t": "٣) المنتج الأنسب عند طاقة محدودة"},
+    {"type": "calc", "title": "ساعة الآلة هي المورد النادر", "lines": [["منتج أ: مساهمة للوحدة ٨٠ وساعات آلة ٢", "٤٠ لكل ساعة"], ["منتج ب: مساهمة للوحدة ٦٠ وساعات آلة ١", "٦٠ لكل ساعة"], ["الأولوية", "المنتج ب"]]},
+    {"type": "note", "t": "الخطأ الشائع في الطاقة المحدودة: الترتيب بالمساهمة للوحدة بدل المساهمة لكل وحدة من المورد النادر. المنتج الأعلى مساهمة قد يستهلك المورد أضعافًا، فيقل إجمالي الربح."}
+   ],
+   "en": [
+    {"type": "p", "t": "A management decision is rarely yes or no. It is usually make or buy, continue or drop, and which product to prioritise under limited capacity. In every case the principle is the same: avoidable cost, relevant cost and opportunity cost."},
+    {"type": "h", "t": "1) Make or buy"},
+    {"type": "calc", "title": "Making 10,000 units in house", "lines": [["Direct materials", "120,000"], ["Direct labour", "80,000"], ["Other variable costs", "40,000"], ["Fixed costs avoidable on buying", "30,000"], ["Total avoidable cost of making", "270,000"], ["Outside offer = 10,000 x 26", "260,000"], ["Difference in favour of making", "10,000"]]},
+    {"type": "p", "t": "If the 30,000 of fixed cost were unavoidable (incurred either way), avoidable cost would be only 240,000 and buying would be 20,000 cheaper. The difference between the two cases is not a figure but a question: does the fixed cost really disappear?"},
+    {"type": "h", "t": "2) Continue or drop"},
+    {"type": "table", "title": "A product showing an accounting loss", "head": ["Item", "Amount"], "rows": [["Product revenue", "300,000"], ["Variable costs", "220,000"], ["Contribution", "80,000"], ["Allocated fixed costs", "110,000"], ["Accounting result", "-30,000"], ["Fixed costs avoidable by dropping", "20,000"]]},
+    {"type": "calc", "title": "Continuing against dropping", "lines": [["Effect of continuing = contribution - avoidable cost", "80,000 - 20,000"], ["Net effect of continuing", "+60,000"], ["Effect of dropping", "-60,000"], ["The decision", "Continue"]]},
+    {"type": "h", "t": "3) The best product under limited capacity"},
+    {"type": "calc", "title": "Machine hours are the scarce resource", "lines": [["Product A: contribution 80 per unit and 2 machine hours", "40 per hour"], ["Product B: contribution 60 per unit and 1 machine hour", "60 per hour"], ["Priority", "Product B"]]},
+    {"type": "note", "t": "The common error under limited capacity is ranking by contribution per unit instead of contribution per unit of the scarce resource. The higher-contribution product may consume the resource several times over, lowering total profit."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and laws",
+   "ar": [
+    {"type": "calc", "title": "المساهمة والتعادل", "lines": [["هامش المساهمة للوحدة = سعر البيع − التكلفة المتغيرة للوحدة", "الأساس"], ["نسبة هامش المساهمة = هامش المساهمة للوحدة ÷ سعر البيع", "النسبة"], ["نقطة التعادل بالوحدات = التكاليف الثابتة ÷ هامش المساهمة للوحدة", "تعادل"], ["نقطة التعادل بالإيراد = التكاليف الثابتة ÷ نسبة هامش المساهمة", "تعادل"], ["المبيعات لربح مستهدف = (الثابتة + الربح المستهدف) ÷ هامش المساهمة للوحدة", "هدف"]]},
+    {"type": "calc", "title": "هامش الأمان والرفع", "lines": [["هامش الأمان بالوحدات = المبيعات الفعلية − مبيعات التعادل", "أمان"], ["هامش الأمان كنسبة = هامش الأمان ÷ المبيعات الفعلية", "أمان"], ["الرفع التشغيلي = إجمالي هامش المساهمة ÷ الربح التشغيلي", "حساسية"], ["نسبة التغير في الربح = الرفع × نسبة التغير في المبيعات", "تطبيق"]]},
+    {"type": "calc", "title": "قرارات", "lines": [["التكلفة الملائمة = مستقبلية + مختلفة بين البدائل", "اختبار"], ["أثر الطلب الخاص = (السعر − التكلفة المتغيرة) × الكمية", "قرار"], ["تكلفة الفرصة = المساهمة المفقودة من البديل الأفضل", "ندرة"], ["المساهمة لكل وحدة من المورد النادر = المساهمة للوحدة ÷ وحدات المورد", "ترتيب"]]},
+    {"type": "note", "t": "إذا حفظت ثلاث معادلات فقط فلتكن: هامش المساهمة، ونقطة التعادل، والمساهمة لكل وحدة من المورد النادر. الباقي يُشتق منها بسهولة."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Contribution and break-even", "lines": [["Unit contribution = selling price - unit variable cost", "The base"], ["Contribution ratio = unit contribution / selling price", "The ratio"], ["Break-even units = fixed costs / unit contribution", "Break-even"], ["Break-even revenue = fixed costs / contribution ratio", "Break-even"], ["Sales for a target profit = (fixed + target profit) / unit contribution", "Target"]]},
+    {"type": "calc", "title": "Margin of safety and leverage", "lines": [["Margin of safety in units = actual sales - break-even sales", "Safety"], ["Margin of safety ratio = margin of safety / actual sales", "Safety"], ["Operating leverage = total contribution / operating profit", "Sensitivity"], ["Percentage change in profit = leverage x percentage change in sales", "Application"]]},
+    {"type": "calc", "title": "Decisions", "lines": [["Relevant cost = future and different between alternatives", "The test"], ["Effect of a special order = (price - variable cost) x quantity", "Decision"], ["Opportunity cost = contribution forgone on the best alternative", "Scarcity"], ["Contribution per unit of the scarce resource = unit contribution / resource units", "Ranking"]]},
+    {"type": "note", "t": "If you memorise only three formulas, make them unit contribution, break-even, and contribution per unit of the scarce resource. The rest can be derived from them."}
+   ]
+  }
+ ]
+}
