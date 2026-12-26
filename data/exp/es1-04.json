@@ -1,0 +1,60 @@
+{
+ "sections": [
+  {
+   "h_ar": "التسوية الضريبية خطوة بخطوة",
+   "h_en": "The tax reconciliation step by step",
+   "ar": [
+    {"type": "p", "t": "التسوية ليست قائمة أمنيات، بل مسار منظم: ابدأ من الربح المحاسبي، ثم مر على كل بند خلافي بسطر مستقل وسبب قانوني مكتوب. وأي بند لا تستطيع كتابة سببه لا يُدرج، لأنه سيكون أول ما يُسأل عنه في الفحص."},
+    {"type": "table", "title": "الحالة الكاملة", "head": ["البند", "المبلغ", "المعالجة"], "rows": [["الربح المحاسبي قبل الضريبة", "٨٠٠٬٠٠٠", "نقطة البداية"], ["غرامات تأخير", "٥٠٬٠٠٠", "تُضاف"], ["مصروفات ترفيه غير مقبولة", "٧٠٬٠٠٠", "تُضاف"], ["إيرادات معفاة (أرباح أوراق مالية)", "٥٠٬٠٠٠", "تُخصم"], ["إهلاك محاسبي", "٦٠٬٠٠٠", "يُضاف"], ["إهلاك ضريبي مسموح", "٩٠٬٠٠٠", "يُخصم"], ["مخصص لم يُقبل قانونًا", "٤٠٬٠٠٠", "يُضاف"]]},
+    {"type": "calc", "title": "بناء الوعاء", "lines": [["الربح المحاسبي", "٨٠٠٬٠٠٠"], ["+ غرامات ٥٠٬٠٠٠ + ترفيه ٧٠٬٠٠٠ + مخصص ٤٠٬٠٠٠", "+١٦٠٬٠٠٠"], ["= ٩٦٠٬٠٠٠", "بعد الإضافات"], ["− إيرادات معفاة ٥٠٬٠٠٠", "−٥٠٬٠٠٠"], ["= ٩١٠٬٠٠٠", "بعد الخصومات"], ["± فرق الإهلاك (٦٠٬٠٠٠ − ٩٠٬٠٠٠)", "−٣٠٬٠٠٠"], ["الوعاء الضريبي", "٨٨٠٬٠٠٠"]]},
+    {"type": "p", "t": "الوعاء ٨٨٠٬٠٠٠ هو الأساس. أما مبلغ الضريبة فهو الوعاء مضروبًا في السعر المطبق قانونًا على هذا النشاط في هذه السنة، ويُراجع من موقع مصلحة الضرائب eta.gov.eg — ولا يُفترض رقمًا محفوظًا."},
+    {"type": "calc", "title": "ما يُنشئ ضريبة مؤجلة وما لا يُنشئ", "lines": [["فرق الإهلاك ٣٠٬٠٠٠", "فرق مؤقت: ينعكس مستقبلًا، يُنشئ مؤجلة"], ["المخصص ٤٠٬٠٠٠", "فرق مؤقت: يُقبل عند الصرف، يُنشئ مؤجلة"], ["الغرامة ٥٠٬٠٠٠ والترفيه ٧٠٬٠٠٠", "فرق دائم: لا يُنشئ مؤجلة"], ["الإيراد المعفى ٥٠٬٠٠٠", "فرق دائم: لا يُنشئ مؤجلة"]]},
+    {"type": "note", "t": "قاعدة الفحص: أي سطر في التسوية يجب أن يكون له مستند أو نص. سطر «تسويات أخرى» بلا تفسير يُرفض، ويحوّل الملف من إقرار مدروس إلى تقدير من المصلحة."}
+   ],
+   "en": [
+    {"type": "p", "t": "A reconciliation is not a wish list but an ordered path: start from accounting profit, then take each contentious item on its own line with a written legal reason. An item whose reason cannot be written is not included, because it will be the first thing questioned on examination."},
+    {"type": "table", "title": "The complete case", "head": ["Item", "Amount", "Treatment"], "rows": [["Accounting profit before tax", "800,000", "Starting point"], ["Late payment penalties", "50,000", "Added back"], ["Non-deductible entertainment", "70,000", "Added back"], ["Exempt income (securities gains)", "50,000", "Deducted"], ["Accounting depreciation", "60,000", "Added back"], ["Permitted tax depreciation", "90,000", "Deducted"], ["Provision not accepted by law", "40,000", "Added back"]]},
+    {"type": "calc", "title": "Building the base", "lines": [["Accounting profit", "800,000"], ["+ penalties 50,000 + entertainment 70,000 + provision 40,000", "+160,000"], ["= 960,000", "After additions"], ["- exempt income 50,000", "-50,000"], ["= 910,000", "After deductions"], ["+/- depreciation difference (60,000 - 90,000)", "-30,000"], ["Taxable base", "880,000"]]},
+    {"type": "p", "t": "The 880,000 base is the starting point. The tax amount is that base multiplied by the rate the law applies to this activity in this year, checked on the Egyptian Tax Authority site eta.gov.eg and never assumed from memory."},
+    {"type": "calc", "title": "What creates deferred tax and what does not", "lines": [["Depreciation difference 30,000", "Temporary: reverses later, creates deferred tax"], ["Provision 40,000", "Temporary: accepted when paid, creates deferred tax"], ["Penalty 50,000 and entertainment 70,000", "Permanent: no deferred tax"], ["Exempt income 50,000", "Permanent: no deferred tax"]]},
+    {"type": "note", "t": "The examination rule: every line in the reconciliation needs a document or a provision. An unexplained \"other adjustments\" line is refused and turns a considered return into an authority estimate."}
+   ]
+  },
+  {
+   "h_ar": "ضريبة القيمة المضافة عمليًا",
+   "h_en": "Value added tax in practice",
+   "ar": [
+    {"type": "p", "t": "الضريبة على القيمة المضافة تُدار كحساب أمانة لا كإيراد. المنشأة تحصّل من العميل وتدفع للمصلحة فرقًا، والفاتورة هي سند الخصم الوحيد. أي خلل في الفاتورة يُسقط الخصم ويرفع الصافي المستحق دون أن يغيّر رقم المبيعات."},
+    {"type": "calc", "title": "الحساب الشهري", "lines": [["مبيعات خاضعة بفواتير صحيحة", "٤٠٠٬٠٠٠"], ["مشتريات خاضعة بفواتير صحيحة", "٢٤٠٬٠٠٠"], ["ضريبة المخرجات = ٤٠٠٬٠٠٠ × السعر المطبق", "تُحسب"], ["ضريبة المدخلات = ٢٤٠٬٠٠٠ × السعر المطبق", "تُحسب"], ["الصافي المستحق = المخرجات − المدخلات", "يُورّد"], ["لو كان السعر ١٤٪ للتوضيح فقط", "٥٦٬٠٠٠ − ٣٣٬٦٠٠ = ٢٢٬٤٠٠"]]},
+    {"type": "table", "title": "أثر الفاتورة غير الصحيحة", "head": ["الحالة", "الخصم", "الأثر"], "rows": [["فاتورة سليمة ومسجلة", "يُخصم كامل الضريبة", "لا أثر"], ["فاتورة بلا رقم ضريبي للمورد", "لا يُخصم", "الصافي المستحق يرتفع"], ["فاتورة بمبلغ مخالف للمستند", "يُخصم الصحيح فقط", "فرق يُحمّل على المنشأة"], ["مصروف بلا فاتورة", "لا خصم ولا إثبات للمصروف", "ضرر مزدوج"]]},
+    {"type": "calc", "title": "أثر شراء بـ٤٠٬٠٠٠ بفاتورة غير صحيحة", "lines": [["المدخلات الصحيحة تصبح ٢٠٠٬٠٠٠ بدل ٢٤٠٬٠٠٠", "نقص الخصم"], ["الضريبة غير المخصومة = ٤٠٬٠٠٠ × السعر", "تُحمّل على المنشأة"], ["السعر ١٤٪ للتوضيح: ٥٬٦٠٠", "تكلفة إضافية"]]},
+    {"type": "note", "t": "قاعدة عملية: راجع الفواتير شهريًا لا سنويًا. الفاتورة غير الصحيحة تُكتشف بعد ستة أشهر كخسارة مؤكدة، وتُكتشف في نفس الشهر كخطأ يمكن تصحيحه مع المورد."}
+   ],
+   "en": [
+    {"type": "p", "t": "Value added tax is administered as a trust account, not as revenue. The business collects from the customer and pays the authority the difference, and the invoice is the only support for the deduction. A defective invoice removes the deduction and raises the net amount due without changing the sales figure."},
+    {"type": "calc", "title": "The monthly computation", "lines": [["Taxable sales with valid invoices", "400,000"], ["Taxable purchases with valid invoices", "240,000"], ["Output tax = 400,000 x the applicable rate", "Computed"], ["Input tax = 240,000 x the applicable rate", "Computed"], ["Net due = output - input", "Remitted"], ["At 14% for illustration only", "56,000 - 33,600 = 22,400"]]},
+    {"type": "table", "title": "The effect of a defective invoice", "head": ["Case", "Deduction", "Effect"], "rows": [["Valid, registered invoice", "Full tax deducted", "No effect"], ["Invoice without the supplier's tax number", "No deduction", "Net amount due rises"], ["Invoice amount differing from the document", "Only the correct amount deducted", "Difference borne by the business"], ["Expense with no invoice", "No deduction and no proof of expense", "Double harm"]]},
+    {"type": "calc", "title": "A 40,000 purchase with a defective invoice", "lines": [["Valid inputs fall to 200,000 from 240,000", "Lost deduction"], ["Undeducted tax = 40,000 x the rate", "Borne by the business"], ["At 14% for illustration: 5,600", "Additional cost"]]},
+    {"type": "note", "t": "A practical rule: review invoices monthly rather than annually. A defective invoice found after six months is a confirmed loss, while one found in the same month is a fixable error with the supplier."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and laws",
+   "ar": [
+    {"type": "calc", "title": "بناء الوعاء", "lines": [["الوعاء = الربح المحاسبي + البنود المرفوضة − البنود المعفاة ± فروق التوقيت", "الأساس"], ["فرق الإهلاك = الإهلاك الضريبي المسموح − الإهلاك المحاسبي", "توقيت"], ["الخسارة المرحّلة تُخصم في حدود القانون", "قيد"], ["الضريبة المستحقة = الوعاء × السعر المطبق قانونًا", "النسبة"]]},
+    {"type": "calc", "title": "القيمة المضافة", "lines": [["ضريبة المخرجات = المبيعات الخاضعة × السعر", "مخرجات"], ["ضريبة المدخلات = المشتريات الخاضعة بفواتير صحيحة × السعر", "مدخلات"], ["الصافي المستحق = المخرجات − المدخلات", "توريد"], ["الرصيد الدائن المرحّل = مدخلات أكبر من مخرجات", "يُرحّل"]]},
+    {"type": "calc", "title": "الضريبة المؤجلة", "lines": [["الفرق المؤقت = القيمة الدفترية − الوعاء الضريبي للبند", "تعريف"], ["الضريبة المؤجلة = الفرق المؤقت × السعر المتوقع عند الانعكاس", "قياس"], ["الفرق الدائم لا يُنشئ مؤجلة", "قاعدة"]]},
+    {"type": "calc", "title": "المرتبات والخصم", "lines": [["الأجر الخاضع = الأجر الإجمالي − الإعفاءات والحصص المعفاة قانونًا", "وعاء المرتب"], ["الضريبة = الشرائح التراكمية المطبقة", "شرائح"], ["الصافي = الأجر − الضريبة − التأمينات − الخصومات", "صافي"]]},
+    {"type": "note", "t": "كل الأسعار والشرائح والحدود في هذه المعادلات قانونية ومتغيرة. اكتب في ورقة العمل «السعر المرجعي: eta.gov.eg بتاريخ كذا» حتى تعرف بأي نسخة حُسب الرقم."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Building the base", "lines": [["Base = accounting profit + disallowed items - exempt items +/- timing differences", "The foundation"], ["Depreciation difference = permitted tax depreciation - accounting depreciation", "Timing"], ["A carried-forward loss is deducted within the limits of the law", "Restriction"], ["Tax due = base x the rate the law applies", "The rate"]]},
+    {"type": "calc", "title": "Value added tax", "lines": [["Output tax = taxable sales x the rate", "Output"], ["Input tax = taxable purchases with valid invoices x the rate", "Input"], ["Net due = output - input", "Remittance"], ["Credit carried forward where input exceeds output", "Carry-forward"]]},
+    {"type": "calc", "title": "Deferred tax", "lines": [["Temporary difference = carrying amount - tax base of the item", "Definition"], ["Deferred tax = temporary difference x the rate expected on reversal", "Measurement"], ["A permanent difference creates no deferred tax", "Rule"]]},
+    {"type": "calc", "title": "Payroll and withholding", "lines": [["Taxable remuneration = gross pay - statutory exemptions and allowances", "Payroll base"], ["Tax = the applicable cumulative brackets", "Brackets"], ["Net pay = gross - tax - social insurance - deductions", "Net"]]},
+    {"type": "note", "t": "Every rate, bracket and threshold in these formulas is legal and changeable. Write \"reference rate: eta.gov.eg as at this date\" on the working paper so you know which version produced the figure."}
+   ]
+  }
+ ]
+}
