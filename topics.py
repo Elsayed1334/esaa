@@ -29,7 +29,8 @@ PARTS = [
      ('es1-04','الضرائب: الوعاء والالتزام','Taxation: base and compliance'),
      ('es1-20','الضرائب: أنواع الإيراد والخصم وحساب الوعاء','Taxation: income types, deductions and the tax base'),
      ('es1-21','الضرائب: الثروة العقارية والتوزيعات والأرباح الرأسمالية والأطراف المرتبطة','Taxation: real estate income, distributions, capital gains and related parties'),
-     ('es1-22','الضرائب: الإجراءات الضريبية الموحدة والمنازعات','Taxation: unified procedures and disputes')
+     ('es1-22','الضرائب: الإجراءات الضريبية الموحدة والمنازعات','Taxation: unified procedures and disputes'),
+     ('es1-23','الضرائب: ضريبة القيمة المضافة وضريبة الجدول','Taxation: value added tax and the schedule tax')
    ]},
    {'k':'E','ar':'قانون وسلوكيات مزاولي مهنة المحاسبة والمراجعة','en':'Law and ethics of the accounting and auditing profession','pct':'—','topics':[
      ('es1-05','قانون وسلوكيات مزاولي المهنة: الواجبات والمسؤولية','Law and ethics of practice: duties and liability')]},

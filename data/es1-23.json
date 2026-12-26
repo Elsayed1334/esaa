@@ -1,0 +1,857 @@
+{
+ "slug": "es1-23",
+ "crumb_ar": "المستوى المتوسط · الضرائب",
+ "crumb_en": "Intermediate level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الواقعة المنشأة والوعاء",
+   "The taxable event and the base"
+  ],
+  [
+   "الإعفاءات والفرق بينها وبين عدم الخضوع",
+   "Exemptions and the difference from out of scope"
+  ],
+  [
+   "الخصم والرد والتسوية",
+   "Deduction, refund and adjustment"
+  ],
+  [
+   "التكليف العكسي والمناطق الحرة والخدمات",
+   "Reverse charge, free zones and services"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ضريبة القيمة المضافة تُفرض على كل مرحلة في سلسلة التوريد، لكن عبئها النهائي على المستهلك فقط، لأن كل ممول يخصم ما دفعه على مدخلاته ويسدد الفرق."
+    },
+    {
+     "type": "p",
+     "t": "وثلاث كلمات تحكم التطبيق: الواقعة المنشأة (متى تُفرض؟)، والوعاء (على أي مبلغ؟)، والخصم (ماذا يُخصم من الضريبة المستحقة؟). وأي خطأ في واحدة يغيّر الإقرار كله."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: الضريبة على المخرجات ناقص ضريبة المدخلات القابلة للخصم = المستحق. والباقي تفاصيل تُقرأ من نص القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Value added tax is charged at every stage of the supply chain, but the final burden falls on the consumer, because each taxpayer deducts the tax paid on inputs and pays the difference."
+    },
+    {
+     "type": "p",
+     "t": "Three words govern the application: the taxable event, when it is charged; the base, on what amount; and the deduction, what comes off the tax due. An error in any one changes the whole return."
+    },
+    {
+     "type": "note",
+     "t": "The rule: output tax less deductible input tax equals the amount due. The rest is detail read from the law."
+    }
+   ]
+  },
+  {
+   "h_ar": "الواقعة المنشأة والوعاء",
+   "h_en": "The taxable event and the base",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الواقعة المنشأة هي بيع السلعة أو أداء الخدمة داخل الدولة، والاستيراد، وبعض الحالات الخاصة كالاستخدام الشخصي والتكليف العكسي. والوعاء هو الثمن زائد كل ما يُضاف إليه من مصاريف وعمولات وضرائب أخرى."
+    },
+    {
+     "type": "table",
+     "title": "ما يدخل الوعاء",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "يدخل الوعاء؟",
+       "ملاحظة"
+      ],
+      [
+       "ثمن البيع",
+       "نعم",
+       "الأساس"
+      ],
+      [
+       "مصاريف النقل والتأمين",
+       "نعم إن كانت جزءًا من الثمن",
+       "تُقرأ من العقد"
+      ],
+      [
+       "الخصم التجاري",
+       "يُخصم إن كان معلنًا",
+       "يقلل الوعاء"
+      ],
+      [
+       "الضريبة على الجدول",
+       "نعم",
+       "جزء من الثمن"
+      ],
+      [
+       "عمولة الوسيط",
+       "نعم",
+       "من طبيعة التكلفة"
+      ],
+      [
+       "غرامة تأخير سداد",
+       "لا تدخل عادة",
+       "ليست مقابل بيع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الوعاء ليس «ما قبضته» فقط: هو كل مقابل للبيع. التقسيط أو التأجيل لا يغيّر الوعاء، بل توقيت الاستحقاق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The taxable event is the sale of goods or the supply of a service inside the country, importation, and certain special cases such as personal use and reverse charge. The base is the price plus everything added to it in expenses, commissions and other taxes."
+    },
+    {
+     "type": "table",
+     "title": "What enters the base",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "In the base?",
+       "Note"
+      ],
+      [
+       "Sale price",
+       "Yes",
+       "The foundation"
+      ],
+      [
+       "Freight and insurance",
+       "Yes when part of the price",
+       "Read from the contract"
+      ],
+      [
+       "Trade discount",
+       "Deducted when declared",
+       "Reduces the base"
+      ],
+      [
+       "Schedule tax",
+       "Yes",
+       "Part of the price"
+      ],
+      [
+       "Broker commission",
+       "Yes",
+       "Part of the cost"
+      ],
+      [
+       "Late payment penalty",
+       "Generally no",
+       "Not consideration for a sale"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The base is every consideration for the sale, not only what was collected. Instalments do not change the base, only the timing."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإعفاءات والفرق بينها وبين عدم الخضوع",
+   "h_en": "Exemptions and the difference from out of scope",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاث حالات تبدو متشابهة وتختلف في الأثر: عملية خاضعة للضريبة، وعملية معفاة، وعملية خارج نطاق الضريبة. والفارق العملي هو حق خصم ضريبة المدخلات."
+    },
+    {
+     "type": "table",
+     "title": "المقارنة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "الضريبة على المخرجات",
+       "خصم المدخلات"
+      ],
+      [
+       "خاضعة",
+       "تُفرض",
+       "يجوز خصمها"
+      ],
+      [
+       "معفاة",
+       "لا تُفرض",
+       "لا يجوز خصمها عادة"
+      ],
+      [
+       "خارج النطاق",
+       "لا تُفرض",
+       "لا خصم لأنها ليست نشاطًا خاضعًا"
+      ],
+      [
+       "مصدرة",
+       "تُعامل معاملة خاصة",
+       "بحسب نص القانون"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والإعفاء يخص سلعًا أو خدمات أو جهات. والمعفى من الضريبة قد يكون ممنوعًا من الخصم، ولهذا يُفضّل الممول في كثير من الحالات أن يكون خاضعًا لا معفى، لأن الإعفاء يقطع سلسلة الخصم."
+    },
+    {
+     "type": "note",
+     "t": "الخطأ الشائع: اعتبار الإعفاء ميزة دائمًا. الإعفاء يخفض السعر ويقطع الخصم، فحسابه يختلف بحسب موقع الممول في السلسلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three cases look alike and differ in effect: a taxable supply, an exempt supply, and a supply outside the scope. The practical difference is the right to deduct input tax."
+    },
+    {
+     "type": "table",
+     "title": "The comparison",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Output tax",
+       "Input deduction"
+      ],
+      [
+       "Taxable",
+       "Charged",
+       "May be deducted"
+      ],
+      [
+       "Exempt",
+       "Not charged",
+       "Generally not deductible"
+      ],
+      [
+       "Out of scope",
+       "Not charged",
+       "No deduction, it is not a taxable activity"
+      ],
+      [
+       "Exported",
+       "Special treatment",
+       "Per the law text"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "An exemption attaches to goods, services or entities. An exempt taxpayer may be barred from deduction, so being taxable is often better, because exemption breaks the deduction chain."
+    },
+    {
+     "type": "note",
+     "t": "The common error is treating an exemption as always a benefit. It lowers the price and cuts the deduction, so the effect depends on the position in the chain."
+    }
+   ]
+  },
+  {
+   "h_ar": "الخصم والرد والتسوية",
+   "h_en": "Deduction, refund and adjustment",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة مفاهيم متجاورة: الخصم (طرح ضريبة المدخلات من المستحقة)، والرد (استعادة رصيد دائن نقدًا)، والتسوية (تصحيح ضريبة سُجلت خطأً أو تغيّر استخدام مدخلاتها)."
+    },
+    {
+     "type": "calc",
+     "title": "مثال توضيحي بمعدل افتراضي ١٤٪",
+     "lines": [
+      [
+       "مبيعات ١٠٠ ألف + ضريبة مخرجات ١٤ ألفًا",
+       "مخرجات"
+      ],
+      [
+       "مشتريات ٦٠ ألفًا + ضريبة مدخلات ٨٤٠٠",
+       "مدخلات"
+      ],
+      [
+       "المستحق = ١٤٠٠٠ − ٨٤٠٠ = ٥٦٠٠",
+       "تسوية"
+      ],
+      [
+       "لو زادت المدخلات عن المخرجات: رصيد دائن يُرحّل أو يُرد بحسب النص",
+       "رصيد دائن"
+      ],
+      [
+       "المعدل الفعلي يُقرأ من القانون لا من الذاكرة",
+       "تنبيه"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وشروط الخصم: أن تكون المدخلات لنشاط خاضع، وأن تكون الضريبة مسجلة في فاتورة صحيحة، وأن تكون المسجلات مطابقة. وفاتورة بلا بيانات صحيحة لا تعطي حق خصم."
+    },
+    {
+     "type": "note",
+     "t": "الخصم ليس تلقائيًا: هو حق مشروط بالفاتورة والنشاط والتسجيل. والفاتورة الصورية أو الناقصة تُسقط الحق وتفتح باب التقدير."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three neighbouring concepts: the deduction, subtracting input tax from the amount due; the refund, recovering a credit balance in cash; and the adjustment, correcting tax recorded wrongly or inputs whose use changed."
+    },
+    {
+     "type": "calc",
+     "title": "An illustrative example at an assumed 14%",
+     "lines": [
+      [
+       "Sales 100k plus output tax of 14k",
+       "Output"
+      ],
+      [
+       "Purchases 60k plus input tax of 8,400",
+       "Input"
+      ],
+      [
+       "Due = 14,000 - 8,400 = 5,600",
+       "Settlement"
+      ],
+      [
+       "If inputs exceed outputs, a credit balance carries forward or is refunded per the text",
+       "Credit"
+      ],
+      [
+       "The actual rate is read from the law, never from memory",
+       "Caution"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Deduction conditions: the inputs serve a taxable activity, the tax is recorded on a valid invoice, and the records agree. An invoice without correct details gives no right to deduct."
+    },
+    {
+     "type": "note",
+     "t": "Deduction is not automatic: it is conditional on the invoice, the activity and registration."
+    }
+   ]
+  },
+  {
+   "h_ar": "التكليف العكسي والمناطق الحرة والخدمات",
+   "h_en": "Reverse charge, free zones and services",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التكليف العكسي ينقل عبء الإقرار والسداد من البائع الأجنبي إلى المتلقي المحلي، فيُحسب المستحق على المتلقي ويُخصم في الوقت نفسه إن كان نشاطه خاضعًا."
+    },
+    {
+     "type": "table",
+     "title": "حالات خاصة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "المعالجة العامة",
+       "ملاحظة"
+      ],
+      [
+       "خدمة من غير مقيم",
+       "تكليف عكسي",
+       "المتلقي يُقر ويخصم"
+      ],
+      [
+       "المناطق الحرة",
+       "معاملة خاصة داخل وخارج",
+       "تُقرأ من النص"
+      ],
+      [
+       "الخدمات الإلكترونية",
+       "خاضعة بقواعد خاصة",
+       "تسجيل وربط"
+      ],
+      [
+       "الإعلان",
+       "له معاملة خاصة",
+       "استُبدل بالضريبة في بعض الحالات"
+      ],
+      [
+       "الإيجار",
+       "خاضع بقواعد خاصة",
+       "يُحدد النشاط"
+      ],
+      [
+       "العلامة التجارية",
+       "خاضع",
+       "استخدام الأصل غير الملموس"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "في التكليف العكسي قد يكون الأثر صفريًا نقديًا (تقر وتخصم) لكن الإقرار واجب. عدم الإقرار مخالفة ولو لم يُدفع مبلغ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Reverse charge moves the reporting and payment burden from the foreign supplier to the local recipient, who computes the tax due and deducts it at the same time where the activity is taxable."
+    },
+    {
+     "type": "table",
+     "title": "Special cases",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "General treatment",
+       "Note"
+      ],
+      [
+       "Service from a non-resident",
+       "Reverse charge",
+       "The recipient reports and deducts"
+      ],
+      [
+       "Free zones",
+       "Special treatment inside and outside",
+       "Read from the text"
+      ],
+      [
+       "Electronic services",
+       "Special rules",
+       "Registration and linkage"
+      ],
+      [
+       "Advertising",
+       "Its own treatment",
+       "Replaced by VAT in some cases"
+      ],
+      [
+       "Rent",
+       "Special rules",
+       "The activity decides"
+      ],
+      [
+       "Trademark",
+       "Taxable",
+       "Use of an intangible"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Under reverse charge the cash effect may be nil, report and deduct, but the filing is still due. Not filing is a breach even with no payment."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الوعاء = الثمن + المصاريف والعمولات والضرائب الداخلة",
+       "وعاء"
+      ],
+      [
+       "ضريبة المخرجات = الوعاء × المعدل",
+       "مخرجات"
+      ],
+      [
+       "المستحق = ضريبة المخرجات − ضريبة المدخلات القابلة للخصم",
+       "تسوية"
+      ],
+      [
+       "الرصيد الدائن = المدخلات − المخرجات عند زيادتها",
+       "رصيد"
+      ],
+      [
+       "الضريبة على الاستيراد = (القيمة الجمركية + الرسوم) × المعدل",
+       "استيراد"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الخصم مشروط بفاتورة صحيحة ونشاط خاضع",
+       "قاعدة"
+      ],
+      [
+       "الإعفاء ليس ميزة دائمًا",
+       "قاعدة"
+      ],
+      [
+       "المعدل من نص القانون لا من الذاكرة",
+       "قاعدة"
+      ],
+      [
+       "التكليف العكسي يوجب الإقرار ولو كان الأثر صفريًا",
+       "قاعدة"
+      ],
+      [
+       "الوعاء كل مقابل للبيع",
+       "قاعدة"
+      ],
+      [
+       "الرصيد الدائن يُرحّل أو يُرد بحسب النص",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس معادلات وست قواعد. وأكثر ما يُسأل: حساب المستحق، وشروط الخصم، والفرق بين الإعفاء وعدم الخضوع."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Base = price + expenses, commissions and included taxes",
+       "Base"
+      ],
+      [
+       "Output tax = base x rate",
+       "Output"
+      ],
+      [
+       "Due = output tax - deductible input tax",
+       "Settlement"
+      ],
+      [
+       "Credit balance = inputs above outputs",
+       "Credit"
+      ],
+      [
+       "Import tax = (customs value + duties) x rate",
+       "Import"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Deduction needs a valid invoice and a taxable activity",
+       "Rule"
+      ],
+      [
+       "An exemption is not always a benefit",
+       "Rule"
+      ],
+      [
+       "The rate comes from the law text, not memory",
+       "Rule"
+      ],
+      [
+       "Reverse charge requires filing even with a nil effect",
+       "Rule"
+      ],
+      [
+       "The base is every consideration for the sale",
+       "Rule"
+      ],
+      [
+       "A credit balance carries forward or is refunded per the text",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five formulas and six rules, and the questions turn on the amount due, the deduction conditions and the exemption distinction."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الضرائب: ضريبة القيمة المضافة وضريبة الجدول",
+  "sub": "المستوى المتوسط · مادة الضرائب — الواقعة المنشأة والوعاء، والإعفاء وعدم الخضوع، والخصم والرد والتسوية، والتكليف العكسي والمناطق الحرة والخدمات الإلكترونية والإعلان والعلامة التجارية (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "الواقعة",
+    "kids": [
+     "بيع",
+     "خدمة",
+     "استيراد",
+     "استخدام شخصي"
+    ]
+   },
+   {
+    "t": "الوعاء",
+    "kids": [
+     "الثمن",
+     "المصاريف",
+     "الخصم التجاري"
+    ]
+   },
+   {
+    "t": "الإعفاء",
+    "kids": [
+     "سلع",
+     "جهات",
+     "تصدير",
+     "عدم خضوع"
+    ]
+   },
+   {
+    "t": "التسوية",
+    "kids": [
+     "خصم",
+     "رد",
+     "تسوية",
+     "تكليف عكسي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المستحق في ضريبة القيمة المضافة =",
+    "opts": [
+     "المخرجات − المدخلات القابلة للخصم",
+     "المخرجات فقط",
+     "المبيعات × المعدل",
+     "المدخلات − المخرجات"
+    ],
+    "a": 0,
+    "why": "الضريبة على القيمة المضافة بالفرق."
+   },
+   {
+    "q": "مبيعات ١٠٠ ألف بمعدل ١٤٪ ومشتريات ٦٠ ألفًا بضريبة ٨٤٠٠. المستحق:",
+    "opts": [
+     "٥٦٠٠",
+     "١٤٠٠٠",
+     "٨٤٠٠",
+     "٢٢٤٠٠"
+    ],
+    "a": 0,
+    "why": "١٤٠٠٠ − ٨٤٠٠ = ٥٦٠٠."
+   },
+   {
+    "q": "الخصم مشروط بـ:",
+    "opts": [
+     "فاتورة صحيحة ونشاط خاضع",
+     "مجرد الشراء",
+     "نية التصدير",
+     "موافقة المورد"
+    ],
+    "a": 0,
+    "why": "الفاتورة والنشاط شرطان."
+   },
+   {
+    "q": "العملية المعفاة:",
+    "opts": [
+     "لا تُفرض عليها ولا يُخصم مدخلاتها عادة",
+     "تُفرض ويُخصم",
+     "لا تُفرض ويُخصم",
+     "تُعامل كخاضعة"
+    ],
+    "a": 0,
+    "why": "الإعفاء يقطع سلسلة الخصم."
+   },
+   {
+    "q": "الإعفاء دائمًا ميزة:",
+    "opts": [
+     "خطأ، قد يقطع الخصم",
+     "صحيح دائمًا",
+     "صحيح في التصدير فقط",
+     "لا علاقة له بالخصم"
+    ],
+    "a": 0,
+    "why": "الأثر يعتمد على موقع الممول في السلسلة."
+   },
+   {
+    "q": "التكليف العكسي:",
+    "opts": [
+     "ينقل الإقرار للمتلقي المحلي",
+     "يعفي العملية",
+     "يُفرض على المستورد فقط",
+     "يلغي الضريبة"
+    ],
+    "a": 0,
+    "why": "المتلقي يُقر ويخصم."
+   },
+   {
+    "q": "وعاء الضريبة يشمل:",
+    "opts": [
+     "الثمن والمصاريف والعمولات",
+     "الثمن فقط",
+     "ما حُصّل فقط",
+     "الربح"
+    ],
+    "a": 0,
+    "why": "كل مقابل للبيع."
+   },
+   {
+    "q": "رصيد دائن يعني:",
+    "opts": [
+     "المدخلات أكبر من المخرجات",
+     "المخرجات أكبر",
+     "لا ضريبة",
+     "خطأ في الإقرار"
+    ],
+    "a": 0,
+    "why": "يُرحّل أو يُرد بحسب النص."
+   }
+  ]
+ },
+ "en": {
+  "title": "Taxation: value added tax and the schedule tax",
+  "sub": "Intermediate level, taxation - the taxable event and the base, exemption against out of scope, deduction, refund and adjustment, reverse charge, free zones, electronic services, advertising and trademarks (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "The event",
+    "kids": [
+     "Sale",
+     "Service",
+     "Import",
+     "Personal use"
+    ]
+   },
+   {
+    "t": "The base",
+    "kids": [
+     "Price",
+     "Expenses",
+     "Trade discount"
+    ]
+   },
+   {
+    "t": "Exemption",
+    "kids": [
+     "Goods",
+     "Entities",
+     "Export",
+     "Out of scope"
+    ]
+   },
+   {
+    "t": "Settlement",
+    "kids": [
+     "Deduction",
+     "Refund",
+     "Adjustment",
+     "Reverse charge"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "VAT due equals:",
+    "opts": [
+     "outputs less deductible inputs",
+     "outputs only",
+     "sales x rate",
+     "inputs less outputs"
+    ],
+    "a": 0,
+    "why": "VAT is charged on the value added."
+   },
+   {
+    "q": "Sales 100k at 14% and purchases of 60k with 8,400 of tax. The amount due:",
+    "opts": [
+     "5,600",
+     "14,000",
+     "8,400",
+     "22,400"
+    ],
+    "a": 0,
+    "why": "14,000 - 8,400 = 5,600."
+   },
+   {
+    "q": "Deduction requires:",
+    "opts": [
+     "a valid invoice and a taxable activity",
+     "merely buying",
+     "an export intention",
+     "the supplier approval"
+    ],
+    "a": 0,
+    "why": "Both conditions are needed."
+   },
+   {
+    "q": "An exempt supply:",
+    "opts": [
+     "is not charged and its input tax is generally not deductible",
+     "is charged and deducted",
+     "is not charged but deducted",
+     "is treated as taxable"
+    ],
+    "a": 0,
+    "why": "Exemption breaks the deduction chain."
+   },
+   {
+    "q": "An exemption is always a benefit:",
+    "opts": [
+     "false, it can cut the deduction",
+     "true always",
+     "true only for exports",
+     "it does not affect deduction"
+    ],
+    "a": 0,
+    "why": "The effect depends on the position in the chain."
+   },
+   {
+    "q": "Reverse charge:",
+    "opts": [
+     "moves the reporting to the local recipient",
+     "exempts the transaction",
+     "applies only to importers",
+     "cancels the tax"
+    ],
+    "a": 0,
+    "why": "The recipient reports and deducts."
+   },
+   {
+    "q": "The VAT base includes:",
+    "opts": [
+     "price, expenses and commissions",
+     "the price only",
+     "only what was collected",
+     "the profit"
+    ],
+    "a": 0,
+    "why": "Every consideration for the sale."
+   },
+   {
+    "q": "A credit balance means:",
+    "opts": [
+     "inputs exceed outputs",
+     "outputs exceed inputs",
+     "no tax",
+     "a filing error"
+    ],
+    "a": 0,
+    "why": "It carries forward or is refunded per the text."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة الضرائب: الضريبة على القيمة المضافة وفق أحكام القانون ٦٧ لسنة ٢٠١٦ وتعديلاته (التعريفات، والواقعة المنشأة، والوعاء، والإعفاءات، والخصم والرد والتسوية، والإقرار الشهري، والتكليف العكسي، وضريبة الجدول، والمناطق الحرة، وخدمات الإعلان والإلكترونية والإيجار والعلامة التجارية). جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf — والمعدلات والقوائم الرسمية تُقرأ من نص القانون، والأرقام هنا توضيحية.",
+ "source_en": "Official ESAA syllabus, intermediate level, taxation: VAT under law 67 of 2016 and its amendments (definitions, the taxable event, the base, exemptions, deduction, refund and adjustment, the monthly return, reverse charge, the schedule tax, free zones, and advertising, electronic, rental and trademark services). Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf - official rates and lists are read from the law text; the figures here are illustrative."
+}
