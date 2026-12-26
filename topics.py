@@ -20,7 +20,10 @@ PARTS = [
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
      ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions'),
      ('es1-15','التكاليف: طرق التكاليف — المراحل والأوامر والمقاولات والمشتركة','Costing methods: process, job order, contracts and joint products'),
-     ('es1-16','التكاليف: التكاليف المعيارية والانحرافات والموازنات','Standard costing, variances and budgets')
+     ('es1-16','التكاليف: التكاليف المعيارية والانحرافات والموازنات','Standard costing, variances and budgets'),
+     ('es1-17','التكاليف: تحليل التعادل ومفاهيم التكلفة للقرارات','Break-even analysis and cost concepts for decisions'),
+     ('es1-18','التكاليف: محاسبة المسؤولية وأسعار التحويل','Responsibility accounting and transfer pricing'),
+     ('es1-19','التكاليف: التنبؤ بالفشل المالي والاقتصادي','Predicting financial failure')
    ]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
      ('es1-04','الضرائب: الوعاء والالتزام','Taxation: base and compliance')]},

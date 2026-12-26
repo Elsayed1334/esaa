@@ -1,0 +1,997 @@
+{
+ "slug": "es1-19",
+ "crumb_ar": "المستوى المتوسط · محاسبة التكاليف والمحاسبة الإدارية",
+ "crumb_en": "Intermediate level · Cost and management accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مراحل الفشل ومؤشراته",
+   "The stages of failure and their indicators"
+  ],
+  [
+   "النسب المنبهة",
+   "The warning ratios"
+  ],
+  [
+   "نموذج التمان للدرجة المجمعة",
+   "The Altman composite score"
+  ],
+  [
+   "وسائل العلاج والإنقاذ",
+   "Treatment and rescue"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفشل المالي ليس حدثًا مفاجئًا بل مسار: تبدأ المؤشرات في التدهور سنوات قبل التوقف عن السداد. ومهمة التحليل قراءة المؤشرات في مرحلتها الأولى لا بعد الإفلاس."
+    },
+    {
+     "type": "p",
+     "t": "والأدوات ثلاث: مؤشرات المراحل، والنسب المالية المنبهة، ونماذج الدرجة المجمعة التي تحوّل عدة نسب إلى رقم واحد بمقارنة مع حدود مرجعية."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: الرقم الواحد لا يُثبت فشلًا ولا يُنفي، والنموذج يُقرأ مع اتجاه النسب عبر السنوات ومع ظروف النشاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financial failure is not a sudden event but a path: indicators deteriorate for years before payment stops. The analyst job is to read them in the first stage, not after bankruptcy."
+    },
+    {
+     "type": "p",
+     "t": "Three tools are used: the stages, the warning ratios, and the composite scoring models that turn several ratios into one number compared with reference boundaries."
+    },
+    {
+     "type": "note",
+     "t": "The rule: one number proves neither failure nor safety, and a model is read with the trend over years and the business conditions."
+    }
+   ]
+  },
+  {
+   "h_ar": "مراحل الفشل ومؤشراته",
+   "h_en": "The stages of failure and their indicators",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أربع مراحل متتابعة: مرحلة كامنة يظهر فيها ضعف الإدارة والربحية، ثم نقص السيولة، ثم العجز عن الوفاء بالالتزامات، ثم الإفلاس القانوني. والانتقال بينها ليس حتميًا لكنه متوقع بلا تدخل."
+    },
+    {
+     "type": "table",
+     "title": "المراحل",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "المؤشر",
+       "التدخل الممكن"
+      ],
+      [
+       "كامنة",
+       "تراجع الحصة والربحية وزيادة المديونية",
+       "إعادة هيكلة إدارية"
+      ],
+      [
+       "نقص سيولة",
+       "تأخر التحصيل والاعتماد على قروض قصيرة",
+       "إدارة رأس المال العامل"
+      ],
+      [
+       "عجز",
+       "التدفق لا يغطي الالتزامات",
+       "تفاوض مع الدائنين"
+      ],
+      [
+       "إفلاس",
+       "توقف السداد",
+       "إجراءات قانونية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المؤشر الأخطر ليس المديونية وحدها بل سرعة تدهور التدفق النقدي التشغيلي: شركة مدينة لكنها مولّدة للنقد تبقى، وشركة قليلة الدين بلا نقد تسقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Four stages follow: a latent stage of weak management and profitability, then a liquidity shortage, then inability to meet obligations, then legal bankruptcy."
+    },
+    {
+     "type": "table",
+     "title": "The stages",
+     "head": "",
+     "rows": [
+      [
+       "Stage",
+       "Indicator",
+       "Possible intervention"
+      ],
+      [
+       "Latent",
+       "Falling share and profit, rising debt",
+       "Management restructuring"
+      ],
+      [
+       "Liquidity",
+       "Slow collection and short debt",
+       "Working capital management"
+      ],
+      [
+       "Default",
+       "Cash flow below obligations",
+       "Negotiation with creditors"
+      ],
+      [
+       "Bankruptcy",
+       "Payment stops",
+       "Legal process"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The sharpest indicator is not debt alone but the speed of decline in operating cash flow."
+    }
+   ]
+  },
+  {
+   "h_ar": "النسب المنبهة",
+   "h_en": "The warning ratios",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أربع عائلات من النسب تكشف المسار: السيولة، والمديونية، والربحية، والنشاط."
+    },
+    {
+     "type": "table",
+     "title": "النسب ومؤشراتها",
+     "head": "",
+     "rows": [
+      [
+       "النسبة",
+       "المعادلة",
+       "الاتجاه المنذر"
+      ],
+      [
+       "التداول",
+       "المتداولة ÷ الالتزامات المتداولة",
+       "أقل من ١"
+      ],
+      [
+       "النقدية السريعة",
+       "(المتداول − المخزون) ÷ الالتزامات المتداولة",
+       "انخفاض حاد"
+      ],
+      [
+       "المديونية",
+       "إجمالي الالتزامات ÷ إجمالي الأصول",
+       "ارتفاع مستمر"
+      ],
+      [
+       "تغطية الفائدة",
+       "الربح قبل الفائدة والضريبة ÷ الفائدة",
+       "أقل من ١٫٥"
+      ],
+      [
+       "العائد على الأصول",
+       "صافي الربح ÷ إجمالي الأصول",
+       "تراجع لثلاث سنوات"
+      ],
+      [
+       "دوران المخزون",
+       "تكلفة المبيعات ÷ متوسط المخزون",
+       "تباطؤ مستمر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التحليل الحقيقي هو الاتجاه: نسبة تداول ١٫٢ وهي تهبط من ٢ خلال ثلاث سنوات أخطر من نسبة ١٫١ ثابتة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Four families of ratios reveal the path: liquidity, leverage, profitability and activity."
+    },
+    {
+     "type": "table",
+     "title": "The ratios and their signals",
+     "head": "",
+     "rows": [
+      [
+       "Ratio",
+       "Formula",
+       "Warning direction"
+      ],
+      [
+       "Current",
+       "current assets / current liabilities",
+       "below 1"
+      ],
+      [
+       "Quick",
+       "(current - inventory) / current liabilities",
+       "a sharp fall"
+      ],
+      [
+       "Leverage",
+       "total liabilities / total assets",
+       "a steady rise"
+      ],
+      [
+       "Interest cover",
+       "EBIT / interest",
+       "below 1.5"
+      ],
+      [
+       "Return on assets",
+       "net profit / total assets",
+       "three years of decline"
+      ],
+      [
+       "Inventory turnover",
+       "cost of sales / average inventory",
+       "persistent slowing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The real analysis is the trend: a current ratio of 1.2 falling from 2 is worse than a steady 1.1."
+    }
+   ]
+  },
+  {
+   "h_ar": "نموذج التمان للدرجة المجمعة",
+   "h_en": "The Altman composite score",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نموذج التمان يجمع خمس نسب بأوزان إلى درجة واحدة: رأس المال العامل إلى الأصول، والأرباح المحتجزة إلى الأصول، والربح قبل الفائدة والضريبة إلى الأصول، والقيمة السوقية لحقوق الملكية إلى القيمة الدفترية للالتزامات، والمبيعات إلى الأصول."
+    },
+    {
+     "type": "calc",
+     "title": "الصيغة كما نُشرت في النموذج الأصلي",
+     "lines": [
+      [
+       "الدرجة = (١٫٢ × س١) + (١٫٤ × س٢) + (٣٫٣ × س٣) + (٠٫٦ × س٤) + (١٫٠ × س٥)",
+       "Z"
+      ],
+      [
+       "س١ = رأس المال العامل ÷ إجمالي الأصول",
+       "X1"
+      ],
+      [
+       "س٢ = الأرباح المحتجزة ÷ إجمالي الأصول",
+       "X2"
+      ],
+      [
+       "س٣ = الربح قبل الفائدة والضريبة ÷ إجمالي الأصول",
+       "X3"
+      ],
+      [
+       "س٤ = القيمة السوقية لحقوق الملكية ÷ القيمة الدفترية للالتزامات",
+       "X4"
+      ],
+      [
+       "س٥ = المبيعات ÷ إجمالي الأصول",
+       "X5"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: أصول ١٠٠٠، رأس مال عامل ٢٠٠، أرباح محتجزة ١٠٠، ربح قبل الفائدة ١٢٠، حقوق سوقية ٦٠٠، التزامات ٤٠٠، مبيعات ١٥٠٠",
+     "lines": [
+      [
+       "س١ = ٠٫٢٠ × ١٫٢ = ٠٫٢٤",
+       "سيولة"
+      ],
+      [
+       "س٢ = ٠٫١٠ × ١٫٤ = ٠٫١٤",
+       "أرباح محتجزة"
+      ],
+      [
+       "س٣ = ٠٫١٢ × ٣٫٣ = ٠٫٣٩٦",
+       "ربحية"
+      ],
+      [
+       "س٤ = ١٫٥ × ٠٫٦ = ٠٫٩٠",
+       "سوقية"
+      ],
+      [
+       "س٥ = ١٫٥ × ١٫٠ = ١٫٥٠",
+       "نشاط"
+      ],
+      [
+       "الدرجة = ٣٫١٧٦ → أعلى من ٢٫٩٩ فهي في المنطقة الآمنة",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "المناطق",
+     "head": "",
+     "rows": [
+      [
+       "الدرجة",
+       "المنطقة",
+       "القراءة"
+      ],
+      [
+       "أعلى من ٢٫٩٩",
+       "آمنة",
+       "احتمال فشل منخفض"
+      ],
+      [
+       "بين ١٫٨١ و٢٫٩٩",
+       "رمادية",
+       "تُقرأ مع الاتجاه والعوامل النوعية"
+      ],
+      [
+       "أقل من ١٫٨١",
+       "تعثر",
+       "احتمال فشل مرتفع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "النموذج بُني أصلًا على شركات صناعية أمريكية صغيرة في الستينيات، فحدوده معروفة: قطاع مختلف أو حجم مختلف أو اقتصاد مختلف يحتاج إعادة معايرة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The Altman model combines five ratios with weights into one score: working capital to assets, retained earnings to assets, EBIT to assets, market value of equity to book liabilities, and sales to assets."
+    },
+    {
+     "type": "calc",
+     "title": "The formula as published in the original model",
+     "lines": [
+      [
+       "Z = (1.2 x X1) + (1.4 x X2) + (3.3 x X3) + (0.6 x X4) + (1.0 x X5)",
+       "Z"
+      ],
+      [
+       "X1 = working capital / total assets",
+       "X1"
+      ],
+      [
+       "X2 = retained earnings / total assets",
+       "X2"
+      ],
+      [
+       "X3 = EBIT / total assets",
+       "X3"
+      ],
+      [
+       "X4 = market value of equity / book value of liabilities",
+       "X4"
+      ],
+      [
+       "X5 = sales / total assets",
+       "X5"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: assets 1,000, working capital 200, retained earnings 100, EBIT 120, market equity 600, liabilities 400, sales 1,500",
+     "lines": [
+      [
+       "X1 = 0.20 x 1.2 = 0.24",
+       "Liquidity"
+      ],
+      [
+       "X2 = 0.10 x 1.4 = 0.14",
+       "Retained"
+      ],
+      [
+       "X3 = 0.12 x 3.3 = 0.396",
+       "Profitability"
+      ],
+      [
+       "X4 = 1.5 x 0.6 = 0.90",
+       "Market"
+      ],
+      [
+       "X5 = 1.5 x 1.0 = 1.50",
+       "Activity"
+      ],
+      [
+       "Score = 3.176, above 2.99, so the safe zone",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The zones",
+     "head": "",
+     "rows": [
+      [
+       "Score",
+       "Zone",
+       "Reading"
+      ],
+      [
+       "above 2.99",
+       "safe",
+       "Low failure probability"
+      ],
+      [
+       "1.81 to 2.99",
+       "grey",
+       "Read with the trend and qualitative factors"
+      ],
+      [
+       "below 1.81",
+       "distress",
+       "High failure probability"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The model was built on small US manufacturing firms in the 1960s, so its limits are known."
+    }
+   ]
+  },
+  {
+   "h_ar": "وسائل العلاج والإنقاذ",
+   "h_en": "Treatment and rescue",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التدخل يبدأ مبكرًا: خفض التكاليف غير المنتجة، وتحصيل المستحقات، وإعادة جدولة الديون، وبيع أصول غير أساسية، وإعادة هيكلة النشاط. وكلما تأخر التدخل قلّت الخيارات وارتفعت التكلفة."
+    },
+    {
+     "type": "table",
+     "title": "الخيارات بحسب المرحلة",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "الخيار",
+       "ملاحظة"
+      ],
+      [
+       "كامنة",
+       "إعادة هيكلة إدارية وتشغيلية",
+       "الأرخص والأكثر فاعلية"
+      ],
+      [
+       "نقص سيولة",
+       "إدارة رأس المال العامل وتسهيلات",
+       "يحتاج انضباطًا نقديًا"
+      ],
+      [
+       "عجز",
+       "اتفاق مع الدائنين",
+       "يحتاج شفافية كاملة"
+      ],
+      [
+       "إفلاس",
+       "إجراءات قانونية",
+       "الخيار الأخير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإنقاذ لا يعني ضخ أموال فقط: شركة بلا مشكلة تشغيلية لا تحتاج أموالًا، وشركة بمشكلة تشغيلية لا يحلها المال."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Intervention starts early: cutting unproductive cost, collecting receivables, rescheduling debt, selling non-core assets and restructuring. The later it comes, the fewer the options."
+    },
+    {
+     "type": "table",
+     "title": "Options by stage",
+     "head": "",
+     "rows": [
+      [
+       "Stage",
+       "Option",
+       "Note"
+      ],
+      [
+       "Latent",
+       "Managerial and operating restructuring",
+       "Cheapest and most effective"
+      ],
+      [
+       "Liquidity",
+       "Working capital and facilities",
+       "Needs cash discipline"
+      ],
+      [
+       "Default",
+       "Agreement with creditors",
+       "Needs full transparency"
+      ],
+      [
+       "Bankruptcy",
+       "Legal process",
+       "The last resort"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rescue is not only money: a firm with no operating problem needs no money, and an operating problem is not fixed by money."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نسبة التداول = المتداولة ÷ الالتزامات المتداولة",
+       "سيولة"
+      ],
+      [
+       "النسبة السريعة = (المتداولة − المخزون) ÷ الالتزامات المتداولة",
+       "سيولة"
+      ],
+      [
+       "المديونية = إجمالي الالتزامات ÷ إجمالي الأصول",
+       "مديونية"
+      ],
+      [
+       "تغطية الفائدة = الربح قبل الفائدة والضريبة ÷ الفائدة",
+       "تغطية"
+      ],
+      [
+       "درجة التمان = ١٫٢ س١ + ١٫٤ س٢ + ٣٫٣ س٣ + ٠٫٦ س٤ + ١٫٠ س٥",
+       "نموذج"
+      ],
+      [
+       "المناطق: أعلى من ٢٫٩٩ آمنة، ١٫٨١–٢٫٩٩ رمادية، أقل من ١٫٨١ تعثر",
+       "حدود"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الاتجاه أهم من النسبة الواحدة",
+       "قاعدة"
+      ],
+      [
+       "التدفق التشغيلي هو المؤشر الأخطر",
+       "قاعدة"
+      ],
+      [
+       "النموذج يُقرأ مع ظروف النشاط",
+       "قاعدة"
+      ],
+      [
+       "نموذج التمان مبني على قطاع وزمن محددين",
+       "حد"
+      ],
+      [
+       "التدخل المبكر أرخص",
+       "قاعدة"
+      ],
+      [
+       "المال لا يحل مشكلة تشغيلية",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد. وأكثر ما يُسأل: حساب الدرجة وتفسير المناطق وترتيب النسب المنبهة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Current ratio = current assets / current liabilities",
+       "Liquidity"
+      ],
+      [
+       "Quick ratio = (current - inventory) / current liabilities",
+       "Liquidity"
+      ],
+      [
+       "Leverage = total liabilities / total assets",
+       "Leverage"
+      ],
+      [
+       "Interest cover = EBIT / interest",
+       "Cover"
+      ],
+      [
+       "Z = 1.2 X1 + 1.4 X2 + 3.3 X3 + 0.6 X4 + 1.0 X5",
+       "Model"
+      ],
+      [
+       "Zones: above 2.99 safe, 1.81 to 2.99 grey, below 1.81 distress",
+       "Boundaries"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The trend matters more than one ratio",
+       "Rule"
+      ],
+      [
+       "Operating cash flow is the sharpest signal",
+       "Rule"
+      ],
+      [
+       "The model is read with the business conditions",
+       "Rule"
+      ],
+      [
+       "Altman was built on a specific sector and period",
+       "Limit"
+      ],
+      [
+       "Early intervention is cheaper",
+       "Rule"
+      ],
+      [
+       "Money does not fix an operating problem",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules, and the questions turn on computing the score, reading the zones and ranking the warning ratios."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التكاليف: التنبؤ بالفشل المالي والاقتصادي",
+  "sub": "المستوى المتوسط · مادة محاسبة التكاليف والمحاسبة الإدارية — مراحل فشل المنشآت ومؤشراتها، والنسب المنبهة، ونموذج التمان للدرجة المجمعة وحدوده، ووسائل العلاج (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "المراحل",
+    "kids": [
+     "كامنة",
+     "نقص سيولة",
+     "عجز",
+     "إفلاس"
+    ]
+   },
+   {
+    "t": "النسب",
+    "kids": [
+     "سيولة",
+     "مديونية",
+     "ربحية",
+     "نشاط"
+    ]
+   },
+   {
+    "t": "النموذج",
+    "kids": [
+     "خمس نسب",
+     "الأوزان",
+     "المناطق",
+     "الحدود"
+    ]
+   },
+   {
+    "t": "العلاج",
+    "kids": [
+     "تشغيلي",
+     "مالي",
+     "تفاوض",
+     "قانوني"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "نسبة التداول ١٫٢ وهي تهبط من ٢ خلال ثلاث سنوات. القراءة:",
+    "opts": [
+     "اتجاه منذر رغم أن النسبة أعلى من ١",
+     "لا مشكلة",
+     "النسبة جيدة",
+     "تُهمل"
+    ],
+    "a": 0,
+    "why": "الاتجاه أهم من مستوى النسبة."
+   },
+   {
+    "q": "المؤشر الأخطر في مسار الفشل:",
+    "opts": [
+     "تدهور التدفق النقدي التشغيلي",
+     "ارتفاع المبيعات",
+     "انخفاض المخزون",
+     "زيادة رأس المال"
+    ],
+    "a": 0,
+    "why": "الشركة تسقط بالعجز النقدي لا بالدين وحده."
+   },
+   {
+    "q": "درجة التمان تُحسب من:",
+    "opts": [
+     "خمس نسب بأوزان",
+     "نسبتين",
+     "ثلاث نسب",
+     "سبع نسب"
+    ],
+    "a": 0,
+    "why": "خمس نسب كما في النموذج الأصلي."
+   },
+   {
+    "q": "أصول ١٠٠٠ ورأس مال عامل ٢٠٠. قيمة س١:",
+    "opts": [
+     "٠٫٢٠",
+     "٠٫١٠",
+     "٢٠٠",
+     "١٫٢"
+    ],
+    "a": 0,
+    "why": "٢٠٠ ÷ ١٠٠٠ = ٠٫٢٠."
+   },
+   {
+    "q": "والمساهمة في الدرجة من س١:",
+    "opts": [
+     "٠٫٢٤",
+     "٠٫٢٠",
+     "٠٫١٤",
+     "١٫٢"
+    ],
+    "a": 0,
+    "why": "٠٫٢٠ × ١٫٢ = ٠٫٢٤."
+   },
+   {
+    "q": "درجة ٢٫٢ تعني:",
+    "opts": [
+     "منطقة رمادية تُقرأ مع الاتجاه",
+     "آمنة",
+     "تعثر",
+     "إفلاس"
+    ],
+    "a": 0,
+    "why": "بين ١٫٨١ و٢٫٩٩."
+   },
+   {
+    "q": "درجة ١٫٥ تعني:",
+    "opts": [
+     "منطقة تعثر",
+     "آمنة",
+     "رمادية",
+     "لا معنى لها"
+    ],
+    "a": 0,
+    "why": "أقل من ١٫٨١."
+   },
+   {
+    "q": "من حدود نموذج التمان:",
+    "opts": [
+     "بُني على شركات صناعية أمريكية صغيرة في الستينيات",
+     "يصلح لكل القطاعات بلا تعديل",
+     "لا يعتمد على القوائم",
+     "يعطي نتيجة قطعية"
+    ],
+    "a": 0,
+    "why": "الحدود معروفة ويحتاج معايرة."
+   },
+   {
+    "q": "التدخل في المرحلة الكامنة:",
+    "opts": [
+     "إعادة هيكلة إدارية وتشغيلية",
+     "إجراءات قانونية",
+     "تصفية",
+     "ضخ أموال فقط"
+    ],
+    "a": 0,
+    "why": "الأرخص والأكثر فاعلية."
+   },
+   {
+    "q": "ضخ أموال في شركة بمشكلة تشغيلية:",
+    "opts": [
+     "لا يحل المشكلة",
+     "يحلها دائمًا",
+     "يؤجل الإفلاس للأبد",
+     "يعالج التكلفة"
+    ],
+    "a": 0,
+    "why": "المال لا يعالج خلل التشغيل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Predicting financial failure",
+  "sub": "Intermediate level, cost and management accounting - the stages of failure and their indicators, the warning ratios, the Altman composite score and its limits, and the treatment options (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Stages",
+    "kids": [
+     "Latent",
+     "Liquidity",
+     "Default",
+     "Bankruptcy"
+    ]
+   },
+   {
+    "t": "Ratios",
+    "kids": [
+     "Liquidity",
+     "Leverage",
+     "Profitability",
+     "Activity"
+    ]
+   },
+   {
+    "t": "The model",
+    "kids": [
+     "Five ratios",
+     "Weights",
+     "Zones",
+     "Limits"
+    ]
+   },
+   {
+    "t": "Treatment",
+    "kids": [
+     "Operating",
+     "Financial",
+     "Negotiation",
+     "Legal"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A current ratio of 1.2 falling from 2 over three years:",
+    "opts": [
+     "a warning trend even though it is above 1",
+     "no problem",
+     "a good ratio",
+     "irrelevant"
+    ],
+    "a": 0,
+    "why": "The trend matters more than the level."
+   },
+   {
+    "q": "The sharpest signal in the failure path:",
+    "opts": [
+     "declining operating cash flow",
+     "rising sales",
+     "falling inventory",
+     "raising capital"
+    ],
+    "a": 0,
+    "why": "Firms fall on cash shortage."
+   },
+   {
+    "q": "The Altman score is computed from:",
+    "opts": [
+     "five weighted ratios",
+     "two ratios",
+     "three ratios",
+     "seven ratios"
+    ],
+    "a": 0,
+    "why": "Five ratios as in the original model."
+   },
+   {
+    "q": "Assets 1,000 and working capital 200. X1:",
+    "opts": [
+     "0.20",
+     "0.10",
+     "200",
+     "1.2"
+    ],
+    "a": 0,
+    "why": "200 / 1,000 = 0.20."
+   },
+   {
+    "q": "Its contribution to the score:",
+    "opts": [
+     "0.24",
+     "0.20",
+     "0.14",
+     "1.2"
+    ],
+    "a": 0,
+    "why": "0.20 x 1.2 = 0.24."
+   },
+   {
+    "q": "A score of 2.2 means:",
+    "opts": [
+     "the grey zone, read with the trend",
+     "safe",
+     "distress",
+     "bankruptcy"
+    ],
+    "a": 0,
+    "why": "Between 1.81 and 2.99."
+   },
+   {
+    "q": "A score of 1.5 means:",
+    "opts": [
+     "the distress zone",
+     "safe",
+     "grey",
+     "meaningless"
+    ],
+    "a": 0,
+    "why": "Below 1.81."
+   },
+   {
+    "q": "A known limit of the Altman model:",
+    "opts": [
+     "built on small US manufacturing firms in the 1960s",
+     "valid for all sectors unchanged",
+     "independent of the statements",
+     "a certain result"
+    ],
+    "a": 0,
+    "why": "Known limits and recalibration needed."
+   },
+   {
+    "q": "Intervention at the latent stage:",
+    "opts": [
+     "managerial and operating restructuring",
+     "legal process",
+     "liquidation",
+     "injecting money only"
+    ],
+    "a": 0,
+    "why": "Cheapest and most effective."
+   },
+   {
+    "q": "Injecting money into a firm with an operating problem:",
+    "opts": [
+     "does not solve it",
+     "always solves it",
+     "defers bankruptcy forever",
+     "fixes the cost"
+    ],
+    "a": 0,
+    "why": "Money does not fix operations."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة محاسبة التكاليف والمحاسبة الإدارية: التنبؤ بالفشل المالي والاقتصادي للمنشآت (مراحل ومؤشرات الفشل، ونماذج قياس فشل المنشآت، ووسائل وطرق العلاج). جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf — وصيغة نموذج التمان كما نُشرت في Altman (1968), Financial Ratios, Discriminant Analysis and the Prediction of Corporate Bankruptcy, Journal of Finance 23(4). الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, cost and management accounting: predicting the financial and economic failure of entities (stages and indicators, failure measurement models, and remedies). Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf - and the Altman model as published in Altman (1968), Financial Ratios, Discriminant Analysis and the Prediction of Corporate Bankruptcy, Journal of Finance 23(4); explanations and examples are our own."
+}

@@ -1,0 +1,873 @@
+{
+ "slug": "es1-18",
+ "crumb_ar": "المستوى المتوسط · محاسبة التكاليف والمحاسبة الإدارية",
+ "crumb_en": "Intermediate level · Cost and management accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مراكز المسؤولية وأنواعها",
+   "Responsibility centres and their types"
+  ],
+  [
+   "العائد على الاستثمار والقيمة المضافة",
+   "Return on investment and residual income"
+  ],
+  [
+   "أسعار التحويل",
+   "Transfer pricing"
+  ],
+  [
+   "سلوك الإدارة ومخاطر المقاييس",
+   "Managerial behaviour and measurement risk"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محاسبة المسؤولية تربط الأداء بمن يملك القرار: كل قسم يُقاس بما يستطيع التحكم فيه، لا بما يقع خارج يده. وبلا هذا الربط يُحاسب الناس على ما لا يملكون."
+    },
+    {
+     "type": "p",
+     "t": "وأسعار التحويل هي السعر الذي يُقايض به قسم داخلي مع قسم آخر. وهي أخطر نقطة في هذا الفصل لأنها تحدد ربح كل قسم، وقد تدفع مديرًا إلى قرار يضر الشركة كلها وينفع قسمه."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: قياس الأداء يتبع المسؤولية، والسعر الداخلي يتبع المنفعة الكلية للشركة لا منفعة قسم واحد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Responsibility accounting ties performance to whoever holds the decision: each department is measured by what it controls, not by what lies outside its hand. Without that tie people are held to what they do not own."
+    },
+    {
+     "type": "p",
+     "t": "Transfer prices are the rate at which one internal division trades with another. They are the sharpest point in the chapter because they set each division profit and can push a manager into a decision that hurts the company while helping the division."
+    },
+    {
+     "type": "note",
+     "t": "The rule: measurement follows responsibility, and the internal price follows the company benefit rather than one division."
+    }
+   ]
+  },
+  {
+   "h_ar": "مراكز المسؤولية وأنواعها",
+   "h_en": "Responsibility centres and their types",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أربعة أنواع: مركز تكلفة يُقاس بالتكلفة مقابل الموازنة، ومركز إيراد يُقاس بالإيراد، ومركز ربح يُقاس بالربح، ومركز استثمار يُقاس بالعائد على رأس المال المستثمر."
+    },
+    {
+     "type": "table",
+     "title": "المركز ومقياسه",
+     "head": "",
+     "rows": [
+      [
+       "المركز",
+       "المسؤول عنه",
+       "المقياس المناسب"
+      ],
+      [
+       "تكلفة",
+       "التكلفة فقط",
+       "انحراف الموازنة والتكلفة للوحدة"
+      ],
+      [
+       "إيراد",
+       "الإيراد فقط",
+       "حجم الإيراد والمزيج"
+      ],
+      [
+       "ربح",
+       "الإيراد والتكلفة",
+       "هامش القسم والربح"
+      ],
+      [
+       "استثمار",
+       "الربح ورأس المال",
+       "العائد على الاستثمار والقيمة المضافة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والخطأ الشائع أن يُقاس مدير مركز تكلفة بالربح، أو مدير مركز ربح برأس المال المستثمر. المقياس يجب أن يقع داخل نطاق سلطته، وإلا صار ظلمًا يُنتج سلوكًا دفاعيًا."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الاختيار: ما لا يستطيع المدير التأثير فيه لا يدخل مقياسه. وهذا يحمي المقياس من الظلم ويحمي الشركة من التبريرات."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Four types: a cost centre measured on cost against budget, a revenue centre on revenue, a profit centre on profit, and an investment centre on the return on invested capital."
+    },
+    {
+     "type": "table",
+     "title": "Centre and measure",
+     "head": "",
+     "rows": [
+      [
+       "Centre",
+       "Responsible for",
+       "Suitable measure"
+      ],
+      [
+       "Cost",
+       "Cost only",
+       "Budget variance and unit cost"
+      ],
+      [
+       "Revenue",
+       "Revenue only",
+       "Volume and mix"
+      ],
+      [
+       "Profit",
+       "Revenue and cost",
+       "Division margin and profit"
+      ],
+      [
+       "Investment",
+       "Profit and capital",
+       "Return on investment and value added"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The common error is measuring a cost centre manager on profit or a profit centre manager on invested capital. The measure must sit inside their authority, otherwise it becomes unfair and breeds defensive behaviour."
+    },
+    {
+     "type": "note",
+     "t": "The selection rule: what the manager cannot influence does not enter their measure."
+    }
+   ]
+  },
+  {
+   "h_ar": "العائد على الاستثمار والقيمة المضافة",
+   "h_en": "Return on investment and residual income",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العائد على الاستثمار = الربح التشغيلي ÷ رأس المال المستثمر. وهو مقياس مفهوم لكنه يدفع المدير إلى رفض مشروعات جيدة إذا خفضت متوسط العائد."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: قسم بربح تشغيلي ٢٠٠ ألف ورأس مال ١٠٠٠ ألف",
+     "lines": [
+      [
+       "العائد على الاستثمار = ٢٠٠ ÷ ١٠٠٠ = ٢٠٪",
+       "ROI"
+      ],
+      [
+       "تكلفة رأس المال ١٠٪ → الدخل المتبقي = ٢٠٠ − (١٠٪ × ١٠٠٠) = ١٠٠ ألف",
+       "RI"
+      ],
+      [
+       "مشروع جديد بربح ٣٠ ألفًا ورأس مال ٢٠٠ ألف: عائده ١٥٪",
+       "مقارنة"
+      ],
+      [
+       "يقبله الدخل المتبقي (٣٠ > ٢٠) ويرفضه العائد (١٥٪ < ٢٠٪)",
+       "تعارض"
+      ],
+      [
+       "الحل: تقييم المشروع بمعيار الشركة لا بمتوسط القسم",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والدخل المتبقي يحل مشكلة الرفض لأنه يقارن الربح الزائد بتكلفة رأس المال، لكنه لا يقارن بين أقسام مختلفة الحجم. ولهذا تُستخدم المقاييس معًا لا واحدًا."
+    },
+    {
+     "type": "note",
+     "t": "تعارض ROI مع مصلحة الشركة حالة كلاسيكية في الامتحان: المشروع مربح للشركة ومُخفض لمتوسط القسم. الإجابة: يُقبل بمعيار الشركة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Return on investment is operating income divided by invested capital. It is easy to read but pushes a manager to reject good projects when they lower the division average."
+    },
+    {
+     "type": "calc",
+     "title": "Example: a division with income of 200k and capital of 1,000k",
+     "lines": [
+      [
+       "Return on investment = 200 / 1,000 = 20%",
+       "ROI"
+      ],
+      [
+       "Cost of capital 10%, so residual income = 200 - (10% x 1,000) = 100k",
+       "RI"
+      ],
+      [
+       "A new project with 30k income on 200k capital earns 15%",
+       "Comparison"
+      ],
+      [
+       "Residual income accepts it (30 above 20) while ROI rejects it (15% below 20%)",
+       "Conflict"
+      ],
+      [
+       "The answer: judge the project by the company hurdle, not the division average",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Residual income fixes the rejection problem by comparing profit above the capital charge, but it does not compare divisions of different size, so the measures are used together."
+    },
+    {
+     "type": "note",
+     "t": "The ROI conflict is a classic exam case: profitable for the company, dilutive for the division average. It is accepted on the company hurdle."
+    }
+   ]
+  },
+  {
+   "h_ar": "أسعار التحويل",
+   "h_en": "Transfer pricing",
+   "ar": [
+    {
+     "type": "p",
+     "t": "السعر الداخلي يُحدد بأحد أربعة أساليب: سعر السوق، أو التكلفة، أو التكلفة زائد هامش، أو التفاوض. والمدى المقبول يبدأ من التكلفة المتغيرة (أو المتغيرة زائد الفرصة البديلة) وينتهي بسعر السوق."
+    },
+    {
+     "type": "table",
+     "title": "الأساليب",
+     "head": "",
+     "rows": [
+      [
+       "الأسلوب",
+       "متى يُستخدم",
+       "أثره"
+      ],
+      [
+       "سعر السوق",
+       "يوجد سوق خارجي منافس",
+       "الأعدل عند وجود طاقة غير مستغلة"
+      ],
+      [
+       "التكلفة المتغيرة",
+       "طاقة غير مستغلة",
+       "جيد للشركة وسيئ لتقييم البائع"
+      ],
+      [
+       "التكلفة الكاملة زائد هامش",
+       "لا يوجد سعر سوق",
+       "قد يرفض المشتري"
+      ],
+      [
+       "التفاوضي",
+       "حرية إدارية",
+       "يحتاج مرجعًا سوقيًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة: إذا كانت طاقة البائع غير مستغلة، فالحد الأدنى للسعر هو التكلفة المتغيرة، لأن أي مساهمة أفضل من لا شيء. وإذا كانت الطاقة كاملة، فالحد الأدنى هو سعر السوق، لأن البيع الداخلي يحرم البائع من بيع خارجي."
+    },
+    {
+     "type": "note",
+     "t": "السعر الداخلي لا يغيّر ربح الشركة إجمالًا، بل يوزعه بين الأقسام. ولهذا يُحكم عليه بمنفعة الشركة أولًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The internal price is set by one of four methods: market price, cost, cost plus a margin, or negotiation. The acceptable range starts at variable cost, or variable plus opportunity cost, and ends at the market price."
+    },
+    {
+     "type": "table",
+     "title": "The methods",
+     "head": "",
+     "rows": [
+      [
+       "Method",
+       "When it is used",
+       "Effect"
+      ],
+      [
+       "Market price",
+       "A competing outside market exists",
+       "Fairest with idle capacity"
+      ],
+      [
+       "Variable cost",
+       "Idle capacity exists",
+       "Good for the company, poor for the seller measure"
+      ],
+      [
+       "Full cost plus margin",
+       "No market price",
+       "May be refused by the buyer"
+      ],
+      [
+       "Negotiated",
+       "Managerial freedom",
+       "Needs a market reference"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The rule: with idle capacity the floor is variable cost, because any contribution beats none. With full capacity the floor is the market price, because an internal sale costs the seller an outside one."
+    },
+    {
+     "type": "note",
+     "t": "The internal price does not change total company profit, it distributes it, so it is judged on the company benefit first."
+    }
+   ]
+  },
+  {
+   "h_ar": "سلوك الإدارة ومخاطر المقاييس",
+   "h_en": "Managerial behaviour and measurement risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "كل مقياس يُنتج سلوكًا، وقد يُنتج تحايلًا: تأجيل صيانة لتخفيض التكلفة، أو رفض مشروع جيد لحماية العائد، أو بيع أصول لتقليل رأس المال المستثمر. والمقياس الجيد يُوازن الربح والاستثمار والزمن."
+    },
+    {
+     "type": "table",
+     "title": "التحايل وعلاجه",
+     "head": "",
+     "rows": [
+      [
+       "السلوك",
+       "سببه",
+       "العلاج"
+      ],
+      [
+       "تأجيل الصيانة",
+       "مقياس تكلفة قصير الأجل",
+       "مؤشرات جودة وتشغيل"
+      ],
+      [
+       "رفض مشروع مربح",
+       "متوسط العائد",
+       "معيار الشركة للمشروعات"
+      ],
+      [
+       "بيع أصول منتجة",
+       "تقليل رأس المال",
+       "عائد مع مؤشر نمو"
+      ],
+      [
+       "تحميل تكاليف على قسم آخر",
+       "سعر تحويل مرن",
+       "قواعد تحويل واضحة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المقياس الواحد يُفسد السلوك. والحل ليس مقياسًا أفضل بل مجموعة مقاييس متوازنة (مالية وتشغيلية وزمنية)."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Every measure produces behaviour and can produce gaming: deferring maintenance to cut cost, rejecting a good project to protect the return, or selling assets to shrink capital. A good measure balances profit, investment and time."
+    },
+    {
+     "type": "table",
+     "title": "Gaming and its cure",
+     "head": "",
+     "rows": [
+      [
+       "Behaviour",
+       "Cause",
+       "Cure"
+      ],
+      [
+       "Deferred maintenance",
+       "A short-term cost measure",
+       "Quality and operating indicators"
+      ],
+      [
+       "Rejecting a profitable project",
+       "Average return",
+       "The company hurdle for projects"
+      ],
+      [
+       "Selling productive assets",
+       "Shrinking capital",
+       "Return with a growth indicator"
+      ],
+      [
+       "Loading cost on another unit",
+       "A loose transfer price",
+       "Clear transfer rules"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A single measure corrupts behaviour. The answer is a balanced set, financial and operating, not one better number."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "العائد على الاستثمار = الربح التشغيلي ÷ رأس المال المستثمر",
+       "ROI"
+      ],
+      [
+       "الدخل المتبقي = الربح التشغيلي − (تكلفة رأس المال × رأس المال)",
+       "RI"
+      ],
+      [
+       "هامش الربح × معدل دوران رأس المال = العائد على الاستثمار",
+       "تفكيك"
+      ],
+      [
+       "الحد الأدنى للسعر الداخلي (طاقة غير مستغلة) = التكلفة المتغيرة",
+       "تحويل"
+      ],
+      [
+       "الحد الأدنى (طاقة كاملة) = سعر السوق",
+       "تحويل"
+      ],
+      [
+       "السعر التفاوضي يقع بين الحد الأدنى وسعر السوق",
+       "مدى"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "المقياس يتبع المسؤولية لا الهيكل",
+       "قاعدة"
+      ],
+      [
+       "ROI يرفض مشروعات مربحة للشركة",
+       "تحذير"
+      ],
+      [
+       "السعر الداخلي لا يغيّر ربح الشركة",
+       "قاعدة"
+      ],
+      [
+       "الطاقة تحدد الحد الأدنى للسعر",
+       "قاعدة"
+      ],
+      [
+       "المقياس الواحد يُنتج تحايلًا",
+       "قاعدة"
+      ],
+      [
+       "المقاييس تُستخدم مجتمعة",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد. وأكثر ما يُسأل: تعارض ROI مع الشركة، ومدى السعر الداخلي بحسب الطاقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Return on investment = operating income / invested capital",
+       "ROI"
+      ],
+      [
+       "Residual income = operating income - (cost of capital x capital)",
+       "RI"
+      ],
+      [
+       "Margin x capital turnover = return on investment",
+       "Decomposition"
+      ],
+      [
+       "Floor price with idle capacity = variable cost",
+       "Transfer"
+      ],
+      [
+       "Floor price with full capacity = market price",
+       "Transfer"
+      ],
+      [
+       "A negotiated price lies between the floor and the market",
+       "Range"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "The measure follows responsibility, not structure",
+       "Rule"
+      ],
+      [
+       "ROI can reject projects profitable for the company",
+       "Warning"
+      ],
+      [
+       "The internal price does not change company profit",
+       "Rule"
+      ],
+      [
+       "Capacity sets the floor price",
+       "Rule"
+      ],
+      [
+       "A single measure invites gaming",
+       "Rule"
+      ],
+      [
+       "Measures are used as a set",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules, and the questions turn on the ROI conflict and the transfer price range by capacity."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التكاليف: محاسبة المسؤولية وأسعار التحويل",
+  "sub": "المستوى المتوسط · مادة محاسبة التكاليف والمحاسبة الإدارية — مراكز المسؤولية ومقاييسها، والعائد على الاستثمار والدخل المتبقي، وأسعار التحويل ومداها بحسب الطاقة، وسلوك الإدارة أمام المقاييس (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "المراكز",
+    "kids": [
+     "تكلفة",
+     "إيراد",
+     "ربح",
+     "استثمار"
+    ]
+   },
+   {
+    "t": "المقاييس",
+    "kids": [
+     "ROI",
+     "دخل متبقٍ",
+     "تفكيك"
+    ]
+   },
+   {
+    "t": "التحويل",
+    "kids": [
+     "سعر السوق",
+     "التكلفة",
+     "تفاوضي",
+     "المدى"
+    ]
+   },
+   {
+    "t": "السلوك",
+    "kids": [
+     "تحايل",
+     "مقاييس متوازنة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قسم بربح ٢٠٠ ألف ورأس مال ١٠٠٠ ألف. العائد على الاستثمار:",
+    "opts": [
+     "٢٠٪",
+     "١٠٪",
+     "٥٪",
+     "٢٥٪"
+    ],
+    "a": 0,
+    "why": "٢٠٠ ÷ ١٠٠٠ = ٢٠٪."
+   },
+   {
+    "q": "وتكلفة رأس المال ١٠٪. الدخل المتبقي:",
+    "opts": [
+     "١٠٠ ألف",
+     "٢٠٠ ألف",
+     "٥٠ ألف",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "٢٠٠ − ١٠٠ = ١٠٠ ألف."
+   },
+   {
+    "q": "مشروع عائده ١٥٪ ومتوسط القسم ٢٠٪ ومعدل الشركة ١٠٪. القرار السليم:",
+    "opts": [
+     "يُقبل بمعيار الشركة",
+     "يُرفض لأن العائد أقل من متوسط القسم",
+     "يُؤجل",
+     "يُحال للعميل"
+    ],
+    "a": 0,
+    "why": "المشروع مربح للشركة ويُقبل بمعيار الشركة لا بمتوسط القسم."
+   },
+   {
+    "q": "مركز تكلفة يُقاس بـ:",
+    "opts": [
+     "انحراف الموازنة",
+     "العائد على الاستثمار",
+     "هامش الربح",
+     "حجم الإيراد"
+    ],
+    "a": 0,
+    "why": "المسؤول عنه التكلفة فقط."
+   },
+   {
+    "q": "مركز استثمار يُقاس بـ:",
+    "opts": [
+     "العائد على رأس المال المستثمر",
+     "التكلفة فقط",
+     "الإيراد فقط",
+     "عدد الموظفين"
+    ],
+    "a": 0,
+    "why": "مسؤول عن الربح ورأس المال معًا."
+   },
+   {
+    "q": "طاقة البائع غير مستغلة. الحد الأدنى للسعر الداخلي:",
+    "opts": [
+     "التكلفة المتغيرة",
+     "سعر السوق",
+     "التكلفة الكاملة",
+     "السعر المفاوض"
+    ],
+    "a": 0,
+    "why": "أي مساهمة أفضل من لا شيء."
+   },
+   {
+    "q": "الطاقة كاملة. الحد الأدنى للسعر الداخلي:",
+    "opts": [
+     "سعر السوق",
+     "التكلفة المتغيرة",
+     "التكلفة الكاملة ناقص الهامش",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "البيع الداخلي يحرم البائع من بيع خارجي."
+   },
+   {
+    "q": "السعر الداخلي يؤثر على:",
+    "opts": [
+     "توزيع الربح بين الأقسام لا مجموعه",
+     "ربح الشركة كله",
+     "الإيراد الخارجي",
+     "الضرائب فقط"
+    ],
+    "a": 0,
+    "why": "معاملة داخلية تُلغى عند التوحيد."
+   },
+   {
+    "q": "تأجيل الصيانة لتخفيض التكلفة سلوك ناتج عن:",
+    "opts": [
+     "مقياس تكلفة قصير الأجل",
+     "سعر تحويل مرن",
+     "نقص العمالة",
+     "خطأ محاسبي"
+    ],
+    "a": 0,
+    "why": "المقياس الواحد يُنتج تحايلًا."
+   },
+   {
+    "q": "مقياس واحد للأداء:",
+    "opts": [
+     "يُنتج تحايلًا فالأفضل مجموعة متوازنة",
+     "هو الأفضل دائمًا",
+     "يمنع التحايل",
+     "لا يؤثر على السلوك"
+    ],
+    "a": 0,
+    "why": "المقاييس تُستخدم مجتمعة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Responsibility accounting and transfer pricing",
+  "sub": "Intermediate level, cost and management accounting - responsibility centres and their measures, return on investment and residual income, transfer pricing and its range by capacity, and managerial behaviour under measurement (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Centres",
+    "kids": [
+     "Cost",
+     "Revenue",
+     "Profit",
+     "Investment"
+    ]
+   },
+   {
+    "t": "Measures",
+    "kids": [
+     "ROI",
+     "Residual income",
+     "Decomposition"
+    ]
+   },
+   {
+    "t": "Transfer pricing",
+    "kids": [
+     "Market",
+     "Cost",
+     "Negotiated",
+     "Range"
+    ]
+   },
+   {
+    "t": "Behaviour",
+    "kids": [
+     "Gaming",
+     "Balanced measures"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A division with income 200k and capital 1,000k. Return on investment:",
+    "opts": [
+     "20%",
+     "10%",
+     "5%",
+     "25%"
+    ],
+    "a": 0,
+    "why": "200 / 1,000 = 20%."
+   },
+   {
+    "q": "With a 10% cost of capital, residual income:",
+    "opts": [
+     "100k",
+     "200k",
+     "50k",
+     "zero"
+    ],
+    "a": 0,
+    "why": "200 - 100 = 100k."
+   },
+   {
+    "q": "A project earning 15% against a division average of 20% and a company hurdle of 10%. The right decision:",
+    "opts": [
+     "accept on the company hurdle",
+     "reject because below the division average",
+     "defer",
+     "refer to the client"
+    ],
+    "a": 0,
+    "why": "Profitable for the company, so accept on the hurdle."
+   },
+   {
+    "q": "A cost centre is measured on:",
+    "opts": [
+     "budget variance",
+     "return on investment",
+     "profit margin",
+     "revenue volume"
+    ],
+    "a": 0,
+    "why": "Its responsibility is cost only."
+   },
+   {
+    "q": "An investment centre is measured on:",
+    "opts": [
+     "return on invested capital",
+     "cost only",
+     "revenue only",
+     "headcount"
+    ],
+    "a": 0,
+    "why": "Responsible for profit and capital."
+   },
+   {
+    "q": "The seller has idle capacity. The floor transfer price:",
+    "opts": [
+     "variable cost",
+     "market price",
+     "full cost",
+     "the negotiated price"
+    ],
+    "a": 0,
+    "why": "Any contribution beats none."
+   },
+   {
+    "q": "Full capacity. The floor transfer price:",
+    "opts": [
+     "market price",
+     "variable cost",
+     "full cost less margin",
+     "zero"
+    ],
+    "a": 0,
+    "why": "An internal sale costs an outside one."
+   },
+   {
+    "q": "The internal price affects:",
+    "opts": [
+     "the distribution of profit between divisions, not the total",
+     "total company profit",
+     "external revenue",
+     "taxes only"
+    ],
+    "a": 0,
+    "why": "An internal transaction is eliminated on consolidation."
+   },
+   {
+    "q": "Deferring maintenance to cut cost comes from:",
+    "opts": [
+     "a short-term cost measure",
+     "a loose transfer price",
+     "labour shortage",
+     "an accounting error"
+    ],
+    "a": 0,
+    "why": "A single measure invites gaming."
+   },
+   {
+    "q": "A single performance measure:",
+    "opts": [
+     "invites gaming, so a balanced set is better",
+     "is always best",
+     "prevents gaming",
+     "has no behavioural effect"
+    ],
+    "a": 0,
+    "why": "Measures are used as a set."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة محاسبة التكاليف والمحاسبة الإدارية: محاسبة المسؤولية (المفهوم والأسس والمقومات)، وأسعار التحويل (المفهوم والاتجاهات المختلفة ومجالات الاستخدام)، وقياس الأداء في المنشآت ذات الأقسام. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, cost and management accounting: responsibility accounting with its concept, bases and components, transfer pricing with its concept, approaches and uses, and performance measurement in divisionalised entities. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf - explanations and examples are our own."
+}

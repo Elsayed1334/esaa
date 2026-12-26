@@ -1,0 +1,871 @@
+{
+ "slug": "es1-17",
+ "crumb_ar": "المستوى المتوسط · محاسبة التكاليف والمحاسبة الإدارية",
+ "crumb_en": "Intermediate level · Cost and management accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "هامش المساهمة ونقطة التعادل",
+   "Contribution and break-even"
+  ],
+  [
+   "هامش الأمان والرافعة التشغيلية",
+   "Margin of safety and operating leverage"
+  ],
+  [
+   "مفاهيم التكلفة للأغراض المختلفة",
+   "Cost concepts for different purposes"
+  ],
+  [
+   "استخدام التكلفة في القرارات",
+   "Using cost in decisions"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تحليل التعادل يجيب عن سؤال: كم أبيع حتى لا أخسر؟ وهو مبني على تقسيم التكلفة إلى ثابتة ومتغيرة، وعلى هامش المساهمة الذي يغطي الثابت ثم يصنع الربح."
+    },
+    {
+     "type": "p",
+     "t": "ومعها مجموعة مفاهيم للتكلفة تختلف بحسب القرار: تكلفة غارقة لا تُسترد فلا تدخل القرار، وتكلفة فرصة بديلة لا تُدفع لكنها تُحسب، وتكلفة تفاضلية هي الفرق بين بديلين."
+    },
+    {
+     "type": "note",
+     "t": "القاعدة الحاكمة لكل قرار قصير الأجل: التكلفة الملائمة فقط هي التي تتغير بين البدائل. وأي تكلفة لا تتغير ليست قرارًا بل ضجيج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Break-even analysis answers how much must be sold before a loss disappears. It rests on splitting cost into fixed and variable and on contribution, which covers the fixed cost and then creates profit."
+    },
+    {
+     "type": "p",
+     "t": "With it come cost concepts that change with the decision: a sunk cost cannot be recovered and does not enter, an opportunity cost is not paid but is counted, and a differential cost is the difference between two options."
+    },
+    {
+     "type": "note",
+     "t": "The ruling rule for any short-term decision: only the relevant cost, the one that changes between options, belongs in it."
+    }
+   ]
+  },
+  {
+   "h_ar": "هامش المساهمة ونقطة التعادل",
+   "h_en": "Contribution and break-even",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هامش المساهمة للوحدة = سعر البيع − التكلفة المتغيرة للوحدة. ونقطة التعادل بالوحدات = التكاليف الثابتة ÷ هامش المساهمة للوحدة، وبالقيمة = التكاليف الثابتة ÷ نسبة هامش المساهمة."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: سعر ٥٠، متغيرة ٣٠، ثابتة ١٢٠ ألفًا",
+     "lines": [
+      [
+       "هامش المساهمة = ٥٠ − ٣٠ = ٢٠ للوحدة",
+       "هامش"
+      ],
+      [
+       "نقطة التعادل = ١٢٠٠٠٠ ÷ ٢٠ = ٦٠٠٠ وحدة",
+       "وحدات"
+      ],
+      [
+       "أو بالقيمة = ٦٠٠٠ × ٥٠ = ٣٠٠ ألف",
+       "قيمة"
+      ],
+      [
+       "نسبة هامش المساهمة = ٢٠ ÷ ٥٠ = ٤٠٪",
+       "نسبة"
+      ],
+      [
+       "لتحقيق ربح مستهدف ٦٠ ألفًا: (١٢٠٠٠٠ + ٦٠٠٠٠) ÷ ٢٠ = ٩٠٠٠ وحدة",
+       "هدف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "نقطة التعادل ليست هدفًا بل حدًا: كل وحدة بعدها تساهم بالهامش كاملًا في الربح، لأن الثابت دُفع بالفعل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Unit contribution is the selling price less unit variable cost. Break-even in units is fixed cost divided by unit contribution, and in value it is fixed cost divided by the contribution ratio."
+    },
+    {
+     "type": "calc",
+     "title": "Example: price 50, variable 30, fixed 120k",
+     "lines": [
+      [
+       "Contribution = 50 - 30 = 20 a unit",
+       "Contribution"
+      ],
+      [
+       "Break-even = 120,000 / 20 = 6,000 units",
+       "Units"
+      ],
+      [
+       "In value = 6,000 x 50 = 300k",
+       "Value"
+      ],
+      [
+       "Contribution ratio = 20 / 50 = 40%",
+       "Ratio"
+      ],
+      [
+       "For a target profit of 60k: (120,000 + 60,000) / 20 = 9,000 units",
+       "Target"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Break-even is a boundary rather than a target: every unit beyond it adds its full contribution to profit."
+    }
+   ]
+  },
+  {
+   "h_ar": "هامش الأمان والرافعة التشغيلية",
+   "h_en": "Margin of safety and operating leverage",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هامش الأمان = المبيعات الفعلية − مبيعات التعادل، ويُقاس بالوحدات أو بالقيمة أو كنسبة. ويقول كم يمكن أن تنخفض المبيعات قبل أن تظهر الخسارة."
+    },
+    {
+     "type": "calc",
+     "title": "على نفس المثال بمبيعات ٨٠٠٠ وحدة",
+     "lines": [
+      [
+       "هامش الأمان = ٨٠٠٠ − ٦٠٠٠ = ٢٠٠٠ وحدة",
+       "وحدات"
+      ],
+      [
+       "كنسبة = ٢٠٠٠ ÷ ٨٠٠٠ = ٢٥٪",
+       "نسبة"
+      ],
+      [
+       "الربح = (٨٠٠٠ × ٢٠) − ١٢٠٠٠٠ = ٤٠ ألفًا",
+       "ربح"
+      ],
+      [
+       "الرافعة التشغيلية = إجمالي المساهمة ÷ الربح = ١٦٠٠٠٠ ÷ ٤٠٠٠٠ = ٤",
+       "رافعة"
+      ],
+      [
+       "زيادة المبيعات ١٠٪ ترفع الربح ٤٠٪",
+       "تفسير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الرافعة التشغيلية سيف ذو حدين: نفس الرقم الذي يضاعف الربح عند زيادة المبيعات يضاعف الخسارة عند انخفاضها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Margin of safety is actual sales less break-even sales, in units, value or percentage, and it says how far sales can fall before a loss appears."
+    },
+    {
+     "type": "calc",
+     "title": "On the same example with sales of 8,000 units",
+     "lines": [
+      [
+       "Margin of safety = 8,000 - 6,000 = 2,000 units",
+       "Units"
+      ],
+      [
+       "As a ratio = 2,000 / 8,000 = 25%",
+       "Ratio"
+      ],
+      [
+       "Profit = (8,000 x 20) - 120,000 = 40k",
+       "Profit"
+      ],
+      [
+       "Operating leverage = total contribution / profit = 160,000 / 40,000 = 4",
+       "Leverage"
+      ],
+      [
+       "A 10% rise in sales raises profit by 40%",
+       "Reading"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Operating leverage cuts both ways: the same number that multiplies profit multiplies the loss."
+    }
+   ]
+  },
+  {
+   "h_ar": "مفاهيم التكلفة للأغراض المختلفة",
+   "h_en": "Cost concepts for different purposes",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نفس المبلغ قد يكون ملائمًا في قرار وغير ملائم في آخر. والفهم الصحيح يبدأ بتصنيف التكلفة بحسب علاقتها بالقرار لا بحسب طبيعتها المحاسبية."
+    },
+    {
+     "type": "table",
+     "title": "المفاهيم",
+     "head": "",
+     "rows": [
+      [
+       "المفهوم",
+       "معناه",
+       "علاقته بالقرار"
+      ],
+      [
+       "تكلفة غارقة",
+       "أُنفقت ولا تُسترد",
+       "غير ملائمة دائمًا"
+      ],
+      [
+       "تكلفة فرصة بديلة",
+       "منفعة البديل المتنازل عنه",
+       "ملائمة وإن لم تُدفع"
+      ],
+      [
+       "تكلفة ضمنية",
+       "قيمة مورد يملكه المالك",
+       "ملائمة في القرار الاقتصادي"
+      ],
+      [
+       "تكلفة تفاضلية",
+       "الفرق بين بديلين",
+       "جوهر القرار"
+      ],
+      [
+       "تكلفة حدية",
+       "تكلفة الوحدة الإضافية",
+       "ملائمة عند التوسع"
+      ],
+      [
+       "تكلفة منتظرة",
+       "تُتوقع في المستقبل",
+       "ملائمة"
+      ],
+      [
+       "تكلفة اجتماعية",
+       "أثر على المجتمع لا يُدفع",
+       "تُذكر في التقييم الكلي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التكلفة الغارقة لا تُسترد، وذكرها في القرار خطأ منطقي لا خطأ حسابي. والامتحان يعرضها كثيرًا كفخ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The same amount can be relevant in one decision and irrelevant in another. The right reading starts with classifying cost by its relation to the decision."
+    },
+    {
+     "type": "table",
+     "title": "The concepts",
+     "head": "",
+     "rows": [
+      [
+       "Concept",
+       "Meaning",
+       "Relation to the decision"
+      ],
+      [
+       "Sunk cost",
+       "Already spent and unrecoverable",
+       "Always irrelevant"
+      ],
+      [
+       "Opportunity cost",
+       "The benefit of the option given up",
+       "Relevant though not paid"
+      ],
+      [
+       "Implicit cost",
+       "The value of an owner-supplied resource",
+       "Relevant in the economic decision"
+      ],
+      [
+       "Differential cost",
+       "The difference between two options",
+       "The heart of the decision"
+      ],
+      [
+       "Marginal cost",
+       "The cost of one extra unit",
+       "Relevant when expanding"
+      ],
+      [
+       "Expected cost",
+       "A future cost",
+       "Relevant"
+      ],
+      [
+       "Social cost",
+       "A cost to society not paid",
+       "Noted in a wider appraisal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A sunk cost is unrecoverable and including it is a logical error, not an arithmetic one."
+    }
+   ]
+  },
+  {
+   "h_ar": "استخدام التكلفة في القرارات",
+   "h_en": "Using cost in decisions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قرار التصنيع أو الشراء يُبنى على التكلفة المتغيرة للتصنيع مقابل سعر الشراء، مع التكاليف الثابتة التي يمكن تجنبها. والثابتة غير المتجنبة لا تدخل، لأنها تُدفع في الحالتين."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: تصنيع أو شراء ١٠ آلاف وحدة",
+     "lines": [
+      [
+       "التكلفة المتغيرة للتصنيع ٢٢ للوحدة = ٢٢٠ ألفًا",
+       "تصنيع"
+      ],
+      [
+       "سعر الشراء ٢٥ للوحدة = ٢٥٠ ألفًا",
+       "شراء"
+      ],
+      [
+       "ثابتة قابلة للتجنب عند الشراء ٣٠ ألفًا",
+       "معلومة"
+      ],
+      [
+       "صافي تكلفة الشراء = ٢٥٠ − ٣٠ = ٢٢٠ ألفًا",
+       "مقارنة"
+      ],
+      [
+       "النتيجة: تعادل، والقرار يُحسم بعوامل نوعية",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والعوامل النوعية تُذكر دائمًا مع الرقم: الجودة، والاعتماد على مورد واحد، وأثر الاستغناء عن العمالة، وفقد المعرفة الفنية. القرار الذي يُبنى على رقم واحد ناقص."
+    },
+    {
+     "type": "note",
+     "t": "التكلفة الثابتة القابلة للتجنب هي وحدها التي تُطرح من سعر الشراء. طرح الثابتة كلها خطأ يقلب القرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A make-or-buy decision compares the variable cost of making with the purchase price, together with the fixed costs that can be avoided. Unavoidable fixed cost stays out because it is paid either way."
+    },
+    {
+     "type": "calc",
+     "title": "Example: make or buy 10,000 units",
+     "lines": [
+      [
+       "Variable cost of making 22 a unit = 220k",
+       "Make"
+      ],
+      [
+       "Purchase price 25 a unit = 250k",
+       "Buy"
+      ],
+      [
+       "Fixed cost avoidable if bought 30k",
+       "Information"
+      ],
+      [
+       "Net cost of buying = 250 - 30 = 220k",
+       "Comparison"
+      ],
+      [
+       "The result is indifference, and qualitative factors decide",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Qualitative factors are always stated with the number: quality, dependence on one supplier, the effect of releasing labour, and the loss of technical knowledge."
+    },
+    {
+     "type": "note",
+     "t": "Only the avoidable fixed cost is deducted from the purchase price. Deducting all fixed cost reverses the decision."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "هامش المساهمة = السعر − التكلفة المتغيرة",
+       "وحدات"
+      ],
+      [
+       "نقطة التعادل (وحدات) = الثابتة ÷ هامش المساهمة",
+       "تعادل"
+      ],
+      [
+       "نقطة التعادل (قيمة) = الثابتة ÷ نسبة الهامش",
+       "تعادل"
+      ],
+      [
+       "وحدات الربح المستهدف = (الثابتة + الربح) ÷ هامش المساهمة",
+       "هدف"
+      ],
+      [
+       "هامش الأمان = (المبيعات الفعلية − التعادل) ÷ المبيعات",
+       "أمان"
+      ],
+      [
+       "الرافعة التشغيلية = إجمالي المساهمة ÷ الربح",
+       "رافعة"
+      ],
+      [
+       "قرار الشراء = سعر الشراء − الثابتة المتجنبة",
+       "قرار"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الغارقة غير ملائمة دائمًا",
+       "قاعدة"
+      ],
+      [
+       "فرصة البديل تُحسب وإن لم تُدفع",
+       "قاعدة"
+      ],
+      [
+       "الثابتة غير المتجنبة لا تدخل قرار الشراء",
+       "قاعدة"
+      ],
+      [
+       "الرافعة تضاعف الربح والخسارة",
+       "قاعدة"
+      ],
+      [
+       "العوامل النوعية تُذكر مع الرقم",
+       "قاعدة"
+      ],
+      [
+       "التعادل حد لا هدف",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سبع معادلات وست قواعد. وأكثر ما يُسأل: التعادل والرافعة، والتكلفة الملائمة في قرار التصنيع أو الشراء."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Contribution = price - variable cost",
+       "Unit"
+      ],
+      [
+       "Break-even units = fixed / contribution",
+       "Break-even"
+      ],
+      [
+       "Break-even value = fixed / contribution ratio",
+       "Break-even"
+      ],
+      [
+       "Target units = (fixed + profit) / contribution",
+       "Target"
+      ],
+      [
+       "Margin of safety = (actual - break-even) / actual",
+       "Safety"
+      ],
+      [
+       "Operating leverage = total contribution / profit",
+       "Leverage"
+      ],
+      [
+       "Buy cost = purchase price - avoidable fixed cost",
+       "Decision"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A sunk cost is always irrelevant",
+       "Rule"
+      ],
+      [
+       "The opportunity cost is counted even when not paid",
+       "Rule"
+      ],
+      [
+       "Unavoidable fixed cost stays out of the buy decision",
+       "Rule"
+      ],
+      [
+       "Leverage multiplies profit and loss alike",
+       "Rule"
+      ],
+      [
+       "Qualitative factors are stated with the number",
+       "Rule"
+      ],
+      [
+       "Break-even is a boundary, not a target",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Seven formulas and six rules, and the questions turn on break-even, leverage and relevant cost in make-or-buy."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التكاليف: تحليل التعادل ومفاهيم التكلفة للقرارات",
+  "sub": "المستوى المتوسط · مادة محاسبة التكاليف والمحاسبة الإدارية — هامش المساهمة ونقطة التعادل وهامش الأمان والرافعة التشغيلية، والمفاهيم المختلفة للتكلفة، واستخدام بيانات التكلفة في قرارات التصنيع أو الشراء (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "المساهمة",
+    "kids": [
+     "للوحدة",
+     "النسبة",
+     "الإجمالي"
+    ]
+   },
+   {
+    "t": "التعادل",
+    "kids": [
+     "وحدات",
+     "قيمة",
+     "ربح مستهدف"
+    ]
+   },
+   {
+    "t": "الأمان والرافعة",
+    "kids": [
+     "هامش الأمان",
+     "الرافعة",
+     "الحساسية"
+    ]
+   },
+   {
+    "t": "مفاهيم القرار",
+    "kids": [
+     "غارقة",
+     "فرصة بديلة",
+     "تفاضلية",
+     "ملائمة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "سعر ٥٠ ومتغيرة ٣٠. هامش المساهمة للوحدة:",
+    "opts": [
+     "٢٠",
+     "٣٠",
+     "٥٠",
+     "٨٠"
+    ],
+    "a": 0,
+    "why": "٥٠ − ٣٠ = ٢٠."
+   },
+   {
+    "q": "ثابتة ١٢٠ ألفًا وهامش ٢٠. نقطة التعادل:",
+    "opts": [
+     "٦٠٠٠ وحدة",
+     "٤٠٠٠ وحدة",
+     "٨٠٠٠ وحدة",
+     "١٢٠٠٠ وحدة"
+    ],
+    "a": 0,
+    "why": "١٢٠٠٠٠ ÷ ٢٠ = ٦٠٠٠."
+   },
+   {
+    "q": "ولتحقيق ربح ٦٠ ألفًا:",
+    "opts": [
+     "٩٠٠٠ وحدة",
+     "٦٠٠٠ وحدة",
+     "٧٠٠٠ وحدة",
+     "١٢٠٠٠ وحدة"
+    ],
+    "a": 0,
+    "why": "(١٢٠٠٠٠ + ٦٠٠٠٠) ÷ ٢٠ = ٩٠٠٠."
+   },
+   {
+    "q": "مبيعات ٨٠٠٠ وحدة والتعادل ٦٠٠٠. هامش الأمان:",
+    "opts": [
+     "٢٥٪",
+     "٢٠٪",
+     "٣٣٪",
+     "٤٠٪"
+    ],
+    "a": 0,
+    "why": "٢٠٠٠ ÷ ٨٠٠٠ = ٢٥٪."
+   },
+   {
+    "q": "إجمالي المساهمة ١٦٠ ألفًا والربح ٤٠ ألفًا. الرافعة التشغيلية:",
+    "opts": [
+     "٤",
+     "٢",
+     "٦",
+     "٠٫٢٥"
+    ],
+    "a": 0,
+    "why": "١٦٠ ÷ ٤٠ = ٤."
+   },
+   {
+    "q": "التكلفة الغارقة:",
+    "opts": [
+     "غير ملائمة دائمًا",
+     "ملائمة دائمًا",
+     "تُحسب كفرصة بديلة",
+     "تُضاف للثابتة"
+    ],
+    "a": 0,
+    "why": "أُنفقت ولا تُسترد فلا تدخل القرار."
+   },
+   {
+    "q": "تكلفة الفرصة البديلة:",
+    "opts": [
+     "ملائمة وإن لم تُدفع",
+     "غير ملائمة لأنها غير مدفوعة",
+     "تُهمل",
+     "تُعرض إيرادًا"
+    ],
+    "a": 0,
+    "why": "منفعة البديل المتنازل عنه تُحسب."
+   },
+   {
+    "q": "في قرار الشراء تُطرح من سعر الشراء:",
+    "opts": [
+     "الثابتة القابلة للتجنب",
+     "الثابتة كلها",
+     "المتغيرة",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "غير المتجنبة تُدفع في الحالتين."
+   },
+   {
+    "q": "زيادة المبيعات ١٠٪ مع رافعة ٤ تعني:",
+    "opts": [
+     "زيادة الربح ٤٠٪",
+     "زيادة الربح ١٠٪",
+     "زيادة الربح ٤٪",
+     "انخفاض الربح"
+    ],
+    "a": 0,
+    "why": "الرافعة تضاعف أثر التغير."
+   },
+   {
+    "q": "نقطة التعادل تُقرأ كـ:",
+    "opts": [
+     "حد أدنى لا هدف",
+     "هدف ربح",
+     "سقف طاقة",
+     "مؤشر جودة"
+    ],
+    "a": 0,
+    "why": "بعدها كل وحدة تساهم بالهامش كاملًا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Break-even analysis and cost concepts for decisions",
+  "sub": "Intermediate level, cost and management accounting - contribution, break-even, margin of safety and operating leverage, the cost concepts used for decisions, and using cost data in make-or-buy decisions (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Contribution",
+    "kids": [
+     "Per unit",
+     "Ratio",
+     "Total"
+    ]
+   },
+   {
+    "t": "Break-even",
+    "kids": [
+     "Units",
+     "Value",
+     "Target profit"
+    ]
+   },
+   {
+    "t": "Safety and leverage",
+    "kids": [
+     "Margin of safety",
+     "Leverage",
+     "Sensitivity"
+    ]
+   },
+   {
+    "t": "Decision concepts",
+    "kids": [
+     "Sunk",
+     "Opportunity",
+     "Differential",
+     "Relevant"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Price 50 and variable 30. Unit contribution:",
+    "opts": [
+     "20",
+     "30",
+     "50",
+     "80"
+    ],
+    "a": 0,
+    "why": "50 - 30 = 20."
+   },
+   {
+    "q": "Fixed 120k and contribution 20. Break-even:",
+    "opts": [
+     "6,000 units",
+     "4,000 units",
+     "8,000 units",
+     "12,000 units"
+    ],
+    "a": 0,
+    "why": "120,000 / 20 = 6,000."
+   },
+   {
+    "q": "For a profit of 60k:",
+    "opts": [
+     "9,000 units",
+     "6,000 units",
+     "7,000 units",
+     "12,000 units"
+    ],
+    "a": 0,
+    "why": "(120,000 + 60,000) / 20 = 9,000."
+   },
+   {
+    "q": "Sales 8,000 units and break-even 6,000. Margin of safety:",
+    "opts": [
+     "25%",
+     "20%",
+     "33%",
+     "40%"
+    ],
+    "a": 0,
+    "why": "2,000 / 8,000 = 25%."
+   },
+   {
+    "q": "Total contribution 160k and profit 40k. Operating leverage:",
+    "opts": [
+     "4",
+     "2",
+     "6",
+     "0.25"
+    ],
+    "a": 0,
+    "why": "160 / 40 = 4."
+   },
+   {
+    "q": "A sunk cost is:",
+    "opts": [
+     "always irrelevant",
+     "always relevant",
+     "treated as opportunity cost",
+     "added to fixed cost"
+    ],
+    "a": 0,
+    "why": "Spent and unrecoverable."
+   },
+   {
+    "q": "Opportunity cost is:",
+    "opts": [
+     "relevant though not paid",
+     "irrelevant because unpaid",
+     "ignored",
+     "shown as revenue"
+    ],
+    "a": 0,
+    "why": "The benefit given up is counted."
+   },
+   {
+    "q": "In a buy decision, what is deducted from the purchase price:",
+    "opts": [
+     "the avoidable fixed cost",
+     "all fixed cost",
+     "variable cost",
+     "nothing"
+    ],
+    "a": 0,
+    "why": "Unavoidable fixed cost is paid either way."
+   },
+   {
+    "q": "A 10% sales rise with leverage of 4 means:",
+    "opts": [
+     "profit rises 40%",
+     "profit rises 10%",
+     "profit rises 4%",
+     "profit falls"
+    ],
+    "a": 0,
+    "why": "Leverage multiplies the effect."
+   },
+   {
+    "q": "Break-even is read as:",
+    "opts": [
+     "a boundary not a target",
+     "a profit target",
+     "a capacity ceiling",
+     "a quality measure"
+    ],
+    "a": 0,
+    "why": "Beyond it every unit adds full contribution."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة محاسبة التكاليف والمحاسبة الإدارية: تحليل العلاقة بين التكلفة وحجم الإنتاج والأرباح (هامش المساهمة، تحليل التعادل، هامش الأمان، الرافعة التشغيلية)، والمفاهيم المختلفة للتكلفة للأغراض المختلفة، واستخدام بيانات التكاليف في ترشيد القرارات الإدارية. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, cost and management accounting: cost-volume-profit analysis with contribution, break-even, margin of safety and operating leverage, the cost concepts for different purposes, and using cost data to support management decisions. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/TAKALIFEDARIAH.pdf - explanations and examples are our own."
+}
