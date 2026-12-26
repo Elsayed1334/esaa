@@ -1,0 +1,779 @@
+{
+ "slug": "es1-12",
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مراجع آخر والمراجعة الداخلية",
+   "Another auditor and internal audit"
+  ],
+  [
+   "الخبير واستخدام عمله",
+   "The expert and using their work"
+  ],
+  [
+   "تقرير المراجع وعناصره",
+   "The audit report and its elements"
+  ],
+  [
+   "أرقام المقارنة والمعلومات الأخرى",
+   "Comparatives and other information"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المراجع مسؤول عن رأيه ولا يشاركه فيه أحد، لكنه في العمل يستخدم أشخاصًا آخرين: مراجعًا لشركة تابعة، أو مراجعًا داخليًا، أو خبير تقييم. والمسألة كلها: متى يصح الاعتماد، وكم يبقى من المسؤولية على المراجع؟"
+    },
+    {
+     "type": "p",
+     "t": "والجواب ثابت: المسؤولية لا تنتقل. تقييم كفاءة الآخر وموضوعيته وعمله يبقى على المراجع، ويُوثَّق، ويُستخدم كدليل مساعد لا كبديل عن رأيه."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: من يستخدم عمل غيره يقيّمه. ولا يُقبل عمل طرف آخر بلا تقييم مهما كانت سمعته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The auditor owns the opinion and shares it with nobody, yet in the work uses other people: another auditor for a subsidiary, an internal auditor, a valuation specialist. The whole question is when reliance is justified and how much responsibility stays with the auditor."
+    },
+    {
+     "type": "p",
+     "t": "The answer is fixed: responsibility does not transfer. Assessing the other party competence, objectivity and work stays with the auditor, is documented, and the work is supporting evidence rather than a substitute for the opinion."
+    },
+    {
+     "type": "note",
+     "t": "The rule: whoever uses another work assesses it. No outside work is accepted on reputation alone."
+    }
+   ]
+  },
+  {
+   "h_ar": "مراجع آخر والمراجعة الداخلية",
+   "h_en": "Another auditor and internal audit",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عندما تُجمّع مجموعة، يراجع المراجع الرئيسي عمل مراجع المكوّنات: يفهم عمله، ويقيّم كفاءته واستقلاليته، ويتواصل معه في المخاطر والنتائج، ويقرر مدى الاعتماد. والرأي يبقى رأي المراجع الرئيسي."
+    },
+    {
+     "type": "table",
+     "title": "تقييم المراجعة الداخلية",
+     "head": "",
+     "rows": [
+      [
+       "المعيار",
+       "ما يُفحص",
+       "الأثر"
+      ],
+      [
+       "الاستقلال والموضوعية",
+       "تبعية الإدارة الداخلية وتقاريرها",
+       "ضعف الاستقلال يمنع الاعتماد"
+      ],
+      [
+       "الكفاءة المهنية",
+       "تأهيل الفريق وتدريبه",
+       "تحدد جودة العمل"
+      ],
+      [
+       "نطاق العمل",
+       "تغطية المخاطر والبنود",
+       "يحدد ما يمكن الاعتماد عليه"
+      ],
+      [
+       "تنفيذ العمل",
+       "توثيق وإشراف ومراجعة",
+       "يحدد موثوقية النتائج"
+      ],
+      [
+       "إدارة الإدارة الداخلية",
+       "تخطيط ومتابعة",
+       "مؤشر على الجدية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والاعتماد على المراجعة الداخلية لا يعني نقل المسؤولية: المراجع يعيد أداء بعض الأعمال أو يوسّعها، لأن عمل الغير قد يكون كافيًا للتخطيط لا للاستنتاج."
+    },
+    {
+     "type": "note",
+     "t": "المراجعة الداخلية تخدم الإدارة، والمراجع الخارجي يخدم المساهمين. لذلك تقييم الاستقلال شرط أول قبل أي اعتماد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In a group audit the principal auditor works with component auditors: understanding their work, assessing competence and independence, communicating on risks and findings, and deciding how far to rely. The opinion remains the principal auditor."
+    },
+    {
+     "type": "table",
+     "title": "Assessing internal audit",
+     "head": "",
+     "rows": [
+      [
+       "Criterion",
+       "What is examined",
+       "Effect"
+      ],
+      [
+       "Independence and objectivity",
+       "Reporting lines and access",
+       "Weak independence blocks reliance"
+      ],
+      [
+       "Professional competence",
+       "Team qualification and training",
+       "Sets work quality"
+      ],
+      [
+       "Scope of work",
+       "Risk and item coverage",
+       "Limits what can be relied on"
+      ],
+      [
+       "Performance of work",
+       "Documentation, supervision, review",
+       "Sets reliability of results"
+      ],
+      [
+       "Management of the function",
+       "Planning and follow-up",
+       "A signal of seriousness"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Relying on internal audit is not a transfer of responsibility: the auditor re-performs some work or extends it, because another work may suffice for planning but not for the conclusion."
+    },
+    {
+     "type": "note",
+     "t": "Internal audit serves management while the external auditor serves shareholders, so assessing independence comes before any reliance."
+    }
+   ]
+  },
+  {
+   "h_ar": "الخبير واستخدام عمله",
+   "h_en": "The expert and using their work",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخبير يُستخدم عندما يحتاج المراجع معرفة متخصصة: تقييم عقار، تقدير التزام بيئي، قياس أداة مالية معقدة. والمراجع يقيّم كفاءة الخبير وقدرته وموضوعيته قبل استخدام عمله."
+    },
+    {
+     "type": "table",
+     "title": "حدود المسؤولية",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "على من يقع",
+       "ملاحظة"
+      ],
+      [
+       "اختيار الخبير",
+       "المراجع",
+       "يقيّم الكفاءة والموضوعية"
+      ],
+      [
+       "الافتراضات والمنهج",
+       "الخبير",
+       "يفهمها المراجع ويقيّم معقوليتها"
+      ],
+      [
+       "الاستنتاج",
+       "الخبير",
+       "يُستخدم كدليل لا كرأي"
+      ],
+      [
+       "الرأي النهائي",
+       "المراجع",
+       "لا يشاركه أحد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا كان عمل الخبير غير كافٍ أو غير ملائم، يطلب المراجع عملًا إضافيًا أو خبيرًا آخر أو يعدّل رأيه. ولا يصح أن يُبنى الرأي على عمل لم يُفهم."
+    },
+    {
+     "type": "note",
+     "t": "الخبير ليس شماعة: إذا اعتمد المراجع على تقدير خبير بلا فهم افتراضاته، فهو مسؤول عن النتيجة كما لو قدّر بنفسه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An expert is used where the auditor needs specialised knowledge: a property valuation, an environmental obligation, a complex instrument. The auditor assesses the expert competence, capability and objectivity before using the work."
+    },
+    {
+     "type": "table",
+     "title": "Limits of responsibility",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Whose",
+       "Note"
+      ],
+      [
+       "Choosing the expert",
+       "The auditor",
+       "Assesses competence and objectivity"
+      ],
+      [
+       "Assumptions and method",
+       "The expert",
+       "The auditor understands and judges reasonableness"
+      ],
+      [
+       "The conclusion",
+       "The expert",
+       "Used as evidence, not as an opinion"
+      ],
+      [
+       "The final opinion",
+       "The auditor",
+       "Shared with nobody"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If the expert work is insufficient or unsuitable, the auditor requests more work, another expert, or modifies the opinion. An opinion cannot rest on work that was not understood."
+    },
+    {
+     "type": "note",
+     "t": "An expert is not a shield: relying on an expert estimate without understanding its assumptions leaves the auditor responsible for the result."
+    }
+   ]
+  },
+  {
+   "h_ar": "تقرير المراجع وعناصره",
+   "h_en": "The audit report and its elements",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقرير يتضمن عناصر ثابتة: العنوان، والمرسل إليه، ورأي المراجع في أول التقرير، وأساس الرأي، والمسؤوليات، وتوقيع المراجع وتاريخه ومكانه. والرأي في المقدمة لأنه أهم ما يقرأه المستخدم."
+    },
+    {
+     "type": "table",
+     "title": "أنواع الرأي",
+     "head": "",
+     "rows": [
+      [
+       "الرأي",
+       "متى",
+       "أثره"
+      ],
+      [
+       "غير معدل",
+       "القوائم معدة بعدالة في كل الجوانب الجوهرية",
+       "الرأي القياسي"
+      ],
+      [
+       "متحفظ",
+       "تحريف جوهري لكنه غير منتشر",
+       "يُذكر التحريف وأثره"
+      ],
+      [
+       "معاكس",
+       "تحريف جوهري ومنتشر",
+       "القوائم غير معدة بعدالة"
+      ],
+      [
+       "عدم إبداء رأي",
+       "لا يمكن الحصول على أدلة كافية",
+       "لا يُعبر عن رأي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقرار بين الأنواع يقوم على أمرين: طبيعة المسألة (تحريف أم نقص أدلة)، ومدى انتشارها (جوهري لكن غير منتشر، أم جوهري ومنتشر). وهذان البعدان يصنعان المصفوفة التي يُسأل عنها الامتحان."
+    },
+    {
+     "type": "note",
+     "t": "غياب الأدلة لا يُنتج رأيًا معاكسًا، بل عدم إبداء رأي. والرأي المعاكس للتحريف المؤكد المنتشر فقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The report carries fixed elements: title, addressee, the opinion first, the basis for the opinion, responsibilities, and the auditor signature, date and place. The opinion comes first because it is what the reader needs most."
+    },
+    {
+     "type": "table",
+     "title": "Types of opinion",
+     "head": "",
+     "rows": [
+      [
+       "Opinion",
+       "When",
+       "Effect"
+      ],
+      [
+       "Unmodified",
+       "Statements give a true and fair view",
+       "The standard opinion"
+      ],
+      [
+       "Qualified",
+       "A material but not pervasive misstatement",
+       "State it and its effect"
+      ],
+      [
+       "Adverse",
+       "A material and pervasive misstatement",
+       "Statements are not fairly stated"
+      ],
+      [
+       "Disclaimer",
+       "Sufficient evidence cannot be obtained",
+       "No opinion is expressed"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The choice turns on two things: the nature of the matter, misstatement or lack of evidence, and how pervasive it is. Those two dimensions build the matrix the exam asks about."
+    },
+    {
+     "type": "note",
+     "t": "A lack of evidence produces a disclaimer, not an adverse opinion. An adverse opinion is for a confirmed, pervasive misstatement."
+    }
+   ]
+  },
+  {
+   "h_ar": "أرقام المقارنة والمعلومات الأخرى",
+   "h_en": "Comparatives and other information",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أرقام المقارنة تُعرض بطريقة تُبيّن علاقتها بالسنة الحالية، والمراجع يعبّر عن رأيه فيها ضمن رأيه على القوائم ككل. وإذا كانت المقارنة معدلة أو معاد عرضها، يُفصح عن ذلك وسببها."
+    },
+    {
+     "type": "p",
+     "t": "والمعلومات الأخرى المرافقة للقوائم (تقرير الإدارة، بيانات الأداء) تُقرأ للتأكد من عدم تعارضها مع القوائم. وإذا وُجد تعارض جوهري، يُطلب تصحيحه، وإن لم يُصحح يُفصح عنه في التقرير."
+    },
+    {
+     "type": "note",
+     "t": "المعلومات الأخرى ليست موضوع مراجعة، لكنها موضوع قراءة واتساق. والفرق بين «لم أراجعها» و«لم أقرأها» هو موضع السؤال."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Comparatives are presented so their relation to the current year is clear, and the auditor opinion covers them within the opinion on the statements as a whole. Where comparatives are adjusted or restated, that and its reason are disclosed."
+    },
+    {
+     "type": "p",
+     "t": "Other information accompanying the statements, such as a management report, is read to confirm it does not contradict the statements. A material inconsistency is raised for correction, and if uncorrected it is disclosed in the report."
+    },
+    {
+     "type": "note",
+     "t": "Other information is not audited but it is read for consistency. The difference between not auditing it and not reading it is where the question sits."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد الفصل",
+     "lines": [
+      [
+       "المسؤولية لا تنتقل باستخدام عمل الغير",
+       "قاعدة"
+      ],
+      [
+       "الاعتماد على المراجعة الداخلية يبدأ بتقييم الاستقلال",
+       "قاعدة"
+      ],
+      [
+       "الخبير يُقيَّم قبل الاستخدام وتُفهم افتراضاته",
+       "قاعدة"
+      ],
+      [
+       "الرأي أول عناصر التقرير",
+       "قاعدة"
+      ],
+      [
+       "نقص الأدلة = عدم إبداء رأي لا رأي معاكس",
+       "قاعدة"
+      ],
+      [
+       "المعلومات الأخرى تُقرأ للاتساق لا تُراجع",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد بلا معادلات: الفصل عن حدود المسؤولية وعناصر التقرير ومصفوفة أنواع الرأي."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules of the chapter",
+     "lines": [
+      [
+       "Responsibility does not transfer with the use of another work",
+       "Rule"
+      ],
+      [
+       "Reliance on internal audit starts with assessing independence",
+       "Rule"
+      ],
+      [
+       "An expert is assessed before use and the assumptions are understood",
+       "Rule"
+      ],
+      [
+       "The opinion is the first element of the report",
+       "Rule"
+      ],
+      [
+       "Lack of evidence gives a disclaimer, not an adverse opinion",
+       "Rule"
+      ],
+      [
+       "Other information is read for consistency, not audited",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules and no arithmetic: the chapter is about the limits of responsibility, the report elements and the opinion matrix."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المراجعة: استخدام عمل الآخرين وتقرير المراجع",
+  "sub": "المستوى المتوسط · مادة المراجعة — مراجع آخر والمراجعة الداخلية والخبير، وعناصر تقرير المراجع وأنواع الرأي، وأرقام المقارنة والمعلومات الأخرى (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "استخدام الغير",
+    "kids": [
+     "مراجع آخر",
+     "مراجعة داخلية",
+     "خبير"
+    ]
+   },
+   {
+    "t": "التقييم",
+    "kids": [
+     "الكفاءة",
+     "الموضوعية",
+     "العمل والنتائج"
+    ]
+   },
+   {
+    "t": "التقرير",
+    "kids": [
+     "العناصر",
+     "الرأي أولًا",
+     "التوقيع والتاريخ"
+    ]
+   },
+   {
+    "t": "الأنواع",
+    "kids": [
+     "غير معدل",
+     "متحفظ",
+     "معاكس",
+     "عدم إبداء"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "استخدام عمل مراجع آخر:",
+    "opts": [
+     "لا ينقل المسؤولية عن المراجع الرئيسي",
+     "ينقل المسؤولية",
+     "يعفي من التقييم",
+     "يمنع إصدار رأي"
+    ],
+    "a": 0,
+    "why": "الرأي يبقى للمراجع الرئيسي مع تقييم عمل الآخر."
+   },
+   {
+    "q": "قبل الاعتماد على المراجعة الداخلية يُقيَّم أولًا:",
+    "opts": [
+     "الاستقلال والموضوعية",
+     "حجم الإدارة",
+     "عدد الموظفين",
+     "الأتعاب"
+    ],
+    "a": 0,
+    "why": "الاستقلال شرط أول لأنها تخدم الإدارة."
+   },
+   {
+    "q": "الخبير يُستخدم عندما:",
+    "opts": [
+     "يحتاج المراجع معرفة متخصصة",
+     "يريد تقليل العمل",
+     "يطلب العميل ذلك",
+     "ينقص الوقت"
+    ],
+    "a": 0,
+    "why": "الحاجة إلى معرفة متخصصة هي المبرر."
+   },
+   {
+    "q": "إذا لم يفهم المراجع افتراضات الخبير:",
+    "opts": [
+     "لا يصح أن يبني رأيه على عمله",
+     "يستخدمه كما هو",
+     "يوقّع الخبير على التقرير",
+     "يُلغى التقرير"
+    ],
+    "a": 0,
+    "why": "الرأي لا يُبنى على عمل لم يُفهم."
+   },
+   {
+    "q": "الرأي في التقرير يأتي:",
+    "opts": [
+     "في المقدمة",
+     "في النهاية",
+     "في الملحق",
+     "لا يظهر"
+    ],
+    "a": 0,
+    "why": "الرأي أول عناصر التقرير لأنه أهم ما يُقرأ."
+   },
+   {
+    "q": "تحريف جوهري ومنتشر يُنتج:",
+    "opts": [
+     "رأيًا معاكسًا",
+     "رأيًا متحفظًا",
+     "عدم إبداء رأي",
+     "رأيًا غير معدل"
+    ],
+    "a": 0,
+    "why": "المنتشر الجوهري = معاكس."
+   },
+   {
+    "q": "عدم القدرة على الحصول على أدلة كافية يُنتج:",
+    "opts": [
+     "عدم إبداء رأي",
+     "رأيًا معاكسًا",
+     "رأيًا متحفظًا",
+     "رأيًا غير معدل"
+    ],
+    "a": 0,
+    "why": "نقص الأدلة يقود إلى عدم إبداء رأي."
+   },
+   {
+    "q": "تحريف جوهري غير منتشر يُنتج:",
+    "opts": [
+     "رأيًا متحفظًا",
+     "رأيًا معاكسًا",
+     "عدم إبداء رأي",
+     "رأيًا غير معدل"
+    ],
+    "a": 0,
+    "why": "جوهري غير منتشر = متحفظ."
+   },
+   {
+    "q": "المعلومات الأخرى المرافقة للقوائم:",
+    "opts": [
+     "تُقرأ للتحقق من عدم التعارض",
+     "تُراجع بالكامل",
+     "تُهمل",
+     "تُعتمد كما هي"
+    ],
+    "a": 0,
+    "why": "قراءة للاتساق لا مراجعة كاملة."
+   },
+   {
+    "q": "أرقام المقارنة:",
+    "opts": [
+     "يشملها رأي المراجع على القوائم ككل",
+     "لا يشملها الرأي",
+     "تُراجع بمعيار آخر",
+     "تُلغى"
+    ],
+    "a": 0,
+    "why": "الرأي يغطي القوائم ككل بما فيها المقارن."
+   }
+  ]
+ },
+ "en": {
+  "title": "Auditing: using the work of others and the audit report",
+  "sub": "Intermediate level, auditing - another auditor, internal audit and the expert, the elements of the audit report and the types of opinion, comparatives and other information (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Using others",
+    "kids": [
+     "Another auditor",
+     "Internal audit",
+     "Expert"
+    ]
+   },
+   {
+    "t": "Assessment",
+    "kids": [
+     "Competence",
+     "Objectivity",
+     "Work and findings"
+    ]
+   },
+   {
+    "t": "The report",
+    "kids": [
+     "Elements",
+     "Opinion first",
+     "Signature and date"
+    ]
+   },
+   {
+    "t": "Opinion types",
+    "kids": [
+     "Unmodified",
+     "Qualified",
+     "Adverse",
+     "Disclaimer"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Using another auditor work:",
+    "opts": [
+     "does not transfer responsibility from the principal auditor",
+     "transfers responsibility",
+     "removes the need to assess",
+     "prevents an opinion"
+    ],
+    "a": 0,
+    "why": "The opinion stays with the principal auditor after assessing the work."
+   },
+   {
+    "q": "Before relying on internal audit the first assessment is:",
+    "opts": [
+     "independence and objectivity",
+     "the size of the function",
+     "headcount",
+     "the fee"
+    ],
+    "a": 0,
+    "why": "Independence is the first condition since it serves management."
+   },
+   {
+    "q": "An expert is used when:",
+    "opts": [
+     "the auditor needs specialised knowledge",
+     "the auditor wants less work",
+     "the client asks",
+     "time is short"
+    ],
+    "a": 0,
+    "why": "Specialised knowledge is the justification."
+   },
+   {
+    "q": "If the auditor does not understand the expert assumptions:",
+    "opts": [
+     "the opinion cannot rest on that work",
+     "the work is used as it is",
+     "the expert signs the report",
+     "the report is cancelled"
+    ],
+    "a": 0,
+    "why": "No opinion on work that was not understood."
+   },
+   {
+    "q": "The opinion appears:",
+    "opts": [
+     "first in the report",
+     "at the end",
+     "in an appendix",
+     "nowhere"
+    ],
+    "a": 0,
+    "why": "The opinion is the first element."
+   },
+   {
+    "q": "A material and pervasive misstatement produces:",
+    "opts": [
+     "an adverse opinion",
+     "a qualified opinion",
+     "a disclaimer",
+     "an unmodified opinion"
+    ],
+    "a": 0,
+    "why": "Material and pervasive means adverse."
+   },
+   {
+    "q": "Inability to obtain sufficient evidence produces:",
+    "opts": [
+     "a disclaimer",
+     "an adverse opinion",
+     "a qualified opinion",
+     "an unmodified opinion"
+    ],
+    "a": 0,
+    "why": "Lack of evidence leads to a disclaimer."
+   },
+   {
+    "q": "A material but not pervasive misstatement produces:",
+    "opts": [
+     "a qualified opinion",
+     "an adverse opinion",
+     "a disclaimer",
+     "an unmodified opinion"
+    ],
+    "a": 0,
+    "why": "Material not pervasive means qualified."
+   },
+   {
+    "q": "Other information accompanying the statements:",
+    "opts": [
+     "is read to check for inconsistency",
+     "is fully audited",
+     "is ignored",
+     "is accepted as is"
+    ],
+    "a": 0,
+    "why": "Read for consistency, not audited."
+   },
+   {
+    "q": "Comparatives:",
+    "opts": [
+     "are covered by the opinion on the statements as a whole",
+     "are outside the opinion",
+     "are audited under another standard",
+     "are removed"
+    ],
+    "a": 0,
+    "why": "The opinion covers the statements as a whole including comparatives."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة: استخدام عمل مراقب آخر، ودراسة عمل المراجعة الداخلية ومعايير الأداء المهني لها، واستخدامات عمل خبير، وتقرير مراقب الحسابات والتعديلات عليه وأرقام المقارنة والمعلومات الأخرى. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing: using the work of another auditor, the internal audit function and its professional standards, using the work of an expert, and the auditor report with modifications, comparatives and other information. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf - explanations and examples are our own."
+}

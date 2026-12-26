@@ -12,7 +12,8 @@ PARTS = [
      ('es1-02','المراجعة: الإطار والأدلة والتقرير','Auditing: framework, evidence and the report'),
      ('es1-09','المراجعة: الغش والقوانين والتواصل مع الحوكمة','Auditing: fraud, laws and communication with governance'),
      ('es1-10','المراجعة: إجراءات الأدلة والعينة والتحريفات','Auditing: evidence procedures, sampling and misstatements'),
-     ('es1-11','المراجعة: التخطيط وتقييم المخاطر ومراجعة البنود','Auditing: planning, risk assessment and testing the items')
+     ('es1-11','المراجعة: التخطيط وتقييم المخاطر ومراجعة البنود','Auditing: planning, risk assessment and testing the items'),
+     ('es1-12','المراجعة: استخدام عمل الآخرين وتقرير المراجع','Auditing: using the work of others and the audit report')
    ]},
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
      ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions')]},
