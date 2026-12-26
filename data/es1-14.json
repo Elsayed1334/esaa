@@ -1,0 +1,857 @@
+{
+ "slug": "es1-14",
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "واجبات المراجع",
+   "The auditor duties"
+  ],
+  [
+   "المسؤولية المدنية والدفاعات",
+   "Civil liability and defences"
+  ],
+  [
+   "المسؤولية الجنائية والتأديبية",
+   "Criminal and disciplinary liability"
+  ],
+  [
+   "ميثاق الآداب والتهديدات والضمانات",
+   "The ethics code, threats and safeguards"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المراجع يتحمل ثلاثة أنواع من المسؤولية في وقت واحد: مدنية (تعاقدية مع العميل وتقصيرية تجاه الغير)، وجنائية عند الغش أو التواطؤ، وتأديبية أمام الهيئة المهنية. والثلاثة قد تقع في واقعة واحدة."
+    },
+    {
+     "type": "p",
+     "t": "وواجباته هي الوجه الآخر: تنفيذ المهمة وفق المعايير، والاستقلال والموضوعية، والعناية المهنية، والإبلاغ، والسرية. والخطأ في واجب هو ما يُنتج المسؤولية."
+    },
+    {
+     "type": "note",
+     "t": "معادلة الفصل: واجب مخالف + ضرر + علاقة سببية = مسؤولية. وأي عنصر ناقص يُسقط الدعوى، ولهذا تُبنى الدفاعات على العناصر الثلاثة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An auditor carries three kinds of liability at once: civil, contractual towards the client and negligent towards third parties; criminal for fraud or collusion; and disciplinary before the professional body. One event can trigger all three."
+    },
+    {
+     "type": "p",
+     "t": "The duties are the other side: performing the engagement to the standards, independence and objectivity, professional care, reporting and confidentiality. A breach of duty is what creates liability."
+    },
+    {
+     "type": "note",
+     "t": "The equation: a breached duty plus a loss plus causation equals liability. A missing element defeats the claim, which is why defences are built on those three."
+    }
+   ]
+  },
+  {
+   "h_ar": "واجبات المراجع",
+   "h_en": "The auditor duties",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الواجبات تُقسم إلى أربع: تنفيذ العمل وفق معايير المراجعة، والالتزام بالاستقلال والموضوعية، وبذل العناية المهنية الواجبة، والإبلاغ على النحو الذي تحدده المعايير والقانون."
+    },
+    {
+     "type": "table",
+     "title": "الواجب ومخالفته",
+     "head": "",
+     "rows": [
+      [
+       "الواجب",
+       "مخالفته",
+       "النتيجة المحتملة"
+      ],
+      [
+       "تنفيذ وفق المعايير",
+       "تجاهل إجراء جوهري",
+       "مسؤولية مهنية ومدنية"
+      ],
+      [
+       "الاستقلال",
+       "مصلحة مالية في العميل",
+       "بطلان الرأي ومسؤولية تأديبية"
+      ],
+      [
+       "العناية المهنية",
+       "إهمال في الفحص",
+       "مسؤولية تقصيرية"
+      ],
+      [
+       "الإبلاغ",
+       "تقرير مضلل",
+       "مسؤولية تجاه الغير"
+      ],
+      [
+       "السرية",
+       "إفشاء بلا مبرر",
+       "مسؤولية تأديبية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والعناية المهنية ليست ضمانًا للكشف: هي بذل الجهد الذي يبذله مراجع يقظ في ظروف مماثلة. ولهذا تُقاس المسؤولية بمعيار «المراجع المعقول» لا بنتيجة العمل."
+    },
+    {
+     "type": "note",
+     "t": "الاستقلال ليس شعورًا بل حالة قابلة للفحص: مصلحة مالية، علاقة عمل، أو خدمة تُنتج مراجعة ذاتية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Duties fall into four: performing the work to the auditing standards, keeping independence and objectivity, exercising due professional care, and reporting as the standards and law require."
+    },
+    {
+     "type": "table",
+     "title": "Duty and its breach",
+     "head": "",
+     "rows": [
+      [
+       "Duty",
+       "Breach",
+       "Likely result"
+      ],
+      [
+       "Work to the standards",
+       "Skipping a substantive procedure",
+       "Professional and civil liability"
+      ],
+      [
+       "Independence",
+       "A financial interest in the client",
+       "The opinion is void, disciplinary liability"
+      ],
+      [
+       "Professional care",
+       "Negligence in testing",
+       "Negligence liability"
+      ],
+      [
+       "Reporting",
+       "A misleading report",
+       "Liability to third parties"
+      ],
+      [
+       "Confidentiality",
+       "Disclosure without justification",
+       "Disciplinary liability"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Due care is not a guarantee of detection: it is the effort a vigilant auditor would apply in similar circumstances, which is why liability is judged against the reasonable auditor rather than the outcome."
+    },
+    {
+     "type": "note",
+     "t": "Independence is a testable state rather than a feeling: a financial interest, an employment relationship or a service that creates a self-review."
+    }
+   ]
+  },
+  {
+   "h_ar": "المسؤولية المدنية والدفاعات",
+   "h_en": "Civil liability and defences",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تجاه العميل: مسؤولية تعاقدية، لأن العقد يفرض بذل العناية. وتجاه الغير: مسؤولية تقصيرية، وتحتاج إثبات أن الطرف الثالث اعتمد على القوائم وأن المراجع أهمل وأن الاعتماد كان متوقعًا."
+    },
+    {
+     "type": "table",
+     "title": "الدفاعات المتاحة",
+     "head": "",
+     "rows": [
+      [
+       "الدفاع",
+       "معناه",
+       "متى ينجح"
+      ],
+      [
+       "عدم وجود إهمال",
+       "العمل وفق المعايير",
+       "عند توثيق كافٍ"
+      ],
+      [
+       "عدم وجود ضرر",
+       "لا خسارة فعلية",
+       "عند نقص الإثبات"
+      ],
+      [
+       "انقطاع السببية",
+       "الضرر من سبب آخر",
+       "عند إثبات سبب بديل"
+      ],
+      [
+       "مساهمة المتضرر",
+       "العميل أهمل أو غش",
+       "عند ثبوت مساهمة العميل"
+      ],
+      [
+       "التقادم",
+       "مضي المدة القانونية",
+       "عند اكتمال المدة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي كل دفاع، المستند هو ما يحمي: أوراق عمل توضح ما فُحص ولماذا، والافتراضات، والتحريفات التي أُبلغت. المراجع الذي لم يوثق لا يستطيع الدفاع حتى لو كان محقًا."
+    },
+    {
+     "type": "note",
+     "t": "التوثيق ليس بيروقراطية: هو دليل الدفاع الأول. والقاعدة العملية: ما لم يُكتب في أوراق العمل لا يُعتبر قد حدث."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Towards the client the liability is contractual, because the contract requires care. Towards third parties it is negligence based, requiring proof that the third party relied on the statements, that the auditor was negligent and that the reliance was foreseeable."
+    },
+    {
+     "type": "table",
+     "title": "Available defences",
+     "head": "",
+     "rows": [
+      [
+       "Defence",
+       "Meaning",
+       "When it works"
+      ],
+      [
+       "No negligence",
+       "The work met the standards",
+       "With adequate documentation"
+      ],
+      [
+       "No loss",
+       "No actual damage",
+       "When proof is missing"
+      ],
+      [
+       "Broken causation",
+       "The loss has another cause",
+       "When an alternative cause is shown"
+      ],
+      [
+       "Contributory fault",
+       "The client was negligent or fraudulent",
+       "When the client contribution is proved"
+      ],
+      [
+       "Limitation",
+       "The legal period has run",
+       "When the period is complete"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In every defence the documents protect: working papers showing what was tested and why, the assumptions, and the misstatements reported. An auditor who did not document cannot defend, even when right."
+    },
+    {
+     "type": "note",
+     "t": "Documentation is not bureaucracy but the first defence. The working rule: what is not in the file did not happen."
+    }
+   ]
+  },
+  {
+   "h_ar": "المسؤولية الجنائية والتأديبية",
+   "h_en": "Criminal and disciplinary liability",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المسؤولية الجنائية تقع عند الغش أو التواطؤ أو التزوير أو الإفشاء غير المشروع، لا عند مجرد الإهمال. والمسؤولية التأديبية أوسع: تشمل مخالفة المعايير والآداب، وتُقررها الهيئة المهنية بعقوبات تصل إلى الشطب."
+    },
+    {
+     "type": "table",
+     "title": "المقارنة",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "يحتاج إثبات",
+       "الجزاء"
+      ],
+      [
+       "مدنية",
+       "إهمال وضرر وسببية",
+       "تعويض"
+      ],
+      [
+       "جنائية",
+       "قصد أو تواطؤ",
+       "عقوبة جنائية"
+      ],
+      [
+       "تأديبية",
+       "مخالفة المعايير والآداب",
+       "إنذار أو إيقاف أو شطب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإهمال الجسيم قد يُقرَّب إلى الجنائية في بعض الأنظمة، لكن الأصل أن الجنائية تحتاج قصدًا، والتأديبية تكفيها المخالفة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Criminal liability arises with fraud, collusion, forgery or unlawful disclosure, not with mere negligence. Disciplinary liability is wider: it covers breaches of standards and ethics and is decided by the professional body, up to removal from the register."
+    },
+    {
+     "type": "table",
+     "title": "Comparison",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "What must be proved",
+       "Sanction"
+      ],
+      [
+       "Civil",
+       "Negligence, loss and causation",
+       "Compensation"
+      ],
+      [
+       "Criminal",
+       "Intent or collusion",
+       "A criminal penalty"
+      ],
+      [
+       "Disciplinary",
+       "A breach of standards and ethics",
+       "Warning, suspension or removal"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Gross negligence may approach the criminal in some jurisdictions, but intent is the criminal threshold while a breach is enough for discipline."
+    }
+   ]
+  },
+  {
+   "h_ar": "ميثاق الآداب والتهديدات والضمانات",
+   "h_en": "The ethics code, threats and safeguards",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المبادئ الخمسة: الأمانة والنزاهة، والموضوعية، والكفاءة المهنية والعناية الواجبة، والسرية، والسلوك المهني. وهي ليست شعارات بل معيار لقراءة كل واقعة في الامتحان."
+    },
+    {
+     "type": "table",
+     "title": "التهديدات الخمسة",
+     "head": "",
+     "rows": [
+      [
+       "التهديد",
+       "معناه",
+       "مثال"
+      ],
+      [
+       "المصلحة الذاتية",
+       "مصلحة مالية أو منفعة",
+       "أتعاب معلقة على نتيجة"
+      ],
+      [
+       "المراجعة الذاتية",
+       "مراجعة عمل قام به المراجع",
+       "خدمة محاسبية ثم مراجعتها"
+      ],
+      [
+       "الدفاع",
+       "الانحياز لموقف العميل",
+       "الدفاع عنه في نزاع"
+      ],
+      [
+       "الألفة",
+       "قرب مفرط",
+       "علاقة طويلة أو شخصية"
+      ],
+      [
+       "الترهيب",
+       "ضغط يمنع الموضوعية",
+       "تهديد باستبدال المراجع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولكل تهديد ضمانات: ضمانات في النظام والسياسات (فصل المهام، مراجعة الجودة)، وضمانات في المهمة (استشارة، مراجعة شريك آخر)، وضمانات مهنية (تعليم، رقابة). وإذا لم تكفِ الضمانات، يُرفض العمل."
+    },
+    {
+     "type": "note",
+     "t": "الاختبار العملي في الامتحان: سمِّ التهديد، ثم اذكر ضمانًا، ثم قرر: يقبل، يقبل بضمان، أو يُرفض. والإجابة الناقصة هي التي تذكر التهديد بلا قرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The five principles: integrity and honesty, objectivity, professional competence and due care, confidentiality, and professional behaviour. They are not slogans but the standard for reading every scenario in the exam."
+    },
+    {
+     "type": "table",
+     "title": "The five threats",
+     "head": "",
+     "rows": [
+      [
+       "Threat",
+       "Meaning",
+       "Example"
+      ],
+      [
+       "Self-interest",
+       "A financial or personal benefit",
+       "A fee contingent on the outcome"
+      ],
+      [
+       "Self-review",
+       "Reviewing own work",
+       "An accounting service then its audit"
+      ],
+      [
+       "Advocacy",
+       "Promoting the client position",
+       "Defending the client in a dispute"
+      ],
+      [
+       "Familiarity",
+       "Excessive closeness",
+       "A long or personal relationship"
+      ],
+      [
+       "Intimidation",
+       "Pressure blocking objectivity",
+       "A threat to replace the auditor"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Each threat has safeguards: firm-level ones such as segregation and quality review, engagement-level ones such as consultation and a second partner review, and professional ones such as training and oversight. Where safeguards are insufficient, the work is declined."
+    },
+    {
+     "type": "note",
+     "t": "The exam method: name the threat, give a safeguard, then decide, accept, accept with a safeguard, or decline. An answer that names the threat without a decision is incomplete."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد الفصل",
+     "lines": [
+      [
+       "مسؤولية = واجب مخالف + ضرر + سببية",
+       "معادلة"
+      ],
+      [
+       "الاستقلال شرط لا خيار",
+       "قاعدة"
+      ],
+      [
+       "العناية تُقاس بمعيار المراجع المعقول",
+       "قاعدة"
+      ],
+      [
+       "الدفاع يبنى على عناصر المسؤولية الثلاثة",
+       "قاعدة"
+      ],
+      [
+       "ما لم يُوثَّق لا يُعتبر قد حدث",
+       "قاعدة"
+      ],
+      [
+       "الجنائية تحتاج قصدًا، والتأديبية تكفيها المخالفة",
+       "تمييز"
+      ],
+      [
+       "كل تهديد يُقابله ضمان أو رفض",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سبع قواعد. وأكثر ما يُسأل: عناصر المسؤولية، والدفاعات، وتسمية التهديد واختيار الضمان."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules of the chapter",
+     "lines": [
+      [
+       "Liability = breached duty + loss + causation",
+       "Equation"
+      ],
+      [
+       "Independence is a condition, not an option",
+       "Rule"
+      ],
+      [
+       "Care is measured against the reasonable auditor",
+       "Rule"
+      ],
+      [
+       "A defence attacks the three elements of liability",
+       "Rule"
+      ],
+      [
+       "What is not documented is not considered done",
+       "Rule"
+      ],
+      [
+       "Criminal needs intent, disciplinary needs only a breach",
+       "Distinction"
+      ],
+      [
+       "Every threat is met with a safeguard or a refusal",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Seven rules, and the questions turn on the elements of liability, the defences, and naming a threat with its safeguard."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المراجعة: واجبات المراجع ومسؤولياته والآداب المهنية",
+  "sub": "المستوى المتوسط · مادة المراجعة — واجبات المراجع، والمسؤولية المدنية والجنائية والتأديبية ودفاعاتها، ومبادئ الآداب الخمسة والتهديدات والضمانات (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "الواجبات",
+    "kids": [
+     "المعايير",
+     "الاستقلال",
+     "العناية",
+     "الإبلاغ",
+     "السرية"
+    ]
+   },
+   {
+    "t": "المسؤولية",
+    "kids": [
+     "مدنية",
+     "جنائية",
+     "تأديبية"
+    ]
+   },
+   {
+    "t": "الدفاعات",
+    "kids": [
+     "عدم إهمال",
+     "عدم ضرر",
+     "السببية",
+     "مساهمة المتضرر"
+    ]
+   },
+   {
+    "t": "الآداب",
+    "kids": [
+     "المبادئ الخمسة",
+     "التهديدات",
+     "الضمانات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "عناصر المسؤولية المدنية:",
+    "opts": [
+     "واجب مخالف وضرر وسببية",
+     "قصد وتواطؤ",
+     "مخالفة معيار فقط",
+     "شكوى العميل فقط"
+    ],
+    "a": 0,
+    "why": "الإهمال والضرر والسببية."
+   },
+   {
+    "q": "المسؤولية تجاه الغير تحتاج إثبات:",
+    "opts": [
+     "الاعتماد على القوائم وتوقع هذا الاعتماد",
+     "وجود عقد",
+     "قصد الغش",
+     "تواطؤ الإدارة"
+    ],
+    "a": 0,
+    "why": "الاعتماد المتوقع هو أساس المسؤولية التقصيرية."
+   },
+   {
+    "q": "المسؤولية الجنائية تحتاج:",
+    "opts": [
+     "قصدًا أو تواطؤًا",
+     "إهمالًا بسيطًا",
+     "مخالفة معيار",
+     "شكوى مهنية"
+    ],
+    "a": 0,
+    "why": "القصد شرط، والإهمال وحده مدني أو تأديبي."
+   },
+   {
+    "q": "المسؤولية التأديبية تنشأ من:",
+    "opts": [
+     "مخالفة المعايير والآداب",
+     "الضرر المالي فقط",
+     "الحكم الجنائي فقط",
+     "شكوى العميل فقط"
+    ],
+    "a": 0,
+    "why": "تكفيها المخالفة المهنية."
+   },
+   {
+    "q": "أقوى دفاع للمراجع:",
+    "opts": [
+     "أوراق عمل موثقة تُظهر ما فُحص",
+     "سمعة طويلة",
+     "شهادة الإدارة",
+     "حجم المكتب"
+    ],
+    "a": 0,
+    "why": "التوثيق يثبت بذل العناية."
+   },
+   {
+    "q": "معيار العناية المهنية:",
+    "opts": [
+     "المراجع المعقول في ظروف مماثلة",
+     "أفضل مراجع في السوق",
+     "نتيجة العمل",
+     "عدد ساعات العمل"
+    ],
+    "a": 0,
+    "why": "العناية تُقاس بالمعيار المهني لا بالنتيجة."
+   },
+   {
+    "q": "المبادئ الخمسة للآداب تشمل:",
+    "opts": [
+     "النزاهة والموضوعية والكفاءة والسرية والسلوك المهني",
+     "النزاهة والربح والسرعة",
+     "الاستقلال والربح",
+     "السرية والشهرة"
+    ],
+    "a": 0,
+    "why": "المبادئ الخمسة المقررة."
+   },
+   {
+    "q": "مراجعة عمل قام به المراجع نفسه تهديد:",
+    "opts": [
+     "المراجعة الذاتية",
+     "المصلحة الذاتية",
+     "الترهيب",
+     "الألفة"
+    ],
+    "a": 0,
+    "why": "Self-review: يراجع ما أعده."
+   },
+   {
+    "q": "أتعاب مشروطة بنتيجة المراجعة تهديد:",
+    "opts": [
+     "المصلحة الذاتية",
+     "الدفاع",
+     "الألفة",
+     "الترهيب"
+    ],
+    "a": 0,
+    "why": "منفعة مالية معلقة على النتيجة."
+   },
+   {
+    "q": "إذا لم تكفِ الضمانات لمواجهة تهديد:",
+    "opts": [
+     "يُرفض العمل",
+     "يُقبل مع الإفصاح",
+     "يُقبل بلا شيء",
+     "يُحال للعميل"
+    ],
+    "a": 0,
+    "why": "الرفض هو القرار عند عدم كفاية الضمانات."
+   }
+  ]
+ },
+ "en": {
+  "title": "Auditing: auditor duties, liability and professional ethics",
+  "sub": "Intermediate level, auditing - the auditor duties, civil, criminal and disciplinary liability with their defences, and the five ethical principles with threats and safeguards (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Duties",
+    "kids": [
+     "Standards",
+     "Independence",
+     "Care",
+     "Reporting",
+     "Confidentiality"
+    ]
+   },
+   {
+    "t": "Liability",
+    "kids": [
+     "Civil",
+     "Criminal",
+     "Disciplinary"
+    ]
+   },
+   {
+    "t": "Defences",
+    "kids": [
+     "No negligence",
+     "No loss",
+     "Causation",
+     "Contributory"
+    ]
+   },
+   {
+    "t": "Ethics",
+    "kids": [
+     "Five principles",
+     "Threats",
+     "Safeguards"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The elements of civil liability:",
+    "opts": [
+     "a breached duty, a loss and causation",
+     "intent and collusion",
+     "a standards breach alone",
+     "a client complaint"
+    ],
+    "a": 0,
+    "why": "Negligence, loss and causation."
+   },
+   {
+    "q": "Liability to third parties requires proof:",
+    "opts": [
+     "that they relied on the statements and reliance was foreseeable",
+     "that a contract exists",
+     "of fraudulent intent",
+     "of management collusion"
+    ],
+    "a": 0,
+    "why": "Foreseeable reliance is the basis of negligence liability."
+   },
+   {
+    "q": "Criminal liability requires:",
+    "opts": [
+     "intent or collusion",
+     "simple negligence",
+     "a standards breach",
+     "a professional complaint"
+    ],
+    "a": 0,
+    "why": "Intent is the threshold; negligence alone is civil or disciplinary."
+   },
+   {
+    "q": "Disciplinary liability arises from:",
+    "opts": [
+     "a breach of standards and ethics",
+     "financial loss only",
+     "a criminal conviction only",
+     "a client complaint only"
+    ],
+    "a": 0,
+    "why": "A professional breach is enough."
+   },
+   {
+    "q": "The strongest defence for the auditor:",
+    "opts": [
+     "documented working papers showing the work done",
+     "a long reputation",
+     "management testimony",
+     "the size of the firm"
+    ],
+    "a": 0,
+    "why": "Documentation proves due care."
+   },
+   {
+    "q": "The standard of professional care:",
+    "opts": [
+     "the reasonable auditor in similar circumstances",
+     "the best auditor in the market",
+     "the outcome",
+     "hours worked"
+    ],
+    "a": 0,
+    "why": "Care is measured against the professional standard."
+   },
+   {
+    "q": "The five ethical principles include:",
+    "opts": [
+     "integrity, objectivity, competence, confidentiality, professional behaviour",
+     "integrity, profit, speed",
+     "independence, profit",
+     "confidentiality, fame"
+    ],
+    "a": 0,
+    "why": "The five stated principles."
+   },
+   {
+    "q": "Reviewing own work is which threat:",
+    "opts": [
+     "self-review",
+     "self-interest",
+     "intimidation",
+     "familiarity"
+    ],
+    "a": 0,
+    "why": "Self-review means reviewing what you prepared."
+   },
+   {
+    "q": "A fee contingent on the audit outcome is:",
+    "opts": [
+     "a self-interest threat",
+     "an advocacy threat",
+     "a familiarity threat",
+     "an intimidation threat"
+    ],
+    "a": 0,
+    "why": "A financial benefit tied to the result."
+   },
+   {
+    "q": "If safeguards are insufficient:",
+    "opts": [
+     "the work is declined",
+     "it is accepted with disclosure",
+     "it is accepted regardless",
+     "it is referred to the client"
+    ],
+    "a": 0,
+    "why": "Declining is the decision when safeguards fail."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة: واجبات ومسؤوليات مراقب الحسابات (المدنية والجنائية والتأديبية)، والميثاق العام لآداب وسلوك المهنة ومبادئه الأساسية والتهديدات التي يتعرض لها الالتزام بها. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing: the auditor duties and responsibilities, civil, criminal and disciplinary, and the code of professional ethics with its fundamental principles and the threats to compliance. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf - explanations and examples are our own."
+}

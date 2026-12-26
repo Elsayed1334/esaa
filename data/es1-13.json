@@ -1,0 +1,759 @@
+{
+ "slug": "es1-13",
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأحداث اللاحقة",
+   "Subsequent events"
+  ],
+  [
+   "الفحص المحدود ومستويات التأكيد",
+   "Limited review and assurance levels"
+  ],
+  [
+   "المنشآت الصغيرة والمنشآت الخدمية",
+   "Small entities and service organisations"
+  ],
+  [
+   "الأطراف ذات العلاقة في المراجعة",
+   "Related parties in the audit"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هذا الفصل يجمع المهام والحالات الخارجة عن المراجعة العادية: أحداث لاحقة لتاريخ القوائم، وفحص محدود لفترة مؤقتة، وتقرير لغرض خاص، ومنشأة صغيرة، ومنشأة تستخدم منشأة خدمية، وأطراف ذات علاقة."
+    },
+    {
+     "type": "p",
+     "t": "والخيط الجامع أن لكل حالة تعديلًا في الإجراءات أو في التقرير، لا في المبادئ: المبادئ واحدة، والتطبيق يتغير بحسب الحجم والغرض والتوقيت."
+    },
+    {
+     "type": "note",
+     "t": "لكل حالة سؤال واحد يميزها: الأحداث اللاحقة عن التاريخ، والفحص المحدود عن مستوى التأكيد، والغرض الخاص عن الجمهور."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "This chapter gathers the engagements outside a standard audit: events after the reporting date, a limited review of interim information, a special purpose report, a small entity, an entity using a service organisation, and related parties."
+    },
+    {
+     "type": "p",
+     "t": "The common thread is that each case changes the procedures or the report, never the principles: the principles are the same and the application shifts with size, purpose and timing."
+    },
+    {
+     "type": "note",
+     "t": "Each case has one distinguishing question: subsequent events turn on the date, a limited review on assurance, a special purpose report on the audience."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأحداث اللاحقة",
+   "h_en": "Subsequent events",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأحداث اللاحقة تقع بين تاريخ القوائم وتاريخ تقرير المراجع. ونوعان: أحداث تُثبت ظرفًا كان قائمًا في تاريخ القوائم فتُعدَّل بها القوائم، وأحداث تنشأ بعده فتُفصح عنها إن كانت جوهرية ولا تُعدَّل."
+    },
+    {
+     "type": "table",
+     "title": "النوعان",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "مثال",
+       "المعالجة"
+      ],
+      [
+       "معدِّل",
+       "حكم قضائي يؤكد التزامًا قائمًا",
+       "تعديل المبالغ"
+      ],
+      [
+       "غير معدِّل",
+       "انخفاض قيمة سوقية بعد التاريخ",
+       "إفصاح إن كان جوهريًا"
+      ],
+      [
+       "بعد التقرير",
+       "حدث جوهري بعد الإصدار",
+       "إجراءات إضافية وإبلاغ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإجراءات المراجع تغطي الفترة كلها: فحص الأحداث بعد التاريخ، واستفسار الإدارة، ومراجعة المحاضر والقوائم اللاحقة والمراسلات. والمسؤولية عن الفترة تنتهي بتاريخ التقرير."
+    },
+    {
+     "type": "note",
+     "t": "الفرق الحاسم: هل الحدث يكشف ظرفًا قائمًا في التاريخ أم نشأ بعده؟ الأول تعديل والثاني إفصاح."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Subsequent events fall between the reporting date and the report date. Two kinds: those confirming a condition existing at the reporting date, which adjust, and those arising after it, disclosed if material and not adjusted."
+    },
+    {
+     "type": "table",
+     "title": "The two kinds",
+     "head": "",
+     "rows": [
+      [
+       "Kind",
+       "Example",
+       "Treatment"
+      ],
+      [
+       "Adjusting",
+       "A ruling confirming an existing obligation",
+       "Adjust the amounts"
+      ],
+      [
+       "Non-adjusting",
+       "A market fall after the date",
+       "Disclose if material"
+      ],
+      [
+       "After the report",
+       "A material event after issue",
+       "Extra procedures and inform"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Procedures cover the whole period: reviewing later events, inquiring of management, and inspecting minutes, later statements and correspondence. Responsibility ends at the report date."
+    },
+    {
+     "type": "note",
+     "t": "The decisive question: does the event reveal a condition existing at the date or one arising after? The first adjusts, the second discloses."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفحص المحدود ومستويات التأكيد",
+   "h_en": "Limited review and assurance levels",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفحص المحدود لفترة مؤقتة يعطي تأكيدًا محدودًا: إجراءاته استفسارات وإجراءات تحليلية أساسًا، واستنتاجه يقول «لم يصل إلى علمنا ما يوجب الاعتقاد» لا «يُعبر عن رأي»."
+    },
+    {
+     "type": "table",
+     "title": "المهام ومستوياتها",
+     "head": "",
+     "rows": [
+      [
+       "المهمة",
+       "التأكيد",
+       "صيغة الاستنتاج"
+      ],
+      [
+       "مراجعة كاملة",
+       "معقول",
+       "رأي"
+      ],
+      [
+       "فحص محدود",
+       "محدود",
+       "لم يصل إلى علمنا"
+      ],
+      [
+       "إجراءات متفق عليها",
+       "لا تأكيد",
+       "تقرير بالنتائج"
+      ],
+      [
+       "تجميع معلومات",
+       "لا تأكيد",
+       "لا رأي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتقرير لغرض خاص يخاطب مستخدمين محددين على أساس خاص (أساس نقدي أو بند واحد)، ولهذا يُقيَّد توزيعه ويُذكر أساسه، لأن مستخدمًا آخر قد يقرأ الرقم على غير معناه."
+    },
+    {
+     "type": "note",
+     "t": "كلما قل مستوى التأكيد قلّت صيغة الاستنتاج. وصيغة «رأي» في فحص محدود خطأ مهني لا خطأ لغوي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A limited review of interim information gives limited assurance: its procedures are mainly inquiry and analysis, and its conclusion says nothing came to our attention rather than expressing an opinion."
+    },
+    {
+     "type": "table",
+     "title": "Engagements and their levels",
+     "head": "",
+     "rows": [
+      [
+       "Engagement",
+       "Assurance",
+       "Conclusion"
+      ],
+      [
+       "Full audit",
+       "Reasonable",
+       "An opinion"
+      ],
+      [
+       "Limited review",
+       "Limited",
+       "Nothing came to our attention"
+      ],
+      [
+       "Agreed-upon procedures",
+       "None",
+       "A report of findings"
+      ],
+      [
+       "Compilation",
+       "None",
+       "No opinion"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A special purpose report addresses specified users on a special basis, such as a cash basis or one item, so its distribution is restricted and its basis stated, because another reader could take the figure differently."
+    },
+    {
+     "type": "note",
+     "t": "Less assurance means a weaker conclusion. An opinion form in a limited review is a professional error, not a wording slip."
+    }
+   ]
+  },
+  {
+   "h_ar": "المنشآت الصغيرة والمنشآت الخدمية",
+   "h_en": "Small entities and service organisations",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنشأة الصغيرة ليست مراجعة أقل بل مختلفة التطبيق: قد لا يوجد فصل مهام لأن الإدارة تحمل السلطة كلها، فيزيد خطر تجاوز الإدارة، وتُستبدل اختبارات الرقابة بإجراءات جوهرية أوسع."
+    },
+    {
+     "type": "p",
+     "t": "والمنشأة التي تستخدم منشأة خدمية (رواتب، معاملات، نظام محاسبي مستضاف) تنقل جزءًا من رقابتها لطرف آخر، فيفهم المراجع نظام الخدمة وضوابطها، ويستخدم تقرير المراجع عليها إن وُجد، ويقرر مدى الاعتماد."
+    },
+    {
+     "type": "note",
+     "t": "غياب فصل المهام في المنشأة الصغيرة ليس مخالفة تلقائية: واقع يفرض إجراءات بديلة ويُفصح عن أثره على تقييم الخطر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A small entity is not a smaller audit but a differently applied one: segregation of duties may be impossible because management holds all authority, raising override risk, so control tests give way to wider substantive work."
+    },
+    {
+     "type": "p",
+     "t": "An entity using a service organisation, for payroll, transactions or a hosted system, moves part of its control to another party. The auditor understands the service system and controls, uses a report on it where available, and decides how far to rely."
+    },
+    {
+     "type": "note",
+     "t": "Weak segregation in a small entity is not automatically a breach: it is a fact forcing alternative procedures and is reflected in the risk assessment."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأطراف ذات العلاقة في المراجعة",
+   "h_en": "Related parties in the audit",
+   "ar": [
+    {
+     "type": "p",
+     "t": "خطر الأطراف ذات العلاقة ليس في المعاملة نفسها، بل في عدم الإفصاح عنها أو في إتمامها بشروط لا تُعقد مع طرف مستقل. ولهذا يبحث المراجع عن الأطراف غير المعلنة لا المعلنة فقط."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص",
+     "head": "",
+     "rows": [
+      [
+       "الإجراء",
+       "الغرض",
+       "المصدر"
+      ],
+      [
+       "استفسار الإدارة والحوكمة",
+       "تحديد الأطراف",
+       "قوائم الأطراف والسياسات"
+      ],
+      [
+       "فحص سجلات المساهمين والإدارة",
+       "كشف العلاقات",
+       "السجلات القانونية"
+      ],
+      [
+       "فحص معاملات غير معتادة",
+       "كشف أطراف غير معلنة",
+       "دفتر اليومية والبنوك"
+      ],
+      [
+       "فحص المصادقات والإفصاحات",
+       "تأكيد الاكتمال",
+       "القوائم والإيضاحات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "إذا لم يفصح العميل عن طرف ذي علاقة جوهري، فهذا تحريف في الإفصاح لا في المبلغ، ويُقيَّم أثره على الرأي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The related party risk is not the transaction itself but the failure to disclose it, or completing it on terms unavailable with an independent party, so the auditor looks for undisclosed parties, not only disclosed ones."
+    },
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": "",
+     "rows": [
+      [
+       "Procedure",
+       "Purpose",
+       "Source"
+      ],
+      [
+       "Inquiry of management and governance",
+       "Identify the parties",
+       "Party lists and policies"
+      ],
+      [
+       "Inspect shareholder and director records",
+       "Reveal relationships",
+       "Statutory registers"
+      ],
+      [
+       "Test unusual transactions",
+       "Detect undisclosed parties",
+       "Journal and bank records"
+      ],
+      [
+       "Review confirmations and disclosures",
+       "Confirm completeness",
+       "Statements and notes"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "An undisclosed material related party is a disclosure misstatement rather than an amount one, and its effect on the opinion is assessed."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد الفصل",
+     "lines": [
+      [
+       "الحدث المعدِّل يكشف ظرفًا قائمًا وغير المعدِّل ينشأ بعده",
+       "تمييز"
+      ],
+      [
+       "مسؤولية الأحداث اللاحقة تنتهي بتاريخ التقرير",
+       "حد"
+      ],
+      [
+       "الفحص المحدود تأكيد محدود وصيغة مختلفة",
+       "قاعدة"
+      ],
+      [
+       "التقرير لغرض خاص يُقيَّد توزيعه",
+       "قاعدة"
+      ],
+      [
+       "المنشأة الصغيرة: إجراءات جوهرية بدل الرقابة",
+       "قاعدة"
+      ],
+      [
+       "المنشأة الخدمية: فهم الضوابط والاعتماد على تقريرها",
+       "قاعدة"
+      ],
+      [
+       "الأطراف ذات العلاقة: البحث عن غير المعلن",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سبع قواعد بلا معادلات. وأكثر ما يُسأل: نوعا الأحداث اللاحقة، ومستويات التأكيد، وخطر الأطراف ذات العلاقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules of the chapter",
+     "lines": [
+      [
+       "An adjusting event reveals an existing condition; a non-adjusting one arises after",
+       "Distinction"
+      ],
+      [
+       "Responsibility for subsequent events ends at the report date",
+       "Limit"
+      ],
+      [
+       "A limited review gives limited assurance and a different conclusion",
+       "Rule"
+      ],
+      [
+       "A special purpose report has restricted distribution",
+       "Rule"
+      ],
+      [
+       "Small entity: substantive work replaces controls",
+       "Rule"
+      ],
+      [
+       "Service organisation: understand controls and use its report",
+       "Rule"
+      ],
+      [
+       "Related parties: search for the undisclosed",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Seven rules and no arithmetic, and the questions turn on the two event types, the assurance levels and the related party risk."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المراجعة: الأحداث اللاحقة والمهام الخاصة والأطراف ذات العلاقة",
+  "sub": "المستوى المتوسط · مادة المراجعة — الأحداث اللاحقة بنوعيها، والفحص المحدود ومستويات التأكيد، والتقرير لغرض خاص، والمنشآت الصغيرة والخدمية، والأطراف ذات العلاقة (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "الأحداث اللاحقة",
+    "kids": [
+     "معدِّل",
+     "غير معدِّل",
+     "بعد التقرير"
+    ]
+   },
+   {
+    "t": "التأكيد",
+    "kids": [
+     "كامل",
+     "محدود",
+     "متفق عليه",
+     "تجميع"
+    ]
+   },
+   {
+    "t": "حالات خاصة",
+    "kids": [
+     "غرض خاص",
+     "منشأة صغيرة",
+     "منشأة خدمية"
+    ]
+   },
+   {
+    "t": "الأطراف ذات العلاقة",
+    "kids": [
+     "التحديد",
+     "المعاملات",
+     "الإفصاح"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "حكم قضائي بعد تاريخ القوائم يؤكد التزامًا كان قائمًا:",
+    "opts": [
+     "حدث معدِّل يُعدَّل به المبلغ",
+     "حدث غير معدِّل يُفصح عنه",
+     "يُهمل",
+     "يُعرض في حقوق الملكية"
+    ],
+    "a": 0,
+    "why": "يكشف ظرفًا قائمًا فيُعدَّل."
+   },
+   {
+    "q": "انخفاض قيمة سوقية بعد تاريخ القوائم:",
+    "opts": [
+     "غير معدِّل ويُفصح عنه إن كان جوهريًا",
+     "معدِّل",
+     "يُهمل",
+     "يُصحح كخطأ"
+    ],
+    "a": 0,
+    "why": "نشأ بعد التاريخ فلا يُعدَّل."
+   },
+   {
+    "q": "مسؤولية المراجع عن الأحداث اللاحقة تنتهي:",
+    "opts": [
+     "بتاريخ تقريره",
+     "بتاريخ القوائم",
+     "بنهاية السنة",
+     "بعد ٣ أشهر"
+    ],
+    "a": 0,
+    "why": "الفترة المغطاة تنتهي بتاريخ التقرير."
+   },
+   {
+    "q": "الفحص المحدود يعطي:",
+    "opts": [
+     "تأكيدًا محدودًا",
+     "تأكيدًا معقولًا",
+     "لا تأكيد",
+     "رأيًا كاملًا"
+    ],
+    "a": 0,
+    "why": "إجراءاته استفسار وتحليل."
+   },
+   {
+    "q": "صيغة استنتاج الفحص المحدود:",
+    "opts": [
+     "لم يصل إلى علمنا ما يوجب الاعتقاد",
+     "رأينا أن القوائم تعدل بعدالة",
+     "لا نعبر عن رأي",
+     "القوائم خاطئة"
+    ],
+    "a": 0,
+    "why": "صيغة التأكيد المحدود مختلفة عن الرأي."
+   },
+   {
+    "q": "التقرير لغرض خاص:",
+    "opts": [
+     "يُقيَّد توزيعه ويُذكر أساسه",
+     "يُوزع على الجميع",
+     "لا يذكر أساسه",
+     "يعطي تأكيدًا معقولًا دائمًا"
+    ],
+    "a": 0,
+    "why": "الجمهور محدد والأساس خاص."
+   },
+   {
+    "q": "في المنشأة الصغيرة يزيد:",
+    "opts": [
+     "خطر تجاوز الإدارة",
+     "فصل المهام",
+     "الاعتماد على الرقابة",
+     "حجم الفريق"
+    ],
+    "a": 0,
+    "why": "السلطة مركزة فتوسع الإجراءات الجوهرية."
+   },
+   {
+    "q": "خطر الأطراف ذات العلاقة الأساسي:",
+    "opts": [
+     "عدم الإفصاح أو شروط غير مستقلة",
+     "ارتفاع السعر",
+     "تأخر الدفع",
+     "تغير الإدارة"
+    ],
+    "a": 0,
+    "why": "الخطر في الإفصاح والشروط."
+   },
+   {
+    "q": "إذا لم يفصح العميل عن طرف ذي علاقة جوهري:",
+    "opts": [
+     "تحريف في الإفصاح يُقيَّم أثره على الرأي",
+     "لا أثر",
+     "خطأ حسابي",
+     "يُلغى التقرير"
+    ],
+    "a": 0,
+    "why": "تحريف إفصاح لا مبلغ."
+   },
+   {
+    "q": "المنشأة التي تستخدم منشأة خدمية:",
+    "opts": [
+     "ينقل جزء من رقابتها لطرف آخر فيُفهم نظامها",
+     "لا أثر على المراجعة",
+     "تُرفض المراجعة",
+     "تُعامل كمنشأة صغيرة"
+    ],
+    "a": 0,
+    "why": "الرقابة تنتقل جزئيًا فتُقيَّم الضوابط."
+   }
+  ]
+ },
+ "en": {
+  "title": "Auditing: subsequent events, special engagements and related parties",
+  "sub": "Intermediate level, auditing - subsequent events and their two types, the limited review and assurance levels, the special purpose report, small entities and service organisations, and related parties (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Subsequent events",
+    "kids": [
+     "Adjusting",
+     "Non-adjusting",
+     "After the report"
+    ]
+   },
+   {
+    "t": "Assurance",
+    "kids": [
+     "Full",
+     "Limited",
+     "Agreed-upon",
+     "Compilation"
+    ]
+   },
+   {
+    "t": "Special cases",
+    "kids": [
+     "Special purpose",
+     "Small entity",
+     "Service organisation"
+    ]
+   },
+   {
+    "t": "Related parties",
+    "kids": [
+     "Identification",
+     "Transactions",
+     "Disclosure"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A ruling after the reporting date confirming an existing obligation:",
+    "opts": [
+     "an adjusting event that changes the amount",
+     "a non-adjusting event disclosed",
+     "is ignored",
+     "goes to equity"
+    ],
+    "a": 0,
+    "why": "It confirms an existing condition, so it adjusts."
+   },
+   {
+    "q": "A market value fall after the reporting date:",
+    "opts": [
+     "non-adjusting, disclosed if material",
+     "adjusting",
+     "ignored",
+     "an error to correct"
+    ],
+    "a": 0,
+    "why": "It arose after the date."
+   },
+   {
+    "q": "Responsibility for subsequent events ends:",
+    "opts": [
+     "at the report date",
+     "at the reporting date",
+     "at year end",
+     "three months later"
+    ],
+    "a": 0,
+    "why": "The covered period ends at the report date."
+   },
+   {
+    "q": "A limited review gives:",
+    "opts": [
+     "limited assurance",
+     "reasonable assurance",
+     "no assurance",
+     "a full opinion"
+    ],
+    "a": 0,
+    "why": "Its procedures are inquiry and analysis."
+   },
+   {
+    "q": "The conclusion of a limited review reads:",
+    "opts": [
+     "nothing came to our attention",
+     "in our opinion fairly stated",
+     "we express no opinion",
+     "the statements are wrong"
+    ],
+    "a": 0,
+    "why": "Limited assurance uses a different conclusion."
+   },
+   {
+    "q": "A special purpose report:",
+    "opts": [
+     "has restricted distribution and states its basis",
+     "goes to everyone",
+     "omits its basis",
+     "always reasonable assurance"
+    ],
+    "a": 0,
+    "why": "The audience is specified and the basis special."
+   },
+   {
+    "q": "In a small entity the risk that rises:",
+    "opts": [
+     "management override",
+     "segregation of duties",
+     "reliance on controls",
+     "team size"
+    ],
+    "a": 0,
+    "why": "Authority is concentrated."
+   },
+   {
+    "q": "The core related party risk:",
+    "opts": [
+     "non-disclosure or non-independent terms",
+     "a high price",
+     "late payment",
+     "a change of management"
+    ],
+    "a": 0,
+    "why": "Disclosure and terms, not the transaction itself."
+   },
+   {
+    "q": "If a material related party is not disclosed:",
+    "opts": [
+     "a disclosure misstatement assessed against the opinion",
+     "no effect",
+     "an arithmetic error",
+     "the report is cancelled"
+    ],
+    "a": 0,
+    "why": "A disclosure misstatement."
+   },
+   {
+    "q": "An entity using a service organisation:",
+    "opts": [
+     "moves part of its control, so the system is understood",
+     "is unaffected",
+     "cannot be audited",
+     "is treated as small"
+    ],
+    "a": 0,
+    "why": "Control partly moves."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة: الأحداث اللاحقة، والفحص المحدود للقوائم المالية الدورية، والتقرير عن مهام ذات أغراض خاصة، والاعتبارات الخاصة في مراجعة المنشآت الصغيرة، والمنشآت التي تستخدم منشآت خدمية، والأطراف ذوي العلاقة. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf — الشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing: subsequent events, the limited review of interim statements, reporting on special purpose engagements, special considerations for smaller entities, entities using service organisations, and related parties. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/MORAGA.pdf - explanations and examples are our own."
+}
