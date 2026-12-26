@@ -1,0 +1,795 @@
+{
+ "slug": "es1-22",
+ "crumb_ar": "المستوى المتوسط · الضرائب",
+ "crumb_en": "Intermediate level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الملف والإقرارات",
+   "The file and the returns"
+  ],
+  [
+   "الفحص والتحصيل",
+   "Inspection and collection"
+  ],
+  [
+   "مسار المنازعة",
+   "The dispute path"
+  ],
+  [
+   "حقوق الممول والتزاماته",
+   "Taxpayer rights and duties"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قانون الإجراءات الضريبية الموحد ينظم الجانب الإجرائي: الملفات، والإقرارات، والفحص، والتحصيل، والمنازعات. وهو لا يغيّر وعاء الضريبة، بل يحدد كيف تُدار وتُطعن."
+    },
+    {
+     "type": "p",
+     "t": "وأهم ما فيه عمليًا مسار المنازعة: لجنة داخلية، ثم لجنة طعن، ثم قضاء. ولكل خطوة ميعاد وشكل ومستندات، والخطأ في الشكل قد يُسقط الحق قبل النظر في الموضوع."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: الإجراء له ميعاد، والميعاد لا يُستأنف. ومن يخسر ميعاده يخسر موضوعه ولو كان محقًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The unified tax procedures law governs the process: files, returns, inspection, collection and disputes. It does not change the tax base, it sets how the tax is administered and challenged."
+    },
+    {
+     "type": "p",
+     "t": "The practical heart is the dispute path: an internal committee, then an appeal committee, then the courts. Each step has a deadline and a form, and a formal error can defeat the right before the merits are heard."
+    },
+    {
+     "type": "note",
+     "t": "The rule: a procedure has a deadline and the deadline is not renewed. Whoever loses it loses the merits, however right."
+    }
+   ]
+  },
+  {
+   "h_ar": "الملف والإقرارات",
+   "h_en": "The file and the returns",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القانون يفصل بين ملف رئيسي وملف محلي، ويحدد التزامات التقديم: من يُقدّم، وماذا يُقدّم، وفي أي ميعاد. والإقرار المعدل له حكم خاص يختلف عن الإقرار الأصلي."
+    },
+    {
+     "type": "table",
+     "title": "الالتزامات",
+     "head": "",
+     "rows": [
+      [
+       "الالتزام",
+       "الموضوع",
+       "الأثر عند الإخلال"
+      ],
+      [
+       "الملف الرئيسي",
+       "بيانات الممول والنشاط",
+       "عدم إمكانية التعامل"
+      ],
+      [
+       "الملف المحلي",
+       "الفروع والأنشطة",
+       "مخالفة إجرائية"
+      ],
+      [
+       "الإقرار في موعده",
+       "بيانات الوعاء",
+       "غرامة وضريبة إضافية"
+      ],
+      [
+       "الإقرار المعدل",
+       "تصحيح بعد التقديم",
+       "يُعالج بنص خاص"
+      ],
+      [
+       "الإخطار بالتغييرات",
+       "العنوان والنشاط",
+       "غرامة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإقرار المعدل ليس ترفًا: هو الطريق النظامي لتصحيح خطأ قبل الفحص. أما التصحيح بعده فيدخل في تقدير الفحص وعقوباته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The law separates a main file from a local file and sets filing duties: who files, what is filed and by when. An amended return has its own rule, different from the original."
+    },
+    {
+     "type": "table",
+     "title": "The duties",
+     "head": "",
+     "rows": [
+      [
+       "Duty",
+       "Subject",
+       "Effect of breach"
+      ],
+      [
+       "Main file",
+       "Taxpayer and activity data",
+       "Cannot transact"
+      ],
+      [
+       "Local file",
+       "Branches and activities",
+       "A procedural violation"
+      ],
+      [
+       "Return on time",
+       "Base data",
+       "Penalty and additional tax"
+      ],
+      [
+       "Amended return",
+       "Correction after filing",
+       "A specific rule applies"
+      ],
+      [
+       "Notifying changes",
+       "Address and activity",
+       "Penalty"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The amended return is the lawful route to fix an error before inspection; correcting after it enters the assessment and its penalties."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفحص والتحصيل",
+   "h_en": "Inspection and collection",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفحص هو مراجعة إقرارات الممول ومستنداته. وأثره العملي أن ما لا يُثبت بمستند لا يُقبل خصمًا، وأن التقدير يصبح الطريق عند غياب الدفاتر. والتحصيل له أدوات: الحجز والخصم من الغير والدفعات المقدمة."
+    },
+    {
+     "type": "table",
+     "title": "أدوات التحصيل",
+     "head": "",
+     "rows": [
+      [
+       "الأداة",
+       "معناها",
+       "ملاحظة"
+      ],
+      [
+       "الدفعات المقدمة",
+       "دفع على الحساب",
+       "تُسوّى عند الإقرار"
+      ],
+      [
+       "الخصم تحت الحساب",
+       "استقطاع من المنبع",
+       "يُخصم من المستحق"
+      ],
+      [
+       "الحجز الإداري",
+       "حجز على الأموال",
+       "إجراء جبري"
+      ],
+      [
+       "الحجز تحت يد الغير",
+       "حجز لدى البنوك والجهات",
+       "فعال وسريع"
+      ],
+      [
+       "الغرامات والضريبة الإضافية",
+       "جزاء التأخير",
+       "تُقرأ من النص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الضريبة الإضافية والغرامة رقمان قانونيان: يُذكران من نص المادة مع تاريخ التعديل، لا من الذاكرة ولا من مثال قديم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Inspection reviews the taxpayer returns and documents. In practice, what is not documented is not accepted as a deduction, and estimation becomes the route when books are missing. Collection has tools: seizure, third party attachment and advance payments."
+    },
+    {
+     "type": "table",
+     "title": "Collection tools",
+     "head": "",
+     "rows": [
+      [
+       "Tool",
+       "Meaning",
+       "Note"
+      ],
+      [
+       "Advance payments",
+       "Paid on account",
+       "Settled at the return"
+      ],
+      [
+       "Withholding",
+       "Deducted at source",
+       "Credited against the due amount"
+      ],
+      [
+       "Administrative seizure",
+       "Seizure of assets",
+       "A coercive step"
+      ],
+      [
+       "Third party attachment",
+       "Attachment at banks and entities",
+       "Fast and effective"
+      ],
+      [
+       "Penalties and additional tax",
+       "The late charge",
+       "Read from the text"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The additional tax and the penalty are legal figures quoted from the article with its amendment date, never from memory."
+    }
+   ]
+  },
+  {
+   "h_ar": "مسار المنازعة",
+   "h_en": "The dispute path",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنازعة تمر بثلاث مراحل: لجنة داخلية داخل المأمورية، ثم لجنة طعن، ثم المحكمة. ولكل مرحلة ميعاد وشكل، والانتقال من مرحلة إلى أخرى يحتاج مستندًا مكتوبًا لا شكوى شفوية."
+    },
+    {
+     "type": "table",
+     "title": "المراحل",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "ما يُقدَّم",
+       "ملاحظة"
+      ],
+      [
+       "لجنة داخلية",
+       "طلب/اعتراض على التقدير",
+       "المرحلة الأولى"
+      ],
+      [
+       "لجنة طعن",
+       "صحيفة طعن بمكوناتها",
+       "يُفرق بينها وبين مذكرة الدفاع"
+      ],
+      [
+       "المحكمة",
+       "طعن قضائي",
+       "بعد استنفاد اللجان"
+      ],
+      [
+       "الخبير الحسابي",
+       "دفاع فني بالأرقام",
+       "يحتاج مستندات منظمة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والفرق بين صحيفة الطعن ومذكرة الدفاع فرق شكلي وموضوعي: الصحيفة تُفتح بها المنازعة في ميعادها، والمذكرة تُفصّل الحجج بعدها. وتقديم المذكرة بدل الصحيفة قد يُسقط الطعن شكلًا."
+    },
+    {
+     "type": "note",
+     "t": "ثلاث كلمات تحمي المنازعة: الميعاد، والشكل، والمستند. وأي واحدة تسقط تسقط معها الحجة الموضوعية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A dispute passes three stages: an internal committee at the tax office, then an appeal committee, then the court. Each stage has a deadline and a form, and moving between them needs a written document rather than an oral complaint."
+    },
+    {
+     "type": "table",
+     "title": "The stages",
+     "head": "",
+     "rows": [
+      [
+       "Stage",
+       "What is filed",
+       "Note"
+      ],
+      [
+       "Internal committee",
+       "An objection to the assessment",
+       "The first stage"
+      ],
+      [
+       "Appeal committee",
+       "An appeal statement with its elements",
+       "Distinct from the defence memo"
+      ],
+      [
+       "Court",
+       "A court appeal",
+       "After the committees"
+      ],
+      [
+       "Accounting expert",
+       "Technical defence with figures",
+       "Needs organised documents"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The appeal statement and the defence memo differ in form and substance: the statement opens the dispute within its deadline, and the memo details the arguments after it. Filing the memo instead of the statement can defeat the appeal formally."
+    },
+    {
+     "type": "note",
+     "t": "Three words protect a dispute: the deadline, the form and the document."
+    }
+   ]
+  },
+  {
+   "h_ar": "حقوق الممول والتزاماته",
+   "h_en": "Taxpayer rights and duties",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القانون يوازن بين سلطة الإدارة وحق الممول: حق الإخطار، وحق الاطلاع على أسباب التقدير، وحق الطعن في ميعاده، مقابل التزامات التقديم والسداد والاحتفاظ بالمستندات."
+    },
+    {
+     "type": "table",
+     "title": "التوازن",
+     "head": "",
+     "rows": [
+      [
+       "حق الممول",
+       "مقابله من الالتزامات",
+       "ملاحظة"
+      ],
+      [
+       "الإخطار بالقرار",
+       "تقديم بيانات صحيحة",
+       "الأساس للطعن"
+      ],
+      [
+       "معرفة أسباب التقدير",
+       "الاحتفاظ بالدفاتر",
+       "يُمكّن الدفاع"
+      ],
+      [
+       "الطعن في الميعاد",
+       "سداد المستحق أو تسويته",
+       "الميعاد لا يُستأنف"
+      ],
+      [
+       "الاسترداد للرصيد الدائن",
+       "تقديم طلب مستند",
+       "إجراء لا تلقائي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الاسترداد لا يحدث تلقائيًا: يحتاج طلبًا ومستندات وفحصًا. ومن ينتظر الاسترداد بلا طلب لا يسترده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The law balances the administration power with the taxpayer right: to be notified, to know the reasons for an assessment and to appeal in time, against the duties to file, pay and keep documents."
+    },
+    {
+     "type": "table",
+     "title": "The balance",
+     "head": "",
+     "rows": [
+      [
+       "Taxpayer right",
+       "Corresponding duty",
+       "Note"
+      ],
+      [
+       "Notification of the decision",
+       "Submitting accurate data",
+       "The basis for appeal"
+      ],
+      [
+       "Knowing the assessment reasons",
+       "Keeping the books",
+       "Enables the defence"
+      ],
+      [
+       "Appealing in time",
+       "Paying or settling the due amount",
+       "The deadline is not renewed"
+      ],
+      [
+       "Refund of a credit balance",
+       "Filing a documented request",
+       "Not automatic"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A refund is not automatic: it needs a request, documents and a review."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد الفصل",
+     "lines": [
+      [
+       "لكل إجراء ميعاد لا يُستأنف",
+       "قاعدة"
+      ],
+      [
+       "الشكل شرط قبل الموضوع",
+       "قاعدة"
+      ],
+      [
+       "صحيفة الطعن غير مذكرة الدفاع",
+       "تمييز"
+      ],
+      [
+       "ما لا يُوثَّق لا يُقبل خصمًا",
+       "قاعدة"
+      ],
+      [
+       "الاسترداد يحتاج طلبًا",
+       "قاعدة"
+      ],
+      [
+       "الغرامات والضريبة الإضافية من نص المادة",
+       "قاعدة"
+      ],
+      [
+       "الإقرار المعدل طريق التصحيح قبل الفحص",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "سبع قواعد بلا معادلات: الفصل إجرائي، والامتحان يسأل عن الميعاد والشكل والمسار."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules of the chapter",
+     "lines": [
+      [
+       "Every procedure has a deadline that is not renewed",
+       "Rule"
+      ],
+      [
+       "Form comes before substance",
+       "Rule"
+      ],
+      [
+       "The appeal statement is not the defence memo",
+       "Distinction"
+      ],
+      [
+       "What is not documented is not accepted as a deduction",
+       "Rule"
+      ],
+      [
+       "A refund requires a request",
+       "Rule"
+      ],
+      [
+       "Penalties and additional tax come from the article text",
+       "Rule"
+      ],
+      [
+       "The amended return is the route before inspection",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Seven rules and no arithmetic: the chapter is procedural, and the exam asks about deadlines, form and the path."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الضرائب: الإجراءات الضريبية الموحدة والمنازعات",
+  "sub": "المستوى المتوسط · مادة الضرائب — الملف الرئيسي والمحلي والإقرارات، والفحص والتحصيل وأدواته، ومسار المنازعة من اللجنة الداخلية إلى المحكمة، وحقوق الممول والتزاماته (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "الملفات",
+    "kids": [
+     "رئيسي",
+     "محلي",
+     "إخطار"
+    ]
+   },
+   {
+    "t": "الإقرارات",
+    "kids": [
+     "في الميعاد",
+     "معدل",
+     "مستندات"
+    ]
+   },
+   {
+    "t": "الفحص والتحصيل",
+    "kids": [
+     "تقدير",
+     "دفعات",
+     "حجز",
+     "غرامات"
+    ]
+   },
+   {
+    "t": "المنازعة",
+    "kids": [
+     "لجنة داخلية",
+     "طعن",
+     "محكمة",
+     "خبير"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أهم ما يحكم المنازعة الضريبية:",
+    "opts": [
+     "الميعاد والشكل والمستند",
+     "حجم المبلغ",
+     "سمعة الممول",
+     "عدد الاجتماعات"
+    ],
+    "a": 0,
+    "why": "سقوط أي منها يُسقط الحجة الموضوعية."
+   },
+   {
+    "q": "صحيفة الطعن ومذكرة الدفاع:",
+    "opts": [
+     "مستندان مختلفان شكلًا وموضوعًا",
+     "شيء واحد",
+     "المذكرة تكفي عن الصحيفة",
+     "كلاهما اختياري"
+    ],
+    "a": 0,
+    "why": "الصحيفة تفتح الطعن في ميعاده والمذكرة تُفصّل."
+   },
+   {
+    "q": "ما لا يُثبت بمستند:",
+    "opts": [
+     "لا يُقبل خصمًا",
+     "يُقبل تقديرًا",
+     "يُقبل بنصفه",
+     "يُحال للجنة"
+    ],
+    "a": 0,
+    "why": "التوثيق شرط لقبول الخصم."
+   },
+   {
+    "q": "عند غياب الدفاتر المنظمة:",
+    "opts": [
+     "يُقدَّر الوعاء",
+     "يُعفى الممول",
+     "يُلغى الملف",
+     "يُقبل الإقرار كما هو"
+    ],
+    "a": 0,
+    "why": "التقدير هو المسار البديل."
+   },
+   {
+    "q": "الإقرار المعدل:",
+    "opts": [
+     "طريق نظامي للتصحيح قبل الفحص",
+     "لا قيمة له",
+     "يُقدَّم بعد الفحص فقط",
+     "يُلغي الملف"
+    ],
+    "a": 0,
+    "why": "التصحيح بعد الفحص يدخل في تقديره وعقوباته."
+   },
+   {
+    "q": "مسار المنازعة يبدأ بـ:",
+    "opts": [
+     "اللجنة الداخلية",
+     "المحكمة",
+     "الخبير الحسابي",
+     "الجهة الرقابية"
+    ],
+    "a": 0,
+    "why": "اللجنة الداخلية أول مرحلة ثم الطعن ثم القضاء."
+   },
+   {
+    "q": "الاسترداد للرصيد الدائن:",
+    "opts": [
+     "يحتاج طلبًا ومستندات",
+     "تلقائي",
+     "لا يحدث أبدًا",
+     "يُحوَّل لسنة قادمة إجباريًا"
+    ],
+    "a": 0,
+    "why": "إجراء لا يحدث بلا طلب."
+   },
+   {
+    "q": "الغرامات والضريبة الإضافية:",
+    "opts": [
+     "تُقرأ من نص المادة وتاريخ التعديل",
+     "تُحسب بالعادة",
+     "تُترك للإدارة",
+     "ثابتة لا تتغير"
+    ],
+    "a": 0,
+    "why": "أرقام قانونية تُنقل من النص."
+   }
+  ]
+ },
+ "en": {
+  "title": "Taxation: unified procedures and disputes",
+  "sub": "Intermediate level, taxation - the main and local files and the returns, inspection and collection with its tools, the dispute path from the internal committee to the court, and taxpayer rights and duties (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Files",
+    "kids": [
+     "Main",
+     "Local",
+     "Notification"
+    ]
+   },
+   {
+    "t": "Returns",
+    "kids": [
+     "On time",
+     "Amended",
+     "Documents"
+    ]
+   },
+   {
+    "t": "Inspection and collection",
+    "kids": [
+     "Estimation",
+     "Advances",
+     "Seizure",
+     "Penalties"
+    ]
+   },
+   {
+    "t": "Disputes",
+    "kids": [
+     "Internal committee",
+     "Appeal",
+     "Court",
+     "Expert"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "What governs a tax dispute:",
+    "opts": [
+     "the deadline, the form and the document",
+     "the amount",
+     "the taxpayer reputation",
+     "the number of meetings"
+    ],
+    "a": 0,
+    "why": "Losing any one defeats the substantive argument."
+   },
+   {
+    "q": "The appeal statement and the defence memo:",
+    "opts": [
+     "are different in form and substance",
+     "are the same",
+     "the memo replaces the statement",
+     "both are optional"
+    ],
+    "a": 0,
+    "why": "The statement opens the appeal in time and the memo details it."
+   },
+   {
+    "q": "What is not documented:",
+    "opts": [
+     "is not accepted as a deduction",
+     "is accepted as an estimate",
+     "is accepted at half",
+     "goes to the committee"
+    ],
+    "a": 0,
+    "why": "Documentation is a condition for deduction."
+   },
+   {
+    "q": "Where books are not organised:",
+    "opts": [
+     "the base is estimated",
+     "the taxpayer is exempt",
+     "the file is closed",
+     "the return is accepted as filed"
+    ],
+    "a": 0,
+    "why": "Estimation is the alternative route."
+   },
+   {
+    "q": "An amended return:",
+    "opts": [
+     "is the lawful route to correct before inspection",
+     "has no value",
+     "is filed only after inspection",
+     "cancels the file"
+    ],
+    "a": 0,
+    "why": "Correction after inspection enters the assessment and penalties."
+   },
+   {
+    "q": "The dispute path starts with:",
+    "opts": [
+     "the internal committee",
+     "the court",
+     "the accounting expert",
+     "the regulator"
+    ],
+    "a": 0,
+    "why": "Internal committee, then appeal, then court."
+   },
+   {
+    "q": "Refund of a credit balance:",
+    "opts": [
+     "needs a request and documents",
+     "is automatic",
+     "never happens",
+     "must roll to next year"
+    ],
+    "a": 0,
+    "why": "It does not happen without a request."
+   },
+   {
+    "q": "Penalties and additional tax:",
+    "opts": [
+     "are read from the article and its amendment date",
+     "are computed by custom",
+     "are left to the administration",
+     "are fixed forever"
+    ],
+    "a": 0,
+    "why": "Legal figures are taken from the text."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة الضرائب: الإجراءات الضريبية الموحد وفق أحكام القانون ٢٠٦ لسنة ٢٠٢٠ وتعديلاته (الملف الرئيسي والملف المحلي والتزامات التقديم، والإحالة إلى اللجان الداخلية ولجان الطعن، وصحيفة الطعن ومذكرة الدفاع، والطعن أمام المحكمة، وحقوق والتزامات الممولين، والغرامات والعقوبات، والإقرارات المعدلة، ورد الضريبة). جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf — والمواعيد والغرامات الرسمية تُقرأ من نص القانون، والشرح من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, taxation: unified tax procedures under law 206 of 2020 and its amendments (main and local files and filing duties, referral to internal and appeal committees, the appeal statement and the defence memo, court appeal, taxpayer rights and duties, penalties and offences, amended returns and refunds). Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf - official deadlines and penalties are read from the law text; the explanation is our own."
+}
