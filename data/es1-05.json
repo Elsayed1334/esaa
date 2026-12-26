@@ -1,0 +1,184 @@
+{
+  "slug": "es1-05",
+  "crumb_ar": "المستوى المتوسط · القانون التجاري",
+  "crumb_en": "Intermediate · Commercial law",
+  "chips": [["الفكرة ببساطة", "The idea"], ["العقد التجاري", "The commercial contract"], ["التاجر والتزاماته", "The trader's duties"], ["أشكال الشركات", "Company forms"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "القانون التجاري هو الإطار الذي يجعل التعامل بين التجار قابلًا للتوقع: من يلتزم، بماذا يلتزم، وكيف يُنفَّذ الالتزام إذا لم يُنفَّذ طوعًا. المحاسب يحتاجه لأن كل قيد في الدفاتر يعبّر عن التزام تعاقدي، ولأن مسؤولية الشريك أو الشركة تحدد ما يمكن أن يظهر في القوائم."},
+        {"type": "p", "t": "الفارق الجوهري عن القانون المدني أن العمل التجاري يقوم على السرعة والائتمان: الإثبات أوسع، والتضامن أكثر، والفسخ لا يُقبل لمجرد تغيّر المنفعة. ولذلك تُقرأ القاعدة التجارية بمنطقها لا بمنطق العقود المدنية."},
+        {"type": "ul", "items": ["العقد ينشأ بتطابق الإيجاب والقبول، ولا يشترط الشكل إلا حيث يطلبه القانون.", "التاجر ملتزم بالسجل التجاري والدفاتر، وهذه التزامات مهنية لا شكلية.", "الشكل القانوني للشركة يحدد مسؤولية الشركاء، ويحدد ما يُعرض في القوائم كالتزام أو كحق ملكية."]}
+      ],
+      "en": [
+        {"type": "p", "t": "Commercial law is the frame that makes dealing between traders predictable: who is bound, to what, and how the obligation is enforced when it is not performed voluntarily. An accountant needs it because every ledger entry expresses a contractual obligation, and because a partner's or company's liability decides what can appear in the statements."},
+        {"type": "p", "t": "The essential difference from civil law is that commercial dealings rest on speed and credit: proof is wider, joint liability is more common, and termination is not granted merely because the bargain became less attractive. A commercial rule is therefore read on its own logic, not that of civil contracts."},
+        {"type": "ul", "items": ["A contract forms by matching offer and acceptance, and form is required only where the law demands it.", "A trader is bound to the commercial register and to proper books; these are professional duties, not formalities.", "The legal form of a company fixes the partners' liability and decides what appears in the statements as a liability or as equity."]}
+      ]
+    },
+    {
+      "h_ar": "العقد التجاري",
+      "h_en": "The commercial contract",
+      "ar": [
+        {"type": "h", "t": "١) الانعقاد"},
+        {"type": "p", "t": "الإيجاب والقبول يجب أن يتطابقا في العناصر الجوهرية: محل العقد، والثمن، والكمية، والمدة. الاختلاف الجوهري في الرد يُعد إيجابًا جديدًا، لا قبولًا معلّقًا."},
+        {"type": "h", "t": "٢) الأهلية والمحل والسبب"},
+        {"type": "ul", "items": ["الأهلية: أن يكون الطرف صالحًا للتصرف قانونًا، وبالنسبة للشركة في حدود غرضها ونظامها.", "المحل: شيء موجود أو ممكن ومشروع، قابل للتحديد.", "السبب: المصلحة المشروعة من العقد، وغيابه أو مخالفته للنظام يبطل الالتزام."]},
+        {"type": "h", "t": "٣) الإثبات"},
+        {"type": "p", "t": "الأصل في الإثبات الكتابة في المواد التجارية، لكن الشهادة والقرائن تُقبل عند تعذر الكتابة أو في حالات يحددها القانون. وهذا أوسع مما في المدني، وله أثر مباشر على ملف المراجعة: الفاتورة والمراسلة والبريد الإلكتروني أدلة."},
+        {"type": "h", "t": "٤) التنفيذ والإخلال"},
+        {"type": "ul", "items": ["التنفيذ العيني هو الأصل: تسليم البضاعة أو أداء الخدمة.", "التنفيذ بمقابل: تعويض يقاس بالخسارة الفعلية والمكسب الفائت.", "الفسخ يُطلب أمام القضاء أو يُتفق عليه، ولا يحدث تلقائيًا بمجرد التأخر.", "الشرط الجزائي يُتفق عليه مقدمًا، ويخضع لرقابة القاضي عند المبالغة."]},
+        {"type": "note", "t": "قاعدة عملية في المراجعة: التزام تعاقدي غير منفَّذ بعد هو التزام محتمل يجب أن يُفحص قبل إقفال القوائم، لا أن يُترك حتى يصل حكم قضائي."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Formation"},
+        {"type": "p", "t": "Offer and acceptance must match on the essential elements: subject matter, price, quantity and duration. A reply that changes an essential element is a new offer, not a conditional acceptance."},
+        {"type": "h", "t": "2) Capacity, object and cause"},
+        {"type": "ul", "items": ["Capacity: the party must be legally able to act, and a company acts within its objects and constitution.", "Object: something existing or possible, lawful, and capable of being determined.", "Cause: the legitimate interest behind the contract, and its absence or illegality invalidates the obligation."]},
+        {"type": "h", "t": "3) Proof"},
+        {"type": "p", "t": "Writing is the leading means of proof in commercial matters, but testimony and circumstantial evidence are admitted where writing is unavailable or in cases the law specifies. This is wider than in civil matters and it matters directly to an audit file: invoices, correspondence and email are evidence."},
+        {"type": "h", "t": "4) Performance and breach"},
+        {"type": "ul", "items": ["Specific performance is the default: deliver the goods or perform the service.", "Performance in kind gives way to compensation measured by actual loss and lost profit.", "Termination is sought before the court or agreed in the contract; it does not occur automatically on delay.", "A liquidated damages clause is agreed in advance and remains subject to review where it is excessive."]},
+        {"type": "note", "t": "A practical audit rule: an unperformed contractual obligation is a contingent liability to be examined before the statements are closed, not something to leave until a court ruling arrives."}
+      ]
+    },
+    {
+      "h_ar": "التاجر والتزاماته",
+      "h_en": "The trader's duties",
+      "ar": [
+        {"type": "h", "t": "١) صفة التاجر"},
+        {"type": "p", "t": "التاجر من يباشر الأعمال التجارية على وجه الاحتراف باسمه ولحسابه. الصفة تُنشئ التزامات مهنية وتُخضع الشخص لأحكام الإفلاس والدفاتر، ولا تُستمد من حجم النشاط وحده."},
+        {"type": "h", "t": "٢) السجل التجاري"},
+        {"type": "p", "t": "قيد إلزامي يُعلن للغير بيانات التاجر أو الشركة: الاسم التجاري، النشاط، المركز، رأس المال، ومن له حق التوقيع. البيانات غير المقيدة لا تُحتج بها على الغير، ومن ثم فالقيد حماية لا إجراء."},
+        {"type": "h", "t": "٣) الدفاتر والمستندات"},
+        {"type": "ul", "items": ["دفاتر تجارية منتظمة تُظهر المركز المالي والعمليات.", "حفظ المستندات والفواتير والمراسلات لمدة يحددها القانون.", "الدفاتر حجة بين التجار في حدود ما تقرره القواعد، وليست مجرد سجل داخلي."]},
+        {"type": "h", "t": "٤) الاسم التجاري والملكية التجارية"},
+        {"type": "p", "t": "الاسم التجاري حق يُحمي التاجر من الالتباس، ويُنتقل مع المتجر وفق شروطه. والمتجر نفسه مجموعة عناصر مادية ومعنوية قابلة للتصرف، ومنها العملاء والاسم والحق في الإيجار."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Trader status"},
+        {"type": "p", "t": "A trader is one who carries on commercial acts professionally in his own name and for his own account. The status creates professional duties and brings the person under bankruptcy and bookkeeping rules, and it is not derived from the size of activity alone."},
+        {"type": "h", "t": "2) The commercial register"},
+        {"type": "p", "t": "A mandatory registration that publishes the trader's or company's particulars to third parties: trade name, activity, seat, capital and those authorised to sign. Unregistered particulars cannot be asserted against third parties, so registration is protection rather than procedure."},
+        {"type": "h", "t": "3) Books and documents"},
+        {"type": "ul", "items": ["Regular commercial books that show the financial position and the transactions.", "Retention of documents, invoices and correspondence for the period the law sets.", "The books are evidence between traders within the limits the rules set; they are not merely an internal record."]},
+        {"type": "h", "t": "4) Trade name and commercial property"},
+        {"type": "p", "t": "The trade name is a right protecting the trader from confusion and it transfers with the business on its terms. The business itself is a set of tangible and intangible elements that can be disposed of, including customers, the name and the lease right."}
+      ]
+    },
+    {
+      "h_ar": "أشكال الشركات",
+      "h_en": "Company forms",
+      "ar": [
+        {"type": "h", "t": "١) شركات الأشخاص"},
+        {"type": "p", "t": "تضامن وتوصية بسيطة: الاعتبار الشخصي غالب، والشريك المتضامن مسؤول في أمواله الشخصية عن ديون الشركة. والثقة بين الشركاء هي رأس مالها الحقيقي، ولهذا تُقيّد فيها حرية التصرف في الحصص."},
+        {"type": "h", "t": "٢) شركات الأموال"},
+        {"type": "p", "t": "مساهمة وذات مسؤولية محدودة: ذمة الشركة مستقلة، ومسؤولية الشريك محدودة بقدر حصته. هذا الفصل هو الإنجاز القانوني الأهم، وهو الذي يجعل جمع الأموال من الجمهور ممكنًا."},
+        {"type": "h", "t": "٣) أركان الشركة"},
+        {"type": "ul", "items": ["الشخصية المعنوية: تُكتسب بالقيد، ولها اسم وذمة وأهلية في حدود الغرض.", "رأس المال: يُحدد في العقد ويُوزع إلى حصص أو أسهم.", "الغرض: نشاط مشروع محدد، والخروج عنه يعرّض التصرف للمساءلة.", "الإدارة: يمارسها المديرون في حدود التفويض، وأعمالهم تُلزم الشركة في مواجهة الغير حسن النية."]},
+        {"type": "h", "t": "٤) الحسابات والقوائم"},
+        {"type": "p", "t": "الشكل القانوني يحدد ما يُعرض: في شركات الأموال يُعرض رأس المال والاحتياطيات داخل حقوق الملكية، وفي شركات الأشخاص تُعرض حسابات الشركاء الجارية وحصصهم. ولا يجوز توزيع أرباح تمس رأس المال المقرر."},
+        {"type": "note", "t": "قاعدة تفصل كثيرًا من المسائل: الذمة المالية للشركة مستقلة عن ذمة الشريك في شركات الأموال، فالقرض الذي يحصل عليه الشريك ليس التزامًا على الشركة، والعكس صحيح."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Partnerships"},
+        {"type": "p", "t": "General and simple limited partnerships: personal consideration dominates and a general partner is liable for the company's debts out of personal assets. Trust between partners is its real capital, which is why transfers of shares are restricted."},
+        {"type": "h", "t": "2) Capital companies"},
+        {"type": "p", "t": "Joint stock and limited liability: the company has a separate patrimony and the shareholder's liability is limited to the contribution. This separation is the most important legal achievement, and it is what makes raising money from the public possible."},
+        {"type": "h", "t": "3) Elements of a company"},
+        {"type": "ul", "items": ["Legal personality: acquired on registration, with a name, a patrimony and capacity within its objects.", "Capital: fixed in the constitution and divided into shares or interests.", "Objects: a defined lawful activity, and acting outside it exposes the transaction to challenge.", "Management: exercised by managers within their authority, and their acts bind the company towards third parties acting in good faith."]},
+        {"type": "h", "t": "4) Accounts and statements"},
+        {"type": "p", "t": "The legal form decides presentation: capital companies show capital and reserves within equity, while partnerships show partners' current accounts and interests. No profit may be distributed that erodes the stated capital."},
+        {"type": "note", "t": "One rule settles many questions: in a capital company the patrimony is separate, so a loan taken by a shareholder is not a company obligation, and the reverse is also true."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "شركة ذات مسؤولية محدودة رأس مالها ١٬٠٠٠٬٠٠٠ موزع على حصص، تعاقدت على توريد بضاعة بـ ٥٠٠٬٠٠٠ تسليم بعد ثلاثة أشهر، ودفعت مقدمًا ١٠٠٬٠٠٠. المورد تأخر شهرين عن التسليم."},
+        {"type": "ul", "items": ["المقدم ١٠٠٬٠٠٠ حق تعاقدي على المورد، يُعرض أصلًا أو مصروفًا مقدمًا بحسب طبيعة العقد، لا مصروفًا كاملًا.", "التأخر لا يفسخ العقد تلقائيًا؛ للشركة المطالبة بالتنفيذ أو التعويض، والفسخ يُطلب أو يُتفق عليه.", "لو كان هناك شرط جزائي ٢٥٬٠٠٠ عن كل شهر تأخير، فهو التزام محتمل على المورد وحق محتمل للشركة يُفصح عنه ولا يُسجل إيرادًا قبل تحققه.", "مسؤولية الشركاء محدودة بحصصهم، فلا تُعرض ديون الشركة كالتزامات شخصية على الشريك في القوائم."]},
+        {"type": "p", "t": "لو كانت الشركة تضامنًا، لكان الشريك المتضامن مسؤولًا في أمواله الشخصية عن ديون الشركة، ولكان الإفصاح عن الديون في القوائم يحتاج بيانًا منفصلًا عن المركز القانوني للشريك، لأن القارئ يسأل عن ذمته أيضًا."},
+        {"type": "note", "t": "لاحظ الفرق: نفس الأرقام ونفس التأخير، لكن الشكل القانوني غيّر مسؤولية الشريك، وغيّر ما يجب أن يُفصح عنه، دون أن يغيّر رقمًا واحدًا في قائمة الدخل."}
+      ],
+      "en": [
+        {"type": "p", "t": "A limited liability company with capital of 1,000,000 divided into shares contracted for goods at 500,000 to be delivered in three months and paid an advance of 100,000. The supplier is two months late."},
+        {"type": "ul", "items": ["The 100,000 advance is a contractual right against the supplier, shown as an asset or a prepayment according to the contract, not as a full expense.", "Delay does not terminate the contract automatically; the company may demand performance or compensation, while termination is sought or agreed.", "With a liquidated damages clause of 25,000 per month of delay, it is a contingent obligation on the supplier and a contingent right for the company, disclosed but not recognised as income before it is established.", "Shareholder liability is limited to their shares, so company debts are not shown as personal liabilities of a shareholder in the statements."]},
+        {"type": "p", "t": "Had the company been a general partnership, the general partner would be liable for company debts out of personal assets, and disclosure would need a separate statement of the partner's legal position, because the reader is also asking about that patrimony."},
+        {"type": "note", "t": "Note the difference: the same figures and the same delay, but the legal form changed the partner's liability and changed what must be disclosed, without changing a single figure in profit or loss."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["اعتبار التأخر في التسليم فسخًا تلقائيًا: الفسخ يحتاج طلبًا أو اتفاقًا.", "معالجة المقدم المدفوع مصروفًا كاملًا قبل تنفيذ الالتزام.", "تسجيل الشرط الجزائي إيرادًا قبل تحققه أو قبل الحكم به.", "الخلط بين مسؤولية الشريك في شركة الأموال وشركة الأشخاص، فيُعرض الدين في غير موضعه.", "الاعتقاد أن القيد في السجل التجاري إجراء شكلي: البيانات غير المقيدة لا تُحتج بها على الغير.", "إهمال الإفصاح عن الالتزامات المحتملة لأنها لم تصبح مبالغ واجبة الأداء بعد."]},
+        {"type": "note", "t": "سؤالان يحلان معظم حالات القانون التجاري في الامتحان: ما نوع الشركة؟ وهل الالتزام منفَّذ أم لا؟ الإجابة تحدّد المسؤولية وحدود الإفصاح."}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Treating late delivery as automatic termination; termination needs a demand or an agreement.", "Expensing an advance in full before the obligation is performed.", "Recognising liquidated damages as income before they are established or awarded.", "Confusing shareholder liability in a capital company with a partnership, which misplaces the debt in the statements.", "Assuming registration in the commercial register is a formality; unregistered particulars cannot be asserted against third parties.", "Failing to disclose contingent obligations because they have not yet become payable amounts."]},
+        {"type": "note", "t": "Two questions settle most commercial law cases in an exam: what is the company form, and has the obligation been performed? The answer fixes liability and the limits of disclosure."}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["العقد التجاري ينشأ بتطابق الإيجاب والقبول، والإثبات فيه أوسع من المدني.", "التنفيذ العيني هو الأصل، والفسخ لا يقع تلقائيًا.", "التاجر ملتزم بالسجل التجاري والدفاتر، والقيد حماية لا إجراء.", "شركات الأشخاص تقوم على الاعتبار الشخصي والتضامن، وشركات الأموال على فصل الذمة.", "الشكل القانوني يحدد المسؤولية وما يُعرض في القوائم وما يجب الإفصاح عنه.", "أي تفصيل رسمي عن امتحانات الجمعية ورسومها يُراجع من esaa.org.eg."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["A commercial contract forms by matching offer and acceptance, and proof is wider than in civil matters.", "Specific performance is the default, and termination does not occur automatically.", "A trader is bound to the commercial register and to books, and registration is protection rather than procedure.", "Partnerships rest on personal consideration and joint liability, while capital companies rest on separated patrimony.", "The legal form fixes liability, what appears in the statements, and what must be disclosed.", "Any official detail about the association's exams and fees is checked on esaa.org.eg."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "القانون التجاري: العقود والشركات",
+    "sub": "من انعقاد العقد التجاري وإثباته إلى أشكال الشركات ومسؤولية الشريك وأثرها على القوائم.",
+    "tree": [
+      {"t": "العقد", "kids": [{"t": "الانعقاد", "kids": ["إيجاب", "قبول", "تطابق"]}, {"t": "الأركان", "kids": ["أهلية", "محل", "سبب"]}, {"t": "الإثبات", "kids": ["كتابة", "شهادة", "قرائن"]}, {"t": "الإخلال", "kids": ["تنفيذ عيني", "تعويض", "فسخ", "شرط جزائي"]}]},
+      {"t": "التاجر", "kids": [{"t": "الصفة", "kids": ["احتراف", "اسم ولحساب"]}, {"t": "السجل", "kids": ["قيد", "إعلان"]}, {"t": "الدفاتر", "kids": ["انتظام", "حفظ"]}, {"t": "المتجر", "kids": ["اسم تجاري", "عملاء", "إيجار"]}]},
+      {"t": "الشركات", "kids": [{"t": "أشخاص", "kids": ["تضامن", "توصية"]}, {"t": "أموال", "kids": ["مساهمة", "ذات مسؤولية محدودة"]}, {"t": "أركان", "kids": ["شخصية معنوية", "رأس مال", "غرض", "إدارة"]}]},
+      {"t": "الأثر المحاسبي", "kids": [{"t": "المسؤولية", "kids": ["محدودة", "غير محدودة"]}, {"t": "الإفصاح", "kids": ["التزامات محتملة", "حسابات شركاء"]}]}
+    ],
+    "mcq": [
+      {"q": "رد الطرف الآخر بتعديل الثمن يُعد:", "opts": ["قبولًا معلّقًا", "إيجابًا جديدًا", "فسخًا للعقد", "إخلالًا بالالتزام"], "a": 1, "why": "تغيير عنصر جوهري في الرد يجعله إيجابًا جديدًا يحتاج قبولًا، ولا ينشأ العقد بمجرد الرد."},
+      {"q": "تأخر المورد عن التسليم شهرين. الفسخ:", "opts": ["يقع تلقائيًا", "يُطلب قضاءً أو يُتفق عليه", "يمنعه الدفع المقدم", "يقع بمجرد الإخطار الشفهي دائمًا"], "a": 1, "why": "الفسخ لا يقع بقوة القانون بمجرد التأخر، بل يُطلب أمام القضاء أو يكون متفقًا عليه في العقد."},
+      {"q": "مقدم ١٠٠٬٠٠٠ مدفوع لمورد قبل التسليم يُعرض كـ:", "opts": ["مصروف كامل", "أصل أو مصروف مقدم بحسب العقد", "إيراد مؤجل", "توزيع"], "a": 1, "why": "المنفعة لم تُستلم بعد، فالمبلغ حق تعاقدي يُعرض أصلًا حتى تنفيذ الالتزام."},
+      {"q": "الشرط الجزائي المتفق عليه قبل تحققه يُعرض كـ:", "opts": ["إيراد مسجل", "حق محتمل يُفصح عنه", "أصل ثابت", "خصم من رأس المال"], "a": 1, "why": "لم يتحقق الحق بعد، فيُفصح عنه كحق محتمل ولا يُسجل إيرادًا قبل ثبوته."},
+      {"q": "في شركة ذات مسؤولية محدودة، مسؤولية الشريك عن ديون الشركة:", "opts": ["غير محدودة بأمواله الشخصية", "محدودة بقدر حصته", "مساوية لرأس المال دائمًا", "منعدمة تمامًا"], "a": 1, "why": "ذمة الشركة مستقلة، ومسؤولية الشريك محدودة بحصته، بخلاف الشريك المتضامن."},
+      {"q": "الشريك المتضامن في شركة التضامن:", "opts": ["مسؤول في أمواله الشخصية عن ديون الشركة", "مسؤول بقدر حصته فقط", "لا يُسأل إلا عن الإدارة", "لا يشارك في الأرباح"], "a": 0, "why": "الاعتبار الشخصي والتضامن يعنيان أن دائن الشركة يستطيع الرجوع على الشريك المتضامن في أمواله."},
+      {"q": "القيد في السجل التجاري بالنسبة للغير:", "opts": ["إجراء شكلي بلا أثر", "يجعل البيانات محتجًا بها، وغير المقيد لا يُحتج به", "يُعفي من الدفاتر", "يُلغي المسؤولية"], "a": 1, "why": "السجل وسيلة إعلان وحماية؛ البيانات غير المقيدة لا تُحتج بها على الغير."},
+      {"q": "غياب سبب مشروع في العقد أثره:", "opts": ["لا أثر", "بطلان الالتزام", "تحويله إلى عقد إداري", "تأجيل التنفيذ"], "a": 1, "why": "السبب ركن؛ فغياب المصلحة المشروعة أو مخالفتها للنظام يبطل الالتزام."},
+      {"q": "الأصل في الإثبات في المواد التجارية:", "opts": ["الكتابة مع قبول الشهادة والقرائن في حالات", "الشهادة فقط", "اليمين فقط", "الخبرة فقط"], "a": 0, "why": "الكتابة هي الأصل، لكن القانون يوسّع الإثبات بالشهادة والقرائن في المواد التجارية."},
+      {"q": "الشخصية المعنوية للشركة تُكتسب:", "opts": ["بالتوقيع على العقد", "بالقيد", "ببدء النشاط الفعلي", "بفتح حساب بنكي"], "a": 1, "why": "القيد هو منشئ الشخصية المعنوية، ومنه تنشأ الذمة المستقلة والأهلية في حدود الغرض."},
+      {"q": "التزام الشركة تجاه الغير من أعمال مديرها:", "opts": ["لا يُلزم الشركة أبدًا", "يُلزم الشركة إذا كان في حدود سلطته والغير حسن النية", "يُلزم المدير وحده دائمًا", "يُلزم الشركاء شخصيًا"], "a": 1, "why": "أعمال المدير تُلزم الشركة في حدود التفويض، ومع حسن نية الغير؛ والخروج عن الغرض يعرّض التصرف للمساءلة."},
+      {"q": "توزيع أرباح تمس رأس المال المقرر:", "opts": ["جائز بموافقة الشركاء", "غير جائز", "جائز إذا وافقت المصلحة الضريبية", "جائز في شركات الأموال فقط"], "a": 1, "why": "رأس المال ضمان للدائنين، فلا يجوز توزيع أرباح تنقصه؛ وهذا قيد قانوني لا اختيار إداري."}
+    ]
+  },
+  "en": {
+    "title": "Commercial law: contracts and companies",
+    "sub": "From formation and proof of the commercial contract to company forms, partner liability and their effect on the statements.",
+    "tree": [
+      {"t": "Contract", "kids": [{"t": "Formation", "kids": ["Offer", "Acceptance", "Matching"]}, {"t": "Elements", "kids": ["Capacity", "Object", "Cause"]}, {"t": "Proof", "kids": ["Writing", "Testimony", "Circumstances"]}, {"t": "Breach", "kids": ["Specific performance", "Compensation", "Termination", "Liquidated damages"]}]},
+      {"t": "Trader", "kids": [{"t": "Status", "kids": ["Professional", "Own name and account"]}, {"t": "Register", "kids": ["Entry", "Publication"]}, {"t": "Books", "kids": ["Regularity", "Retention"]}, {"t": "Business", "kids": ["Trade name", "Customers", "Lease"]}]},
+      {"t": "Companies", "kids": [{"t": "Partnerships", "kids": ["General", "Limited"]}, {"t": "Capital", "kids": ["Joint stock", "Limited liability"]}, {"t": "Elements", "kids": ["Legal personality", "Capital", "Objects", "Management"]}]},
+      {"t": "Accounting effect", "kids": [{"t": "Liability", "kids": ["Limited", "Unlimited"]}, {"t": "Disclosure", "kids": ["Contingencies", "Partner accounts"]}]}
+    ],
+    "mcq": [
+      {"q": "A reply that changes the price is:", "opts": ["A conditional acceptance", "A new offer", "A termination of the contract", "A breach"], "a": 1, "why": "Changing an essential element makes the reply a new offer that needs acceptance; no contract forms on the reply itself."},
+      {"q": "A supplier is two months late. Termination:", "opts": ["Occurs automatically", "Is sought before the court or agreed", "Is prevented by the advance payment", "Occurs on any oral notice"], "a": 1, "why": "Termination does not happen by operation of law on delay; it is sought before the court or agreed in the contract."},
+      {"q": "An advance of 100,000 paid to a supplier before delivery is presented as:", "opts": ["A full expense", "An asset or prepayment according to the contract", "Deferred income", "A distribution"], "a": 1, "why": "The benefit has not been received, so the amount is a contractual right shown as an asset until performance."},
+      {"q": "Liquidated damages agreed but not yet established are presented as:", "opts": ["Recognised income", "A contingent right disclosed", "A non-current asset", "A deduction from capital"], "a": 1, "why": "The right is not established yet, so it is disclosed as contingent and not recognised as income before it is."},
+      {"q": "In a limited liability company, a shareholder's liability for company debts is:", "opts": ["Unlimited against personal assets", "Limited to the shareholding", "Always equal to capital", "Non-existent"], "a": 1, "why": "The company's patrimony is separate and the shareholder's liability is limited to the contribution, unlike a general partner."},
+      {"q": "A general partner in a general partnership:", "opts": ["Is liable for company debts out of personal assets", "Is liable only up to the contribution", "Is liable only for management acts", "Does not share profits"], "a": 0, "why": "Personal consideration and joint liability mean a company creditor may pursue the general partner's personal assets."},
+      {"q": "Registration in the commercial register, as against third parties:", "opts": ["Is a formality with no effect", "Makes particulars assertable, while unregistered ones are not", "Exempts from keeping books", "Removes liability"], "a": 1, "why": "The register is a means of publication and protection; unregistered particulars cannot be asserted against third parties."},
+      {"q": "The effect of a missing lawful cause in a contract is:", "opts": ["No effect", "Invalidity of the obligation", "Conversion into an administrative contract", "Deferred performance"], "a": 1, "why": "Cause is an element, and its absence or illegality invalidates the obligation."},
+      {"q": "The leading means of proof in commercial matters is:", "opts": ["Writing, with testimony and circumstances admitted in cases", "Testimony only", "Oath only", "Expertise only"], "a": 0, "why": "Writing leads, but the law widens proof in commercial matters to testimony and circumstantial evidence."},
+      {"q": "A company's legal personality is acquired by:", "opts": ["Signing the contract", "Registration", "Starting actual activity", "Opening a bank account"], "a": 1, "why": "Registration creates legal personality, and with it the separate patrimony and capacity within the objects."},
+      {"q": "The company is bound by its manager's acts towards third parties:", "opts": ["Never", "When within his authority and the third party is in good faith", "Always through the manager personally", "Through the shareholders personally"], "a": 1, "why": "A manager's acts bind the company within the authority granted and where the third party acts in good faith; acting outside the objects exposes the transaction."},
+      {"q": "Distributing profits that erode the stated capital is:", "opts": ["Permitted with partner consent", "Not permitted", "Permitted with tax authority approval", "Permitted in capital companies only"], "a": 1, "why": "Capital is a guarantee for creditors, so profits that reduce it cannot be distributed; this is a legal limit, not a management choice."}
+    ]
+  }
+}
