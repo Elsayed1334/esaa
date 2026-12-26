@@ -1,0 +1,875 @@
+{
+ "slug": "es1-20",
+ "crumb_ar": "المستوى المتوسط · الضرائب",
+ "crumb_en": "Intermediate level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أنواع الإيرادات الخاضعة",
+   "The taxable income types"
+  ],
+  [
+   "التكاليف واجبة الخصم وغير الواجبة",
+   "Deductible and non-deductible costs"
+  ],
+  [
+   "الوعاء والمعالجة بالأرقام",
+   "The base and the working"
+  ],
+  [
+   "الالتزام الإجرائي والملف الضريبي",
+   "Compliance and the tax file"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ضريبة الدخل في القانون المصري تُبنى على أربعة أسئلة: من المكلف؟ وما الإيراد الخاضع؟ وما التكاليف واجبة الخصم؟ وما الإعفاءات؟ والجواب يختلف بحسب نوع الإيراد: أجور، أو نشاط تجاري وصناعي، أو مهنة حرة، أو ثروة عقارية، أو توزيعات، أو أرباح رأسمالية."
+    },
+    {
+     "type": "p",
+     "t": "ولهذا لا يوجد «وعاء ضريبي» واحد: لكل نوع قواعده في التحديد والخصم والإعفاء، والقانون نفسه هو المرجع، والأرقام تتغير بتعديلاته."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: حدد نوع الإيراد أولًا، ثم طبّق قواعده. تطبيق قواعد الأجور على نشاط تجاري خطأ يبدأ من أول سطر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Egyptian income tax rests on four questions: who is the taxpayer, what income is taxable, which costs are deductible, and what exemptions apply. The answer differs by income type: salaries, commercial and industrial activity, a free profession, real estate income, distributions or capital gains."
+    },
+    {
+     "type": "p",
+     "t": "There is no single tax base: each type has its own rules of measurement, deduction and exemption, and the law as amended is the reference."
+    },
+    {
+     "type": "note",
+     "t": "The rule: identify the income type first, then apply its rules. Applying salary rules to a trade is wrong from the first line."
+    }
+   ]
+  },
+  {
+   "h_ar": "أنواع الإيرادات الخاضعة",
+   "h_en": "The taxable income types",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ستة أنواع: الأجور والمرتبات وما في حكمها، وأرباح النشاط التجاري والصناعي، وإيرادات المهن غير التجارية (الحرة)، وإيرادات الثروة العقارية، والتوزيعات، والأرباح الرأسمالية للأوراق المالية وأرباح بيع الحصص."
+    },
+    {
+     "type": "table",
+     "title": "النوع وأساس القياس",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "أساس القياس",
+       "ملاحظة"
+      ],
+      [
+       "أجور",
+       "الإيراد ناقص الاشتراكات والإعفاءات",
+       "يُحسب شهريًا ويُسوّى سنويًا"
+      ],
+      [
+       "نشاط تجاري وصناعي",
+       "الإيراد ناقص التكاليف الواجبة الخصم",
+       "أساس الاستحقاق"
+      ],
+      [
+       "مهنة حرة",
+       "الإيراد ناقص التكاليف",
+       "يختلف عن النشاط في الطبيعة"
+      ],
+      [
+       "ثروة عقارية",
+       "الإيراد ناقص ٥٠٪ إهلاك وضريبة العقارات",
+       "قاعدة خاصة"
+      ],
+      [
+       "توزيعات",
+       "تُفرض عند التوزيع",
+       "لها معاملة خاصة بالشركات"
+      ],
+      [
+       "أرباح رأسمالية",
+       "الفرق بين البيع والتكلفة",
+       "للأوراق والحصص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الخلط الشائع: اعتبار إيراد المهنة الحرة إيراد نشاط. الفرق يظهر في التكاليف المسموحة وفي طريقة الإقرار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Six types: salaries and the like, profits of commercial and industrial activity, income of non-commercial free professions, real estate wealth income, distributions, and capital gains on securities and on the sale of shares."
+    },
+    {
+     "type": "table",
+     "title": "Type and measurement basis",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Basis",
+       "Note"
+      ],
+      [
+       "Salaries",
+       "Income less contributions and exemptions",
+       "Computed monthly and settled yearly"
+      ],
+      [
+       "Trade",
+       "Revenue less deductible costs",
+       "Accrual basis"
+      ],
+      [
+       "Free profession",
+       "Income less costs",
+       "Different in nature from trade"
+      ],
+      [
+       "Real estate",
+       "Income less the statutory deduction",
+       "A special rule"
+      ],
+      [
+       "Distributions",
+       "Charged when distributed",
+       "Special treatment for companies"
+      ],
+      [
+       "Capital gains",
+       "Proceeds less cost",
+       "For securities and shares"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The common confusion is treating a free profession as a trade. The difference shows in the allowed costs and the return."
+    }
+   ]
+  },
+  {
+   "h_ar": "التكاليف واجبة الخصم وغير الواجبة",
+   "h_en": "Deductible and non-deductible costs",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخصم ليس حقًا مطلقًا: التكلفة تُخصم إذا كانت مرتبطة بالنشاط ولازمة لإنتاجه الإيراد، ومستندة، ولم تكن محظورة بنص. والمحظورات هي ما يُسأل عنه أكثر من المسموحات."
+    },
+    {
+     "type": "table",
+     "title": "أمثلة",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "المعالجة",
+       "السبب"
+      ],
+      [
+       "مصروف مرتبط بالنشاط ومستند",
+       "يُخصم",
+       "شرط أساسي"
+      ],
+      [
+       "إهلاك الأصول المستخدمة",
+       "يُخصم بالنسب المقررة",
+       "قاعدة الإهلاك"
+      ],
+      [
+       "تبرعات",
+       "بحدود القانون",
+       "قيد قانوني"
+      ],
+      [
+       "مخصصات",
+       "بحسب ما يسمح به القانون",
+       "لا تُخصم كلها"
+      ],
+      [
+       "مصروف شخصي للمالك",
+       "لا يُخصم",
+       "ليس من النشاط"
+      ],
+      [
+       "غرامات وعقوبات",
+       "لا تُخصم عادة",
+       "جزاء قانوني"
+      ],
+      [
+       "ضريبة الدخل نفسها",
+       "لا تُخصم",
+       "ليست تكلفة نشاط"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "التوثيق شرط عملي: تكلفة بلا مستند تُرفض في الفحص مهما كانت حقيقية. والملف الضريبي هو الذي يحمي الخصم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Deduction is not an absolute right: a cost is deducted when it is related to the activity, needed to produce that income, documented, and not prohibited by the law. The prohibitions are examined more than the permissions."
+    },
+    {
+     "type": "table",
+     "title": "Examples",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Treatment",
+       "Reason"
+      ],
+      [
+       "Documented business expense",
+       "Deducted",
+       "The basic condition"
+      ],
+      [
+       "Depreciation of assets used",
+       "Deducted at the set rates",
+       "The depreciation rule"
+      ],
+      [
+       "Donations",
+       "Within the legal limit",
+       "A legal cap"
+      ],
+      [
+       "Provisions",
+       "As the law allows",
+       "Not all are deductible"
+      ],
+      [
+       "Owner personal expense",
+       "Not deducted",
+       "Outside the activity"
+      ],
+      [
+       "Fines and penalties",
+       "Generally not deducted",
+       "A legal sanction"
+      ],
+      [
+       "Income tax itself",
+       "Not deducted",
+       "Not a business cost"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Documentation is a practical condition: an undocumented cost is rejected in an inspection however real. The tax file is what protects the deduction."
+    }
+   ]
+  },
+  {
+   "h_ar": "الوعاء والمعالجة بالأرقام",
+   "h_en": "The base and the working",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الوعاء = الإيراد الخاضع − التكاليف الواجبة الخصم − الإعفاءات. ثم يُطبَّق الجدول الضريبي الساري على الوعاء. والأرقام أدناه توضيحية بمعدل افتراضي، والجدول الفعلي يُقرأ من القانون وتعديلاته على موقع مصلحة الضرائب."
+    },
+    {
+     "type": "calc",
+     "title": "مثال توضيحي: نشاط تجاري",
+     "lines": [
+      [
+       "إيرادات النشاط ١٫٢ مليون",
+       "بيانات"
+      ],
+      [
+       "تكاليف مستندة واجبة الخصم ٨٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "إهلاك أصول ٥٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "الوعاء قبل الإعفاءات = ١٢٠٠ − ٨٠٠ − ٥٠ = ٣٥٠ ألفًا",
+       "حساب"
+      ],
+      [
+       "بمعدل افتراضي ٢٠٪ للتوضيح = ٧٠ ألفًا ضريبة",
+       "توضيح"
+      ],
+      [
+       "الجدول الفعلي يُقرأ من القانون لا من الذاكرة",
+       "تنبيه"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "كل رقم ضريبي رسمي (معدل، حد إعفاء، غرامة) لا يُذكر من الذاكرة: يُذكر من نص القانون أو من صفحة المصلحة مع تاريخه، وإلا فالسكوت أفضل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The base is taxable income less deductible costs less exemptions, then the applicable rate schedule is applied. The figures below are illustrative at an assumed rate; the actual schedule is read from the law and its amendments on the Tax Authority site."
+    },
+    {
+     "type": "calc",
+     "title": "An illustrative example: a trading activity",
+     "lines": [
+      [
+       "Business revenue 1.2m",
+       "Data"
+      ],
+      [
+       "Documented deductible costs 800k",
+       "Data"
+      ],
+      [
+       "Asset depreciation 50k",
+       "Data"
+      ],
+      [
+       "Base before exemptions = 1,200 - 800 - 50 = 350k",
+       "Computation"
+      ],
+      [
+       "At an assumed 20% for illustration = 70k of tax",
+       "Illustration"
+      ],
+      [
+       "The real schedule is read from the law, not from memory",
+       "Caution"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Every official tax figure, rate, exemption limit or penalty is quoted from the law text or the Authority page with its date, never from memory."
+    }
+   ]
+  },
+  {
+   "h_ar": "الالتزام الإجرائي والملف الضريبي",
+   "h_en": "Compliance and the tax file",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الالتزام ليس السداد فقط: فتح ملف ضريبي، واستخراج البطاقة الضريبية، وتقديم الإقرارات في مواعيدها، والاحتفاظ بالدفاتر والمستندات، وسداد الضريبة أو الدفعات المقدمة."
+    },
+    {
+     "type": "table",
+     "title": "الالتزامات",
+     "head": "",
+     "rows": [
+      [
+       "الالتزام",
+       "الأثر عند الإخلال",
+       "ملاحظة"
+      ],
+      [
+       "فتح الملف والبطاقة",
+       "غرامات وعدم إمكانية التعامل",
+       "شرط البداية"
+      ],
+      [
+       "تقديم الإقرار",
+       "غرامة تأخير وضريبة إضافية",
+       "المواعيد يحددها القانون"
+      ],
+      [
+       "الدفعات المقدمة",
+       "ضريبة إضافية",
+       "تُسوّى عند الإقرار"
+      ],
+      [
+       "الدفاتر والمستندات",
+       "رفض الخصم والتقدير الجزافي",
+       "تُحفظ للمدة القانونية"
+      ],
+      [
+       "الإخطار بالتغييرات",
+       "غرامات",
+       "تغيير النشاط أو العنوان"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الملف الضريبي الجيد يُغلق باب التقدير الجزافي: عندما لا توجد دفاتر منظمة، تُقدَّر الضريبة تقديرًا، والتقدير غالبًا أعلى من الحقيقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Compliance is not payment alone: opening a tax file, obtaining the tax card, filing returns on time, keeping books and documents, and paying the tax or the advance payments."
+    },
+    {
+     "type": "table",
+     "title": "The obligations",
+     "head": "",
+     "rows": [
+      [
+       "Obligation",
+       "Effect of breach",
+       "Note"
+      ],
+      [
+       "File and card",
+       "Penalties and inability to deal",
+       "The starting condition"
+      ],
+      [
+       "Filing the return",
+       "Late penalty and additional tax",
+       "Dates set by the law"
+      ],
+      [
+       "Advance payments",
+       "Additional tax",
+       "Settled at the return"
+      ],
+      [
+       "Books and documents",
+       "Deduction refused and assessment by estimate",
+       "Kept for the legal period"
+      ],
+      [
+       "Notifying changes",
+       "Penalties",
+       "A change of activity or address"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A sound tax file closes the door to estimated assessment: without organised books the tax is estimated, and the estimate is usually higher than the truth."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الوعاء = الإيراد الخاضع − التكاليف الواجبة الخصم − الإعفاءات",
+       "أساس"
+      ],
+      [
+       "ضريبة النشاط = الوعاء × المعدل الساري",
+       "حساب"
+      ],
+      [
+       "الإهلاك = التكلفة × النسبة المقررة",
+       "إهلاك"
+      ],
+      [
+       "صافي إيراد الثروة العقارية = الإيراد − الخصم المقرر قانونًا",
+       "عقارية"
+      ],
+      [
+       "الضريبة المستحقة = الضريبة − المحصل تحت حسابها − الدفعات المقدمة",
+       "تسوية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "حدد نوع الإيراد أولًا",
+       "قاعدة"
+      ],
+      [
+       "الخصم بشرط النشاط والتوثيق",
+       "قاعدة"
+      ],
+      [
+       "المحظور لا يُخصم ولو كان مدفوعًا",
+       "قاعدة"
+      ],
+      [
+       "الأرقام الرسمية من نص القانون لا من الذاكرة",
+       "قاعدة"
+      ],
+      [
+       "الدفاتر تحمي الخصم",
+       "قاعدة"
+      ],
+      [
+       "الإقرار في موعده أرخص من التصحيح بعده",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس معادلات وست قواعد. وأكثر ما يُسأل: ما يُخصم وما لا يُخصم، ونوع الإيراد، وحساب الوعاء."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Base = taxable income - deductible costs - exemptions",
+       "Basis"
+      ],
+      [
+       "Activity tax = base x applicable rate",
+       "Computation"
+      ],
+      [
+       "Depreciation = cost x the set rate",
+       "Depreciation"
+      ],
+      [
+       "Net real estate income = income - the statutory deduction",
+       "Real estate"
+      ],
+      [
+       "Tax due = tax - amounts withheld - advance payments",
+       "Settlement"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Identify the income type first",
+       "Rule"
+      ],
+      [
+       "Deduction requires a business link and documents",
+       "Rule"
+      ],
+      [
+       "A prohibited item is not deducted even when paid",
+       "Rule"
+      ],
+      [
+       "Official figures come from the law text, not memory",
+       "Rule"
+      ],
+      [
+       "Books protect the deduction",
+       "Rule"
+      ],
+      [
+       "Filing on time costs less than correcting later",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five formulas and six rules, and the questions turn on what is deductible, the income type and the base."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الضرائب: أنواع الإيراد والخصم وحساب الوعاء",
+  "sub": "المستوى المتوسط · مادة الضرائب — أنواع الإيرادات الخاضعة في قانون الضريبة على الدخل وتعديلاته، والتكاليف واجبة الخصم وغير الواجبة، وحساب الوعاء، والالتزام الإجرائي والملف الضريبي (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "أنواع الإيراد",
+    "kids": [
+     "أجور",
+     "نشاط",
+     "مهنة",
+     "عقار",
+     "توزيعات",
+     "رأسمالية"
+    ]
+   },
+   {
+    "t": "الخصم",
+    "kids": [
+     "واجب",
+     "محظور",
+     "توثيق",
+     "إهلاك"
+    ]
+   },
+   {
+    "t": "الوعاء",
+    "kids": [
+     "إيراد",
+     "تكاليف",
+     "إعفاءات",
+     "معدل"
+    ]
+   },
+   {
+    "t": "الالتزام",
+    "kids": [
+     "ملف",
+     "إقرار",
+     "دفعات",
+     "دفاتر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أول خطوة في حساب ضريبة الدخل:",
+    "opts": [
+     "تحديد نوع الإيراد",
+     "تحديد المعدل",
+     "خصم الإهلاك",
+     "تقديم الإقرار"
+    ],
+    "a": 0,
+    "why": "لكل نوع قواعده، فالتحديد يسبق الحساب."
+   },
+   {
+    "q": "التكلفة تُخصم إذا كانت:",
+    "opts": [
+     "مرتبطة بالنشاط وموثقة",
+     "مدفوعة فقط",
+     "كبيرة",
+     "متكررة"
+    ],
+    "a": 0,
+    "why": "الشرط هو الصلة بالنشاط والتوثيق."
+   },
+   {
+    "q": "الغرامات والعقوبات المدفوعة:",
+    "opts": [
+     "لا تُخصم عادة",
+     "تُخصم دائمًا",
+     "تُخصم نصفها",
+     "تُضاف للوعاء"
+    ],
+    "a": 0,
+    "why": "جزاء قانوني لا تكلفة نشاط."
+   },
+   {
+    "q": "إيرادات ١٢٠٠ وتكاليف ٨٠٠ وإهلاك ٥٠. الوعاء:",
+    "opts": [
+     "٣٥٠",
+     "٤٠٠",
+     "٤٥٠",
+     "٢٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٢٠٠ − ٨٠٠ − ٥٠ = ٣٥٠."
+   },
+   {
+    "q": "الوعاء ٣٥٠ بمعدل ٢٠٪ (افتراضي للتوضيح). الضريبة:",
+    "opts": [
+     "٧٠",
+     "٦٥",
+     "٨٠",
+     "٣٥"
+    ],
+    "a": 0,
+    "why": "٣٥٠ × ٢٠٪ = ٧٠."
+   },
+   {
+    "q": "إيراد المهنة الحرة:",
+    "opts": [
+     "له قواعد تختلف عن النشاط التجاري",
+     "مثل النشاط تمامًا",
+     "معفى دائمًا",
+     "يُعامل كأجور"
+    ],
+    "a": 0,
+    "why": "نوع مستقل بقواعده."
+   },
+   {
+    "q": "انعدام الدفاتر المنظمة يؤدي عادة إلى:",
+    "opts": [
+     "تقدير جزافي أعلى من الحقيقة",
+     "إعفاء",
+     "تخفيض تلقائي",
+     "إلغاء الملف"
+    ],
+    "a": 0,
+    "why": "التقدير هو البديل عند غياب الدفاتر."
+   },
+   {
+    "q": "الضريبة المستحقة =",
+    "opts": [
+     "الضريبة − المحصل − الدفعات المقدمة",
+     "الوعاء × المعدل فقط",
+     "الإيراد − التكاليف",
+     "الوعاء + الغرامات"
+    ],
+    "a": 0,
+    "why": "تُخصم المحصلات والدفعات قبل السداد."
+   }
+  ]
+ },
+ "en": {
+  "title": "Taxation: income types, deductions and the tax base",
+  "sub": "Intermediate level, taxation - the taxable income types under the income tax law and its amendments, deductible and non-deductible costs, computing the base, and compliance with the tax file (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Income types",
+    "kids": [
+     "Salaries",
+     "Trade",
+     "Profession",
+     "Real estate",
+     "Distributions",
+     "Capital"
+    ]
+   },
+   {
+    "t": "Deduction",
+    "kids": [
+     "Allowed",
+     "Prohibited",
+     "Documentation",
+     "Depreciation"
+    ]
+   },
+   {
+    "t": "The base",
+    "kids": [
+     "Income",
+     "Costs",
+     "Exemptions",
+     "Rate"
+    ]
+   },
+   {
+    "t": "Compliance",
+    "kids": [
+     "File",
+     "Return",
+     "Advances",
+     "Books"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The first step in computing income tax:",
+    "opts": [
+     "identify the income type",
+     "fix the rate",
+     "deduct depreciation",
+     "file the return"
+    ],
+    "a": 0,
+    "why": "Each type has its own rules, so identification comes first."
+   },
+   {
+    "q": "A cost is deducted when it is:",
+    "opts": [
+     "related to the activity and documented",
+     "merely paid",
+     "large",
+     "recurring"
+    ],
+    "a": 0,
+    "why": "The condition is the business link and documents."
+   },
+   {
+    "q": "Fines and penalties paid:",
+    "opts": [
+     "are generally not deducted",
+     "are always deducted",
+     "are half deducted",
+     "are added to the base"
+    ],
+    "a": 0,
+    "why": "A legal sanction, not a business cost."
+   },
+   {
+    "q": "Revenue 1,200, costs 800, depreciation 50. The base:",
+    "opts": [
+     "350",
+     "400",
+     "450",
+     "2,000"
+    ],
+    "a": 0,
+    "why": "1,200 - 800 - 50 = 350."
+   },
+   {
+    "q": "A base of 350 at an assumed 20%. The tax:",
+    "opts": [
+     "70",
+     "65",
+     "80",
+     "35"
+    ],
+    "a": 0,
+    "why": "350 x 20% = 70."
+   },
+   {
+    "q": "Free profession income:",
+    "opts": [
+     "follows rules different from a trade",
+     "is identical to a trade",
+     "is always exempt",
+     "is treated as salary"
+    ],
+    "a": 0,
+    "why": "A separate type with its own rules."
+   },
+   {
+    "q": "The absence of organised books usually leads to:",
+    "opts": [
+     "an estimated assessment above the truth",
+     "exemption",
+     "an automatic reduction",
+     "closing the file"
+    ],
+    "a": 0,
+    "why": "Estimation replaces missing books."
+   },
+   {
+    "q": "Tax due equals:",
+    "opts": [
+     "tax - withheld - advance payments",
+     "base x rate only",
+     "revenue - costs",
+     "base + penalties"
+    ],
+    "a": 0,
+    "why": "Withheld amounts and advances are deducted."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة الضرائب: الضريبة على الدخل وفق أحكام القانون ٩١ لسنة ٢٠٠٥ وتعديلاته (الأجور والمرتبات، وإيرادات النشاط التجاري والصناعي، والمهن غير التجارية، والثروة العقارية، والتوزيعات، والأرباح الرأسمالية، والخصم والإعفاءات)، وأحكام عامة عن الملفات والبطاقة الضريبية. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf — والمعدلات والحدود الرسمية تُقرأ من نص القانون على موقع مصلحة الضرائب، والأرقام هنا توضيحية.",
+ "source_en": "Official ESAA syllabus, intermediate level, taxation: income tax under law 91 of 2005 and its amendments (salaries, commercial and industrial income, non-commercial professions, real estate wealth, distributions and capital gains, with deductions and exemptions) and general provisions on tax files and the tax card. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2024/08/Intermediate-Tax.pdf - official rates and limits are read from the law text on the Tax Authority site; the figures here are illustrative."
+}

@@ -26,7 +26,9 @@ PARTS = [
      ('es1-19','التكاليف: التنبؤ بالفشل المالي والاقتصادي','Predicting financial failure')
    ]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
-     ('es1-04','الضرائب: الوعاء والالتزام','Taxation: base and compliance')]},
+     ('es1-04','الضرائب: الوعاء والالتزام','Taxation: base and compliance'),
+     ('es1-20','الضرائب: أنواع الإيراد والخصم وحساب الوعاء','Taxation: income types, deductions and the tax base')
+   ]},
    {'k':'E','ar':'قانون وسلوكيات مزاولي مهنة المحاسبة والمراجعة','en':'Law and ethics of the accounting and auditing profession','pct':'—','topics':[
      ('es1-05','قانون وسلوكيات مزاولي المهنة: الواجبات والمسؤولية','Law and ethics of practice: duties and liability')]},
   ]},
