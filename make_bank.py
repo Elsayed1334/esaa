@@ -7,7 +7,7 @@ DATA = os.path.join(ROOT, 'data')
 OUT = os.path.join(ROOT, 'assets')
 
 def part_of(slug):
-    m = re.match(r'c(\d)-', slug)
+    m = re.match(r'[a-z]+(\d)-', slug)
     return int(m.group(1)) if m else 1
 
 def from_topics():
