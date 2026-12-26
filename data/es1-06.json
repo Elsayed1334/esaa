@@ -1,0 +1,991 @@
+{
+ "slug": "es1-06",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأصول الثابتة: التكلفة والإهلاك",
+   "Fixed assets: cost and depreciation"
+  ],
+  [
+   "تكاليف الاقتراض والمنح الحكومية",
+   "Borrowing costs and government grants"
+  ],
+  [
+   "الأصول غير الملموسة والبحث والتطوير والشهرة",
+   "Intangibles, research and development, and goodwill"
+  ],
+  [
+   "الاستثمار العقاري",
+   "Investment property"
+  ],
+  [
+   "الاضمحلال ووحدات توليد النقد",
+   "Impairment and cash-generating units"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأصل طويل الأجل يُشترى مرة ويُستهلك على سنوات، فالسؤال المحاسبي هو: كم يُحمَّل على كل سنة، ومتى يتوقف الأصل عن استيعاب تكلفته؟ والفصل كله يدور على هذين السؤالين ثم على ما يحدث عندما تصبح القيمة الدفترية أكبر من المنفعة المتوقعة."
+    },
+    {
+     "type": "p",
+     "t": "وأربعة ملفات تتفرع من هنا: الإهلاك (توزيع التكلفة)، وتكاليف الاقتراض والمنح الحكومية (ما يدخل في التكلفة أصلًا)، والأصول غير الملموسة والشهرة (أصول بلا وجود مادي)، والاضمحلال (ماذا لو انخفضت المنفعة تحت القيمة الدفترية)."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الفصل: التكلفة تُجمع أولًا، ثم تُوزع بالإهلاك، ثم تُختبر بالاضمحلال. أي خطأ في المرحلة الأولى ينتقل إلى الاثنتين بعدها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A long-term asset is bought once and consumed over years, so the accounting question is how much to charge to each year and when the asset stops carrying its cost. The whole chapter turns on those two questions and then on what happens when the carrying amount exceeds the expected benefit."
+    },
+    {
+     "type": "p",
+     "t": "Four files branch from there: depreciation, the allocation of cost; borrowing costs and government grants, what enters cost in the first place; intangibles and goodwill, assets with no physical substance; and impairment, what to do when the benefit falls below the carrying amount."
+    },
+    {
+     "type": "note",
+     "t": "The rule of the chapter: gather the cost, allocate it by depreciation, then test it for impairment. An error in the first stage carries into both others."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأصول الثابتة: التكلفة والإهلاك",
+   "h_en": "Fixed assets: cost and depreciation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التكلفة تشمل سعر الشراء والرسوم غير القابلة للاسترداد والتكاليف المباشرة اللازمة لجعل الأصل جاهزًا للاستخدام، ويُستبعد ما لا علاقة له بإحضار الأصل إلى موقعه وحالته. وبعد ذلك تُطرح القيمة المتبقية ويُوزع الباقي على العمر الإنتاجي."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "القسط الثابت: (التكلفة − القيمة المتبقية) ÷ العمر الإنتاجي.",
+      "المتناقص: نسبة ثابتة من القيمة الدفترية في بداية السنة، فتُحمَّل السنوات الأولى بأكثر.",
+      "وحدات الإنتاج: (التكلفة − المتبقية) ÷ إجمالي الوحدات المتوقعة × وحدات السنة."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: آلة بتكلفة ١٢٠ ألفًا وقيمة متبقية ٢٠ ألفًا وعمر ٥ سنوات",
+     "lines": [
+      [
+       "القسط الثابت = (١٢٠ − ٢٠) ÷ ٥ = ٢٠ ألفًا سنويًا",
+       "قسط ثابت"
+      ],
+      [
+       "المتناقص بمعدل ٤٠٪: السنة الأولى ١٢٠ × ٤٠٪ = ٤٨ ألفًا",
+       "متناقص"
+      ],
+      [
+       "السنة الثانية = (١٢٠ − ٤٨) × ٤٠٪ = ٢٨٫٨ ألفًا",
+       "متناقص"
+      ],
+      [
+       "وحدات الإنتاج: ١٠٠ ألف وحدة متوقعة، والسنة ٣٠ ألف وحدة → (١٠٠ ÷ ١٠٠) × ٣٠ = ٣٠ ألفًا",
+       "وحدات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "تغيير طريقة الإهلاك أو العمر تغيير في التقدير يُعالج مستقبلًا لا بأثر رجعي، ويُفصح عنه. وتغيير الطريقة ليس تصحيح خطأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Cost includes the purchase price, non-refundable duties and the directly attributable costs of bringing the asset to the location and condition for use, while anything unrelated to that is excluded. The residual value is then deducted and the rest spread over the useful life."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Straight line: (cost - residual) / useful life.",
+      "Reducing balance: a fixed percentage of the opening carrying amount, front-loading the early years.",
+      "Units of production: (cost - residual) / total expected units x units of the year."
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a machine costing 120k, residual 20k, five-year life",
+     "lines": [
+      [
+       "Straight line = (120 - 20) / 5 = 20k a year",
+       "Straight line"
+      ],
+      [
+       "Reducing balance at 40%: year one 120 x 40% = 48k",
+       "Reducing balance"
+      ],
+      [
+       "Year two = (120 - 48) x 40% = 28.8k",
+       "Reducing balance"
+      ],
+      [
+       "Units: 100k units expected and 30k used gives (100 / 100) x 30 = 30k",
+       "Units"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A change in method or life is a change in estimate handled prospectively, not retrospectively, and disclosed. It is not the correction of an error."
+    }
+   ]
+  },
+  {
+   "h_ar": "تكاليف الاقتراض والمنح الحكومية",
+   "h_en": "Borrowing costs and government grants",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تكاليف الاقتراض الخاصة بأصل مؤهل تُرسمل ضمن تكلفته خلال فترة إعداده، وما بعد ذلك تُحمَّل كمصروف. والأصل المؤهل هو الذي يستغرق إعداده فترة طويلة. والرسملة تتوقف عند جاهزية الأصل للاستخدام."
+    },
+    {
+     "type": "calc",
+     "title": "مثال الرسملة",
+     "lines": [
+      [
+       "قرض ١ مليون بفائدة ٨٪ لأصل مؤهل، فترة الإعداد ٩ أشهر",
+       "بيانات"
+      ],
+      [
+       "تكلفة الاقتراض = ١٠٠٠ × ٨٪ × (٩ ÷ ١٢) = ٦٠ ألفًا",
+       "حساب"
+      ],
+      [
+       "تُرسمل ٦٠ ألفًا في تكلفة الأصل، والباقي مصروف",
+       "معالجة"
+      ],
+      [
+       "لو كان القرض عامًا يُستخدم جزء منه للأصل: يُرسمل الجزء المخصص فقط",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمنح الحكومية تُعترف بها عندما يوجد يقين معقول بأن المنشأة ستلتزم بشروطها وستحصل عليها، وتُعرض إما كدخل مؤجل يُطفأ على فترة الأصل، أو بخصمها من القيمة الدفترية للأصل فيقل الإهلاك. والمنحة المرتبطة بالدخل تُعرض ضمن الدخل على الفترات التي تتحمل فيها التكاليف."
+    },
+    {
+     "type": "note",
+     "t": "المنحة ليست دخلًا فوريًا: هي تخفيض لتكلفة الأصل أو دخل مؤجل. وقياسها بلا شروطها المكتوبة يجعل المعالجة بلا أساس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Borrowing costs attributable to a qualifying asset are capitalised in its cost during the preparation period, and expensed after that. A qualifying asset is one that takes a substantial period to get ready, and capitalisation stops when it is ready for use."
+    },
+    {
+     "type": "calc",
+     "title": "A capitalisation example",
+     "lines": [
+      [
+       "A 1m loan at 8% for a qualifying asset prepared over nine months",
+       "Data"
+      ],
+      [
+       "Borrowing cost = 1,000 x 8% x (9 / 12) = 60k",
+       "Computation"
+      ],
+      [
+       "60k is capitalised into the asset and the rest expensed",
+       "Treatment"
+      ],
+      [
+       "With a general loan partly used for the asset, only the allocated part is capitalised",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Government grants are recognised when there is reasonable assurance the entity will meet the conditions and receive them, and are presented either as deferred income released over the asset life or as a deduction from the asset carrying amount that lowers depreciation. A grant related to income is presented in profit or loss over the periods in which the related costs are incurred."
+    },
+    {
+     "type": "note",
+     "t": "A grant is not immediate income: it is either a reduction of the asset cost or deferred income. Measuring it without its written conditions leaves the treatment without a basis."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأصول غير الملموسة والبحث والتطوير والشهرة",
+   "h_en": "Intangibles, research and development, and goodwill",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأصل غير الملموس يُعترف به إذا كان قابلًا للتحديد وغير نقدي وبلا وجود مادي، مع سيطرة على المنافع المتوقعة وقدرة على قياس التكلفة بموثوقية. والشهرة المشتراة تُعترف أصلًا، والشهرة المتولدة داخليًا لا تُعترف."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مرحلة البحث: تُحمَّل مصروفًا دائمًا لأن المنفعة المستقبلية غير مؤكدة.",
+      "مرحلة التطوير: تُرسمل إذا توافرت شروط الجدوى التقنية والنية والقدرة على الاستخدام أو البيع ووجود منفعة مستقبلية وتوافر الموارد وقدرة قياس التكلفة.",
+      "بعد الرسملة: يُطفأ الأصل على عمره الإنتاجي، ويُختبر للاضمحلال.",
+      "الشهرة: لا تُطفأ، بل تُختبر للاضمحلال سنويًا أو عند وجود مؤشر."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "ما يُرسمل وما يُحمَّل",
+     "head": [
+      "البند",
+      "المعالجة",
+      "السبب"
+     ],
+     "rows": [
+      [
+       "بحث",
+       "مصروف",
+       "المنفعة غير مؤكدة"
+      ],
+      [
+       "تطوير مستوفٍ للشروط",
+       "رأسمال وإطفاء",
+       "منفعة مؤكدة وقابلة للقياس"
+      ],
+      [
+       "شهرة مشتراة",
+       "أصل يُختبر للاضمحلال",
+       "ناتجة عن عملية شراء"
+      ],
+      [
+       "شهرة داخلية",
+       "لا تُعترف",
+       "لا يمكن قياسها بموثوقية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الشرط الفاصل في التطوير ليس التفاؤل بل إثبات القدرة على إكمال الأصل واستخدامه. وبلا هذا الإثبات تُحمَّل التكلفة مصروفًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An intangible is recognised when it is identifiable, non-monetary and without physical substance, with control over the expected benefits and a cost that can be measured reliably. Purchased goodwill is recognised as an asset while internally generated goodwill is not."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Research phase: always expensed, because the future benefit is uncertain.",
+      "Development phase: capitalised when technical feasibility, intention and ability to use or sell, expected future benefit, available resources and reliable cost measurement are all present.",
+      "After capitalisation the asset is amortised over its life and tested for impairment.",
+      "Goodwill is not amortised but tested for impairment annually or when an indicator appears."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "What is capitalised and what is expensed",
+     "head": [
+      "Item",
+      "Treatment",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Research",
+       "Expense",
+       "The benefit is uncertain"
+      ],
+      [
+       "Qualifying development",
+       "Capitalise and amortise",
+       "A benefit that is probable and measurable"
+      ],
+      [
+       "Purchased goodwill",
+       "An asset tested for impairment",
+       "Arises from an acquisition"
+      ],
+      [
+       "Internally generated goodwill",
+       "Not recognised",
+       "Cannot be measured reliably"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The dividing test in development is not optimism but proof of the ability to complete and use the asset. Without that proof the cost is expensed."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستثمار العقاري",
+   "h_en": "Investment property",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستثمار العقاري هو عقار يُحتفظ به لإيجاره أو لزيادة قيمته، لا لاستخدامه في الإنتاج ولا لبيعه في سياق النشاط العادي. والتمييز مهم لأنه يحدد القياس والإفصاح."
+    },
+    {
+     "type": "table",
+     "title": "نموذجان للقياس",
+     "head": [
+      "النموذج",
+      "الأساس",
+      "الأثر على الدخل"
+     ],
+     "rows": [
+      [
+       "التكلفة",
+       "التكلفة ناقص الإهلاك والاضمحلال",
+       "إهلاك سنوي منتظم"
+      ],
+      [
+       "القيمة العادلة",
+       "إعادة قياس بالقيمة العادلة كل فترة",
+       "فروق القيمة في الأرباح أو الخسائر"
+      ],
+      [
+       "التحول بين النموذجين",
+       "يُسمح بالتحول من التكلفة إلى العادلة",
+       "لا يُسمح بالعكس"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا كان العقار مستخدمًا في الإنتاج فهو أصل ثابت، وإذا كان معروضًا للبيع في النشاط العادي فهو مخزون. والتصنيف يحدد المعالجة، ولذلك يُفحص الغرض من الاحتفاظ قبل أي قياس."
+    },
+    {
+     "type": "note",
+     "t": "الفارق العملي: العقار الاستثماري بالقيمة العادلة لا يُهلَك، لأن إعادة القياس تغني عن الإهلاك. والخلط بين النموذجين يُنتج أرقامًا غير قابلة للمقارنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Investment property is held to earn rent or for capital appreciation, not for use in production and not for sale in the ordinary course of business. The distinction matters because it sets measurement and disclosure."
+    },
+    {
+     "type": "table",
+     "title": "Two measurement models",
+     "head": [
+      "Model",
+      "Basis",
+      "Effect on income"
+     ],
+     "rows": [
+      [
+       "Cost",
+       "Cost less depreciation and impairment",
+       "A regular annual depreciation charge"
+      ],
+      [
+       "Fair value",
+       "Remeasured at fair value each period",
+       "Fair value movements in profit or loss"
+      ],
+      [
+       "Switching",
+       "Cost to fair value is permitted",
+       "The reverse is not"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Property used in production is a fixed asset, and property held for sale in the ordinary course is inventory. The classification sets the treatment, so the purpose of holding is examined before any measurement."
+    },
+    {
+     "type": "note",
+     "t": "The practical difference: investment property at fair value is not depreciated, because remeasurement replaces depreciation. Mixing the two models produces figures that cannot be compared."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاضمحلال ووحدات توليد النقد",
+   "h_en": "Impairment and cash-generating units",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاضمحلال يعني أن القيمة الدفترية للأصل أكبر من المبلغ القابل للاسترداد. والمبلغ القابل للاسترداد هو الأعلى بين صافي سعر البيع العادل والقيمة الاستخدامية (القيمة الحالية للتدفقات المتوقعة من الأصل)."
+    },
+    {
+     "type": "calc",
+     "title": "مثال الاضمحلال",
+     "lines": [
+      [
+       "القيمة الدفترية ٥٠٠ ألف",
+       "بيانات"
+      ],
+      [
+       "صافي سعر البيع العادل ٤٣٠ ألفًا",
+       "بديل أول"
+      ],
+      [
+       "القيمة الاستخدامية ٤٥٠ ألفًا",
+       "بديل ثانٍ"
+      ],
+      [
+       "المبلغ القابل للاسترداد = الأعلى = ٤٥٠ ألفًا",
+       "قاعدة"
+      ],
+      [
+       "خسارة الاضمحلال = ٥٠٠ − ٤٥٠ = ٥٠ ألفًا",
+       "نتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا لم يمكن تقدير المبلغ القابل للاسترداد لأصل منفرد، يُقدَّر لوحدة توليد النقد التي ينتمي إليها، لأن الأصل لا يولّد تدفقًا مستقلًا. وتُوزع خسارة الوحدة على أصولها بنسب قيمتها الدفترية، ولا تُحمَّل على النقد أو ما يعادله."
+    },
+    {
+     "type": "note",
+     "t": "مؤشرات الاضمحلال تُفحص كل فترة: هبوط السوق، تقادم الأصل، خسائر تشغيل، تغير في الاستخدام. وغياب المؤشر لا يعني إعفاء الشهرة من الاختبار السنوي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Impairment means the carrying amount exceeds the recoverable amount, which is the higher of fair value less costs of disposal and value in use, the present value of the cash flows the asset is expected to generate."
+    },
+    {
+     "type": "calc",
+     "title": "An impairment example",
+     "lines": [
+      [
+       "Carrying amount 500k",
+       "Data"
+      ],
+      [
+       "Fair value less costs of disposal 430k",
+       "First measure"
+      ],
+      [
+       "Value in use 450k",
+       "Second measure"
+      ],
+      [
+       "Recoverable amount = the higher = 450k",
+       "Rule"
+      ],
+      [
+       "Impairment loss = 500 - 450 = 50k",
+       "Result"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "When the recoverable amount cannot be estimated for a single asset it is estimated for the cash-generating unit the asset belongs to, because the asset generates no independent cash flow. The unit loss is allocated across its assets by carrying amount and not to cash itself."
+    },
+    {
+     "type": "note",
+     "t": "Impairment indicators are reviewed each period: a falling market, obsolescence, operating losses, a change in use. The absence of an indicator does not exempt goodwill from its annual test."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "التكلفة = سعر الشراء + الرسوم غير القابلة للاسترداد + التكاليف المباشرة",
+       "تكوين التكلفة"
+      ],
+      [
+       "القسط الثابت = (التكلفة − المتبقية) ÷ العمر",
+       "إهلاك"
+      ],
+      [
+       "المتناقص = القيمة الدفترية × المعدل",
+       "إهلاك"
+      ],
+      [
+       "وحدات الإنتاج = (التكلفة − المتبقية) × (وحدات الفترة ÷ الوحدات المتوقعة)",
+       "إهلاك"
+      ],
+      [
+       "تكلفة الاقتراض المرسملة = أصل القرض × المعدل × (أشهر الإعداد ÷ ١٢)",
+       "رسملة"
+      ],
+      [
+       "خسارة الاضمحلال = القيمة الدفترية − المبلغ القابل للاسترداد",
+       "اضمحلال"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "التكلفة تُجمع ثم تُوزع ثم تُختبر",
+       "ترتيب"
+      ],
+      [
+       "تغيير التقدير مستقبلي وتغيير السياسة بأثر رجعي",
+       "تمييز"
+      ],
+      [
+       "البحث مصروف والتطوير المستوفي للشروط رأسمال",
+       "تمييز"
+      ],
+      [
+       "الشهرة لا تُطفأ بل تُختبر",
+       "قاعدة"
+      ],
+      [
+       "الاستثمار العقاري بالعادلة لا يُهلَك",
+       "قاعدة"
+      ],
+      [
+       "المبلغ القابل للاسترداد = الأعلى من صافي البيع والاستخدام",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست معادلات وست قواعد تغطي الفصل كله. وأكثر ما يُسأل: ترتيب الخطوات، والفرق بين تغيير التقدير والسياسة، واختبار الاضمحلال."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Cost = purchase price + non-refundable duties + directly attributable costs",
+       "Cost build-up"
+      ],
+      [
+       "Straight line = (cost - residual) / life",
+       "Depreciation"
+      ],
+      [
+       "Reducing balance = carrying amount x rate",
+       "Depreciation"
+      ],
+      [
+       "Units = (cost - residual) x (units of the period / expected units)",
+       "Depreciation"
+      ],
+      [
+       "Capitalised borrowing cost = loan x rate x (months / 12)",
+       "Capitalisation"
+      ],
+      [
+       "Impairment loss = carrying amount - recoverable amount",
+       "Impairment"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Cost is gathered, then allocated, then tested",
+       "Order"
+      ],
+      [
+       "A change in estimate is prospective and a policy change retrospective",
+       "Distinction"
+      ],
+      [
+       "Research is expensed and qualifying development capitalised",
+       "Distinction"
+      ],
+      [
+       "Goodwill is tested, not amortised",
+       "Rule"
+      ],
+      [
+       "Investment property at fair value is not depreciated",
+       "Rule"
+      ],
+      [
+       "Recoverable amount is the higher of net sale and value in use",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six formulas and six rules cover the chapter, and the questions turn on the order of the steps, the estimate-versus-policy distinction and the impairment test."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المحاسبة المالية: الأصول طويلة الأجل والاضمحلال",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — تكلفة الأصل الثابت والإهلاك، وتكاليف الاقتراض والمنح الحكومية، والأصول غير الملموسة والبحث والتطوير والشهرة، والاستثمار العقاري، والاضمحلال ووحدات توليد النقد (على بنود ملف المنهج الرسمي للجمعية).",
+  "tree": [
+   {
+    "t": "التكلفة",
+    "kids": [
+     "سعر الشراء",
+     "رسوم",
+     "تكاليف مباشرة",
+     "اقتراض"
+    ]
+   },
+   {
+    "t": "الإهلاك",
+    "kids": [
+     "قسط ثابت",
+     "متناقص",
+     "وحدات",
+     "تغيير التقدير"
+    ]
+   },
+   {
+    "t": "أصول بلا مادة",
+    "kids": [
+     "ملموسة",
+     "بحث وتطوير",
+     "شهرة"
+    ]
+   },
+   {
+    "t": "الاضمحلال",
+    "kids": [
+     "المبلغ القابل للاسترداد",
+     "وحدات توليد النقد",
+     "الخسارة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "آلة بتكلفة ١٢٠ ألفًا وقيمة متبقية ٢٠ ألفًا وعمر ٥ سنوات. قسط الإهلاك السنوي بالقسط الثابت:",
+    "opts": [
+     "٢٤ ألفًا",
+     "٢٠ ألفًا",
+     "٣٠ ألفًا",
+     "٢٨ ألفًا"
+    ],
+    "a": 1,
+    "why": "(١٢٠ − ٢٠) ÷ ٥ = ٢٠ ألفًا."
+   },
+   {
+    "q": "نفس الآلة بطريقة المتناقص ٤٠٪. إهلاك السنة الأولى:",
+    "opts": [
+     "٤٨ ألفًا",
+     "٤٠ ألفًا",
+     "٢٨٫٨ ألفًا",
+     "٢٠ ألفًا"
+    ],
+    "a": 0,
+    "why": "١٢٠ × ٤٠٪ = ٤٨ ألفًا."
+   },
+   {
+    "q": "تكلفة بحث وتطوير: أي مرحلة تُحمَّل مصروفًا دائمًا؟",
+    "opts": [
+     "البحث",
+     "التطوير المستوفي للشروط",
+     "الإطفاء",
+     "الاختبار"
+    ],
+    "a": 0,
+    "why": "مرحلة البحث تُحمَّل مصروفًا لأن المنفعة غير مؤكدة."
+   },
+   {
+    "q": "قيمة دفترية ٥٠٠، صافي سعر بيع عادل ٤٣٠، قيمة استخدامية ٤٥٠. المبلغ القابل للاسترداد:",
+    "opts": [
+     "٤٥٠",
+     "٤٣٠",
+     "٥٠٠",
+     "٨٨٠"
+    ],
+    "a": 0,
+    "why": "الأعلى بين الاثنين هو ٤٥٠."
+   },
+   {
+    "q": "وخسارة الاضمحلال في الحالة السابقة:",
+    "opts": [
+     "٥٠",
+     "٧٠",
+     "٠",
+     "٢٠"
+    ],
+    "a": 0,
+    "why": "٥٠٠ − ٤٥٠ = ٥٠."
+   },
+   {
+    "q": "تغيير العمر الإنتاجي المقدر للأصل يُعالج:",
+    "opts": [
+     "مستقبلًا",
+     "بأثر رجعي",
+     "كخطأ",
+     "بلا إفصاح"
+    ],
+    "a": 0,
+    "why": "تغيير التقدير يُعالج مستقبلًا ويُفصح عنه."
+   },
+   {
+    "q": "الشهرة المشتراة:",
+    "opts": [
+     "تُختبر للاضمحلال ولا تُطفأ",
+     "تُطفأ على ٥ سنوات",
+     "لا تُعترف",
+     "تُحمَّل مصروفًا فورًا"
+    ],
+    "a": 0,
+    "why": "الشهرة لا تُطفأ بل تُختبر للاضمحلال سنويًا."
+   },
+   {
+    "q": "الاستثمار العقاري بالقيمة العادلة:",
+    "opts": [
+     "لا يُهلَك",
+     "يُهلَك بالقسط الثابت",
+     "يُهلَك بالمتناقص",
+     "يُهلَك بوحدات الإنتاج"
+    ],
+    "a": 0,
+    "why": "إعادة القياس بالقيمة العادلة تغني عن الإهلاك."
+   },
+   {
+    "q": "تكاليف اقتراض ١ مليون بفائدة ٨٪ لأصل مؤهل أُعد في ٩ أشهر. المرسمل:",
+    "opts": [
+     "٦٠ ألفًا",
+     "٨٠ ألفًا",
+     "٤٥ ألفًا",
+     "١٢٠ ألفًا"
+    ],
+    "a": 0,
+    "why": "١٠٠٠ × ٨٪ × ٩÷١٢ = ٦٠ ألفًا."
+   },
+   {
+    "q": "إذا لم يمكن تقدير المبلغ القابل للاسترداد لأصل منفرد، يُقدَّر:",
+    "opts": [
+     "لوحدة توليد النقد",
+     "بالقيمة الاسمية",
+     "بالتكلفة التاريخية",
+     "بسعر السوق العام"
+    ],
+    "a": 0,
+    "why": "الأصل لا يولّد تدفقًا مستقلًا، فيُقدَّر للوحدة التي ينتمي إليها."
+   },
+   {
+    "q": "المنحة الحكومية المرتبطة بأصل:",
+    "opts": [
+     "تُخصم من تكلفة الأصل أو تُعرض دخلًا مؤجلًا",
+     "تُعترف دخلًا فوريًا",
+     "تُهمل",
+     "تُضاف لتكلفة الأصل"
+    ],
+    "a": 0,
+    "why": "المعالجة إما خصم من الأصل أو دخل مؤجل يُطفأ."
+   },
+   {
+    "q": "إعادة التقييم/التحول بين نماذج الاستثمار العقاري:",
+    "opts": [
+     "من التكلفة إلى العادلة مسموح، والعكس لا",
+     "الاتجاهان مسموحان",
+     "لا يُسمح بالتحول",
+     "مسموح مرة كل عشر سنوات"
+    ],
+    "a": 0,
+    "why": "يُسمح بالتحول إلى القيمة العادلة ولا يُسمح بالرجوع إلى التكلفة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial accounting: long-term assets and impairment",
+  "sub": "Intermediate level, financial accounting - the cost and depreciation of fixed assets, borrowing costs and government grants, intangibles, research and development and goodwill, investment property, and impairment with cash-generating units (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Cost",
+    "kids": [
+     "Purchase price",
+     "Duties",
+     "Direct costs",
+     "Borrowing"
+    ]
+   },
+   {
+    "t": "Depreciation",
+    "kids": [
+     "Straight line",
+     "Reducing balance",
+     "Units",
+     "Change in estimate"
+    ]
+   },
+   {
+    "t": "Intangibles",
+    "kids": [
+     "Intangible assets",
+     "R&D",
+     "Goodwill"
+    ]
+   },
+   {
+    "t": "Impairment",
+    "kids": [
+     "Recoverable amount",
+     "Cash-generating units",
+     "The loss"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A machine costing 120k with a 20k residual and a five-year life. The straight-line charge:",
+    "opts": [
+     "24k",
+     "20k",
+     "30k",
+     "28k"
+    ],
+    "a": 1,
+    "why": "(120 - 20) / 5 = 20k."
+   },
+   {
+    "q": "The same machine at 40% reducing balance. First-year depreciation:",
+    "opts": [
+     "48k",
+     "40k",
+     "28.8k",
+     "20k"
+    ],
+    "a": 0,
+    "why": "120 x 40% = 48k."
+   },
+   {
+    "q": "Research and development: which phase is always expensed?",
+    "opts": [
+     "Research",
+     "Qualifying development",
+     "Amortisation",
+     "Testing"
+    ],
+    "a": 0,
+    "why": "Research is expensed because the benefit is uncertain."
+   },
+   {
+    "q": "Carrying amount 500, fair value less costs 430, value in use 450. The recoverable amount:",
+    "opts": [
+     "450",
+     "430",
+     "500",
+     "880"
+    ],
+    "a": 0,
+    "why": "The higher of the two is 450."
+   },
+   {
+    "q": "The impairment loss in that case:",
+    "opts": [
+     "50",
+     "70",
+     "0",
+     "20"
+    ],
+    "a": 0,
+    "why": "500 - 450 = 50."
+   },
+   {
+    "q": "A change in the estimated useful life is treated:",
+    "opts": [
+     "prospectively",
+     "retrospectively",
+     "as an error",
+     "without disclosure"
+    ],
+    "a": 0,
+    "why": "A change in estimate is prospective and disclosed."
+   },
+   {
+    "q": "Purchased goodwill:",
+    "opts": [
+     "is tested for impairment and not amortised",
+     "is amortised over five years",
+     "is not recognised",
+     "is expensed at once"
+    ],
+    "a": 0,
+    "why": "Goodwill is tested annually rather than amortised."
+   },
+   {
+    "q": "Investment property at fair value:",
+    "opts": [
+     "is not depreciated",
+     "uses straight line",
+     "uses reducing balance",
+     "uses units of production"
+    ],
+    "a": 0,
+    "why": "Remeasurement at fair value replaces depreciation."
+   },
+   {
+    "q": "A 1m loan at 8% for a qualifying asset prepared over nine months. Capitalised:",
+    "opts": [
+     "60k",
+     "80k",
+     "45k",
+     "120k"
+    ],
+    "a": 0,
+    "why": "1,000 x 8% x 9/12 = 60k."
+   },
+   {
+    "q": "When the recoverable amount cannot be estimated for a single asset it is estimated:",
+    "opts": [
+     "for the cash-generating unit",
+     "at nominal value",
+     "at historical cost",
+     "at the general market price"
+    ],
+    "a": 0,
+    "why": "The asset generates no independent flow, so its unit is used."
+   },
+   {
+    "q": "A government grant related to an asset:",
+    "opts": [
+     "is deducted from the asset or presented as deferred income",
+     "is recognised as immediate income",
+     "is ignored",
+     "is added to the asset cost"
+    ],
+    "a": 0,
+    "why": "Either a deduction from the asset or deferred income released over time."
+   },
+   {
+    "q": "Switching models for investment property:",
+    "opts": [
+     "cost to fair value is allowed, the reverse is not",
+     "both directions are allowed",
+     "no switch is allowed",
+     "once every ten years"
+    ],
+    "a": 0,
+    "why": "A move to fair value is permitted; a move back to cost is not."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية: الأصول الثابتة وإهلاكها، والمنح الحكومية، والاستثمار العقاري، وتكلفة الاقتراض، والأصول غير الملموسة، والبحث والتطوير، والشهرة، والاضمحلال ووحدات توليد النقد. جمعية المحاسبين والمراجعين المصرية، ملف المنهج الرسمي: https://esaa.org.eg/wp-content/uploads/2023/12/mohasba-maliah.pdf — الشرح والأمثلة والأرقام من تأليفنا.",
+ "source_en": "Official ESAA syllabus, intermediate level, financial accounting: fixed assets and depreciation, government grants, investment property, borrowing costs, intangible assets, research and development, goodwill, and impairment with cash-generating units. Egyptian Society of Accountants and Auditors, official syllabus file: https://esaa.org.eg/wp-content/uploads/2023/12/mohasba-maliah.pdf - explanations, examples and figures are our own."
+}
