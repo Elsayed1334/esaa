@@ -8,40 +8,28 @@
    "The idea"
   ],
   [
-   "الموازنات",
-   "Budgets"
+   "القيمة الزمنية والتقييم",
+   "Time value and valuation"
   ],
   [
-   "الانحرافات والأداء",
-   "Variances and performance"
+   "الموازنة الرأسمالية",
+   "Capital budgeting"
   ],
   [
-   "قرارات الاستثمار",
-   "Investment decisions"
+   "تكلفة رأس المال",
+   "Cost of capital"
+  ],
+  [
+   "رأس المال العامل والهيكل التمويلي",
+   "Working capital and financing structure"
   ],
   [
    "حالة عملية",
-   "Practice case"
-  ],
-  [
-   "نقاط للحفظ وأخطاء شائعة",
-   "Memory and mistakes"
-  ],
-  [
-   "بناء الموازنة النقدية شهريًا",
-   "Building the monthly cash budget"
-  ],
-  [
-   "تحليل الانحرافات بالأرقام: ثلاث حالات",
-   "Variance analysis in numbers: three cases"
+   "A practice case"
   ],
   [
    "المعادلات والقوانين",
-   "Formulas and laws"
-  ],
-  [
-   "ملخص",
-   "Summary"
+   "Formulas and rules"
   ],
   [
    "أسئلة",
@@ -55,1492 +43,966 @@
    "ar": [
     {
      "type": "p",
-     "t": "الإدارة تحتاج رقمين لا رقمًا واحدًا: رقمًا تخطط به قبل الحدث، ورقمًا تقيس به بعده. الموازنة هي الأول، والانحراف هو الفرق بينهما، والقرار طويل الأجل هو حالة خاصة تُقارن فيها تدفقات على سنوات مختلفة."
+     "t": "إدارة المالية ثلاثة قرارات لا رابع لها: في أي أصل نستثمر (قرار الاستثمار)، ومن أين نحصل على المال (قرار التمويل)، وكيف نوزّع ما تحقق (قرار التوزيع). وكل قرار يُقاس بأثره في قيمة المالك، لا بأثره في الربح المحاسبي وحده."
     },
     {
      "type": "p",
-     "t": "الخطر في كل هذه الأدوات واحد: أن يصبح الرقم هدفًا فيُدار لذاته. الموازنة التي تُبنى بلا مشاركة تُنتج انحرافات بلا معنى، والانحراف الذي يُحاسب عليه من لا يملك قراره يُنتج تبريرًا لا تحسينًا."
+     "t": "والفرق بين الربح والنقد هو أول ما يجب أن يُفهم: مشروع مربح محاسبيًا قد يستهلك نقدًا ويُفلس، ومشروع يستهلك نقدًا في بدايته قد يكون أفضل استثمار."
     },
     {
-     "type": "ul",
-     "items": [
-      "الموازنة أداة تخطيط وتنسيق ورقابة، وليست تنبؤًا صادقًا بالضرورة.",
-      "الانحراف يُحلل إلى سعر وكمية ليعرف المسؤول عن أي جزء.",
-      "قرار الاستثمار يُحكم بصافي القيمة الحالية لأنه يقيس القيمة المضافة لا مجرد سرعة الاسترداد."
-     ]
+     "type": "note",
+     "t": "ثلاث كلمات تفتح المادة: تدفق، خصم، قيمة. من أخطأ في الأولى أخطأ في الثالثة."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "Management needs two figures, not one: a figure to plan with before the event and a figure to measure with after it. The budget is the first, the variance is the difference, and a long-term decision is a special case where cash flows across different years are compared."
+     "t": "Financial management has three decisions and no fourth: which asset to invest in (investment), where the money comes from (financing), and how the result is distributed (distribution). Each is measured by its effect on owner value, not on accounting profit alone."
     },
     {
      "type": "p",
-     "t": "The danger with all of these tools is the same: the figure becomes a target and is managed for its own sake. A budget built without participation produces variances that mean nothing, and a variance charged to someone who does not control it produces justification rather than improvement."
+     "t": "The gap between profit and cash is the first thing to grasp: a project profitable on paper can consume cash and fail, while a project that consumes cash at the start can be the better investment."
     },
     {
-     "type": "ul",
-     "items": [
-      "A budget is a tool for planning, coordination and control, not necessarily a sincere forecast.",
-      "A variance is analysed into price and quantity so responsibility for each part is clear.",
-      "An investment decision is judged by net present value because it measures value added rather than speed of recovery."
-     ]
+     "type": "note",
+     "t": "Three words open the subject: flow, discount, value. Get the first wrong and the third is wrong."
     }
    ]
   },
   {
-   "h_ar": "الموازنات",
-   "h_en": "Budgets",
+   "h_ar": "القيمة الزمنية والتقييم",
+   "h_en": "Time value and valuation",
    "ar": [
     {
-     "type": "h",
-     "t": "١) أنواع الموازنات"
+     "type": "p",
+     "t": "الريال اليوم لا يساوي ريالًا غدًا، لأن اليوم يمكن استثماره. لذلك تُخصم كل التدفقات المستقبلية إلى اليوم بمعدل يعكس المخاطرة، ثم تُجمع. والنتيجة هي القيمة الحالية، وهي أساس كل قرار مالي."
+    },
+    {
+     "type": "calc",
+     "title": "مثال: القيمة الحالية",
+     "lines": [
+      [
+       "تدفق ١٠٠ ألف بعد سنة، ومعدل الخصم ١٠٪",
+       "بيانات"
+      ],
+      [
+       "القيمة الحالية = ١٠٠ ÷ ١٫١٠ = ٩٠٫٩ ألف",
+       "حساب"
+      ],
+      [
+       "نفس التدفق بعد ٣ سنوات = ١٠٠ ÷ ١٫٣٣١ = ٧٥٫١ ألف",
+       "حساب"
+      ],
+      [
+       "كلما بعُد التدفق وزاد المعدل، انخفضت قيمته اليوم",
+       "علاقة"
+      ]
+     ]
     },
     {
      "type": "ul",
      "items": [
-      "موازنة تشغيلية: مبيعات وإنتاج ومشتريات ومصروفات.",
-      "موازنة رأسمالية: أصول طويلة الأجل ومصادر تمويلها.",
-      "موازنة نقدية: توقيت التحصيل والدفع شهريًا.",
-      "موازنة مرنة: تُعدّل بحسب مستوى النشاط الفعلي، وهي أداة الرقابة الحقيقية.",
-      "موازنة صفرية: تُبنى من الصفر كل دورة بلا اعتماد على السنة السابقة."
+      "معدل الخصم يعكس مخاطرة التدفق، لا رغبة المستثمر.",
+      "التضخم يُعالج إما بتدفقات اسمية ومعدل اسمي، أو حقيقية وحقيقي، لا بخلط.",
+      "القسط السنوي (Annuity) يُقاس بمعامل، لا بجمع يدوي.",
+      "القيمة النهائية (Terminal value) تُستخدم في التقييم الممتد وتحتاج افتراضات موثقة."
      ]
     },
     {
-     "type": "h",
-     "t": "٢) بناء الموازنة"
-    },
-    {
-     "type": "p",
-     "t": "تبدأ بموازنة المبيعات لأنها تحدد الإنتاج والمشتريات والقوى العاملة والتمويل. ثم تُبنى الموازنة النقدية من توقيت التحصيل والدفع لا من الإيراد والمصروف، وهو الفرق الذي يكشف أزمة سيولة قبل حدوثها."
-    },
-    {
-     "type": "h",
-     "t": "٣) الموازنة المرنة"
-    },
-    {
-     "type": "p",
-     "t": "تُفصل التكاليف المتغيرة عن الثابتة، ثم تُقاس التكاليف المسموحة عند النشاط الفعلي. المقارنة بالموازنة الثابتة تخلط أثر الحجم بأثر الكفاءة، وهو أشهر خطأ في تحليل الانحرافات."
-    },
-    {
      "type": "note",
-     "t": "الموازنة النقدية لا تُشتق من قائمة الدخل: بيع آجل بربح جيد لا يُنتج نقدًا هذا الشهر. من يبني الموازنة النقدية من الإيراد يخطط لنقص سيولة يظهر في وقت لا يمكن علاجه."
+     "t": "قاعدة: لا تُجمع تدفقات بأزمنة مختلفة قبل الخصم. الجمع قبل الخصم أشهر خطأ في المادة."
     }
    ],
    "en": [
     {
-     "type": "h",
-     "t": "1) Types of budget"
+     "type": "p",
+     "t": "A riyal today is not a riyal tomorrow because today's can be invested. Future cash flows are therefore discounted to today at a rate reflecting risk and then summed. The result is present value, the basis of every financial decision."
+    },
+    {
+     "type": "calc",
+     "title": "Example: present value",
+     "lines": [
+      [
+       "A flow of 100k in one year at a 10% discount rate",
+       "Data"
+      ],
+      [
+       "Present value = 100 / 1.10 = 90.9k",
+       "Computation"
+      ],
+      [
+       "The same flow in three years = 100 / 1.331 = 75.1k",
+       "Computation"
+      ],
+      [
+       "The further the flow and the higher the rate, the lower its value today",
+       "Relationship"
+      ]
+     ]
     },
     {
      "type": "ul",
      "items": [
-      "Operating budget: sales, production, purchases and expenses.",
-      "Capital budget: long-term assets and the funds that finance them.",
-      "Cash budget: the timing of receipts and payments, month by month.",
-      "Flexible budget: adjusted to the actual activity level, and the real control tool.",
-      "Zero-based budget: built from zero each cycle without relying on last year."
+      "The discount rate reflects the risk of the flow, not the investor's preference.",
+      "Inflation is handled either with nominal flows and a nominal rate, or real flows and a real rate, never mixed.",
+      "An annuity is measured with a factor, not by hand-summing.",
+      "Terminal value is used in extended valuation and needs documented assumptions."
      ]
     },
     {
-     "type": "h",
-     "t": "2) Building the budget"
-    },
-    {
-     "type": "p",
-     "t": "It starts with the sales budget because that drives production, purchasing, staffing and financing. The cash budget is then built from the timing of receipts and payments rather than from revenue and expense, and that difference exposes a liquidity problem before it happens."
-    },
-    {
-     "type": "h",
-     "t": "3) The flexible budget"
-    },
-    {
-     "type": "p",
-     "t": "Variable and fixed costs are separated, then allowed cost is measured at the actual activity level. Comparing against a static budget mixes the volume effect with the efficiency effect, the most common error in variance analysis."
-    },
-    {
      "type": "note",
-     "t": "A cash budget is not derived from profit or loss: a profitable credit sale produces no cash this month. Building the cash budget from revenue plans for a shortage that appears when it can no longer be fixed."
+     "t": "Rule: never add flows of different dates before discounting. Adding before discounting is the classic error."
     }
    ]
   },
   {
-   "h_ar": "الانحرافات والأداء",
-   "h_en": "Variances and performance",
+   "h_ar": "الموازنة الرأسمالية",
+   "h_en": "Capital budgeting",
    "ar": [
     {
-     "type": "h",
-     "t": "١) الانحراف المعياري"
+     "type": "p",
+     "t": "قرار الاستثمار يُختبر بصافي القيمة الحالية أولًا: هل يزيد قيمة؟ ثم بمعدل العائد الداخلي وفترة الاسترداد كمؤشرات مساعدة. وعند التعارض، صافي القيمة الحالية هو الحكم لأنه يقيس الزيادة في قيمة المالك."
     },
     {
-     "type": "ul",
-     "items": [
-      "انحراف السعر = (السعر الفعلي − السعر المعياري) × الكمية الفعلية.",
-      "انحراف الكمية = (الكمية الفعلية − الكمية المعيارية للناتج الفعلي) × السعر المعياري.",
-      "انحراف معدل الأجر = (المعدل الفعلي − المعياري) × الساعات الفعلية.",
-      "انحراف كفاءة العمل = (الساعات الفعلية − المعيارية) × المعدل المعياري."
+     "type": "calc",
+     "title": "مثال: مشروعان",
+     "lines": [
+      [
+       "أ: استثمار ١٠٠ ألف، تدفق ٤٠ ألفًا × ٥ سنوات، معدل ١٠٪",
+       "بيانات"
+      ],
+      [
+       "القيمة الحالية ٤٠ × ٣٫٧٩١ = ١٥١٫٦، وصافي القيمة ٥١٫٦ ألف",
+       "حساب"
+      ],
+      [
+       "ب: استثمار ٣٠٠ ألف، تدفق ٩٥ ألفًا × ٥ سنوات، صافي القيمة ٦٠ ألفًا",
+       "بيانات"
+      ],
+      [
+       "ب يزيد القيمة أكثر، ولو كان معدل عائده أقل",
+       "قرار"
+      ],
+      [
+       "مع تقييد الأموال: مؤشر الربحية = القيمة الحالية ÷ الاستثمار",
+       "أداة"
+      ]
      ]
     },
     {
-     "type": "h",
-     "t": "٢) المسؤولية"
-    },
-    {
-     "type": "p",
-     "t": "انحراف السعر مسؤولية المشتريات عادة، وانحراف الكمية مسؤولية الإنتاج، لكن الفصل ليس آليًا: شراء كمية كبيرة للحصول على خصم يخفض السعر ويرفع الكمية وتكلفة التخزين. القرار واحد والانحرافات متعددة."
-    },
-    {
-     "type": "h",
-     "t": "٣) مؤشرات الأداء"
-    },
-    {
      "type": "ul",
      "items": [
-      "العائد على الاستثمار = الربح التشغيلي ÷ رأس المال المستثمر.",
-      "القيمة الاقتصادية المضافة = الربح التشغيلي بعد الضريبة − (رأس المال × تكلفة رأس المال).",
-      "المتبقي = الربح التشغيلي − (رأس المال × الحد الأدنى للعائد المطلوب)."
+      "التكلفة الغارقة لا تدخل القرار.",
+      "تكلفة الفرصة تُحسب عند استخدام طاقة بديلة.",
+      "الاستثمار يشمل رأس المال العامل، ويُستعاد في نهاية العمر.",
+      "تحليل الحساسية مطلوب: ماذا لو ارتفعت التكلفة ١٠٪ أو تأخر التدفق سنة؟"
      ]
     },
     {
      "type": "note",
-     "t": "العائد على الاستثمار قد يُفسد القرار: مدير يُحاسب عليه يرفض مشروعًا عائده أعلى من تكلفة رأس المال لكنه أقل من متوسط قسمه الحالي. القيمة الاقتصادية المضافة تعالج هذا لأنها تقيس الزيادة فوق التكلفة لا فوق المتوسط."
+     "t": "قاعدة: صافي القيمة الحالية يحكم عند التعارض، والباقي مؤشرات تُفسّر لا تُحكم."
     }
    ],
    "en": [
     {
-     "type": "h",
-     "t": "1) Standard costing variances"
+     "type": "p",
+     "t": "An investment decision is tested first by net present value: does it add value? Then by internal rate of return and payback as supporting indicators. On conflict, net present value decides because it measures the increase in owner value."
     },
     {
-     "type": "ul",
-     "items": [
-      "Price variance = (actual price - standard price) x actual quantity.",
-      "Quantity variance = (actual quantity - standard quantity for actual output) x standard price.",
-      "Rate variance = (actual rate - standard rate) x actual hours.",
-      "Efficiency variance = (actual hours - standard hours) x standard rate."
+     "type": "calc",
+     "title": "Example: two projects",
+     "lines": [
+      [
+       "A: 100k invested, 40k a year for five years at 10%",
+       "Data"
+      ],
+      [
+       "Present value 40 x 3.791 = 151.6, so net present value is 51.6k",
+       "Computation"
+      ],
+      [
+       "B: 300k invested, 95k a year for five years, net present value 60k",
+       "Data"
+      ],
+      [
+       "B adds more value even though its return rate is lower",
+       "Decision"
+      ],
+      [
+       "Under capital rationing: profitability index = present value / investment",
+       "Tool"
+      ]
      ]
     },
     {
-     "type": "h",
-     "t": "2) Responsibility"
-    },
-    {
-     "type": "p",
-     "t": "Price variance is usually purchasing's responsibility and quantity variance production's, but the split is not automatic: buying in bulk for a discount lowers the price, raises the quantity and raises holding cost. One decision, several variances."
-    },
-    {
-     "type": "h",
-     "t": "3) Performance measures"
-    },
-    {
      "type": "ul",
      "items": [
-      "Return on investment = operating profit / capital employed.",
-      "Economic value added = operating profit after tax - (capital x cost of capital).",
-      "Residual income = operating profit - (capital x required minimum return)."
+      "Sunk cost does not enter the decision.",
+      "Opportunity cost counts when alternative capacity is used.",
+      "The outlay includes working capital, released at the end of the project.",
+      "Sensitivity analysis is required: what if cost rises 10% or the flow is delayed a year?"
      ]
     },
     {
      "type": "note",
-     "t": "Return on investment can corrupt a decision: a manager measured on it rejects a project earning above the cost of capital but below the division's current average. Economic value added fixes this because it measures the excess over cost, not over the average."
+     "t": "Rule: net present value decides on conflict; the rest are indicators to interpret, not to rule."
     }
    ]
   },
   {
-   "h_ar": "قرارات الاستثمار",
-   "h_en": "Investment decisions",
+   "h_ar": "تكلفة رأس المال",
+   "h_en": "Cost of capital",
    "ar": [
     {
-     "type": "h",
-     "t": "١) التدفقات الملائمة"
-    },
-    {
      "type": "p",
-     "t": "التدفق الملائم مستقبلي وتزايدي: التكلفة الأولية، والتدفقات التشغيلية بعد الضريبة، وقيمة الإنقاذ، والتغير في رأس المال العامل. التكاليف الغارقة تُستبعد، والفوائد لا تُخصم من التدفقات إذا كان معدل الخصم يعكس تكلفة التمويل."
+     "t": "تكلفة رأس المال هي الحد الأدنى الذي يجب أن يتجاوزه أي مشروع. وتُحسب بترجيح تكلفة كل مصدر بوزنه السوقي: الدين بعد الضريبة، وحقوق الملكية بتكلفتها."
     },
     {
-     "type": "h",
-     "t": "٢) المعايير"
+     "type": "calc",
+     "title": "حساب المتوسط الموزون",
+     "lines": [
+      [
+       "دين ٤٠٠ ألف بتكلفة ٨٪ والضريبة ٢٥٪ = ٦٪ بعد الضريبة",
+       "دين"
+      ],
+      [
+       "ملكية ٦٠٠ ألف بتكلفة ١٤٪",
+       "ملكية"
+      ],
+      [
+       "WACC = (٤٠٪ × ٦٪) + (٦٠٪ × ١٤٪) = ١٠٫٨٪",
+       "حساب"
+      ],
+      [
+       "مشروع عائده ٩٪ يهدم قيمة ولو كان مربحًا محاسبيًا",
+       "قرار"
+      ]
+     ]
     },
     {
      "type": "ul",
      "items": [
-      "صافي القيمة الحالية: يجمع التدفقات المخصومة ويقارنها بالتكلفة، ويُقبل المشروع إذا كان موجبًا.",
-      "معدل العائد الداخلي: معدل الخصم الذي يجعل الصافي صفرًا، وقد يُضلل عند تغير إشارة التدفقات.",
-      "فترة الاسترداد: تقيس السيولة والسرعة لا القيمة، وتُهمل التدفقات بعد الاسترداد.",
-      "مؤشر الربحية: القيمة الحالية للتدفقات ÷ التكلفة الأولية."
+      "الدين يُحسب بعد الضريبة لأن الفائدة تُخصم ضريبيًا.",
+      "الأوزان سوقية لا دفترية حيث أمكن.",
+      "تكلفة حقوق الملكية أعلى من الدين لأن مخاطرها أعلى.",
+      "لا يُستخدم معدل واحد لمشاريع مختلفة المخاطرة."
      ]
     },
     {
-     "type": "h",
-     "t": "٣) المخاطر والخصم"
-    },
-    {
-     "type": "p",
-     "t": "معدل الخصم يعكس تكلفة رأس المال ومخاطر المشروع. رفع المعدل لكل المشروعات يخفي الفرق بين مشروع مضمون ومشروع جديد، ويُحابي عادة المشروعات عالية المخاطر التي يطلب أصحابها عائدًا أعلى."
-    },
-    {
-     "type": "h",
-     "t": "٤) التقنين"
-    },
-    {
-     "type": "p",
-     "t": "عندما يكون رأس المال محدودًا تُرتّب المشروعات بمؤشر الربحية لا بصافي القيمة الحالية، لأن المؤشر يقيس القيمة لكل وحدة استثمار. ترتيب مشروعين بحجمين مختلفين بصافي القيمة الحالية المطلق قد يستنزف الميزانية بلا أفضل نتيجة."
+     "type": "note",
+     "t": "قاعدة: المشروع الذي لا يتجاوز تكلفة رأس المال لا يُنشئ قيمة، مهما بدا رابحًا."
     }
    ],
    "en": [
     {
-     "type": "h",
-     "t": "1) Relevant cash flows"
-    },
-    {
      "type": "p",
-     "t": "A relevant flow is future and incremental: initial cost, after-tax operating flows, salvage value and the change in working capital. Sunk costs are excluded, and interest is not deducted from the flows where the discount rate already reflects the cost of finance."
+     "t": "The cost of capital is the floor any project must clear. It is computed by weighting each source at its market weight: after-tax debt and equity at its own cost."
     },
     {
-     "type": "h",
-     "t": "2) The criteria"
+     "type": "calc",
+     "title": "Weighted average computation",
+     "lines": [
+      [
+       "Debt 400k at 8% with 25% tax = 6% after tax",
+       "Debt"
+      ],
+      [
+       "Equity 600k at 14%",
+       "Equity"
+      ],
+      [
+       "WACC = (40% x 6%) + (60% x 14%) = 10.8%",
+       "Computation"
+      ],
+      [
+       "A project returning 9% destroys value even if profitable on paper",
+       "Decision"
+      ]
+     ]
     },
     {
      "type": "ul",
      "items": [
-      "Net present value discounts the flows and compares them with the cost; accept when positive.",
-      "Internal rate of return is the discount rate that makes the net present value zero, and it can mislead when flows change sign.",
-      "Payback measures liquidity and speed rather than value, and ignores flows after recovery.",
-      "Profitability index is the present value of flows divided by the initial cost."
+      "Debt is counted after tax because interest is deductible.",
+      "Weights are market weights where possible, not book weights.",
+      "Equity costs more than debt because its risk is higher.",
+      "One rate is not used for projects of different risk."
      ]
     },
     {
-     "type": "h",
-     "t": "3) Risk and discounting"
-    },
+     "type": "note",
+     "t": "Rule: a project that does not clear the cost of capital creates no value, however profitable it looks."
+    }
+   ]
+  },
+  {
+   "h_ar": "رأس المال العامل والهيكل التمويلي",
+   "h_en": "Working capital and financing structure",
+   "ar": [
     {
      "type": "p",
-     "t": "The discount rate reflects the cost of capital and the project's risk. Raising one rate for every project hides the difference between a safe project and a new venture, and usually subsidises the riskier ones whose owners demand a higher return."
+     "t": "رأس المال العامل هو الفرق بين الأصول المتداولة والالتزامات المتداولة، وهو ما يستهلك النقد في النمو. والنمو السريع بلا إدارة رأس مال عامل يستهلك النقد حتى الإفلاس، وهي أشهر حالة فشل لشركات رابحة."
     },
     {
-     "type": "h",
-     "t": "4) Capital rationing"
+     "type": "table",
+     "title": "الموارد والاستخدامات",
+     "head": [
+      "البند",
+      "الأثر على النقد",
+      "إدارة"
+     ],
+     "rows": [
+      [
+       "نمو الذمم",
+       "يستهلك",
+       "تقصير الشروط وتحسين التحصيل"
+      ],
+      [
+       "نمو المخزون",
+       "يستهلك",
+       "ضبط الأصناف والدفعات"
+      ],
+      [
+       "تمديد سداد الموردين",
+       "يُحرّر",
+       "بلا فقدان خصومات"
+      ],
+      [
+       "مخزون بطيء",
+       "يستهلك ويخفي خسارة",
+       "شطب أو تصفية"
+      ],
+      [
+       "سيولة احتياطية",
+       "تكلفة فرصة",
+       "حد أدنى محدد"
+      ]
+     ]
     },
+    {
+     "type": "ul",
+     "items": [
+      "دورة التحويل النقدي = أيام المخزون + أيام التحصيل − أيام السداد.",
+      "تقصير الدورة يُحرّر نقدًا بلا تمويل جديد.",
+      "الهيكل التمويلي يوازن بين المخاطرة (دين أكثر) والمرونة (ملكية أكثر).",
+      "سياسة التوزيع تُبنى على التدفق الحر المتاح، لا على الربح المحاسبي.",
+      "الشركة التي توزّع أكثر من تدفقها الحر تقترض لتوزّع."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: النمو يستهلك نقدًا. من لا يدير دورته النقدية يموت من نجاحه."
+    }
+   ],
+   "en": [
     {
      "type": "p",
-     "t": "Where capital is limited, projects are ranked by profitability index rather than absolute net present value, because the index measures value per unit invested. Ranking two projects of different size by absolute value can exhaust the budget with a worse outcome."
+     "t": "Working capital is current assets less current liabilities, and it is what consumes cash in growth. Rapid growth without working capital management consumes cash into insolvency, the classic failure of profitable companies."
+    },
+    {
+     "type": "table",
+     "title": "Sources and uses",
+     "head": [
+      "Item",
+      "Cash effect",
+      "Management"
+     ],
+     "rows": [
+      [
+       "Receivables growth",
+       "Consumes",
+       "Shorter terms and better collection"
+      ],
+      [
+       "Inventory growth",
+       "Consumes",
+       "Control items and batches"
+      ],
+      [
+       "Extending supplier payment",
+       "Releases",
+       "Without losing discounts"
+      ],
+      [
+       "Slow-moving stock",
+       "Consumes and hides a loss",
+       "Write down or clear"
+      ],
+      [
+       "Liquidity buffer",
+       "Opportunity cost",
+       "A defined minimum"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The cash conversion cycle = inventory days + collection days - payment days.",
+      "Shortening the cycle releases cash without new funding.",
+      "The financing structure balances risk (more debt) against flexibility (more equity).",
+      "Distribution policy rests on free cash flow available, not on accounting profit.",
+      "A company distributing more than its free cash flow borrows to distribute."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: growth consumes cash. Whoever does not manage the cash cycle dies of success."
     }
    ]
   },
   {
    "h_ar": "حالة عملية",
-   "h_en": "Practice case",
+   "h_en": "A practice case",
    "ar": [
     {
      "type": "p",
-     "t": "مشروع بتكلفة أولية ١٬٠٠٠٬٠٠٠ وتدفق سنوي ٣٠٠٬٠٠٠ لمدة خمس سنوات، ومعدل الخصم ١٠٪. معامل القسط السنوي لخمس سنوات بـ١٠٪ = ٣٫٧٩١."
+     "t": "شركة تبيع ١٢ مليونًا سنويًا، هامشها الإجمالي ٣٠٪، وتنمو ٢٥٪ سنويًا. النقد انخفض من ٨٠٠ ألف إلى ٢٠٠ ألف في سنة واحدة رغم أن الربح ارتفع."
     },
     {
-     "type": "ul",
-     "items": [
-      "القيمة الحالية للتدفقات = ٣٠٠٬٠٠٠ × ٣٫٧٩١ = ١٬١٣٧٬٣٠٠.",
-      "صافي القيمة الحالية = ١٬١٣٧٬٣٠٠ − ١٬٠٠٠٬٠٠٠ = ١٣٧٬٣٠٠ موجب، فيُقبل المشروع.",
-      "فترة الاسترداد = ١٬٠٠٠٬٠٠٠ ÷ ٣٠٠٬٠٠٠ = ٣٫٣٣ سنة، وهي معلومة سيولة لا قيمة.",
-      "مؤشر الربحية = ١٬١٣٧٬٣٠٠ ÷ ١٬٠٠٠٬٠٠٠ = ١٫١٤، أي ١٤ قرشًا قيمة مضافة لكل جنيه مستثمر."
+     "type": "calc",
+     "title": "تحليل السبب",
+     "lines": [
+      [
+       "الربح ارتفع من ٩٠٠ ألف إلى ١٫١ مليون",
+       "نتيجة محاسبية"
+      ],
+      [
+       "الذمم ارتفعت من ١٫٥ إلى ٢٫٤ مليون (أيام التحصيل من ٤٦ إلى ٧٣ يومًا)",
+       "سبب ١"
+      ],
+      [
+       "المخزون ارتفع من ١٫٢ إلى ١٫٩ مليون (أيام المخزون من ٤٩ إلى ٦٩ يومًا)",
+       "سبب ٢"
+      ],
+      [
+       "التحرير المطلوب: تقصير التحصيل ٢٧ يومًا يحرّر نحو ٨٩٠ ألفًا",
+       "حساب"
+      ],
+      [
+       "القرار: خطة تحصيل وحدود مخزون قبل أي توزيع",
+       "قرار"
+      ]
      ]
     },
     {
-     "type": "p",
-     "t": "وعلى الجانب الرقابي: موازنة إنتاج ١٠٬٠٠٠ وحدة بمعيار ٢ كجم للوحدة بسعر ٥، والفعلي إنتاج ١٠٬٥٠٠ وحدة باستهلاك ٢١٬٥٠٠ كجم بتكلفة ١١٢٬٨٠٠."
-    },
-    {
      "type": "ul",
      "items": [
-      "الكمية المعيارية للناتج الفعلي = ١٠٬٥٠٠ × ٢ = ٢١٬٠٠٠ كجم، وتكلفتها المعيارية ١٠٥٬٠٠٠.",
-      "إجمالي الانحراف = ١١٢٬٨٠٠ − ١٠٥٬٠٠٠ = ٧٬٨٠٠ غير ملائم.",
-      "انحراف السعر = ١١٢٬٨٠٠ − (٢١٬٥٠٠ × ٥ = ١٠٧٬٥٠٠) = ٥٬٣٠٠ غير ملائم.",
-      "انحراف الكمية = (٢١٬٥٠٠ − ٢١٬٠٠٠) × ٥ = ٢٬٥٠٠ غير ملائم.",
-      "المجموع ٥٬٣٠٠ + ٢٬٥٠٠ = ٧٬٨٠٠، وهو مطابق للإجمالي، وهذا التحقق هو ما يثبت صحة التحليل."
+      "المشكلة ليست في الربحية بل في التحويل النقدي.",
+      "الحل ليس قرضًا دائمًا، بل إدارة الدورة.",
+      "التوزيع في هذه الحالة يقترض لتوزّع، وهو قرار يُرفض.",
+      "المؤشر الذي يُراقب شهريًا: دورة التحويل النقدي."
      ]
     },
     {
      "type": "note",
-     "t": "لو قُورن الفعلي بموازنة ١٠٬٠٠٠ وحدة لكان الانحراف ١١٢٬٨٠٠ − ١٠٠٬٠٠٠ = ١٢٬٨٠٠، ويُظلم الإنتاج بـ٥٬٠٠٠ منها هي أثر زيادة الحجم. الموازنة المرنة تعزل هذا الأثر."
+     "t": "الدرس: الربح ليس نقدًا، والنمو ليس نجاحًا حتى يُموَّل من تدفقه."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "A project costs 1,000,000, generates 300,000 a year for five years, and the discount rate is 10%. The five-year annuity factor at 10% is 3.791."
+     "t": "A company sells 12m a year with a 30% gross margin, growing 25% a year. Cash fell from 800k to 200k in one year even though profit rose."
+    },
+    {
+     "type": "calc",
+     "title": "Analysing the cause",
+     "lines": [
+      [
+       "Profit rose from 900k to 1.1m",
+       "Accounting result"
+      ],
+      [
+       "Receivables rose from 1.5m to 2.4m (collection days from 46 to 73)",
+       "Cause 1"
+      ],
+      [
+       "Inventory rose from 1.2m to 1.9m (inventory days from 49 to 69)",
+       "Cause 2"
+      ],
+      [
+       "Cutting collection by 27 days releases about 890k",
+       "Computation"
+      ],
+      [
+       "Decision: a collection plan and inventory limits before any distribution",
+       "Decision"
+      ]
+     ]
     },
     {
      "type": "ul",
      "items": [
-      "Present value of the flows = 300,000 x 3.791 = 1,137,300.",
-      "Net present value = 1,137,300 - 1,000,000 = 137,300 positive, so the project is accepted.",
-      "Payback = 1,000,000 / 300,000 = 3.33 years, which is liquidity information rather than value.",
-      "Profitability index = 1,137,300 / 1,000,000 = 1.14, meaning 14 piastres of added value per pound invested."
-     ]
-    },
-    {
-     "type": "p",
-     "t": "On the control side: a production budget of 10,000 units at a standard of 2 kg per unit at 5, while actual output was 10,500 units using 21,500 kg costing 112,800."
-    },
-    {
-     "type": "ul",
-     "items": [
-      "Standard quantity for actual output = 10,500 x 2 = 21,000 kg, with a standard cost of 105,000.",
-      "Total variance = 112,800 - 105,000 = 7,800 unfavourable.",
-      "Price variance = 112,800 - (21,500 x 5 = 107,500) = 5,300 unfavourable.",
-      "Quantity variance = (21,500 - 21,000) x 5 = 2,500 unfavourable.",
-      "The total of 5,300 + 2,500 = 7,800 matches the overall figure, and that reconciliation is what proves the analysis."
+      "The problem is not profitability but cash conversion.",
+      "The answer is not always a loan but cycle management.",
+      "Distributing here means borrowing to distribute, which is refused.",
+      "The monthly indicator to watch is the cash conversion cycle."
      ]
     },
     {
      "type": "note",
-     "t": "Comparing actual with the 10,000-unit budget would give 112,800 - 100,000 = 12,800 and blame production for 5,000 that is purely a volume effect. The flexible budget isolates that effect."
-    }
-   ]
-  },
-  {
-   "h_ar": "نقاط للحفظ وأخطاء شائعة",
-   "h_en": "Memory and mistakes",
-   "ar": [
-    {
-     "type": "ul",
-     "items": [
-      "مقارنة الفعلي بموازنة ثابتة عند مستوى نشاط مختلف: يخلط الحجم بالكفاءة.",
-      "بناء الموازنة النقدية من الإيراد بدل توقيت التحصيل والدفع.",
-      "إدخال التكاليف الغارقة في قرار الاستثمار لأنها كبيرة.",
-      "خصم الفوائد من التدفقات مع استخدام معدل خصم يعكس التمويل، فيُحسب العبء مرتين.",
-      "ترتيب المشروعات بصافي القيمة الحالية المطلق عند تقنين رأس المال بدل مؤشر الربحية.",
-      "محاسبة مدير على انحراف سعر قراره مركزي، فيصبح الانحراف تبريرًا لا تحسينًا.",
-      "الاعتماد على فترة الاسترداد كمعيار قيمة بدل معيار سيولة."
-     ]
-    },
-    {
-     "type": "note",
-     "t": "قبل أي حساب في هذا الجزء اسأل: هل المقارنة على نفس مستوى النشاط؟ وهل التدفق تزايدي ومستقبلي؟ السؤالان يمنعان معظم الأخطاء."
-    }
-   ],
-   "en": [
-    {
-     "type": "ul",
-     "items": [
-      "Comparing actual with a static budget at a different activity level, which mixes volume with efficiency.",
-      "Building the cash budget from revenue instead of from the timing of receipts and payments.",
-      "Including sunk costs in an investment decision because they are large.",
-      "Deducting interest from the flows while using a discount rate that already reflects financing, which double counts the cost.",
-      "Ranking projects by absolute net present value under capital rationing instead of by profitability index.",
-      "Holding a manager responsible for a price variance decided centrally, which turns the variance into justification rather than improvement.",
-      "Treating payback as a measure of value instead of a measure of liquidity."
-     ]
-    },
-    {
-     "type": "note",
-     "t": "Before any calculation in this area ask: is the comparison at the same activity level, and is the flow incremental and future? Those two questions prevent most errors."
-    }
-   ]
-  },
-  {
-   "h_ar": "بناء الموازنة النقدية شهريًا",
-   "h_en": "Building the monthly cash budget",
-   "ar": [
-    {
-     "type": "p",
-     "t": "الموازنة النقدية تُبنى من التوقيت لا من الأرقام السنوية. الشركة قد تربح وتتعثر في الشهر نفسه، والسبب أن البيع الآجل يُسجل إيرادًا ويُنتج نقدًا بعد شهرين."
-    },
-    {
-     "type": "table",
-     "title": "معطيات ثلاثة أشهر",
-     "head": [
-      "البند",
-      "يناير",
-      "فبراير",
-      "مارس"
-     ],
-     "rows": [
-      [
-       "مبيعات آجلة",
-       "٣٠٠٬٠٠٠",
-       "٣٦٠٬٠٠٠",
-       "٣٠٠٬٠٠٠"
-      ],
-      [
-       "تحصيل ٥٠٪ في شهر البيع",
-       "١٥٠٬٠٠٠",
-       "١٨٠٬٠٠٠",
-       "١٥٠٬٠٠٠"
-      ],
-      [
-       "تحصيل ٥٠٪ في الشهر التالي",
-       "—",
-       "١٥٠٬٠٠٠",
-       "١٨٠٬٠٠٠"
-      ],
-      [
-       "مشتريات نقدية",
-       "١٢٠٬٠٠٠",
-       "١٤٠٬٠٠٠",
-       "١٢٠٬٠٠٠"
-      ],
-      [
-       "مصروفات تشغيل نقدية",
-       "٨٠٬٠٠٠",
-       "٨٠٬٠٠٠",
-       "٨٠٬٠٠٠"
-      ],
-      [
-       "أقساط قروض",
-       "٣٠٬٠٠٠",
-       "٣٠٬٠٠٠",
-       "٣٠٬٠٠٠"
-      ]
-     ]
-    },
-    {
-     "type": "calc",
-     "title": "الحركة النقدية",
-     "lines": [
-      [
-       "يناير: ١٥٠٬٠٠٠ − ١٢٠٬٠٠٠ − ٨٠٬٠٠٠ − ٣٠٬٠٠٠",
-       "−٨٠٬٠٠٠"
-      ],
-      [
-       "فبراير: (١٨٠٬٠٠٠ + ١٥٠٬٠٠٠) − ١٤٠٬٠٠٠ − ٨٠٬٠٠٠ − ٣٠٬٠٠٠",
-       "+٨٠٬٠٠٠"
-      ],
-      [
-       "مارس: (١٥٠٬٠٠٠ + ١٨٠٬٠٠٠) − ١٢٠٬٠٠٠ − ٨٠٬٠٠٠ − ٣٠٬٠٠٠",
-       "+١٠٠٬٠٠٠"
-      ],
-      [
-       "الرصيد الافتتاحي ٥٠٬٠٠٠",
-       "يناير ينتهي بـ −٣٠٬٠٠٠"
-      ],
-      [
-       "قرار مطلوب",
-       "تسهيل بنكي أو تأجيل مصروف"
-      ]
-     ]
-    },
-    {
-     "type": "h",
-     "t": "ماذا تفعل بالموازنة"
-    },
-    {
-     "type": "ul",
-     "items": [
-      "تحديد الشهر الذي ينشأ فيه العجز قبل حدوثه بوقت كافٍ.",
-      "ترتيب أولويات الدفع: أجور وضرائب أولًا، ثم موردون، ثم أقساط.",
-      "قياس أثر تأجيل التحصيل أو تقصير أجل الدفع على السيولة لا على الربح."
-     ]
-    },
-    {
-     "type": "note",
-     "t": "قاعدة: لا تُقبل موازنة نقدية بلا رصيد افتتاحي وتوقيت تحصيل. الموازنة التي تبدأ بـ«الإيراد» هي قائمة دخل متنكرة في صورة موازنة."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "A cash budget is built from timing rather than annual totals. A company can be profitable and run out of cash in the same month, because a credit sale records revenue and produces cash two months later."
-    },
-    {
-     "type": "table",
-     "title": "Three months of data",
-     "head": [
-      "Item",
-      "January",
-      "February",
-      "March"
-     ],
-     "rows": [
-      [
-       "Credit sales",
-       "300,000",
-       "360,000",
-       "300,000"
-      ],
-      [
-       "50% collected in the month of sale",
-       "150,000",
-       "180,000",
-       "150,000"
-      ],
-      [
-       "50% collected the following month",
-       "-",
-       "150,000",
-       "180,000"
-      ],
-      [
-       "Cash purchases",
-       "120,000",
-       "140,000",
-       "120,000"
-      ],
-      [
-       "Cash operating expenses",
-       "80,000",
-       "80,000",
-       "80,000"
-      ],
-      [
-       "Loan instalments",
-       "30,000",
-       "30,000",
-       "30,000"
-      ]
-     ]
-    },
-    {
-     "type": "calc",
-     "title": "Cash movement",
-     "lines": [
-      [
-       "January: 150,000 - 120,000 - 80,000 - 30,000",
-       "-80,000"
-      ],
-      [
-       "February: (180,000 + 150,000) - 140,000 - 80,000 - 30,000",
-       "+80,000"
-      ],
-      [
-       "March: (150,000 + 180,000) - 120,000 - 80,000 - 30,000",
-       "+100,000"
-      ],
-      [
-       "Opening balance 50,000",
-       "January ends at -30,000"
-      ],
-      [
-       "Decision required",
-       "A facility or a deferred payment"
-      ]
-     ]
-    },
-    {
-     "type": "h",
-     "t": "What the budget is for"
-    },
-    {
-     "type": "ul",
-     "items": [
-      "Identifying the month in which the shortfall arises, early enough to act.",
-      "Ranking payments: wages and taxes first, then suppliers, then instalments.",
-      "Measuring the effect of slower collection or shorter payment terms on liquidity rather than on profit."
-     ]
-    },
-    {
-     "type": "note",
-     "t": "The rule: no cash budget is acceptable without an opening balance and collection timing. A budget that starts from \"revenue\" is a profit statement in disguise."
-    }
-   ]
-  },
-  {
-   "h_ar": "تحليل الانحرافات بالأرقام: ثلاث حالات",
-   "h_en": "Variance analysis in numbers: three cases",
-   "ar": [
-    {
-     "type": "p",
-     "t": "الانحراف يُقرأ بأربع طبقات: هل هو ملائم أم غير ملائم؟ ما مقداره؟ ما سببه؟ من يملك قراره؟ والتوقف عند الطبقة الأولى هو سبب بقاء الانحرافات بلا إصلاح."
-    },
-    {
-     "type": "calc",
-     "title": "المواد",
-     "lines": [
-      [
-       "المعيار: ٣ كجم للوحدة بسعر ٤",
-       "١٢ للوحدة"
-      ],
-      [
-       "الإنتاج الفعلي",
-       "٢٬٠٠٠ وحدة"
-      ],
-      [
-       "الاستهلاك الفعلي",
-       "٦٬٤٠٠ كجم"
-      ],
-      [
-       "تكلفة فعلية",
-       "٢٦٬٨٨٠"
-      ],
-      [
-       "الكمية المعيارية = ٢٬٠٠٠ × ٣",
-       "٦٬٠٠٠ كجم"
-      ],
-      [
-       "انحراف الكمية = (٦٬٤٠٠ − ٦٬٠٠٠) × ٤",
-       "١٬٦٠٠ غير ملائم"
-      ],
-      [
-       "انحراف السعر = ٢٦٬٨٨٠ − (٦٬٤٠٠ × ٤)",
-       "١٬٢٨٠ غير ملائم"
-      ],
-      [
-       "الإجمالي",
-       "٢٬٨٨٠ غير ملائم"
-      ]
-     ]
-    },
-    {
-     "type": "calc",
-     "title": "العمل",
-     "lines": [
-      [
-       "المعيار: ٢ ساعة للوحدة بمعدل ١٠",
-       "٢٠ للوحدة"
-      ],
-      [
-       "الساعات المعيارية = ٢٬٠٠٠ × ٢",
-       "٤٬٠٠٠ ساعة"
-      ],
-      [
-       "الساعات الفعلية",
-       "٤٬٢٠٠ ساعة"
-      ],
-      [
-       "الأجر الفعلي",
-       "٤٣٬٦٨٠"
-      ],
-      [
-       "انحراف الكفاءة = (٤٬٢٠٠ − ٤٬٠٠٠) × ١٠",
-       "٢٬٠٠٠ غير ملائم"
-      ],
-      [
-       "انحراف المعدل = ٤٣٬٦٨٠ − ٤٢٬٠٠٠",
-       "١٬٦٨٠ غير ملائم"
-      ]
-     ]
-    },
-    {
-     "type": "calc",
-     "title": "المبيعات",
-     "lines": [
-      [
-       "المعيار: ٥٬٠٠٠ وحدة بسعر ١٠٠",
-       "٥٠٠٬٠٠٠"
-      ],
-      [
-       "الفعلي: ٤٬٨٠٠ وحدة بسعر ١٠٤",
-       "٤٩٩٬٢٠٠"
-      ],
-      [
-       "انحراف الحجم = (٤٬٨٠٠ − ٥٬٠٠٠) × ١٠٠",
-       "−٢٠٬٠٠٠ غير ملائم"
-      ],
-      [
-       "انحراف السعر = (١٠٤ − ١٠٠) × ٤٬٨٠٠",
-       "+١٩٬٢٠٠ ملائم"
-      ],
-      [
-       "الصافي",
-       "−٨٠٠ غير ملائم"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "لاحظ أن انخفاض الحجم ٤٪ لم يعوضه رفع السعر ٤٪، لأن الخسارة تُحسب على الحجم المعياري والكسب على الحجم الفعلي. هذا الفرق الصغير هو ما يُميّز المحلل عن الحاسب."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "A variance is read in four layers: favourable or unfavourable, how much, why, and who owns the decision. Stopping at the first layer is why variances stay unfixed."
-    },
-    {
-     "type": "calc",
-     "title": "Materials",
-     "lines": [
-      [
-       "Standard: 3 kg per unit at 4",
-       "12 per unit"
-      ],
-      [
-       "Actual output",
-       "2,000 units"
-      ],
-      [
-       "Actual usage",
-       "6,400 kg"
-      ],
-      [
-       "Actual cost",
-       "26,880"
-      ],
-      [
-       "Standard quantity = 2,000 x 3",
-       "6,000 kg"
-      ],
-      [
-       "Quantity variance = (6,400 - 6,000) x 4",
-       "1,600 unfavourable"
-      ],
-      [
-       "Price variance = 26,880 - (6,400 x 4)",
-       "1,280 unfavourable"
-      ],
-      [
-       "Total",
-       "2,880 unfavourable"
-      ]
-     ]
-    },
-    {
-     "type": "calc",
-     "title": "Labour",
-     "lines": [
-      [
-       "Standard: 2 hours per unit at 10",
-       "20 per unit"
-      ],
-      [
-       "Standard hours = 2,000 x 2",
-       "4,000 hours"
-      ],
-      [
-       "Actual hours",
-       "4,200 hours"
-      ],
-      [
-       "Actual pay",
-       "43,680"
-      ],
-      [
-       "Efficiency variance = (4,200 - 4,000) x 10",
-       "2,000 unfavourable"
-      ],
-      [
-       "Rate variance = 43,680 - 42,000",
-       "1,680 unfavourable"
-      ]
-     ]
-    },
-    {
-     "type": "calc",
-     "title": "Sales",
-     "lines": [
-      [
-       "Standard: 5,000 units at 100",
-       "500,000"
-      ],
-      [
-       "Actual: 4,800 units at 104",
-       "499,200"
-      ],
-      [
-       "Volume variance = (4,800 - 5,000) x 100",
-       "-20,000 unfavourable"
-      ],
-      [
-       "Price variance = (104 - 100) x 4,800",
-       "+19,200 favourable"
-      ],
-      [
-       "Net",
-       "-800 unfavourable"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "Note that a 4% volume fall was not offset by a 4% price rise, because the loss is computed on standard volume and the gain on actual volume. That small asymmetry is what separates the analyst from the calculator."
+     "t": "Lesson: profit is not cash, and growth is not success until it is funded from its own flow."
     }
    ]
   },
   {
    "h_ar": "المعادلات والقوانين",
-   "h_en": "Formulas and laws",
+   "h_en": "Formulas and rules",
    "ar": [
     {
      "type": "calc",
-     "title": "الاستثمار",
+     "title": "المعادلات",
      "lines": [
       [
-       "صافي القيمة الحالية = القيمة الحالية للتدفقات − التكلفة الأولية",
-       "القبول إذا موجب"
+       "القيمة الحالية = التدفق ÷ (١ + ر)ⁿ",
+       "خصم"
       ],
       [
-       "مؤشر الربحية = القيمة الحالية للتدفقات ÷ التكلفة الأولية",
-       "الترتيب عند التقنين"
+       "صافي القيمة الحالية = القيمة الحالية للتدفقات − الاستثمار",
+       "قرار"
       ],
       [
-       "فترة الاسترداد = التكلفة الأولية ÷ التدفق السنوي الثابت",
+       "WACC = (وزن الدين × تكلفة الدين بعد الضريبة) + (وزن الملكية × تكلفة الملكية)",
+       "تمويل"
+      ],
+      [
+       "دورة التحويل النقدي = أيام المخزون + أيام التحصيل − أيام السداد",
        "سيولة"
       ],
       [
-       "معدل العائد الداخلي: معدل يجعل الصافي صفرًا",
-       "حذر عند تغير إشارة التدفقات"
+       "التدفق الحر = التدفق التشغيلي − الاستثمار الرأسمالي",
+       "توزيع"
       ],
       [
-       "معامل القسط السنوي = [١ − (١+ر)^−ن] ÷ ر",
-       "خصم"
+       "مؤشر الربحية = القيمة الحالية ÷ الاستثمار",
+       "ترتيب"
       ]
      ]
     },
     {
      "type": "calc",
-     "title": "الأداء",
+     "title": "قواعد",
      "lines": [
       [
-       "العائد على الاستثمار = الربح التشغيلي ÷ رأس المال المستثمر",
-       "ROI"
+       "صافي القيمة الحالية يحكم عند التعارض",
+       "قاعدة"
       ],
       [
-       "المتبقي = الربح التشغيلي − (رأس المال × الحد الأدنى للعائد)",
-       "RI"
+       "التكلفة الغارقة لا تدخل",
+       "قاعدة"
       ],
       [
-       "القيمة الاقتصادية المضافة = الربح التشغيلي بعد الضريبة − (رأس المال × تكلفة رأس المال)",
-       "EVA"
+       "الدين يُحسب بعد الضريبة",
+       "قاعدة"
       ],
       [
-       "نسبة التغير في الربح = الرفع التشغيلي × نسبة تغير المبيعات",
-       "حساسية"
-      ]
-     ]
-    },
-    {
-     "type": "calc",
-     "title": "الانحرافات",
-     "lines": [
-      [
-       "انحراف السعر = (السعر الفعلي − المعياري) × الكمية الفعلية",
-       "مواد"
+       "لا معدل خصم واحد لمخاطر مختلفة",
+       "قاعدة"
       ],
       [
-       "انحراف الكمية = (الكمية الفعلية − المعيارية للناتج) × السعر المعياري",
-       "مواد"
+       "التوزيع من التدفق الحر لا من الربح",
+       "قاعدة"
       ],
       [
-       "انحراف المعدل = (المعدل الفعلي − المعياري) × الساعات الفعلية",
-       "عمل"
-      ],
-      [
-       "انحراف الكفاءة = (الساعات الفعلية − المعيارية) × المعدل المعياري",
-       "عمل"
-      ],
-      [
-       "انحراف الحجم = (الحجم الفعلي − المعياري) × السعر المعياري",
-       "مبيعات"
+       "لا قرار بلا تحليل حساسية",
+       "قاعدة"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "قاعدة التحقق: مجموع الانحرافات الجزئية يجب أن يساوي الانحراف الإجمالي. إذا لم يساوِ، فالخطأ في تحديد الأساس لا في الجمع."
+     "t": "ستة أرقام تحكم المادة: التدفق، الخصم، صافي القيمة، التكلفة، الدورة، الحر."
     }
    ],
    "en": [
     {
      "type": "calc",
-     "title": "Investment",
+     "title": "Formulas",
      "lines": [
       [
-       "Net present value = present value of flows - initial cost",
-       "Accept if positive"
+       "Present value = flow / (1 + r)^n",
+       "Discounting"
       ],
       [
-       "Profitability index = present value of flows / initial cost",
-       "Ranking under rationing"
+       "Net present value = present value of flows - investment",
+       "Decision"
       ],
       [
-       "Payback = initial cost / constant annual flow",
+       "WACC = (debt weight x after-tax cost of debt) + (equity weight x cost of equity)",
+       "Financing"
+      ],
+      [
+       "Cash conversion cycle = inventory days + collection days - payment days",
        "Liquidity"
       ],
       [
-       "Internal rate of return: the rate that makes the net present value zero",
-       "Care where flows change sign"
+       "Free cash flow = operating cash flow - capital expenditure",
+       "Distribution"
       ],
       [
-       "Annuity factor = [1 - (1+r)^-n] / r",
-       "Discounting"
+       "Profitability index = present value / investment",
+       "Ranking"
       ]
      ]
     },
     {
      "type": "calc",
-     "title": "Performance",
+     "title": "Rules",
      "lines": [
       [
-       "Return on investment = operating profit / capital employed",
-       "ROI"
+       "Net present value decides on conflict",
+       "Rule"
       ],
       [
-       "Residual income = operating profit - (capital x minimum return)",
-       "RI"
+       "Sunk cost does not enter",
+       "Rule"
       ],
       [
-       "Economic value added = after-tax operating profit - (capital x cost of capital)",
-       "EVA"
+       "Debt is counted after tax",
+       "Rule"
       ],
       [
-       "Percentage change in profit = operating leverage x percentage change in sales",
-       "Sensitivity"
-      ]
-     ]
-    },
-    {
-     "type": "calc",
-     "title": "Variances",
-     "lines": [
-      [
-       "Price variance = (actual price - standard price) x actual quantity",
-       "Materials"
+       "No single discount rate for different risks",
+       "Rule"
       ],
       [
-       "Quantity variance = (actual quantity - standard for output) x standard price",
-       "Materials"
+       "Distribution comes from free cash flow, not profit",
+       "Rule"
       ],
       [
-       "Rate variance = (actual rate - standard rate) x actual hours",
-       "Labour"
-      ],
-      [
-       "Efficiency variance = (actual hours - standard hours) x standard rate",
-       "Labour"
-      ],
-      [
-       "Volume variance = (actual volume - standard volume) x standard price",
-       "Sales"
+       "No decision without sensitivity analysis",
+       "Rule"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "The reconciliation rule: the partial variances must add up to the total variance. If they do not, the error is in the base chosen rather than in the addition."
-    }
-   ]
-  },
-  {
-   "h_ar": "ملخص",
-   "h_en": "Summary",
-   "ar": [
-    {
-     "type": "ul",
-     "items": [
-      "الموازنة تخطيط وتنسيق ورقابة، والموازنة النقدية تُبنى على التوقيت.",
-      "الموازنة المرنة هي أداة الرقابة الصحيحة لأنها تعزل أثر الحجم.",
-      "الانحراف يُحلل إلى سعر وكمية، والمسؤولية تُنسب لمن يملك القرار.",
-      "صافي القيمة الحالية هو معيار القبول، ومؤشر الربحية معيار الترتيب عند تقنين رأس المال.",
-      "فترة الاسترداد معلومة سيولة لا قيمة.",
-      "المؤشرات (ROI وEVA) تختلف في تشجيع القرار الصحيح، وEVA أقل تشويهًا.",
-      "أي تفصيل رسمي عن امتحانات الجمعية ورسومها يُراجع من esaa.org.eg."
-     ]
-    }
-   ],
-   "en": [
-    {
-     "type": "ul",
-     "items": [
-      "A budget plans, coordinates and controls, and the cash budget rests on timing.",
-      "The flexible budget is the right control tool because it isolates the volume effect.",
-      "A variance is analysed into price and quantity, and responsibility follows whoever holds the decision.",
-      "Net present value is the acceptance criterion, and the profitability index ranks projects under rationing.",
-      "Payback is liquidity information, not value.",
-      "Performance measures (ROI and EVA) differ in the decisions they encourage, and EVA distorts less.",
-      "Any official detail about the association's exams and fees is checked on esaa.org.eg."
-     ]
+     "t": "Six numbers govern the subject: flow, discount, net value, cost, cycle, free flow."
     }
    ]
   }
  ],
  "ar": {
-  "title": "قرارات الإدارة والموازنات والأداء",
-  "sub": "بناء الموازنة المرنة، وتحليل الانحرافات إلى سعر وكمية، وقرارات الاستثمار بصافي القيمة الحالية.",
+  "title": "التمويل والإدارة المالية: القرار والتمويل",
+  "sub": "الجزء الثاني · القسم ج — قرار الاستثمار والتمويل والتوزيع، القيمة الزمنية والخصم، الموازنة الرأسمالية، تكلفة رأس المال، ورأس المال العامل (وفق منهج «التمويل والإدارة المالية» على esaa.org.eg).",
   "tree": [
    {
-    "t": "الموازنات",
+    "t": "قرارات",
     "kids": [
-     {
-      "t": "تشغيلية",
-      "kids": [
-       "مبيعات",
-       "إنتاج",
-       "مشتريات"
-      ]
-     },
-     {
-      "t": "نقدية",
-      "kids": [
-       "تحصيل",
-       "دفع"
-      ]
-     },
-     {
-      "t": "مرنة",
-      "kids": [
-       "متغيرة",
-       "ثابتة"
-      ]
-     },
-     {
-      "t": "صفرية",
-      "kids": [
-       "من الصفر"
-      ]
-     }
+     "استثمار",
+     "تمويل",
+     "توزيع"
     ]
    },
    {
-    "t": "الانحرافات",
+    "t": "التقييم",
     "kids": [
-     {
-      "t": "مواد",
-      "kids": [
-       "سعر",
-       "كمية"
-      ]
-     },
-     {
-      "t": "عمل",
-      "kids": [
-       "معدل",
-       "كفاءة"
-      ]
-     },
-     {
-      "t": "مسؤولية",
-      "kids": [
-       "مشتريات",
-       "إنتاج"
-      ]
-     }
-    ]
-   },
-   {
-    "t": "الأداء",
-    "kids": [
-     {
-      "t": "ROI",
-      "kids": [
-       "ربح ÷ رأس مال"
-      ]
-     },
-     {
-      "t": "EVA",
-      "kids": [
-       "ربح بعد الضريبة − تكلفة رأس المال"
-      ]
-     },
-     {
-      "t": "متبقي",
-      "kids": [
-       "حد أدنى للعائد"
-      ]
-     }
+     "قيمة زمنية",
+     "خصم",
+     "قسط سنوي",
+     "قيمة نهائية"
     ]
    },
    {
     "t": "الاستثمار",
     "kids": [
-     {
-      "t": "تدفقات",
-      "kids": [
-       "تزايدية",
-       "بعد الضريبة",
-       "إنقاذ"
-      ]
-     },
-     {
-      "t": "معايير",
-      "kids": [
-       "NPV",
-       "IRR",
-       "استرداد",
-       "مؤشر ربحية"
-      ]
-     },
-     {
-      "t": "تقنين",
-      "kids": [
-       "ترتيب بالمؤشر"
-      ]
-     }
+     "صافي القيمة",
+     "معدل العائد",
+     "استرداد",
+     "حساسية"
+    ]
+   },
+   {
+    "t": "التمويل",
+    "kids": [
+     "دين",
+     "ملكية",
+     "WACC",
+     "هيكل"
+    ]
+   },
+   {
+    "t": "السيولة",
+    "kids": [
+     "أيام المخزون",
+     "أيام التحصيل",
+     "أيام السداد",
+     "دورة التحويل"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "تكلفة ١٬٠٠٠٬٠٠٠ وتدفق ٣٠٠٬٠٠٠ لخمس سنوات ومعامل ٣٫٧٩١. القيمة الحالية للتدفقات:",
+    "q": "تدفق ١١٠ ألفًا بعد سنة ومعدل الخصم ١٠٪. القيمة الحالية:",
     "opts": [
-     "٩٠٠٬٠٠٠",
-     "١٬٠٠٠٬٠٠٠",
-     "١٬١٣٧٬٣٠٠",
-     "١٬٥٠٠٬٠٠٠"
-    ],
-    "a": 2,
-    "why": "٣٠٠٬٠٠٠ × ٣٫٧٩١ = ١٬١٣٧٬٣٠٠، وصافي القيمة الحالية ١٣٧٬٣٠٠ موجب."
-   },
-   {
-    "q": "نفس المشروع: صافي القيمة الحالية:",
-    "opts": [
-     "موجب ١٣٧٬٣٠٠",
-     "سالب ١٣٧٬٣٠٠",
-     "صفر",
-     "موجب ٣٠٠٬٠٠٠"
-    ],
-    "a": 0,
-    "why": "١٬١٣٧٬٣٠٠ − ١٬٠٠٠٬٠٠٠ = ١٣٧٬٣٠٠، وهو موجب فيُقبل المشروع."
-   },
-   {
-    "q": "فترة استرداد نفس المشروع:",
-    "opts": [
-     "٢٫٥ سنة",
-     "٣٫٣٣ سنة",
-     "٤ سنوات",
-     "٥ سنوات"
+     "١١٠ ألف",
+     "١٠٠ ألف",
+     "١٢١ ألف",
+     "٩٩ ألف"
     ],
     "a": 1,
-    "why": "١٬٠٠٠٬٠٠٠ ÷ ٣٠٠٬٠٠٠ = ٣٫٣٣ سنة، وهي معلومة سيولة لا تقيس القيمة."
+    "why": "١١٠ ÷ ١٫١٠ = ١٠٠ ألف."
    },
    {
-    "q": "مؤشر الربحية للمشروع:",
+    "q": "مشروع صافي قيمته الحالية موجب ومعدل عائده الداخلي أقل من مشروع آخر أصغر. القرار:",
     "opts": [
-     "٠٫٨٦",
-     "١٫٠٠",
-     "١٫١٤",
-     "٣٫٧٩"
-    ],
-    "a": 2,
-    "why": "١٬١٣٧٬٣٠٠ ÷ ١٬٠٠٠٬٠٠٠ = ١٫١٤، أي ١٤٪ قيمة مضافة لكل وحدة استثمار."
-   },
-   {
-    "q": "إنتاج فعلي ١٠٬٥٠٠ وحدة ومعيار ٢ كجم بسعر ٥. الكمية المعيارية للناتج الفعلي:",
-    "opts": [
-     "٢٠٬٠٠٠ كجم",
-     "٢١٬٠٠٠ كجم",
-     "٢١٬٥٠٠ كجم",
-     "١٠٬٥٠٠ كجم"
+     "اختيار معدل العائد الأعلى",
+     "اختيار صافي القيمة الأعلى إن توفرت الأموال",
+     "رفض الاثنين",
+     "اختيار الأقصر استردادًا"
     ],
     "a": 1,
-    "why": "١٠٬٥٠٠ × ٢ = ٢١٬٠٠٠ كجم، وتكلفتها المعيارية ١٠٥٬٠٠٠."
+    "why": "صافي القيمة الحالية يقيس زيادة القيمة وهو الحكم عند التعارض."
    },
    {
-    "q": "استهلاك فعلي ٢١٬٥٠٠ كجم بتكلفة ١١٢٬٨٠٠. انحراف السعر:",
+    "q": "دين ٥٠٠ ألف بتكلفة ١٠٪ والضريبة ٢٠٪. تكلفة الدين بعد الضريبة:",
     "opts": [
-     "٥٬٣٠٠ غير ملائم",
-     "٢٬٥٠٠ غير ملائم",
-     "٧٬٨٠٠ غير ملائم",
-     "٥٬٣٠٠ ملائم"
-    ],
-    "a": 0,
-    "why": "١١٢٬٨٠٠ − ١٠٧٬٥٠٠ = ٥٬٣٠٠ غير ملائم، وهو فرق السعر على الكمية الفعلية."
-   },
-   {
-    "q": "انحراف الكمية في نفس الحالة:",
-    "opts": [
-     "٢٬٥٠٠ غير ملائم",
-     "٥٬٣٠٠ غير ملائم",
-     "٢٬٥٠٠ ملائم",
-     "لا انحراف"
-    ],
-    "a": 0,
-    "why": "(٢١٬٥٠٠ − ٢١٬٠٠٠) × ٥ = ٢٬٥٠٠ غير ملائم، ومجموعه مع السعر يساوي الإجمالي ٧٬٨٠٠."
-   },
-   {
-    "q": "مقارنة الفعلي بموازنة ثابتة عند ١٠٬٠٠٠ وحدة بدل الموازنة المرنة تؤدي إلى:",
-    "opts": [
-     "تحليل أدق",
-     "خلط أثر الحجم بالكفاءة",
-     "إلغاء الانحراف",
-     "زيادة الانحراف الملائم"
+     "١٠٪",
+     "٨٪",
+     "٢٪",
+     "١٢٪"
     ],
     "a": 1,
-    "why": "الموازنة المرنة تعزل أثر الحجم؛ الموازنة الثابتة تحمّل الإنتاج أثر قرار حجم لم يتخذه."
+    "why": "١٠٪ × (١ − ٠٫٢٠) = ٨٪."
    },
    {
-    "q": "الموازنة النقدية تُبنى من:",
+    "q": "WACC = ١٢٪ ومشروع عائده المتوقع ١١٪. القرار:",
     "opts": [
-     "الإيراد والمصروف",
-     "توقيت التحصيل والدفع",
-     "صافي الربح",
-     "الميزانية العمومية"
+     "قبول لأنه رابح",
+     "رفض لأنه يهدم قيمة",
+     "قبول إن كان استرداده سريعًا",
+     "تأجيل القرار"
     ],
     "a": 1,
-    "why": "السيولة تعتمد على التوقيت؛ البيع الآجل لا يُنتج نقدًا في الشهر نفسه."
+    "why": "عائد أقل من تكلفة رأس المال يعني تدمير قيمة."
    },
    {
-    "q": "التكاليف الغارقة في قرار استثماري:",
+    "q": "تكلفة آلة تم شراؤها العام الماضي ولا يمكن استردادها:",
     "opts": [
+     "تُحسب في القرار",
+     "تكلفة غارقة لا تدخل",
      "تُخصم من التدفقات",
-     "تُستبعد لأنها ليست تزايدية",
-     "تُضاف للتكلفة الأولية",
      "تُوزع على العمر"
     ],
     "a": 1,
-    "why": "الغارقة حدثت ولا تتغير بالقرار، فلا تدخل التدفقات التزايدية."
+    "why": "التكلفة الغارقة لا تتغير بالقرار فلا تدخل."
    },
    {
-    "q": "عند تقنين رأس المال يُرتّب المشروعات بـ:",
+    "q": "أيام المخزون ٦٠، وأيام التحصيل ٤٥، وأيام السداد ٣٠. دورة التحويل النقدي:",
     "opts": [
-     "صافي القيمة الحالية المطلق",
-     "مؤشر الربحية",
+     "٧٥ يومًا",
+     "٤٥ يومًا",
+     "١٣٥ يومًا",
+     "٣٠ يومًا"
+    ],
+    "a": 0,
+    "why": "٦٠ + ٤٥ − ٣٠ = ٧٥ يومًا."
+   },
+   {
+    "q": "شركة توزّع أرباحًا أكبر من تدفقها الحر. النتيجة:",
+    "opts": [
+     "تحسين العائد",
+     "اقتراض لتوزيع",
+     "زيادة الاستثمار",
+     "انخفاض المخاطرة"
+    ],
+    "a": 1,
+    "why": "التوزيع فوق التدفق الحر يعني تمويل التوزيع بالاقتراض."
+   },
+   {
+    "q": "نمو المبيعات ٣٠٪ مع ثبات أيام التحصيل والمخزون:",
+    "opts": [
+     "لا يستهلك نقدًا",
+     "يستهلك نقدًا بمقدار نمو رأس المال العامل",
+     "يحرّر نقدًا",
+     "لا أثر"
+    ],
+    "a": 1,
+    "why": "نفس الأيام مع حجم أكبر تعني رأس مال عامل أكبر ونقدًا مستهلكًا."
+   },
+   {
+    "q": "الخصم بمعدل اسمي مع تدفقات حقيقية:",
+    "opts": [
+     "صحيح",
+     "خطأ لأنه يخلط بين الاسمي والحقيقي",
+     "مقبول في المشاريع الصغيرة",
+     "لا فرق"
+    ],
+    "a": 1,
+    "why": "لا يُخلط الاسمي بالحقيقي؛ إما اسميان أو حقيقيان."
+   },
+   {
+    "q": "أفضل مؤشر لترتيب مشاريع في ظل تقييد رأس المال:",
+    "opts": [
      "فترة الاسترداد",
-     "حجم التكلفة"
+     "مؤشر الربحية",
+     "حجم الاستثمار",
+     "عدد سنوات العمر"
     ],
     "a": 1,
-    "why": "المؤشر يقيس القيمة لكل وحدة استثمار، وهو الأنسب عندما تكون الميزانية محدودة."
-   },
-   {
-    "q": "مدير يُحاسب على العائد على الاستثمار قد يرفض مشروعًا:",
-    "opts": [
-     "عائده أقل من تكلفة رأس المال",
-     "عائده أعلى من تكلفة رأس المال وأقل من متوسط قسمه",
-     "عائده أعلى من متوسط قسمه",
-     "بلا مخاطر"
-    ],
-    "a": 1,
-    "why": "المقارنة بالمتوسط لا بالتكلفة تُنتج رفضًا يضر بالمجموعة؛ القيمة الاقتصادية المضافة تعالج ذلك."
+    "why": "مؤشر الربحية يوازن القيمة بالاستثمار تحت التقييد."
    }
   ]
  },
  "en": {
-  "title": "Management decisions, budgets and performance",
-  "sub": "Building a flexible budget, splitting variances into price and quantity, and judging investment by net present value.",
+  "title": "Finance and financial management: decisions and funding",
+  "sub": "Part 2 · Section C - investment, financing and distribution decisions, time value and discounting, capital budgeting, cost of capital and working capital (following the finance and financial management syllabus at esaa.org.eg).",
   "tree": [
    {
-    "t": "Budgets",
+    "t": "Decisions",
     "kids": [
-     {
-      "t": "Operating",
-      "kids": [
-       "Sales",
-       "Production",
-       "Purchases"
-      ]
-     },
-     {
-      "t": "Cash",
-      "kids": [
-       "Receipts",
-       "Payments"
-      ]
-     },
-     {
-      "t": "Flexible",
-      "kids": [
-       "Variable",
-       "Fixed"
-      ]
-     },
-     {
-      "t": "Zero-based",
-      "kids": [
-       "From zero"
-      ]
-     }
+     "Invest",
+     "Finance",
+     "Distribute"
     ]
    },
    {
-    "t": "Variances",
+    "t": "Valuation",
     "kids": [
-     {
-      "t": "Materials",
-      "kids": [
-       "Price",
-       "Quantity"
-      ]
-     },
-     {
-      "t": "Labour",
-      "kids": [
-       "Rate",
-       "Efficiency"
-      ]
-     },
-     {
-      "t": "Responsibility",
-      "kids": [
-       "Purchasing",
-       "Production"
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Performance",
-    "kids": [
-     {
-      "t": "ROI",
-      "kids": [
-       "Profit / capital"
-      ]
-     },
-     {
-      "t": "EVA",
-      "kids": [
-       "After-tax profit - capital charge"
-      ]
-     },
-     {
-      "t": "Residual income",
-      "kids": [
-       "Minimum return"
-      ]
-     }
+     "Time value",
+     "Discounting",
+     "Annuity",
+     "Terminal value"
     ]
    },
    {
     "t": "Investment",
     "kids": [
-     {
-      "t": "Flows",
-      "kids": [
-       "Incremental",
-       "After tax",
-       "Salvage"
-      ]
-     },
-     {
-      "t": "Criteria",
-      "kids": [
-       "NPV",
-       "IRR",
-       "Payback",
-       "Profitability index"
-      ]
-     },
-     {
-      "t": "Rationing",
-      "kids": [
-       "Rank by index"
-      ]
-     }
+     "Net present value",
+     "IRR",
+     "Payback",
+     "Sensitivity"
+    ]
+   },
+   {
+    "t": "Financing",
+    "kids": [
+     "Debt",
+     "Equity",
+     "WACC",
+     "Structure"
+    ]
+   },
+   {
+    "t": "Liquidity",
+    "kids": [
+     "Inventory days",
+     "Collection days",
+     "Payment days",
+     "Cash cycle"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "Cost 1,000,000, annual flow 300,000 for five years, annuity factor 3.791. Present value of the flows is:",
+    "q": "A flow of 110k in one year at a 10% discount rate. Present value:",
     "opts": [
-     "900,000",
-     "1,000,000",
-     "1,137,300",
-     "1,500,000"
-    ],
-    "a": 2,
-    "why": "300,000 x 3.791 = 1,137,300, giving a net present value of 137,300."
-   },
-   {
-    "q": "The net present value of that project is:",
-    "opts": [
-     "Positive 137,300",
-     "Negative 137,300",
-     "Zero",
-     "Positive 300,000"
-    ],
-    "a": 0,
-    "why": "1,137,300 - 1,000,000 = 137,300 positive, so the project is accepted."
-   },
-   {
-    "q": "The payback period of the project is:",
-    "opts": [
-     "2.5 years",
-     "3.33 years",
-     "4 years",
-     "5 years"
+     "110k",
+     "100k",
+     "121k",
+     "99k"
     ],
     "a": 1,
-    "why": "1,000,000 / 300,000 = 3.33 years, which measures liquidity rather than value."
+    "why": "110 / 1.10 = 100k."
    },
    {
-    "q": "The profitability index of the project is:",
+    "q": "A project with positive net present value but a lower IRR than a smaller project. The decision:",
     "opts": [
-     "0.86",
-     "1.00",
-     "1.14",
-     "3.79"
-    ],
-    "a": 2,
-    "why": "1,137,300 / 1,000,000 = 1.14, meaning 14% of added value per unit invested."
-   },
-   {
-    "q": "Actual output 10,500 units, standard 2 kg at 5. The standard quantity for actual output is:",
-    "opts": [
-     "20,000 kg",
-     "21,000 kg",
-     "21,500 kg",
-     "10,500 kg"
+     "Choose the higher IRR",
+     "Choose the higher net present value if funds allow",
+     "Reject both",
+     "Choose the faster payback"
     ],
     "a": 1,
-    "why": "10,500 x 2 = 21,000 kg, with a standard cost of 105,000."
+    "why": "Net present value measures value added and decides on conflict."
    },
    {
-    "q": "Actual usage 21,500 kg costing 112,800. The price variance is:",
+    "q": "Debt 500k at 10% with 20% tax. After-tax cost of debt:",
     "opts": [
-     "5,300 unfavourable",
-     "2,500 unfavourable",
-     "7,800 unfavourable",
-     "5,300 favourable"
-    ],
-    "a": 0,
-    "why": "112,800 - 107,500 = 5,300 unfavourable, the price difference on the actual quantity."
-   },
-   {
-    "q": "The quantity variance in the same case is:",
-    "opts": [
-     "2,500 unfavourable",
-     "5,300 unfavourable",
-     "2,500 favourable",
-     "Nil"
-    ],
-    "a": 0,
-    "why": "(21,500 - 21,000) x 5 = 2,500 unfavourable, and with the price variance it totals 7,800."
-   },
-   {
-    "q": "Comparing actual with a static 10,000-unit budget instead of a flexible budget:",
-    "opts": [
-     "Gives a sharper analysis",
-     "Mixes the volume effect with efficiency",
-     "Removes the variance",
-     "Increases favourable variances"
+     "10%",
+     "8%",
+     "2%",
+     "12%"
     ],
     "a": 1,
-    "why": "A flexible budget isolates the volume effect; a static one charges production for a volume decision it did not make."
+    "why": "10% x (1 - 0.20) = 8%."
    },
    {
-    "q": "A cash budget is built from:",
+    "q": "WACC 12% and a project expected to return 11%. The decision:",
     "opts": [
-     "Revenue and expense",
-     "The timing of receipts and payments",
-     "Net profit",
-     "The balance sheet"
+     "Accept because it is profitable",
+     "Reject because it destroys value",
+     "Accept if payback is quick",
+     "Defer"
     ],
     "a": 1,
-    "why": "Liquidity depends on timing, and a credit sale produces no cash in the month of sale."
+    "why": "A return below the cost of capital destroys value."
    },
    {
-    "q": "Sunk costs in an investment decision are:",
+    "q": "The cost of a machine bought last year and not recoverable:",
     "opts": [
-     "Deducted from the flows",
-     "Excluded because they are not incremental",
-     "Added to the initial cost",
+     "Counts in the decision",
+     "A sunk cost that does not enter",
+     "Deducted from flows",
      "Spread over the life"
     ],
     "a": 1,
-    "why": "A sunk cost has already occurred and does not change with the decision, so it is not an incremental flow."
+    "why": "A sunk cost does not change with the decision."
    },
    {
-    "q": "Under capital rationing, projects are ranked by:",
+    "q": "Inventory days 60, collection days 45, payment days 30. The cash conversion cycle:",
     "opts": [
-     "Absolute net present value",
+     "75 days",
+     "45 days",
+     "135 days",
+     "30 days"
+    ],
+    "a": 0,
+    "why": "60 + 45 - 30 = 75 days."
+   },
+   {
+    "q": "A company distributing more than its free cash flow:",
+    "opts": [
+     "Improves return",
+     "Borrows to distribute",
+     "Increases investment",
+     "Reduces risk"
+    ],
+    "a": 1,
+    "why": "Distribution above free cash flow is funded by borrowing."
+   },
+   {
+    "q": "Sales growth of 30% with constant collection and inventory days:",
+    "opts": [
+     "Consumes no cash",
+     "Consumes cash equal to the growth in working capital",
+     "Releases cash",
+     "No effect"
+    ],
+    "a": 1,
+    "why": "The same days on a larger volume means more working capital and cash consumed."
+   },
+   {
+    "q": "Discounting real flows at a nominal rate:",
+    "opts": [
+     "Correct",
+     "Wrong because it mixes nominal and real",
+     "Acceptable for small projects",
+     "No difference"
+    ],
+    "a": 1,
+    "why": "Never mix nominal and real; use both nominal or both real."
+   },
+   {
+    "q": "The best indicator for ranking projects under capital rationing:",
+    "opts": [
+     "Payback",
      "Profitability index",
-     "Payback period",
-     "Size of cost"
+     "Investment size",
+     "Asset life"
     ],
     "a": 1,
-    "why": "The index measures value per unit invested, which is what matters when the budget is limited."
-   },
-   {
-    "q": "A manager measured on ROI may reject a project whose return is:",
-    "opts": [
-     "Below the cost of capital",
-     "Above the cost of capital but below the division's average",
-     "Above the division's average",
-     "Risk-free"
-    ],
-    "a": 1,
-    "why": "Comparing with the average rather than the cost of capital produces a rejection that harms the group; economic value added corrects this."
+    "why": "The profitability index balances value against investment under rationing."
    }
   ]
  }
