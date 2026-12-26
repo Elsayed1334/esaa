@@ -1,0 +1,677 @@
+{
+ "slug": "es2-13",
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "تسعير المعاملات بين الأطراف المرتبطة",
+   "Transfer pricing"
+  ],
+  [
+   "الازدواج الدولي والخسائر بالخارج",
+   "Double taxation and foreign losses"
+  ],
+  [
+   "ترحيل الخسائر",
+   "Loss carry-forward"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة بنود تحمي الوعاء الضريبي من التآكل: تسعير المعاملات بين الأطراف المرتبطة، ومعالجة الازدواج الدولي، وأحكام ترحيل الخسائر. وكلها تفترض أن الربح يمكن أن ينتقل بين الدول أو بين السنوات."
+    },
+    {
+     "type": "p",
+     "t": "والمبدأ المشترك: الضريبة تُفرض حيث ينشأ الربح اقتصاديًا، لا حيث يُكتب محاسبيًا."
+    },
+    {
+     "type": "note",
+     "t": "سؤال المراجعة في كل بند: هل السعر أو التوقيت يعكس الحقيقة الاقتصادية؟"
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three items protect the base from erosion: transfer pricing, double taxation relief and loss carry-forward rules."
+    },
+    {
+     "type": "p",
+     "t": "The common principle: tax follows where profit arises economically."
+    },
+    {
+     "type": "note",
+     "t": "Does price or timing reflect economic reality?"
+    }
+   ]
+  },
+  {
+   "h_ar": "تسعير المعاملات بين الأطراف المرتبطة",
+   "h_en": "Transfer pricing",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنهج يذكر خمس طرق لتسعير المعاملات بين الأطراف المرتبطة، والالتزام بقواعد التسعير، وكيفية إعداد الملف المحلي والملف الرئيسي والملفات الزمنية."
+    },
+    {
+     "type": "table",
+     "title": "الطرق",
+     "head": "",
+     "rows": [
+      [
+       "الطريقة",
+       "الأساس",
+       "ملاحظة"
+      ],
+      [
+       "سعر المقارن غير المراقب",
+       "مقارنة بسعر السوق",
+       "الأقرب للمبدأ"
+      ],
+      [
+       "سعر إعادة البيع",
+       "هامش على إعادة البيع",
+       "للموزعين"
+      ],
+      [
+       "التكلفة زائد",
+       "تكلفة + هامش",
+       "للخدمات والتصنيع"
+      ],
+      [
+       "هامش الربح الصافي",
+       "صافي ربح مقارن",
+       "عند تعذر المقارنة"
+      ],
+      [
+       "تجزئة الربح",
+       "توزيع الربح الاقتصادي",
+       "للمعاملات المتكاملة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والملفات: المحلي للمعاملات المحلية، والرئيسي للمجموعة عالميًا، والزمني لكل دولة. وتُعد وفق الحدود التي يحددها النص والقواعد."
+    },
+    {
+     "type": "note",
+     "t": "الملفات ليست شكليات: هي الدليل على أن السعر كان على أساس السوق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The syllabus names five methods for pricing related party transactions, the compliance duty, and the local, master and country files."
+    },
+    {
+     "type": "table",
+     "title": "Methods",
+     "head": "",
+     "rows": [
+      [
+       "Method",
+       "Basis",
+       "Note"
+      ],
+      [
+       "Comparable uncontrolled price",
+       "Market comparison",
+       "Closest to the principle"
+      ],
+      [
+       "Resale price",
+       "Margin on resale",
+       "For distributors"
+      ],
+      [
+       "Cost plus",
+       "Cost plus a margin",
+       "For services and manufacturing"
+      ],
+      [
+       "Transactional net margin",
+       "A comparable net margin",
+       "When comparables are lacking"
+      ],
+      [
+       "Profit split",
+       "Split of economic profit",
+       "For integrated transactions"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The files are evidence that the price was arm length."
+    }
+   ]
+  },
+  {
+   "h_ar": "الازدواج الدولي والخسائر بالخارج",
+   "h_en": "Double taxation and foreign losses",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عند تحقيق دخل في الخارج وسداد ضريبة أجنبية، يعالج القانون الازدواج: بالخصم أو الإعفاء أو الخصم من الضريبة المستحقة، وبحدود. وإذا تحققت خسائر بالخارج، فمعالجتها ليست كمعالجة الأرباح."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "المعالجة",
+       "ملاحظة"
+      ],
+      [
+       "ربح بالخارج + ضريبة أجنبية",
+       "تفادي الازدواج بحدود",
+       "طريقة الخصم"
+      ],
+      [
+       "خسارة بالخارج",
+       "قواعد خاصة",
+       "قد لا تُخصم محليًا"
+      ],
+      [
+       "تغيير الملكية",
+       "أحكام ترحيل الخسائر",
+       "قد تُقيَّد"
+      ],
+      [
+       "ترحيل الخسائر",
+       "بمدد وشروط",
+       "من النص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "وجود خسارة في الخارج لا يعني خصمها تلقائيًا من وعاء محلي: القاعدة تحمي الوعاء من نقل الخسائر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Foreign income taxed abroad is relieved by credit, exemption or deduction within limits, while foreign losses follow separate rules."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Treatment",
+       "Note"
+      ],
+      [
+       "Foreign profit and tax",
+       "Relief within limits",
+       "Credit method"
+      ],
+      [
+       "Foreign loss",
+       "Special rules",
+       "May not be deducted"
+      ],
+      [
+       "Change of ownership",
+       "Loss carry rules",
+       "May be restricted"
+      ],
+      [
+       "Carry forward",
+       "Periods and conditions",
+       "From the text"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A foreign loss is not automatically deductible."
+    }
+   ]
+  },
+  {
+   "h_ar": "ترحيل الخسائر",
+   "h_en": "Loss carry-forward",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخسارة الضريبية تُرحّل بمدد وحدود يحددها النص، ولها أحكام خاصة عند التغيير في ملكية رأس المال: قد تُقيَّد أو تُلغى لعدم السماح بشراء الخسائر."
+    },
+    {
+     "type": "table",
+     "title": "القواعد",
+     "head": "",
+     "rows": [
+      [
+       "القاعدة",
+       "المضمون",
+       "الغرض"
+      ],
+      [
+       "الترحيل",
+       "بمدة محددة",
+       "عدالة عبر الزمن"
+      ],
+      [
+       "تغيير الملكية",
+       "قيود",
+       "منع تداول الخسائر"
+      ],
+      [
+       "ترتيب الخصم",
+       "من الأقدم عادة",
+       "اتساق"
+      ],
+      [
+       "الحد السنوي",
+       "نسبة من الربح",
+       "حماية الوعاء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "تغيير الملكية ليس تفصيلًا: هو البند الذي يُسأل عنه في حالات الاستحواذ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A tax loss is carried forward within periods and limits set by the text, with special rules on a change in share ownership."
+    },
+    {
+     "type": "table",
+     "title": "Rules",
+     "head": "",
+     "rows": [
+      [
+       "Rule",
+       "Content",
+       "Purpose"
+      ],
+      [
+       "Carry forward",
+       "A set period",
+       "Fairness over time"
+      ],
+      [
+       "Ownership change",
+       "Restrictions",
+       "Prevent loss trading"
+      ],
+      [
+       "Order",
+       "Oldest first usually",
+       "Consistency"
+      ],
+      [
+       "Annual cap",
+       "A share of profit",
+       "Protect the base"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Ownership change is the exam point in acquisitions."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "خمس طرق: المقارن غير المراقب، إعادة البيع، التكلفة زائد، صافي الهامش، تجزئة الربح",
+       "تسعير"
+      ],
+      [
+       "ثلاثة ملفات: محلي، رئيسي، زمني",
+       "تسعير"
+      ],
+      [
+       "تفادي الازدواج بحدود",
+       "دولي"
+      ],
+      [
+       "خسارة الخارج ليست خصمًا تلقائيًا",
+       "دولي"
+      ],
+      [
+       "ترحيل الخسائر بمدد وشروط",
+       "خسائر"
+      ],
+      [
+       "تغيير الملكية قد يُقيّد الترحيل",
+       "خسائر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: طرق التسعير والملفات، وقيود ترحيل الخسائر."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Five methods: CUP, resale, cost plus, net margin, profit split",
+       "Pricing"
+      ],
+      [
+       "Three files: local, master, country",
+       "Pricing"
+      ],
+      [
+       "Relief within limits",
+       "International"
+      ],
+      [
+       "A foreign loss is not an automatic deduction",
+       "International"
+      ],
+      [
+       "Carry forward within periods and conditions",
+       "Losses"
+      ],
+      [
+       "Ownership change may restrict it",
+       "Losses"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تسعير المعاملات بين الأطراف المرتبطة والازدواج الدولي وترحيل الخسائر",
+  "sub": "المستوى النهائي · مادة الضرائب — الجزء الأول (٤-٦): الطرق الخمسة لتسعير المعاملات بين الأطراف المرتبطة والملف المحلي والرئيسي والزمني، ومعالجة الازدواج الضريبي والخسائر بالخارج، وأحكام ترحيل الخسائر عند التغيير في ملكية رأس المال.",
+  "tree": [
+   {
+    "t": "تسعير",
+    "kids": [
+     "المقارن",
+     "إعادة البيع",
+     "التكلفة زائد",
+     "صافي الهامش",
+     "تجزئة"
+    ]
+   },
+   {
+    "t": "الملفات",
+    "kids": [
+     "محلي",
+     "رئيسي",
+     "زمني"
+    ]
+   },
+   {
+    "t": "دولي",
+    "kids": [
+     "خصم الضريبة",
+     "خسارة الخارج"
+    ]
+   },
+   {
+    "t": "خسائر",
+    "kids": [
+     "الترحيل",
+     "تغيير الملكية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "عدد طرق تسعير المعاملات في المنهج:",
+    "opts": [
+     "خمس",
+     "ثلاث",
+     "سبع",
+     "اثنتان"
+    ],
+    "a": 0,
+    "why": "خمس طرق."
+   },
+   {
+    "q": "الملف الزمني يُعد:",
+    "opts": [
+     "لكل دولة",
+     "مرة للمجموعة",
+     "للمعاملات المحلية",
+     "لا يُعد"
+    ],
+    "a": 0,
+    "why": "لكل دولة."
+   },
+   {
+    "q": "سعر المقارن غير المراقب يقارن بـ:",
+    "opts": [
+     "سعر السوق لمعاملة مماثلة",
+     "هامش إعادة البيع",
+     "التكلفة",
+     "الربح"
+    ],
+    "a": 0,
+    "why": "مقارنة سوقية."
+   },
+   {
+    "q": "الضريبة الأجنبية تُعالج:",
+    "opts": [
+     "بتفادي الازدواج بحدود",
+     "بالإلغاء الكامل",
+     "بلا معالجة",
+     "بالخصم الكامل دائمًا"
+    ],
+    "a": 0,
+    "why": "حدود."
+   },
+   {
+    "q": "خسارة محققة بالخارج:",
+    "opts": [
+     "لها قواعد خاصة وقد لا تُخصم",
+     "تُخصم تلقائيًا",
+     "تُهمل",
+     "تُضاعف"
+    ],
+    "a": 0,
+    "why": "حماية الوعاء."
+   },
+   {
+    "q": "تغيير ملكية رأس المال وأثره على ترحيل الخسائر:",
+    "opts": [
+     "قد يُقيّد الترحيل",
+     "لا أثر",
+     "يُضاعف",
+     "يُلغى النص"
+    ],
+    "a": 0,
+    "why": "منع تداول الخسائر."
+   },
+   {
+    "q": "طريقة تجزئة الربح تُستخدم عند:",
+    "opts": [
+     "معاملات متكاملة يصعب فصلها",
+     "غياب أي ربح",
+     "المعاملات المحلية فقط",
+     "الخدمات البسيطة"
+    ],
+    "a": 0,
+    "why": "تكامل."
+   },
+   {
+    "q": "الملفات الغرض منها:",
+    "opts": [
+     "إثبات أن السعر على أساس السوق",
+     "زيادة الأتعاب",
+     "تأخير الإقرار",
+     "إعفاء الشركة"
+    ],
+    "a": 0,
+    "why": "إثبات."
+   }
+  ]
+ },
+ "en": {
+  "title": "Transfer pricing, international double taxation and loss carry-forward",
+  "sub": "Final level, taxation - part one, items 4 to 6: the five transfer pricing methods and the local, master and country files; double taxation relief and foreign losses; and loss carry-forward on a change in share ownership.",
+  "tree": [
+   {
+    "t": "Pricing",
+    "kids": [
+     "CUP",
+     "Resale",
+     "Cost plus",
+     "Net margin",
+     "Split"
+    ]
+   },
+   {
+    "t": "Files",
+    "kids": [
+     "Local",
+     "Master",
+     "Country"
+    ]
+   },
+   {
+    "t": "International",
+    "kids": [
+     "Credit",
+     "Foreign loss"
+    ]
+   },
+   {
+    "t": "Losses",
+    "kids": [
+     "Carry forward",
+     "Ownership change"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The number of transfer pricing methods:",
+    "opts": [
+     "five",
+     "three",
+     "seven",
+     "two"
+    ],
+    "a": 0,
+    "why": "Five."
+   },
+   {
+    "q": "The country file is prepared:",
+    "opts": [
+     "per country",
+     "once for the group",
+     "for local deals",
+     "not at all"
+    ],
+    "a": 0,
+    "why": "Per country."
+   },
+   {
+    "q": "The comparable uncontrolled price compares with:",
+    "opts": [
+     "a market price for a similar deal",
+     "a resale margin",
+     "cost",
+     "profit"
+    ],
+    "a": 0,
+    "why": "Market comparison."
+   },
+   {
+    "q": "Foreign tax is relieved:",
+    "opts": [
+     "within limits",
+     "by full elimination",
+     "not at all",
+     "by full deduction always"
+    ],
+    "a": 0,
+    "why": "Limits."
+   },
+   {
+    "q": "A foreign loss:",
+    "opts": [
+     "has special rules and may not be deductible",
+     "is automatically deductible",
+     "is ignored",
+     "is doubled"
+    ],
+    "a": 0,
+    "why": "Base protection."
+   },
+   {
+    "q": "A change in share ownership:",
+    "opts": [
+     "may restrict loss carry-forward",
+     "has no effect",
+     "doubles it",
+     "voids the text"
+    ],
+    "a": 0,
+    "why": "Anti loss trading."
+   },
+   {
+    "q": "The profit split method fits:",
+    "opts": [
+     "integrated transactions hard to separate",
+     "a loss situation",
+     "local deals only",
+     "simple services"
+    ],
+    "a": 0,
+    "why": "Integration."
+   },
+   {
+    "q": "The files exist to:",
+    "opts": [
+     "evidence that the price is arm length",
+     "raise fees",
+     "delay filing",
+     "exempt the company"
+    ],
+    "a": 0,
+    "why": "Evidence."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الأول، البنود ٤-٦ (الطرق الخمسة لتسعير المعاملات بين الأطراف المرتبطة والالتزام بقواعد التسعير وإعداد الملف المحلي والرئيسي والملفات الزمنية؛ معالجة الازدواج الضريبي عند سداد الضريبة الأجنبية والخسائر المحققة بالخارج؛ أحكام ترحيل الخسائر عند التغيير في ملكية رأس المال). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والمدد والنسب تُقرأ من النص، والشرح من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation: part one, items 4 to 6 (the five transfer pricing methods, the pricing compliance duty and the local, master and country files; double taxation relief on foreign tax and foreign losses; loss carry-forward on a change in share ownership). Official syllabus file: https://esaa.org.eg/trainees/ - periods and ratios are read from the text; explanation is our own."
+}
