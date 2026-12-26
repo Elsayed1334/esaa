@@ -40,6 +40,18 @@
    "Formulas and laws"
   ],
   [
+   "المحاسبة الإدارية: سلوك التكلفة وهامش المساهمة",
+   "Management accounting: cost behaviour and contribution"
+  ],
+  [
+   "التكلفة التفاضلية وقرارات قصيرة الأجل",
+   "Relevant costing and short-term decisions"
+  ],
+  [
+   "الموازنات وتقييم الأداء",
+   "Budgets and performance evaluation"
+  ],
+  [
    "ملخص",
    "Summary"
   ],
@@ -1070,6 +1082,468 @@
     {
      "type": "note",
      "t": "Memorise the sequence rather than the numbers: materials, then work in progress, then finished goods, then sales. Every formula in this chapter is one step on that path, and whoever remembers the path can rebuild each formula."
+    }
+   ]
+  },
+  {
+   "h_ar": "المحاسبة الإدارية: سلوك التكلفة وهامش المساهمة",
+   "h_en": "Management accounting: cost behaviour and contribution",
+   "ar": [
+    {
+     "type": "p",
+     "t": "محاسبة التكاليف تقيس التكلفة، والمحاسبة الإدارية تستخدمها لقرار. والبداية تصنيف التكلفة بحسب سلوكها: متغيرة تتغير مع النشاط، وثابتة لا تتغير في مدى ملائم، ومختلطة تجمع الاثنين."
+    },
+    {
+     "type": "table",
+     "title": "سلوك التكلفة والاستخدام",
+     "head": [
+      "النوع",
+      "مثال",
+      "الاستخدام في القرار"
+     ],
+     "rows": [
+      [
+       "متغيرة",
+       "مواد، عمولات",
+       "هامش المساهمة"
+      ],
+      [
+       "ثابتة",
+       "إيجار، رواتب إدارية",
+       "تغطية التكاليف الثابتة"
+      ],
+      [
+       "مختلطة",
+       "كهرباء، هاتف",
+       "فصل المكونين"
+      ],
+      [
+       "درجية",
+       "ورديات إضافية",
+       "قرار الطاقة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "هامش المساهمة ونقطة التعادل",
+     "lines": [
+      [
+       "سعر ٢٠٠، تكلفة متغيرة ١٢٠، هامش المساهمة ٨٠",
+       "بيانات"
+      ],
+      [
+       "نسبة الهامش = ٨٠ ÷ ٢٠٠ = ٤٠٪",
+       "حساب"
+      ],
+      [
+       "تكاليف ثابتة ٣٠٠ ألف ÷ ٨٠ = ٣٧٥٠ وحدة للتعادل",
+       "تعادل"
+      ],
+      [
+       "بالمبيعات: ٣٠٠ ÷ ٤٠٪ = ٧٥٠ ألف",
+       "تعادل بالقيمة"
+      ],
+      [
+       "هامش الأمان = (المبيعات الفعلية − التعادل) ÷ الفعلية",
+       "أمان"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: القرار قصير الأجل يُبنى على هامش المساهمة، لا على الربح الكامل بعد توزيع الثابت."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Cost accounting measures cost; management accounting uses it for a decision. It starts with classifying cost by behaviour: variable with activity, fixed within a relevant range, and mixed combining both."
+    },
+    {
+     "type": "table",
+     "title": "Cost behaviour and use",
+     "head": [
+      "Type",
+      "Example",
+      "Use in decisions"
+     ],
+     "rows": [
+      [
+       "Variable",
+       "Materials, commissions",
+       "Contribution margin"
+      ],
+      [
+       "Fixed",
+       "Rent, administrative salaries",
+       "Covering fixed costs"
+      ],
+      [
+       "Mixed",
+       "Utilities, telephone",
+       "Splitting the components"
+      ],
+      [
+       "Step",
+       "Extra shifts",
+       "Capacity decisions"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Contribution and break-even",
+     "lines": [
+      [
+       "Price 200, variable cost 120, contribution 80",
+       "Data"
+      ],
+      [
+       "Contribution ratio = 80 / 200 = 40%",
+       "Computation"
+      ],
+      [
+       "Fixed costs 300k / 80 = 3,750 units to break even",
+       "Break-even"
+      ],
+      [
+       "In value: 300 / 40% = 750k",
+       "Break-even value"
+      ],
+      [
+       "Margin of safety = (actual sales - break-even) / actual",
+       "Safety"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: a short-term decision rests on contribution, not on full profit after absorbing fixed cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "التكلفة التفاضلية وقرارات قصيرة الأجل",
+   "h_en": "Relevant costing and short-term decisions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القرار قصير الأجل يُبنى على التكاليف والإيرادات التي تتغير بالقرار فقط. والبنود الثابتة غير القابلة للتجنّب والتكاليف الغارقة لا تدخل، وتكلفة الفرصة تدخل إن استُخدمت طاقة بديلة."
+    },
+    {
+     "type": "table",
+     "title": "يدخل أو لا يدخل",
+     "head": [
+      "البند",
+      "يدخل؟",
+      "السبب"
+     ],
+     "rows": [
+      [
+       "تكلفة متغيرة",
+       "نعم",
+       "تتغير بالقرار"
+      ],
+      [
+       "ثابت قابل للتجنّب",
+       "نعم",
+       "يُوفَّر فعلًا"
+      ],
+      [
+       "إيجار مدفوع",
+       "لا",
+       "لا يتغير"
+      ],
+      [
+       "إهلاك أصل مملوك",
+       "لا",
+       "تكلفة غارقة"
+      ],
+      [
+       "تكلفة فرصة",
+       "نعم",
+       "دخل مفقود"
+      ],
+      [
+       "سعر شراء خارجي",
+       "نعم",
+       "تدفق جديد"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: طلب خاص",
+     "lines": [
+      [
+       "طاقة فائضة، طلب ٥٠٠٠ وحدة بسعر ١٤٠ والتكلفة المتغيرة ١٢٠",
+       "بيانات"
+      ],
+      [
+       "هامش المساهمة الإضافي = ٢٠ × ٥٠٠٠ = ١٠٠ ألف",
+       "حساب"
+      ],
+      [
+       "لا تُخصم التكاليف الثابتة لأنها لا تتغير",
+       "قاعدة"
+      ],
+      [
+       "القرار: قبول إن لم يؤثر في السوق ولا يستهلك طاقة بديلة",
+       "حكم"
+      ],
+      [
+       "لو استهلك الطاقة البديلة: تُخصم تكلفة الفرصة",
+       "تعديل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: كل قرار قصير الأجل يُسأل: ما الذي يتغير؟ والباقي ضجيج رقمي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A short-term decision rests only on the costs and revenues that change with it. Unavoidable fixed costs and sunk costs stay out, and opportunity cost enters where alternative capacity is used."
+    },
+    {
+     "type": "table",
+     "title": "In or out",
+     "head": [
+      "Item",
+      "Counts?",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Variable cost",
+       "Yes",
+       "Changes with the decision"
+      ],
+      [
+       "Avoidable fixed cost",
+       "Yes",
+       "Actually saved"
+      ],
+      [
+       "Rent already paid",
+       "No",
+       "Unchanged"
+      ],
+      [
+       "Depreciation of an owned asset",
+       "No",
+       "Sunk cost"
+      ],
+      [
+       "Opportunity cost",
+       "Yes",
+       "Forgone income"
+      ],
+      [
+       "External purchase price",
+       "Yes",
+       "A new outflow"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: a special order",
+     "lines": [
+      [
+       "Spare capacity, an order of 5,000 units at 140 with variable cost 120",
+       "Data"
+      ],
+      [
+       "Incremental contribution = 20 x 5,000 = 100k",
+       "Computation"
+      ],
+      [
+       "Fixed costs are not deducted because they do not change",
+       "Rule"
+      ],
+      [
+       "Decision: accept if it does not disturb the market or use alternative capacity",
+       "Judgement"
+      ],
+      [
+       "If it does use that capacity, deduct the opportunity cost",
+       "Adjustment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: every short-term decision asks what changes. Everything else is numerical noise."
+    }
+   ]
+  },
+  {
+   "h_ar": "الموازنات وتقييم الأداء",
+   "h_en": "Budgets and performance evaluation",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموازنة خطة كمية لا توقعًا، وأداتها الحقيقية المقارنة: المخطط مقابل الفعلي، والفرق يُحلَّل إلى سببه (سعر، كمية، مزيج). والفرق الذي لا يُفسَّر ليس معلومة، بل سؤال."
+    },
+    {
+     "type": "table",
+     "title": "انحرافات نموذجية",
+     "head": [
+      "الانحراف",
+      "السبب",
+      "المسؤول"
+     ],
+     "rows": [
+      [
+       "سعر المواد",
+       "تغيّر السوق أو شراء",
+       "المشتريات"
+      ],
+      [
+       "كمية المواد",
+       "هدر أو جودة",
+       "الإنتاج"
+      ],
+      [
+       "معدل العمل",
+       "أجور أو خبرة",
+       "الإنتاج"
+      ],
+      [
+       "كفاءة العمل",
+       "تدريب أو تنظيم",
+       "الإنتاج"
+      ],
+      [
+       "حجم المبيعات",
+       "طلب أو سعر",
+       "المبيعات"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال: انحراف",
+     "lines": [
+      [
+       "الموازنة: ١٠٠٠ وحدة × ٥ كجم × ١٠ = ٥٠ ألف",
+       "مخطط"
+      ],
+      [
+       "الفعلي: ٩٥٠ وحدة × ٥٫٢ كجم × ١٠٫٥ = ٥١٫٩ ألف",
+       "فعلي"
+      ],
+      [
+       "انحراف السعر = (١٠٫٥ − ١٠) × ٥٫٢ × ٩٥٠ = ٢٫٤٧ ألف غير مفيد",
+       "سعر"
+      ],
+      [
+       "انحراف الكمية = (٥٫٢ − ٥) × ١٠ × ٩٥٠ = ١٫٩ ألف غير مفيد",
+       "كمية"
+      ],
+      [
+       "انحراف الحجم = (٩٥٠ − ١٠٠٠) × ٥٠ = ٢٫٥ ألف مفيد",
+       "حجم"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "المؤشرات المالية وحدها تُنتج قرارات متأخرة؛ تُضاف مؤشرات تشغيلية.",
+      "المؤشر الذي يصبح هدفًا يُشوَّه، فتُقرأ المؤشرات كحزمة.",
+      "مراكز التكلفة تُقاس بالتكلفة، ومراكز الربح بالهامش، والاستثمار بالعائد.",
+      "الفروق الصغيرة لا تُحلَّل إلا إن كانت اتجاهية أو متكررة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا انحراف بلا سبب مكتوب. والفرق الذي يتكرر سنويًا ليس انحرافًا بل تقدير خاطئ للموازنة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A budget is a quantified plan rather than a forecast, and its real tool is comparison: plan against actual, with the variance analysed to its cause (price, quantity, mix). An unexplained variance is not information but a question."
+    },
+    {
+     "type": "table",
+     "title": "Typical variances",
+     "head": [
+      "Variance",
+      "Cause",
+      "Owner"
+     ],
+     "rows": [
+      [
+       "Material price",
+       "Market change or buying",
+       "Procurement"
+      ],
+      [
+       "Material quantity",
+       "Waste or quality",
+       "Production"
+      ],
+      [
+       "Labour rate",
+       "Wages or experience",
+       "Production"
+      ],
+      [
+       "Labour efficiency",
+       "Training or organisation",
+       "Production"
+      ],
+      [
+       "Sales volume",
+       "Demand or price",
+       "Sales"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Example: variances",
+     "lines": [
+      [
+       "Budget: 1,000 units x 5 kg x 10 = 50k",
+       "Plan"
+      ],
+      [
+       "Actual: 950 units x 5.2 kg x 10.5 = 51.9k",
+       "Actual"
+      ],
+      [
+       "Price variance = (10.5 - 10) x 5.2 x 950 = 2.47k adverse",
+       "Price"
+      ],
+      [
+       "Quantity variance = (5.2 - 5) x 10 x 950 = 1.9k adverse",
+       "Quantity"
+      ],
+      [
+       "Volume variance = (950 - 1,000) x 50 = 2.5k favourable",
+       "Volume"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Financial indicators alone produce late decisions; operating indicators are added.",
+      "An indicator that becomes a target is distorted, so indicators are read as a set.",
+      "Cost centres are measured on cost, profit centres on margin, investment centres on return.",
+      "Small variances are not analysed unless they are directional or recurring."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Rule: no variance without a written cause. A variance that repeats every year is not a variance but a wrong budget."
     }
    ]
   },

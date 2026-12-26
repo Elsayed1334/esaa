@@ -841,6 +841,28 @@
     ],
     "a": 1,
     "why": "مؤشر الربحية يوازن القيمة بالاستثمار تحت التقييد."
+   },
+   {
+    "q": "مشروع استثماره ٢٠٠ ألف وتدفقه السنوي ٦٠ ألفًا ثابتًا. فترة الاسترداد:",
+    "opts": [
+     "٢٫٥ سنة",
+     "٣ سنوات",
+     "٣٫٣ سنة",
+     "٤ سنوات"
+    ],
+    "a": 2,
+    "why": "٢٠٠ ÷ ٦٠ = ٣٫٣٣ سنة."
+   },
+   {
+    "q": "القيمة النهائية في التقييم الممتد تُستخدم لأن:",
+    "opts": [
+     "التدفقات لا نهائية عمليًا",
+     "المعدل يتغير سنويًا",
+     "الضريبة تُؤجل",
+     "الأصول تُباع دائمًا"
+    ],
+    "a": 0,
+    "why": "التدفقات تمتد بلا نهاية عملية، فتُقدَّر قيمة نهائية بعد فترة التوقع."
    }
   ]
  },
@@ -1003,6 +1025,28 @@
     ],
     "a": 1,
     "why": "The profitability index balances value against investment under rationing."
+   },
+   {
+    "q": "A project costs 200k with a constant annual flow of 60k. Payback:",
+    "opts": [
+     "2.5 years",
+     "3 years",
+     "3.3 years",
+     "4 years"
+    ],
+    "a": 2,
+    "why": "200 / 60 = 3.33 years."
+   },
+   {
+    "q": "Terminal value is used in extended valuation because:",
+    "opts": [
+     "Cash flows are practically endless",
+     "The rate changes yearly",
+     "Tax is deferred",
+     "Assets are always sold"
+    ],
+    "a": 0,
+    "why": "Flows extend beyond the forecast period, so a terminal value is estimated."
    }
   ]
  }
