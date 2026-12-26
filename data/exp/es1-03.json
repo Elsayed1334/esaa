@@ -1,0 +1,62 @@
+{
+ "sections": [
+  {
+   "h_ar": "تدفق التكاليف: من المواد إلى تكلفة المبيعات",
+   "h_en": "Cost flow: from materials to cost of sales",
+   "ar": [
+    {"type": "p", "t": "التكلفة لا تبقى في مكانها؛ تنتقل بين ثلاثة أرصدة بالترتيب: إنتاج تحت التشغيل، ثم مخزون تام، ثم تكلفة المبيعات. وفهم هذا التدفق يمنع الخطأ الأشهر في التكاليف: تحميل المخزون بما ليس منه، أو إخفاء تكلفة في رصيد لا يُقرأ."},
+    {"type": "calc", "title": "حركة المواد المباشرة", "lines": [["رصيد أول الفترة", "٥٠٬٠٠٠"], ["مشتريات الفترة", "٣٤٠٬٠٠٠"], ["رصيد آخر الفترة", "٤٠٬٠٠٠"], ["المواد المستخدمة = ٥٠٬٠٠٠ + ٣٤٠٬٠٠٠ − ٤٠٬٠٠٠", "٣٥٠٬٠٠٠"]]},
+    {"type": "calc", "title": "إنتاج تحت التشغيل", "lines": [["مواد مباشرة مستخدمة", "٣٥٠٬٠٠٠"], ["أجور مباشرة", "١٨٠٬٠٠٠"], ["تكاليف صناعية غير مباشرة محمّلة", "٩٠٬٠٠٠"], ["إجمالي تكاليف الإنتاج المتكبدة", "٦٢٠٬٠٠٠"], ["+ رصيد تحت التشغيل أول الفترة", "٣٠٬٠٠٠"], ["− رصيد تحت التشغيل آخر الفترة", "٥٠٬٠٠٠"], ["تكلفة الإنتاج التام", "٦٠٠٬٠٠٠"]]},
+    {"type": "calc", "title": "من الإنتاج التام إلى تكلفة المبيعات", "lines": [["تكلفة الإنتاج التام", "٦٠٠٬٠٠٠"], ["+ مخزون تام أول الفترة", "٨٠٬٠٠٠"], ["− مخزون تام آخر الفترة", "٩٠٬٠٠٠"], ["تكلفة المبيعات", "٥٩٠٬٠٠٠"]]},
+    {"type": "table", "title": "أين تظهر كل تكلفة", "head": ["البند", "القائمة", "الأثر"], "rows": [["رصيد تحت التشغيل", "المركز المالي", "أصل متداول"], ["مخزون تام", "المركز المالي", "أصل متداول"], ["تكلفة المبيعات", "قائمة الدخل", "مصروف الفترة"], ["تكاليف غير مباشرة غير محمّلة", "قائمة الدخل", "تُسوّى في النتيجة"]]},
+    {"type": "note", "t": "تحقق دائمًا من الاتساق: مجموع ما دخل تحت التشغيل يجب أن يساوي ما خرج منه إلى التام زائد رصيده الأخير. أي فرق يعني قيدًا ناقصًا أو خطأ في التحميل."}
+   ],
+   "en": [
+    {"type": "p", "t": "Cost does not stay in place; it moves through three balances in order: work in progress, finished goods, then cost of sales. Understanding that flow prevents the most common costing error: loading inventory with what does not belong to it, or hiding a cost in a balance nobody reads."},
+    {"type": "calc", "title": "Direct material movement", "lines": [["Opening balance", "50,000"], ["Purchases in the period", "340,000"], ["Closing balance", "40,000"], ["Materials used = 50,000 + 340,000 - 40,000", "350,000"]]},
+    {"type": "calc", "title": "Work in progress", "lines": [["Direct materials used", "350,000"], ["Direct labour", "180,000"], ["Production overhead absorbed", "90,000"], ["Total production cost incurred", "620,000"], ["+ Opening work in progress", "30,000"], ["- Closing work in progress", "50,000"], ["Cost of goods completed", "600,000"]]},
+    {"type": "calc", "title": "From finished goods to cost of sales", "lines": [["Cost of goods completed", "600,000"], ["+ Opening finished goods", "80,000"], ["- Closing finished goods", "90,000"], ["Cost of sales", "590,000"]]},
+    {"type": "table", "title": "Where each cost appears", "head": ["Item", "Statement", "Effect"], "rows": [["Work in progress", "Financial position", "Current asset"], ["Finished goods", "Financial position", "Current asset"], ["Cost of sales", "Profit or loss", "Expense of the period"], ["Unabsorbed overhead", "Profit or loss", "Settled in the result"]]},
+    {"type": "note", "t": "Always reconcile: everything entering work in progress must equal what left for finished goods plus its closing balance. Any difference means a missing entry or a wrong absorption."}
+   ]
+  },
+  {
+   "h_ar": "الوحدات المكافئة والخسائر بالأرقام",
+   "h_en": "Equivalent units and losses in numbers",
+   "ar": [
+    {"type": "p", "t": "في الإنتاج المستمر لا تكون كل الوحدات متساوية في نهاية الفترة: بعضها تام وبعضها نصف مكتمل. والوحدات المكافئة هي الأداة التي تجعل القسمة ممكنة، والخسارة الطبيعية جزء من التكلفة لا استثناء منها."},
+    {"type": "calc", "title": "الوحدات المكافئة بلا خسارة", "lines": [["وحدات بدأت", "١٠٬٠٠٠"], ["وحدات تامة ومُحوّلة", "٨٬٠٠٠"], ["تحت التشغيل آخر الفترة", "٢٬٠٠٠"], ["نسبة الإتمام", "٥٠٪"], ["الوحدات المكافئة = ٨٬٠٠٠ + (٢٬٠٠٠ × ٥٠٪)", "٩٬٠٠٠"], ["تكلفة المرحلة", "٩٠٬٠٠٠"], ["تكلفة الوحدة المكافئة = ٩٠٬٠٠٠ ÷ ٩٬٠٠٠", "١٠"]]},
+    {"type": "calc", "title": "مع خسارة طبيعية ١٠٪", "lines": [["وحدات دخلت", "١٠٬٠٠٠"], ["خسارة طبيعية ١٠٪", "١٬٠٠٠"], ["وحدات سليمة متوقعة", "٩٬٠٠٠"], ["تكلفة المرحلة", "٩٠٬٠٠٠"], ["تكلفة الوحدة السليمة = ٩٠٬٠٠٠ ÷ ٩٬٠٠٠", "١٠"], ["لو كانت الخسارة غير طبيعية ٥٠٠ وحدة", "تُعرض خسارة فترة لا تُحمّل على السليمة"]]},
+    {"type": "table", "title": "معالجة الخسائر", "head": ["النوع", "المعالجة", "السبب"], "rows": [["طبيعية", "تُحمّل على الإنتاج السليم", "متوقعة وداخل معدل التشغيل العادي"], ["غير طبيعية", "تُعرض كخسارة في الفترة", "غير متوقعة وتحتاج تحليلًا"], ["قيمة إنقاذ للوحدات التالفة", "تُخصم من تكلفة الخسارة", "تقلل الأثر"]]},
+    {"type": "calc", "title": "أثر قيمة الإنقاذ", "lines": [["تكلفة الخسارة غير الطبيعية ٥٠٠ × ١٠", "٥٬٠٠٠"], ["قيمة إنقاذ ٢ للوحدة × ٥٠٠", "١٬٠٠٠"], ["الخسارة المعروضة", "٤٬٠٠٠"]]},
+    {"type": "note", "t": "سؤال الامتحان المتكرر: هل الخسارة طبيعية أم غير طبيعية؟ الإجابة تحدد هل تُحمّل على المخزون أم تُعرض في النتيجة، والخطأ في التصنيف يغيّر الربح دون أن يغيّر التكلفة الحقيقية."}
+   ],
+   "en": [
+    {"type": "p", "t": "In continuous production not every unit is equal at period end: some are complete and some half finished. Equivalent units make the division possible, and normal loss is part of cost rather than an exception to it."},
+    {"type": "calc", "title": "Equivalent units with no loss", "lines": [["Units started", "10,000"], ["Units completed and transferred", "8,000"], ["Closing work in progress", "2,000"], ["Degree of completion", "50%"], ["Equivalent units = 8,000 + (2,000 x 50%)", "9,000"], ["Process cost", "90,000"], ["Cost per equivalent unit = 90,000 / 9,000", "10"]]},
+    {"type": "calc", "title": "With a normal loss of 10%", "lines": [["Units entering", "10,000"], ["Normal loss at 10%", "1,000"], ["Expected good units", "9,000"], ["Process cost", "90,000"], ["Cost per good unit = 90,000 / 9,000", "10"], ["With an abnormal loss of 500 units", "Reported as a loss of the period, not absorbed into good units"]]},
+    {"type": "table", "title": "Treating losses", "head": ["Type", "Treatment", "Reason"], "rows": [["Normal", "Absorbed into good production", "Expected and within the normal operating rate"], ["Abnormal", "Reported as a loss of the period", "Unexpected and needs analysis"], ["Scrap value of spoiled units", "Deducted from the loss", "Reduces the effect"]]},
+    {"type": "calc", "title": "The effect of scrap value", "lines": [["Abnormal loss cost 500 x 10", "5,000"], ["Scrap value 2 per unit x 500", "1,000"], ["Reported loss", "4,000"]]},
+    {"type": "note", "t": "The recurring exam question: is the loss normal or abnormal? The answer decides whether it is absorbed into inventory or reported in the result, and misclassifying it changes profit without changing the real cost."}
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and laws",
+   "ar": [
+    {"type": "calc", "title": "التكلفة والتحميل", "lines": [["تكلفة الوحدة = (مواد مباشرة + أجور مباشرة + تكاليف غير مباشرة محمّلة) ÷ الوحدات", "الأساس"], ["المعدل التقديري = التكاليف غير المباشرة التقديرية ÷ أساس النشاط التقديري", "قبل الفترة"], ["المحمّل = المعدل التقديري × النشاط الفعلي", "أثناء الفترة"], ["التباين = المحمّل − الفعلي (موجب = تحميل زائد)", "نهاية الفترة"]]},
+    {"type": "calc", "title": "المواد والمخزون", "lines": [["المواد المستخدمة = رصيد أول + مشتريات − رصيد آخر", "الاستخدام"], ["تكلفة الإنتاج التام = تحت التشغيل أول + التكاليف المتكبدة − تحت التشغيل آخر", "الانتقال"], ["تكلفة المبيعات = إنتاج تام + مخزون تام أول − مخزون تام آخر", "البيع"]]},
+    {"type": "calc", "title": "الوحدات المكافئة والخسائر", "lines": [["الوحدات المكافئة = التام + (تحت التشغيل × نسبة الإتمام)", "القسمة"], ["تكلفة الوحدة المكافئة = تكاليف المرحلة ÷ الوحدات المكافئة", "المعدل"], ["تكلفة الوحدة السليمة مع خسارة طبيعية = التكاليف ÷ الوحدات السليمة", "الخسارة الطبيعية"], ["الخسارة غير الطبيعية = (الوحدات المفقودة × تكلفة الوحدة) − قيمة الإنقاذ", "الخسارة"]]},
+    {"type": "calc", "title": "مؤشرات نظام التكلفة", "lines": [["نسبة التحميل الزائد = تباين التحميل الزائد ÷ التكاليف المحمّلة", "قياس"], ["تكلفة الأمر = مجموع مواد وأجور وتكاليف محمّلة للأمر", "أوامر"], ["تكلفة الخدمة للعميل = تكلفة مباشرة + حصة الأنشطة المستهلكة", "أنشطة"]]},
+    {"type": "note", "t": "احفظ الترتيب لا الأرقام: مواد ← تحت التشغيل ← تام ← مبيعات. كل معادلة في هذا الفصل هي خطوة في هذا المسار، ومن يتذكر المسار يستطيع إعادة بناء كل معادلة."}
+   ],
+   "en": [
+    {"type": "calc", "title": "Cost and absorption", "lines": [["Unit cost = (direct materials + direct labour + absorbed overhead) / units", "The base"], ["Predetermined rate = budgeted overhead / budgeted activity base", "Before the period"], ["Applied = predetermined rate x actual activity", "During the period"], ["Variance = applied - actual (positive means over-absorbed)", "At period end"]]},
+    {"type": "calc", "title": "Materials and inventory", "lines": [["Materials used = opening + purchases - closing", "Usage"], ["Cost of goods completed = opening WIP + costs incurred - closing WIP", "Transfer"], ["Cost of sales = goods completed + opening finished - closing finished", "Sale"]]},
+    {"type": "calc", "title": "Equivalent units and losses", "lines": [["Equivalent units = completed + (closing WIP x degree of completion)", "The division"], ["Cost per equivalent unit = process costs / equivalent units", "The rate"], ["Cost per good unit with normal loss = costs / good units", "Normal loss"], ["Abnormal loss = (lost units x unit cost) - scrap value", "The loss"]]},
+    {"type": "calc", "title": "Costing system measures", "lines": [["Over-absorption ratio = over-absorbed variance / applied overhead", "Measurement"], ["Job cost = materials + labour + absorbed overhead for that job", "Job costing"], ["Service cost to a customer = direct cost + share of activities consumed", "Activity based"]]},
+    {"type": "note", "t": "Memorise the sequence rather than the numbers: materials, then work in progress, then finished goods, then sales. Every formula in this chapter is one step on that path, and whoever remembers the path can rebuild each formula."}
+   ]
+  }
+ ]
+}
