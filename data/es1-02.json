@@ -1,0 +1,176 @@
+{
+  "slug": "es1-02",
+  "crumb_ar": "المستوى المتوسط · المحاسبة الإدارية",
+  "crumb_en": "Intermediate · Management accounting",
+  "chips": [["الفكرة ببساطة", "The idea"], ["سلوك التكاليف", "Cost behaviour"], ["التعادل والمساهمة", "Break-even and contribution"], ["التكاليف الملائمة", "Relevant costs"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "المحاسبة الإدارية تخدم قرارًا داخل المنشأة، لا تقريرًا خارجيًا. السؤال فيها ليس «ما الرقم الصحيح تاريخيًا؟» بل «أي رقم يغيّر القرار؟». ولهذا تسمح بتقديرات وبتفصيل يتغير بحسب السؤال، بينما المحاسبة المالية تحكمها المعايير والتوحيد."},
+        {"type": "p", "t": "القاعدة العملية: كل قرار له تكلفة وإيراد مختلفان، وما يصلح لقرار لا يصلح لآخر. تكلفة تغطية المنتج بالكامل لا تُستخدم لاختيار طلب خاص، وتكلفة تاريخية لا تُستخدم لتقييم بديل مستقبلي."},
+        {"type": "ul", "items": ["التكلفة الغارقة لا تدخل القرار لأنها حدثت ولا يمكن استردادها.", "التكلفة الملائمة هي التكلفة المستقبلية المختلفة بين البدائل.", "الطاقة الفائضة تغيّر كل حساب: تكلفة ثابتة قائمة بالفعل لا تُحمّل على طلب إضافي."]}
+      ],
+      "en": [
+        {"type": "p", "t": "Management accounting serves a decision inside the entity, not a report to the outside. Its question is not \"what figure is historically correct?\" but \"which figure changes the decision?\". That is why estimates and a level of detail that shifts with the question are allowed, while financial accounting is governed by standards and consistency."},
+        {"type": "p", "t": "The working rule: every decision has its own cost and its own revenue, and what fits one decision does not fit another. A fully absorbed product cost is not used to price a special order, and a historical cost is not used to value a future alternative."},
+        {"type": "ul", "items": ["A sunk cost never enters the decision because it has been incurred and cannot be recovered.", "A relevant cost is a future cost that differs between the alternatives.", "Spare capacity changes the whole calculation: a fixed cost already being borne is not loaded onto an extra order."]}
+      ]
+    },
+    {
+      "h_ar": "تصنيف التكاليف وسلوكها",
+      "h_en": "Cost classification and behaviour",
+      "ar": [
+        {"type": "h", "t": "١) التصنيف بحسب السلوك"},
+        {"type": "ul", "items": ["متغيرة: تتغير مع حجم النشاط بنسبة ثابتة للوحدة، مثل المواد والعمولة.", "ثابتة: لا تتغير في مجموعها داخل نطاق ملائم، مثل الإيجار ورواتب الإدارة.", "مختلطة: جزء ثابت وجزء متغير، مثل فاتورة كهرباء فيها رسم ثابت واستهلاك.", "درجية: تزيد في خطوات عند تجاوز مستوى نشاط، مثل إضافة مشرف عند كل وردية."]},
+        {"type": "note", "t": "«ثابتة» ليست صفة مطلقة بل داخل النطاق الملائم. مصنع يضاعف طاقته يضاعف إيجاره؛ ولذلك يُسأل دائمًا: هل القرار داخل النطاق أم خارجه؟"},
+        {"type": "h", "t": "٢) التصنيف بحسب الوظيفة"},
+        {"type": "p", "t": "مواد مباشرة، وأجور مباشرة، وتكاليف صناعية غير مباشرة، ثم تكاليف بيع وإدارة. المباشر يُحمّل على المنتج بسهولة لأن علاقته به قابلة للقياس، وغير المباشر يحتاج أساس تحميل."},
+        {"type": "h", "t": "٣) التصنيف بحسب العلاقة بالقرار"},
+        {"type": "p", "t": "تكلفة ذات صلة وأخرى غير ذات صلة، وتكلفة يمكن تجنبها وأخرى لا يمكن. القرار السليم يُبنى على الزيادة أو النقص في التدفق، لا على إعادة توزيع تكلفة قائمة."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Classification by behaviour"},
+        {"type": "ul", "items": ["Variable: changes with activity in a constant proportion per unit, such as materials and sales commission.", "Fixed: constant in total within a relevant range, such as rent and administrative salaries.", "Mixed: a fixed element plus a variable element, such as a utility bill with a standing charge and usage.", "Step-fixed: rises in steps when activity passes a level, such as adding a supervisor per shift."]},
+        {"type": "note", "t": "\"Fixed\" is not absolute; it holds within the relevant range. A plant that doubles capacity doubles its rent, so the first question is always whether the decision sits inside the range or outside it."},
+        {"type": "h", "t": "2) Classification by function"},
+        {"type": "p", "t": "Direct materials, direct labour, production overhead, then selling and administration costs. A direct cost is charged to the product easily because its link is measurable; an indirect cost needs an allocation base."},
+        {"type": "h", "t": "3) Classification by relevance to a decision"},
+        {"type": "p", "t": "Relevant and irrelevant, avoidable and unavoidable. A sound decision is built on the change in cash flow, not on a redistribution of costs that already exist."}
+      ]
+    },
+    {
+      "h_ar": "التعادل وهامش المساهمة",
+      "h_en": "Break-even and contribution",
+      "ar": [
+        {"type": "h", "t": "١) هامش المساهمة"},
+        {"type": "p", "t": "هامش المساهمة للوحدة = سعر البيع − التكلفة المتغيرة للوحدة. هو المبلغ الذي تساهم به كل وحدة في تغطية التكاليف الثابتة ثم في الربح. ولذلك يُبنى عليه كل تحليل قصير الأجل."},
+        {"type": "h", "t": "٢) نقطة التعادل"},
+        {"type": "ul", "items": ["بالوحدات = التكاليف الثابتة ÷ هامش المساهمة للوحدة.", "بالإيراد = التكاليف الثابتة ÷ نسبة هامش المساهمة، والنسبة = هامش المساهمة ÷ سعر البيع.", "لتحقيق ربح مستهدف = (التكاليف الثابتة + الربح المستهدف) ÷ هامش المساهمة للوحدة."]},
+        {"type": "h", "t": "٣) هامش الأمان والرفع التشغيلي"},
+        {"type": "p", "t": "هامش الأمان = المبيعات الفعلية − مبيعات التعادل، ويُقاس بالوحدات أو بالإيراد أو كنسبة من المبيعات. والرفع التشغيلي = هامش المساهمة ÷ الربح، ويبين حساسية الربح لتغير المبيعات: كلما ارتفعت التكاليف الثابتة اتسع الرفع وكبر أثر أي انخفاض في الطلب."},
+        {"type": "note", "t": "الخطأ الحسابي الأشهر: استخدام نسبة هامش المساهمة مع الوحدات أو هامش المساهمة للوحدة مع الإيراد. وحّد الوحدة قبل القسمة."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Contribution margin"},
+        {"type": "p", "t": "Unit contribution = selling price less unit variable cost. It is the amount each unit contributes towards fixed costs and then towards profit, which is why all short-term analysis rests on it."},
+        {"type": "h", "t": "2) Break-even"},
+        {"type": "ul", "items": ["In units = fixed costs / unit contribution.", "In revenue = fixed costs / contribution ratio, where the ratio is contribution divided by selling price.", "To reach a target profit = (fixed costs + target profit) / unit contribution."]},
+        {"type": "h", "t": "3) Margin of safety and operating leverage"},
+        {"type": "p", "t": "Margin of safety = actual sales less break-even sales, expressed in units, in revenue or as a percentage of sales. Operating leverage = contribution / profit, and it shows how sensitive profit is to a change in sales: the higher the fixed cost, the wider the leverage and the larger the effect of any fall in demand."},
+        {"type": "note", "t": "The most common arithmetic error is mixing the contribution ratio with units, or unit contribution with revenue. Fix the unit before dividing."}
+      ]
+    },
+    {
+      "h_ar": "التكاليف الملائمة للقرار",
+      "h_en": "Relevant costs for decisions",
+      "ar": [
+        {"type": "h", "t": "١) الطلب الخاص"},
+        {"type": "p", "t": "يُقبل الطلب الخاص إذا غطى تكلفته المتغيرة وزاد الربح، بشرط وجود طاقة فائضة وعدم الإضرار بالسوق العادي. التكلفة الثابتة القائمة لا تُحمّل عليه لأنها تُدفع سواء قُبل أو رُفض."},
+        {"type": "h", "t": "٢) تكلفة الفرصة البديلة"},
+        {"type": "p", "t": "إذا كان الطلب الخاص يستهلك طاقة مشغولة بمنتج آخر، فالتكلفة الحقيقية هي المساهمة المفقودة من ذلك المنتج، لا مجرد التكلفة النقدية. تكلفة الفرصة ليست قيدًا دفتريًا لكنها أهم رقم في قرار الطاقة المحدودة."},
+        {"type": "h", "t": "٣) قرار الصنع أو الشراء"},
+        {"type": "p", "t": "المقارنة بين التكلفة المتجنبة عند الشراء والتكلفة المتجنبة عند الصنع، مع إضافة تكلفة الفرصة للطاقة المحررة أو المستهلكة. التكاليف الثابتة غير المتجنبة تبقى في الحالتين فلا تصلح للترجيح."},
+        {"type": "h", "t": "٤) الإضافة أو الإيقاف"},
+        {"type": "p", "t": "منتج يظهر بخسارة محاسبية قد يبقى إذا كان هامش مساهمته موجبًا ويغطي جزءًا من تكاليف ثابتة لا تختفي بإيقافه. القرار يكون بالإيقاف فقط إذا انعدمت المساهمة أو كانت التكاليف المتجنبة أكبر من الإيراد المفقود."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Special orders"},
+        {"type": "p", "t": "A special order is accepted when it covers its variable cost and increases profit, provided spare capacity exists and the normal market is not harmed. Existing fixed cost is not loaded onto it because it is incurred whether the order is taken or refused."},
+        {"type": "h", "t": "2) Opportunity cost"},
+        {"type": "p", "t": "If the order consumes capacity currently used by another product, the real cost is the contribution forgone on that product, not just the cash cost. Opportunity cost is not a bookkeeping entry but it is the decisive figure in any constrained-capacity decision."},
+        {"type": "h", "t": "3) Make or buy"},
+        {"type": "p", "t": "Compare the cost avoided by buying with the cost avoided by making, adding the opportunity cost of capacity freed or consumed. Fixed costs that are unavoidable remain under both options and cannot decide the question."},
+        {"type": "h", "t": "4) Add or drop"},
+        {"type": "p", "t": "A product showing an accounting loss may still be kept if its contribution is positive and covers part of fixed costs that do not disappear when it is dropped. Dropping is justified only when contribution is gone or avoidable costs exceed the revenue lost."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "شركة تنتج منتجًا واحدًا: سعر البيع ٢٠٠، التكلفة المتغيرة للوحدة ١٢٠، التكاليف الثابتة السنوية ٣٠٠٬٠٠٠. هامش المساهمة للوحدة = ٨٠، ونسبته = ٨٠ ÷ ٢٠٠ = ٤٠٪."},
+        {"type": "ul", "items": ["نقطة التعادل بالوحدات = ٣٠٠٬٠٠٠ ÷ ٨٠ = ٣٬٧٥٠ وحدة.", "نقطة التعادل بالإيراد = ٣٬٧٥٠ × ٢٠٠ = ٧٥٠٬٠٠٠، أو ٣٠٠٬٠٠٠ ÷ ٠٫٤ = ٧٥٠٬٠٠٠.", "عند مبيعات ٥٬٠٠٠ وحدة: الربح = (٥٬٠٠٠ × ٨٠) − ٣٠٠٬٠٠٠ = ١٠٠٬٠٠٠.", "هامش الأمان = ٥٬٠٠٠ − ٣٬٧٥٠ = ١٬٢٥٠ وحدة = ٢٥٠٬٠٠٠ إيراد = ٢٥٪ من المبيعات.", "الرفع التشغيلي = (٥٬٠٠٠ × ٨٠) ÷ ١٠٠٬٠٠٠ = ٤؛ أي أن انخفاض المبيعات ١٠٪ يخفض الربح ٤٠٪.", "لتحقيق ربح مستهدف ١٦٠٬٠٠٠: (٣٠٠٬٠٠٠ + ١٦٠٬٠٠٠) ÷ ٨٠ = ٥٬٧٥٠ وحدة."]},
+        {"type": "p", "t": "وصل طلب تصديري لـ ٥٠٠ وحدة بسعر ١٤٠ للوحدة، وهناك طاقة فائضة. المساهمة للوحدة = ١٤٠ − ١٢٠ = ٢٠، وإجمالي الزيادة في الربح = ١٠٬٠٠٠. يُقبل الطلب ما دامت الطاقة فائضة والسوق العادي لا يتأثر."},
+        {"type": "note", "t": "لو احتاج الطلب ساعات آلة كانت تُستخدم في ٣٠٠ وحدة عادية بمساهمة ٨٠ للوحدة، فتكلفة الفرصة ٢٤٬٠٠٠، وتصبح المساهمة الصافية ١٠٬٠٠٠ − ٢٤٬٠٠٠ = سالب ١٤٬٠٠٠، فيُرفض الطلب. نفس السعر، ونفس التكلفة، وقرار مختلف لأن الطاقة لم تكن فائضة."}
+      ],
+      "en": [
+        {"type": "p", "t": "A company makes one product: selling price 200, unit variable cost 120, annual fixed costs 300,000. Unit contribution = 80 and the contribution ratio = 80 / 200 = 40%."},
+        {"type": "ul", "items": ["Break-even in units = 300,000 / 80 = 3,750 units.", "Break-even revenue = 3,750 x 200 = 750,000, or 300,000 / 0.4 = 750,000.", "At 5,000 units: profit = (5,000 x 80) - 300,000 = 100,000.", "Margin of safety = 5,000 - 3,750 = 1,250 units = 250,000 of revenue = 25% of sales.", "Operating leverage = (5,000 x 80) / 100,000 = 4, so a 10% fall in sales cuts profit by 40%.", "To earn a target profit of 160,000: (300,000 + 160,000) / 80 = 5,750 units."]},
+        {"type": "p", "t": "An export order arrives for 500 units at 140 each, with spare capacity available. Unit contribution = 140 - 120 = 20, so total profit rises by 10,000. The order is accepted while capacity is spare and the normal market is unaffected."},
+        {"type": "note", "t": "If the order needed machine hours currently used for 300 normal units contributing 80 each, the opportunity cost would be 24,000 and the net contribution 10,000 - 24,000 = negative 14,000, so the order is refused. Same price, same cost, different decision, because capacity was not spare."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["تحميل التكلفة الثابتة على طلب إضافي مع وجود طاقة فائضة: يحوّل قرارًا رابحًا إلى قرار خاسر خطأً.", "إغفال تكلفة الفرصة عند ندرة الطاقة أو المواد: القرار يبدو رابحًا وهو خاسر.", "الخلط بين هامش المساهمة والربح الإجمالي: الأول يخصم المتغير فقط، والثاني يخصم تكلفة المبيعات كاملة.", "استخدام نسبة هامش المساهمة على الوحدات أو العكس.", "اعتبار التكلفة الغارقة ملائمة لأنها كبيرة: حجمها لا يجعلها ملائمة.", "إيقاف منتج بهامش مساهمة موجب لأن الربح المحاسبي سالب، فتزيد الخسارة الكلية."]},
+        {"type": "note", "t": "ثلاث كلمات تحل معظم أسئلة القرار: هل هي مستقبلية؟ هل تختلف بين البديلين؟ هل هناك بديل أفضل للطاقة؟ إذا كانت الإجابات نعم ونعم ونعم فهي ملائمة."}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Loading fixed cost onto an incremental order when capacity is spare turns a profitable decision into an apparently loss-making one.", "Ignoring opportunity cost when capacity or materials are scarce makes a losing decision look profitable.", "Confusing contribution with gross profit: contribution deducts only variable cost, gross profit deducts the full cost of sales.", "Applying the contribution ratio to units or the unit contribution to revenue.", "Treating a sunk cost as relevant because it is large; size does not create relevance.", "Dropping a product with positive contribution because its accounting result is negative, which increases the total loss."]},
+        {"type": "note", "t": "Three questions settle most decision questions: is it future? does it differ between the alternatives? is there a better use for the capacity? Yes to all three makes the cost relevant."}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["التكلفة تُصنف بحسب السلوك والوظيفة والعلاقة بالقرار، وكل تصنيف يخدم سؤالًا.", "هامش المساهمة أساس التعادل والقرار قصير الأجل.", "نقطة التعادل بالوحدات أو بالإيراد، وهامش الأمان يقيس المسافة عن الخطر.", "الرفع التشغيلي يفسر لماذا تتأرجح أرباح المنشآت ذات التكاليف الثابتة العالية.", "الملاءمة = مستقبلية + مختلفة، وتكلفة الفرصة تُضاف عند ندرة الموارد.", "أي تفصيل رسمي عن امتحانات الجمعية ورسومها يُراجع من esaa.org.eg."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Cost is classified by behaviour, by function and by relevance to a decision, and each classification serves a question.", "Contribution is the basis of break-even and of short-term decisions.", "Break-even can be expressed in units or in revenue, and the margin of safety measures the distance from risk.", "Operating leverage explains why profit swings widely in entities with high fixed costs.", "Relevance means future and different, and opportunity cost is added when resources are scarce.", "Any official detail about the association's exams and fees is checked on esaa.org.eg."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "المحاسبة الإدارية: التكاليف والقرار",
+    "sub": "كيف تتحرك التكلفة مع النشاط، وكيف يُبنى قرار التعادل والطلب الخاص والصنع أو الشراء.",
+    "tree": [
+      {"t": "سلوك التكلفة", "kids": [{"t": "متغيرة", "kids": ["مواد", "عمولة"]}, {"t": "ثابتة", "kids": ["إيجار", "رواتب"]}, {"t": "مختلطة", "kids": ["رسم ثابت", "استهلاك"]}, {"t": "درجية", "kids": ["ورديات", "مشرفون"]}]},
+      {"t": "التحليل", "kids": [{"t": "هامش المساهمة", "kids": ["للوحدة", "نسبة"]}, {"t": "التعادل", "kids": ["وحدات", "إيراد", "ربح مستهدف"]}, {"t": "هامش الأمان", "kids": ["وحدات", "نسبة"]}, {"t": "الرفع التشغيلي", "kids": ["حساسية الربح"]}]},
+      {"t": "القرارات", "kids": [{"t": "طلب خاص", "kids": ["طاقة فائضة", "سوق عادي"]}, {"t": "صنع أو شراء", "kids": ["تكلفة متجنبة", "تكلفة فرصة"]}, {"t": "إضافة أو إيقاف", "kids": ["مساهمة موجبة", "ثابتة لا تختفي"]}]},
+      {"t": "الأخطاء", "kids": [{"t": "غارقة", "kids": ["لا تدخل القرار"]}, {"t": "ثابتة محمّلة", "kids": ["تشويه الطلب الخاص"]}]}
+    ],
+    "mcq": [
+      {"q": "سعر ٢٠٠ وتكلفة متغيرة ١٢٠ وتكاليف ثابتة ٣٠٠٬٠٠٠. نقطة التعادل بالوحدات:", "opts": ["١٬٥٠٠", "٢٬٥٠٠", "٣٬٧٥٠", "٥٬٠٠٠"], "a": 2, "why": "هامش المساهمة ٨٠، ونقطة التعادل ٣٠٠٬٠٠٠ ÷ ٨٠ = ٣٬٧٥٠ وحدة. استخدام ١٢٠ أو ٢٠٠ في القسمة خطأ في تحديد الهامش."},
+      {"q": "نفس المعطيات. نقطة التعادل بالإيراد:", "opts": ["٤٥٠٬٠٠٠", "٦٠٠٬٠٠٠", "٧٥٠٬٠٠٠", "١٬٠٠٠٬٠٠٠"], "a": 2, "why": "نسبة هامش المساهمة ٤٠٪، فالتعادل = ٣٠٠٬٠٠٠ ÷ ٠٫٤ = ٧٥٠٬٠٠٠، وهو مطابق لـ ٣٬٧٥٠ وحدة × ٢٠٠."},
+      {"q": "عند مبيعات ٥٬٠٠٠ وحدة، هامش الأمان كنسبة من المبيعات:", "opts": ["٢٠٪", "٢٥٪", "٣٠٪", "٤٠٪"], "a": 1, "why": "هامش الأمان ١٬٢٥٠ وحدة من ٥٬٠٠٠ = ٢٥٪؛ ويُحسب أيضًا ٢٥٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠."},
+      {"q": "الرفع التشغيلي عند ٥٬٠٠٠ وحدة يساوي:", "opts": ["٢", "٣", "٤", "٥"], "a": 2, "why": "هامش المساهمة الكلي ٤٠٠٬٠٠٠ ÷ الربح ١٠٠٬٠٠٠ = ٤، أي أن انخفاض المبيعات ١٠٪ يخفض الربح ٤٠٪."},
+      {"q": "طلب خاص ٥٠٠ وحدة بسعر ١٤٠ مع طاقة فائضة. أثره على الربح:", "opts": ["زيادة ١٠٬٠٠٠", "زيادة ٤٠٬٠٠٠", "نقص ١٠٬٠٠٠", "لا أثر"], "a": 0, "why": "المساهمة ٢٠ للوحدة × ٥٠٠ = ١٠٬٠٠٠. تحميل التكلفة الثابتة القائمة على الطلب يخالف قاعدة الملاءمة."},
+      {"q": "لو احتاج الطلب السابق طاقة تُنتج ٣٠٠ وحدة عادية بمساهمة ٨٠ للوحدة، فالقرار:", "opts": ["قبول، لأن السعر فوق المتغيرة", "رفض، لأن تكلفة الفرصة ٢٤٬٠٠٠ أكبر من المساهمة ١٠٬٠٠٠", "قبول، لأن التكلفة الثابتة لا تتغير", "تعليق القرار حتى انتهاء السنة"], "a": 1, "why": "تكلفة الفرصة ٣٠٠ × ٨٠ = ٢٤٬٠٠٠، فالمساهمة الصافية سالبة ١٤٬٠٠٠، والطاقة ليست فائضة."},
+      {"q": "تكلفة غارقة ٥٠٠٬٠٠٠ في مشروع قرار استمراره. تُعامل كـ:", "opts": ["تكلفة ملائمة", "تكلفة غير ملائمة", "تكلفة فرصة", "تكلفة متغيرة"], "a": 1, "why": "الغارقة حدثت ولا تُسترد، فلا تختلف بين البدائل ولا تدخل القرار مهما كان حجمها."},
+      {"q": "منتج يظهر بخسارة محاسبية وهامش مساهمته ٥٠٬٠٠٠ وتكاليفه الثابتة الخاصة ٨٠٬٠٠٠. الأنسب:", "opts": ["الإيقاف فورًا لتوقف الخسارة", "الاستمرار إذا كانت التكاليف الثابتة لا تختفي بالإيقاف", "رفع السعر دائمًا", "تخفيض الإنتاج للنصف"], "a": 1, "why": "قرار الإيقاف يُبنى على التكاليف المتجنبة مقابل الإيراد المفقود؛ بقاء التكلفة الثابتة يعني أن الإيقاف يزيد الخسارة الكلية."},
+      {"q": "أي مما يلي تكلفة مختلطة؟", "opts": ["إيجار ثابت شهري", "مواد مباشرة", "فاتورة كهرباء برسم ثابت واستهلاك متغير", "عمولة بيع"], "a": 2, "why": "المختلطة تجمع جزءًا ثابتًا وجزءًا متغيرًا، وتُفصل عادة بطريقة أعلى وأدنى مستوى نشاط."},
+      {"q": "لتحقيق ربح مستهدف ١٦٠٬٠٠٠ بنفس المعطيات، المبيعات المطلوبة بالوحدات:", "opts": ["٥٬٠٠٠", "٥٬٧٥٠", "٦٬٠٠٠", "٦٬٥٠٠"], "a": 1, "why": "(٣٠٠٬٠٠٠ + ١٦٠٬٠٠٠) ÷ ٨٠ = ٥٬٧٥٠ وحدة؛ إضافة الربح المستهدف إلى الثابتة قبل القسمة هي الخطوة المطلوبة."},
+      {"q": "«النطاق الملائم» يعني أن التكلفة الثابتة:", "opts": ["ثابتة للوحدة دائمًا", "ثابتة في مجموعها داخل مدى نشاط معين", "تتغير مع كل وحدة", "تساوي صفرًا عند التعادل"], "a": 1, "why": "الثبات في المجموع يخص مدى نشاط محددًا؛ خارجه تتغير التكلفة وقد تصبح درجية."},
+      {"q": "في قرار الصنع أو الشراء، التكاليف الثابتة التي تبقى في الحالتين:", "opts": ["تُضاف لتكلفة الصنع", "تُضاف لتكلفة الشراء", "تُستبعد من المقارنة", "تُوزع بالتساوي"], "a": 2, "why": "التكلفة التي لا تتغير بين البديلين غير ملائمة، وإدخالها يفسد المقارنة دون أن يغير القرار الصحيح."}
+    ]
+  },
+  "en": {
+    "title": "Management accounting: costs and decisions",
+    "sub": "How cost moves with activity, and how break-even, special orders and make-or-buy decisions are built.",
+    "tree": [
+      {"t": "Cost behaviour", "kids": [{"t": "Variable", "kids": ["Materials", "Commission"]}, {"t": "Fixed", "kids": ["Rent", "Salaries"]}, {"t": "Mixed", "kids": ["Standing charge", "Usage"]}, {"t": "Step-fixed", "kids": ["Shifts", "Supervisors"]}]},
+      {"t": "Analysis", "kids": [{"t": "Contribution", "kids": ["Per unit", "Ratio"]}, {"t": "Break-even", "kids": ["Units", "Revenue", "Target profit"]}, {"t": "Margin of safety", "kids": ["Units", "Percentage"]}, {"t": "Operating leverage", "kids": ["Profit sensitivity"]}]},
+      {"t": "Decisions", "kids": [{"t": "Special order", "kids": ["Spare capacity", "Normal market"]}, {"t": "Make or buy", "kids": ["Avoidable cost", "Opportunity cost"]}, {"t": "Add or drop", "kids": ["Positive contribution", "Unavoidable fixed"]}]},
+      {"t": "Mistakes", "kids": [{"t": "Sunk cost", "kids": ["Never relevant"]}, {"t": "Loaded fixed cost", "kids": ["Distorts the order"]}]}
+    ],
+    "mcq": [
+      {"q": "Price 200, variable cost 120, fixed costs 300,000. Break-even in units is:", "opts": ["1,500", "2,500", "3,750", "5,000"], "a": 2, "why": "Contribution is 80 and break-even is 300,000 / 80 = 3,750 units. Dividing by 120 or 200 gets the contribution wrong."},
+      {"q": "Same data. Break-even revenue is:", "opts": ["450,000", "600,000", "750,000", "1,000,000"], "a": 2, "why": "The contribution ratio is 40%, so break-even is 300,000 / 0.4 = 750,000, matching 3,750 units x 200."},
+      {"q": "At 5,000 units, the margin of safety as a percentage of sales is:", "opts": ["20%", "25%", "30%", "40%"], "a": 1, "why": "1,250 units out of 5,000 is 25%, which is also 250,000 / 1,000,000."},
+      {"q": "Operating leverage at 5,000 units is:", "opts": ["2", "3", "4", "5"], "a": 2, "why": "Total contribution 400,000 / profit 100,000 = 4, so a 10% fall in sales cuts profit by 40%."},
+      {"q": "A special order for 500 units at 140 with spare capacity affects profit by:", "opts": ["Increase of 10,000", "Increase of 40,000", "Decrease of 10,000", "No effect"], "a": 0, "why": "Contribution of 20 per unit x 500 = 10,000. Loading the existing fixed cost onto the order would breach the relevance rule."},
+      {"q": "If that order needed capacity currently producing 300 normal units contributing 80 each, the decision is:", "opts": ["Accept, because the price exceeds variable cost", "Refuse, because the opportunity cost of 24,000 exceeds the contribution of 10,000", "Accept, because fixed cost does not change", "Defer until year end"], "a": 1, "why": "Opportunity cost is 300 x 80 = 24,000, so net contribution is negative 14,000 and capacity is not spare."},
+      {"q": "A sunk cost of 500,000 on a project under review is treated as:", "opts": ["A relevant cost", "An irrelevant cost", "An opportunity cost", "A variable cost"], "a": 1, "why": "A sunk cost has been incurred and cannot be recovered, so it does not differ between alternatives and never enters the decision, however large."},
+      {"q": "A product shows an accounting loss with contribution of 50,000 and specific fixed costs of 80,000. The best action is:", "opts": ["Drop it at once to stop the loss", "Continue if the fixed costs do not disappear on dropping it", "Always raise the price", "Halve production"], "a": 1, "why": "A drop decision compares avoidable cost with revenue lost; if the fixed cost remains, dropping increases the total loss."},
+      {"q": "Which of these is a mixed cost?", "opts": ["A fixed monthly rent", "Direct materials", "A utility bill with a standing charge and metered usage", "Sales commission"], "a": 2, "why": "A mixed cost contains a fixed and a variable element and is usually separated using the high-low method."},
+      {"q": "To earn a target profit of 160,000 on the same data, required sales in units are:", "opts": ["5,000", "5,750", "6,000", "6,500"], "a": 1, "why": "(300,000 + 160,000) / 80 = 5,750 units; the target profit is added to fixed cost before dividing."},
+      {"q": "The \"relevant range\" means fixed cost is:", "opts": ["Constant per unit always", "Constant in total within a given activity range", "Changing with every unit", "Zero at break-even"], "a": 1, "why": "Constancy in total applies within a defined activity range; outside it the cost changes and may become step-fixed."},
+      {"q": "In a make-or-buy decision, fixed costs that remain under both options are:", "opts": ["Added to the make cost", "Added to the buy cost", "Excluded from the comparison", "Split equally"], "a": 2, "why": "A cost that does not change between the alternatives is irrelevant, and including it distorts the comparison without changing the right decision."}
+    ]
+  }
+}
