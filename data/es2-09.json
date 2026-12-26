@@ -1,0 +1,709 @@
+{
+ "slug": "es2-09",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الاستمرارية",
+   "Going concern"
+  ],
+  [
+   "التقديرات المحاسبية",
+   "Accounting estimates"
+  ],
+  [
+   "القيمة العادلة والمعلومات المستقبلية",
+   "Fair value and prospective information"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "أربعة بنود في المنهج تجمعها فكرة واحدة: أن القوائم تحوي تقديرات وتوقعات، والمراجع مسؤول أن يختبر الأساس الذي بُنيت عليه لا أن يستبدل الإدارة في التقدير."
+    },
+    {
+     "type": "p",
+     "t": "وهي: الاستمرارية، ومراجعة التقديرات المحاسبية، ومراجعة قياس القيمة العادلة، واختبار المعلومات المالية المستقبلية."
+    },
+    {
+     "type": "note",
+     "t": "الخط الفاصل: المراجع يحكم على معقولية التقدير وأساسه، لا على «صحته» كرقم مؤكد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Four syllabus items share one idea: statements contain estimates and forecasts, and the auditor tests the basis, not the number as a certainty."
+    },
+    {
+     "type": "p",
+     "t": "Going concern, accounting estimates, fair value measurement and prospective financial information."
+    },
+    {
+     "type": "note",
+     "t": "The auditor judges the reasonableness of the basis."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستمرارية",
+   "h_en": "Going concern",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستمرارية فرض محاسبي: تُعد القوائم على أساس أن المنشأة ستستمر. وعلى المراجع أن يقيّم وجود شكوك جوهرية، ويصفها في تقريره عند الحاجة، ويطلب إفصاحًا كافيًا."
+    },
+    {
+     "type": "table",
+     "title": "المراحل",
+     "head": "",
+     "rows": [
+      [
+       "المرحلة",
+       "ما يُفحص",
+       "الأثر"
+      ],
+      [
+       "تقييم الإدارة",
+       "خطط وأدلة",
+       "أساس الحكم"
+      ],
+      [
+       "مؤشرات",
+       "مالية وتشغيلية",
+       "قرائن"
+      ],
+      [
+       "خطط التخفيف",
+       "جدوى وقابلية التنفيذ",
+       "تقلل الشك"
+      ],
+      [
+       "الإفصاح",
+       "وضوح وكفاية",
+       "شرط الرأي"
+      ],
+      [
+       "التقرير",
+       "فقرة أو رأي",
+       "بحسب الحالة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الشك الجوهري لا يعني تلقائيًا رأيًا معدلًا: قد يكون الإفصاح كافيًا وواضحًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Going concern is an accounting assumption. The auditor assesses material uncertainty, describes it where needed and requires adequate disclosure."
+    },
+    {
+     "type": "table",
+     "title": "Stages",
+     "head": "",
+     "rows": [
+      [
+       "Stage",
+       "Examined",
+       "Effect"
+      ],
+      [
+       "Management assessment",
+       "Plans and evidence",
+       "The basis"
+      ],
+      [
+       "Indicators",
+       "Financial and operating",
+       "Signals"
+      ],
+      [
+       "Mitigating plans",
+       "Feasibility",
+       "Reduces doubt"
+      ],
+      [
+       "Disclosure",
+       "Clarity and adequacy",
+       "Condition for the opinion"
+      ],
+      [
+       "Report",
+       "A paragraph or an opinion",
+       "Case by case"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Doubt does not automatically mean a modified opinion."
+    }
+   ]
+  },
+  {
+   "h_ar": "التقديرات المحاسبية",
+   "h_en": "Accounting estimates",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقدير نتيجة عدم يقين في القياس (مخصص، إهلاك، خسائر ائتمانية متوقعة). والمراجع يفحص الطريقة والافتراضات والبيانات، ويقارن تقديرات الفترات السابقة بالنتائج الفعلية."
+    },
+    {
+     "type": "table",
+     "title": "الاختبار",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "ما يُفحص",
+       "ملاحظة"
+      ],
+      [
+       "الطريقة",
+       "مناسبة ومتسقة",
+       "لا تغيير بلا سبب"
+      ],
+      [
+       "الافتراضات",
+       "معقولة ومدعومة",
+       "أهم ما يُختبر"
+      ],
+      [
+       "البيانات",
+       "دقيقة وكاملة",
+       "مصدرها"
+      ],
+      [
+       "المقارنة",
+       "تقديرات سابقة مقابل فعلي",
+       "مؤشر تحيز"
+      ],
+      [
+       "الاستقلال",
+       "تقدير المراجع عند الحاجة",
+       "بديل"
+      ],
+      [
+       "الإفصاح",
+       "وضوح عدم اليقين",
+       "شرط"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتحيز في التقديرات مسألة حكم: نمط من التقديرات المتفائلة سنويًا دليل على تحيز إدارة، لا على خطأ حسابي."
+    },
+    {
+     "type": "note",
+     "t": "مقارنة التقديرات السابقة بالنتائج الفعلية هي أسرع كاشف للتحيز."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An estimate reflects measurement uncertainty. The auditor tests the method, assumptions and data, and compares prior estimates with actual outcomes."
+    },
+    {
+     "type": "table",
+     "title": "Testing",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Examined",
+       "Note"
+      ],
+      [
+       "Method",
+       "Appropriate and consistent",
+       "No change without cause"
+      ],
+      [
+       "Assumptions",
+       "Reasonable and supported",
+       "The core test"
+      ],
+      [
+       "Data",
+       "Accurate and complete",
+       "Its source"
+      ],
+      [
+       "Comparison",
+       "Prior estimates vs actual",
+       "A bias signal"
+      ],
+      [
+       "Auditor estimate",
+       "Where needed",
+       "A fallback"
+      ],
+      [
+       "Disclosure",
+       "Uncertainty made clear",
+       "Condition"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Bias is a judgment matter: a pattern of optimistic estimates signals management bias, not an arithmetic error."
+    },
+    {
+     "type": "note",
+     "t": "Comparing prior estimates with outcomes exposes bias fastest."
+    }
+   ]
+  },
+  {
+   "h_ar": "القيمة العادلة والمعلومات المستقبلية",
+   "h_en": "Fair value and prospective information",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قياس القيمة العادلة يعتمد على مدخلات متدرجة: أسعار سوقية مباشرة، ثم مدخلات ملحوظة، ثم غير ملحوظة. وكلما نزلت الدرجة زاد الحكم وزادت الحاجة لإجراءات إضافية."
+    },
+    {
+     "type": "table",
+     "title": "المدخلات",
+     "head": "",
+     "rows": [
+      [
+       "المستوى",
+       "المدخل",
+       "درجة الحكم"
+      ],
+      [
+       "١",
+       "أسعار معلنة في سوق نشط",
+       "الأقل"
+      ],
+      [
+       "٢",
+       "مدخلات ملحوظة",
+       "متوسط"
+      ],
+      [
+       "٣",
+       "مدخلات غير ملحوظة",
+       "الأعلى"
+      ],
+      [
+       "التقييم",
+       "نموذج وافتراضات",
+       "يُفحص النموذج"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واختبار المعلومات المالية المستقبلية (موازنة أو توقعات) يفحص اكتمال الافتراضات واتساقها مع الخطط ومع البيانات التاريخية، ويقتصر التقرير على ما فُحص لا على تحقق النتائج."
+    },
+    {
+     "type": "note",
+     "t": "معلومة مستقبلية ≠ ضمان: التقرير يقول إن الافتراضات أساس معقول، لا إن النتيجة ستحدث."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Fair value uses a hierarchy of inputs: quoted prices, then observable inputs, then unobservable. The lower the level, the more judgment and the more work."
+    },
+    {
+     "type": "table",
+     "title": "Inputs",
+     "head": "",
+     "rows": [
+      [
+       "Level",
+       "Input",
+       "Judgment"
+      ],
+      [
+       "1",
+       "Quoted price in an active market",
+       "Lowest"
+      ],
+      [
+       "2",
+       "Observable inputs",
+       "Medium"
+      ],
+      [
+       "3",
+       "Unobservable inputs",
+       "Highest"
+      ],
+      [
+       "Valuation",
+       "Model and assumptions",
+       "The model is tested"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Testing prospective information checks completeness and consistency of assumptions with plans and history, and the report covers what was examined, not the outcome."
+    },
+    {
+     "type": "note",
+     "t": "Prospective information is not a guarantee."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "الشك الجوهري ≠ رأي معدل تلقائيًا",
+       "استمرارية"
+      ],
+      [
+       "الإفصاح الكافي شرط في كل الحالات",
+       "إفصاح"
+      ],
+      [
+       "التقدير يُختبر بأساسه لا برقمه",
+       "تقديرات"
+      ],
+      [
+       "مقارنة التقديرات السابقة بالفعلي تكشف التحيز",
+       "تحيز"
+      ],
+      [
+       "القيمة العادلة: ١ ← ٢ ← ٣ تدرج حكم",
+       "قياس"
+      ],
+      [
+       "المعلومات المستقبلية: افتراضات لا نتائج",
+       "تقرير"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: الاستمرارية والإفصاح، وتدرج مدخلات القيمة العادلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Material uncertainty is not an automatic modification",
+       "Going concern"
+      ],
+      [
+       "Adequate disclosure is required in all cases",
+       "Disclosure"
+      ],
+      [
+       "An estimate is tested by its basis",
+       "Estimates"
+      ],
+      [
+       "Prior versus actual exposes bias",
+       "Bias"
+      ],
+      [
+       "Fair value: level 1 to 3 raises judgment",
+       "Measurement"
+      ],
+      [
+       "Prospective information: assumptions, not outcomes",
+       "Reporting"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الاستمرارية والتقديرات والقيمة العادلة والمعلومات المستقبلية",
+  "sub": "المستوى النهائي · مادة المراجعة — البنود من ٤ إلى ٧ في المنهج: الاستمرارية، ومراجعة التقديرات المحاسبية، ومراجعة قياس القيمة العادلة، واختبار المعلومات المالية المستقبلية.",
+  "tree": [
+   {
+    "t": "الاستمرارية",
+    "kids": [
+     "التقييم",
+     "المؤشرات",
+     "الإفصاح",
+     "التقرير"
+    ]
+   },
+   {
+    "t": "التقديرات",
+    "kids": [
+     "الطريقة",
+     "الافتراضات",
+     "التحيز"
+    ]
+   },
+   {
+    "t": "القيمة العادلة",
+    "kids": [
+     "المستوى ١",
+     "٢",
+     "٣"
+    ]
+   },
+   {
+    "t": "المعلومات المستقبلية",
+    "kids": [
+     "الافتراضات",
+     "حدود التقرير"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الشك الجوهري في الاستمرارية يؤدي تلقائيًا إلى:",
+    "opts": [
+     "لا شيء تلقائيًا، بل يُقيَّم الإفصاح",
+     "رأي معاكس",
+     "امتناع عن الرأي",
+     "سحب المهمة"
+    ],
+    "a": 0,
+    "why": "الإفصاح قد يكفي."
+   },
+   {
+    "q": "أهم ما يُختبر في التقدير المحاسبي:",
+    "opts": [
+     "الافتراضات والطريقة",
+     "الرقم النهائي فقط",
+     "اسم الموظف",
+     "تاريخ الاعتماد"
+    ],
+    "a": 0,
+    "why": "الأساس."
+   },
+   {
+    "q": "مقارنة التقديرات السابقة بالنتائج الفعلية تكشف:",
+    "opts": [
+     "تحيز الإدارة",
+     "أخطاء طباعة",
+     "نقص المستندات",
+     "تأخر الإقفال"
+    ],
+    "a": 0,
+    "why": "مؤشر تحيز."
+   },
+   {
+    "q": "مدخلات القيمة العادلة من المستوى ٣:",
+    "opts": [
+     "غير ملحوظة وتحتاج حكمًا أعلى",
+     "أسعار سوق نشط",
+     "ملحوظة",
+     "غير مسموحة"
+    ],
+    "a": 0,
+    "why": "تدرج الحكم."
+   },
+   {
+    "q": "تقرير فحص المعلومات المالية المستقبلية يفيد:",
+    "opts": [
+     "أن الافتراضات أساس معقول",
+     "أن النتائج مؤكدة",
+     "أن الأرباح ستتحقق",
+     "أن المخاطر معدومة"
+    ],
+    "a": 0,
+    "why": "افتراضات لا نتائج."
+   },
+   {
+    "q": "الإفصاح عن عدم اليقين:",
+    "opts": [
+     "شرط في الحالات الجوهرية",
+     "اختياري دائمًا",
+     "ممنوع",
+     "خاص بالبنوك"
+    ],
+    "a": 0,
+    "why": "شرط."
+   },
+   {
+    "q": "تغيير طريقة التقدير بلا سبب:",
+    "opts": [
+     "مؤشر على مشكلة في التقدير",
+     "مسموح دائمًا",
+     "لا أثر",
+     "مطلوب سنويًا"
+    ],
+    "a": 0,
+    "why": "الاتساق مطلوب."
+   },
+   {
+    "q": "المراجع في التقدير:",
+    "opts": [
+     "يختبر معقولية الأساس",
+     "يستبدل الإدارة",
+     "يعتمد التقدير كما هو",
+     "يمتنع عن الرأي"
+    ],
+    "a": 0,
+    "why": "اختبار الأساس."
+   }
+  ]
+ },
+ "en": {
+  "title": "Going concern, estimates, fair value and prospective information",
+  "sub": "Final level, auditing - syllabus items 4 to 7: going concern, review of accounting estimates, review of fair value measurement, and testing prospective financial information.",
+  "tree": [
+   {
+    "t": "Going concern",
+    "kids": [
+     "Assessment",
+     "Indicators",
+     "Disclosure",
+     "Report"
+    ]
+   },
+   {
+    "t": "Estimates",
+    "kids": [
+     "Method",
+     "Assumptions",
+     "Bias"
+    ]
+   },
+   {
+    "t": "Fair value",
+    "kids": [
+     "Level 1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "t": "Prospective",
+    "kids": [
+     "Assumptions",
+     "Report limits"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A material going concern uncertainty leads automatically to:",
+    "opts": [
+     "nothing automatic; disclosure is assessed",
+     "an adverse opinion",
+     "a disclaimer",
+     "withdrawal"
+    ],
+    "a": 0,
+    "why": "Disclosure may suffice."
+   },
+   {
+    "q": "The core of estimate testing is:",
+    "opts": [
+     "assumptions and method",
+     "the final number only",
+     "the preparer name",
+     "the approval date"
+    ],
+    "a": 0,
+    "why": "The basis."
+   },
+   {
+    "q": "Comparing prior estimates with outcomes reveals:",
+    "opts": [
+     "management bias",
+     "typing errors",
+     "missing documents",
+     "late close"
+    ],
+    "a": 0,
+    "why": "A bias signal."
+   },
+   {
+    "q": "Level 3 fair value inputs are:",
+    "opts": [
+     "unobservable and need more judgment",
+     "active market prices",
+     "observable",
+     "not allowed"
+    ],
+    "a": 0,
+    "why": "The hierarchy."
+   },
+   {
+    "q": "A report on prospective information says:",
+    "opts": [
+     "the assumptions are a reasonable basis",
+     "the results are certain",
+     "profits will materialise",
+     "risk is nil"
+    ],
+    "a": 0,
+    "why": "Assumptions, not outcomes."
+   },
+   {
+    "q": "Disclosure of measurement uncertainty is:",
+    "opts": [
+     "required where material",
+     "always optional",
+     "prohibited",
+     "for banks only"
+    ],
+    "a": 0,
+    "why": "Required."
+   },
+   {
+    "q": "Changing an estimate method without cause is:",
+    "opts": [
+     "a signal of a problem",
+     "always allowed",
+     "without effect",
+     "required annually"
+    ],
+    "a": 0,
+    "why": "Consistency."
+   },
+   {
+    "q": "In estimates the auditor:",
+    "opts": [
+     "tests the reasonableness of the basis",
+     "replaces management",
+     "accepts as is",
+     "disclaims"
+    ],
+    "a": 0,
+    "why": "Test the basis."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة: البنود ٤-٧: «الاستمرارية»، «مراجعة التقديرات المحاسبية»، «مراجعة قياس القيمة العادلة»، «اختبار المعلومات المالية المستقبلية». ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, auditing: items 4 to 7: going concern, review of accounting estimates, review of fair value measurement, and testing prospective financial information. Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}
