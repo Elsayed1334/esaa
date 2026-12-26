@@ -168,6 +168,10 @@ def render_topic(d):
     out.append('<section class="sec" id="q"><h2><span class="ar">أسئلة الفصل</span><span class="en">Chapter questions</span></h2>'
                '<div class="ar">%s</div><div class="en">%s</div></section>' % (''.join(q_ar), ''.join(q_en)))
     out.append(read_mark(slug))
+    if d.get('source_ar'):
+        out.append('<section class="sec"><h2><span class="ar">المصدر</span><span class="en">Source</span></h2>'
+                   '<div class="ar"><p class="fine">%s</p></div><div class="en"><p class="fine">%s</p></div></section>'
+                   % (d['source_ar'], d['source_en']))
     out.append('<div class="printfoot"><span class="ar">إتقان ESAA — من إعداد شبكة إتقان — المحاسب: السيد إبراهيم</span>'
                '<span class="en">Itqan ESAA — prepared by Itqan Network — Accountant: Elsayed Ibrahim</span></div>')
     return page('%s — إتقان ESAA' % ar['title'], ar['sub'], '%s/%s.html' % (SITE, slug), ''.join(out))

@@ -1,7 +1,7 @@
 {
  "slug": "es1-01",
  "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
- "crumb_en": "Intermediate · Financial accounting",
+ "crumb_en": "Intermediate level · Financial accounting",
  "chips": [
   [
    "الفكرة ببساطة",
@@ -1779,5 +1779,7 @@
     "why": "The benefit is unconsumed, so it is an asset (prepaid expense) and is consumed in the period it serves."
    }
   ]
- }
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية. جمعية المحاسبين والمراجعين المصرية، صفحة المناهج العلمية: https://emdash.esaa.org.eg/qualification/syllabi — الموضوع محرَّر على بنود هذه المادة، والأرقام والأحكام من تأليفنا لا منقولة من مواد محمية.",
+ "source_en": "Official ESAA syllabus — Intermediate level, Financial accounting. Egyptian Society of Accountants and Auditors, scientific syllabi page: https://emdash.esaa.org.eg/qualification/syllabi - this topic is written against the items of that subject, with our own figures and worked examples."
 }

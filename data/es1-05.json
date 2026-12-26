@@ -1,7 +1,7 @@
 {
  "slug": "es1-05",
- "crumb_ar": "المستوى المتوسط · القانون التجاري",
- "crumb_en": "Intermediate · Commercial law",
+ "crumb_ar": "المستوى المتوسط · قانون وسلوكيات مزاولي مهنة المحاسبة والمراجعة",
+ "crumb_en": "Intermediate level · Law and professional conduct",
  "chips": [
   [
    "الفكرة ببساطة",
@@ -1127,5 +1127,7 @@
     "why": "No official figure is published without its current official source."
    }
   ]
- }
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة قانون وسلوكيات مزاولي مهنة المحاسبة والمراجعة. جمعية المحاسبين والمراجعين المصرية، صفحة المناهج العلمية: https://emdash.esaa.org.eg/qualification/syllabi — الموضوع محرَّر على بنود هذه المادة، والأرقام والأحكام من تأليفنا لا منقولة من مواد محمية.",
+ "source_en": "Official ESAA syllabus — Intermediate level, Law and professional conduct of practice. Egyptian Society of Accountants and Auditors, scientific syllabi page: https://emdash.esaa.org.eg/qualification/syllabi - this topic is written against the items of that subject, with our own figures and worked examples."
 }

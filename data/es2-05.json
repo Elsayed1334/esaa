@@ -1,7 +1,7 @@
 {
  "slug": "es2-05",
- "crumb_ar": "المستوى النهائي · قانون الشركات والأوراق المالية",
- "crumb_en": "Final · Corporate and securities law",
+ "crumb_ar": "المستوى النهائي · حوكمة الشركات والمخاطر",
+ "crumb_en": "Final level · Corporate governance and risk",
  "chips": [
   [
    "الفكرة ببساطة",
@@ -905,5 +905,7 @@
     "why": "Closure needs evidence, not time."
    }
   ]
- }
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة حوكمة الشركات والمخاطر. جمعية المحاسبين والمراجعين المصرية، صفحة المناهج العلمية: https://emdash.esaa.org.eg/qualification/syllabi — الموضوع محرَّر على بنود هذه المادة، والأرقام والأحكام من تأليفنا لا منقولة من مواد محمية.",
+ "source_en": "Official ESAA syllabus — Final level, Corporate governance and risk. Egyptian Society of Accountants and Auditors, scientific syllabi page: https://emdash.esaa.org.eg/qualification/syllabi - this topic is written against the items of that subject, with our own figures and worked examples."
 }

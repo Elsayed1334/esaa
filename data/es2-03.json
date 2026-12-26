@@ -1,7 +1,7 @@
 {
  "slug": "es2-03",
- "crumb_ar": "المستوى النهائي · المحاسبة الإدارية والقرارات",
- "crumb_en": "Final · Management accounting and decisions",
+ "crumb_ar": "المستوى النهائي · التمويل والإدارة المالية",
+ "crumb_en": "Final level · Finance and financial management",
  "chips": [
   [
    "الفكرة ببساطة",
@@ -1049,5 +1049,7 @@
     "why": "Flows extend beyond the forecast period, so a terminal value is estimated."
    }
   ]
- }
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة التمويل والإدارة المالية. جمعية المحاسبين والمراجعين المصرية، صفحة المناهج العلمية: https://emdash.esaa.org.eg/qualification/syllabi — الموضوع محرَّر على بنود هذه المادة، والأرقام والأحكام من تأليفنا لا منقولة من مواد محمية.",
+ "source_en": "Official ESAA syllabus — Final level, Finance and financial management. Egyptian Society of Accountants and Auditors, scientific syllabi page: https://emdash.esaa.org.eg/qualification/syllabi - this topic is written against the items of that subject, with our own figures and worked examples."
 }
