@@ -1,186 +1,1783 @@
 {
-  "slug": "es1-01",
-  "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
-  "crumb_en": "Intermediate · Financial accounting",
-  "chips": [["الفكرة ببساطة", "The idea"], ["الإطار المفاهيمي", "The framework"], ["القوائم الأربع", "The four statements"], ["الدورة المحاسبية", "The accounting cycle"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
-  "sections": [
-    {
-      "h_ar": "الفكرة ببساطة",
-      "h_en": "The idea",
-      "ar": [
-        {"type": "p", "t": "المحاسبة المالية وسيلة لإيصال نتيجة المنشأة ومركزها المالي إلى من هو خارجها: مالك لا يدير يوميًا، ومقرض يريد أن يعرف قدرة السداد، ومصلحة ضريبية تريد وعاءً صحيحًا. كل رقم في القوائم موجود ليجيب سؤالًا عند قارئ خارجي، لا ليرضي إدارة داخلية."},
-        {"type": "p", "t": "ولذلك يُسأل الطالب في الامتحان عن ثلاثة أشياء معًا: أي قائمة يعرض فيها البند؟ وبأي مبلغ يقاس؟ وفي أي تاريخ يُعترف به؟ الخطأ الشائع أن يُحسب الرقم صحيحًا ثم يُوضع في القائمة الخطأ أو في السنة الخطأ."},
-        {"type": "ul", "items": ["القوائم ليست مجموعة حسابات، بل أربع لوحات كل واحدة تجيب سؤالًا مختلفًا.", "الاعتراف بالبند يسبق قياسه: لا يُقاس ما لم تنشأ له حقوق أو التزامات.", "الرقم الواحد يظهر في أكثر من قائمة، واتساقه بينها هو ما يجعل القوائم مقبولة."]}
-      ],
-      "en": [
-        {"type": "p", "t": "Financial accounting exists to carry a company's performance and financial position to people outside it: an owner who does not run it day to day, a lender who needs to judge repayment capacity, a tax authority that needs a correct base. Every figure in the statements answers a question for an outside reader, not a question for internal comfort."},
-        {"type": "p", "t": "So an exam question usually tests three things together: which statement does the item belong in, at what amount is it measured, and in which period is it recognised. The common failure is getting the arithmetic right and then placing the figure in the wrong statement or the wrong year."},
-        {"type": "ul", "items": ["The statements are not a set of accounts; they are four views, each answering a different question.", "Recognition comes before measurement: nothing is measured until a right or an obligation exists.", "The same figure appears in more than one statement, and its consistency across them is what makes the set acceptable."]}
-      ]
-    },
-    {
-      "h_ar": "الإطار المفاهيمي",
-      "h_en": "The conceptual framework",
-      "ar": [
-        {"type": "h", "t": "١) الغرض من القوائم"},
-        {"type": "p", "t": "الغرض هو تقديم معلومات مالية مفيدة للمستثمرين الحاليين والمحتملين والمقرضين وغيرهم من الدائنين في قراراتهم بشأن تقديم الموارد للمنشأة. الإدارة مسؤولة أيضًا عن استخدام الموارد، وهذه المسؤولية تُقرأ من القوائم لا من التصريحات."},
-        {"type": "h", "t": "٢) خصائص المعلومات المفيدة"},
-        {"type": "ul", "items": ["الملاءمة: المعلومة تُحدث فرقًا في القرار، ولها قيمة تنبؤية أو قيمة تأكيدية أو كلتاهما.", "التمثيل الصادق: تصف الظاهرة كاملة ومحايدة وخالية من الأخطاء الجوهرية.", "المعززات: القابلية للمقارنة، والقابلية للتحقق، والتوقيت المناسب، والقابلية للفهم."]},
-        {"type": "note", "t": "الملاءمة والتمثيل الصادق هما الخاصيتان الأساسيتان؛ إذا غابت إحداهما لم تنفعهما المعززات. وعند التعارض بينهما يُبحث عن أفضل مزيج يحقق الغرض، وهو ما يفسر كثيرًا من أحكام المعايير."},
-        {"type": "h", "t": "٣) عناصر القوائم"},
-        {"type": "ul", "items": ["الأصل: مورد يسيطر عليه المنشأة نتيجة أحداث سابقة ويُتوقع منه منفعة اقتصادية مستقبلية.", "الالتزام: واجب حالي ناتج عن حدث سابق يُتوقع تسويته بتدفق خارج من المنافع.", "حقوق الملكية: المتبقي من الأصول بعد خصم الالتزامات.", "الدخل والمصروفات: زيادات ونقصان في المنافع الاقتصادية تُغيّر حقوق الملكية بغير معاملات المالكين."]},
-        {"type": "h", "t": "٤) الأساس المحاسبي والفرضيات"},
-        {"type": "p", "t": "المنشأة تُفترض مستمرة ما لم يوجد دليل على العكس؛ ولو انعدمت الاستمرارية تغيّر أساس القياس كله إلى قيم التسوية. وتُفصل وحدة المحاسبة عن مالكها، وتُقاس البنود بالتكلفة التاريخية أو بالقيمة العادلة بحسب ما يطلبه المعيار المطبق على البند."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Purpose of the statements"},
-        {"type": "p", "t": "The purpose is to give existing and potential investors, lenders and other creditors financial information useful in deciding whether to provide resources to the entity. Management is also accountable for those resources, and that accountability is read from the statements rather than from statements of intent."},
-        {"type": "h", "t": "2) Qualities of useful information"},
-        {"type": "ul", "items": ["Relevance: the information can make a difference to a decision, through predictive value, confirmatory value, or both.", "Faithful representation: it depicts the phenomenon completely, neutrally and free from material error.", "Enhancing qualities: comparability, verifiability, timeliness and understandability."]},
-        {"type": "note", "t": "Relevance and faithful representation are the fundamental qualities; if either is missing, the enhancing qualities cannot rescue the information. Where they pull against each other, the answer is the best available mix that serves the purpose, which explains many judgements inside the standards."},
-        {"type": "h", "t": "3) Elements of the statements"},
-        {"type": "ul", "items": ["Asset: a resource controlled by the entity as a result of past events and expected to produce future economic benefit.", "Liability: a present obligation arising from a past event, expected to be settled by an outflow of benefits.", "Equity: the residual interest in the assets after deducting the liabilities.", "Income and expenses: increases and decreases in economic benefits that change equity other than through owner transactions."]},
-        {"type": "h", "t": "4) Basis and assumptions"},
-        {"type": "p", "t": "The entity is assumed to be a going concern unless there is evidence otherwise; if the assumption fails, the whole measurement basis shifts to break-up values. The accounting unit is separate from its owner, and items are measured at historical cost or fair value according to the standard that governs the item."}
-      ]
-    },
-    {
-      "h_ar": "القوائم الأربع",
-      "h_en": "The four statements",
-      "ar": [
-        {"type": "h", "t": "١) قائمة المركز المالي"},
-        {"type": "p", "t": "صورة في لحظة محددة: الأصول، والالتزامات، وحقوق الملكية، مع المعادلة التي تحكمها: الأصول = الالتزامات + حقوق الملكية. التصنيف إلى متداول وغير متداول يخدم قارئًا يريد معرفة ما يمكن تحويله إلى نقد خلال دورة التشغيل."},
-        {"type": "h", "t": "٢) قائمة الأرباح أو الدخل"},
-        {"type": "p", "t": "أداء خلال فترة: الإيرادات ناقص المصروفات، ثم نتيجة النشاط المستمر، ثم البنود غير العادية، ثم صافي الربح. الفصل بين نتيجة التشغيل والبنود غير المتكررة يساعد القارئ على تقدير ما سيتكرر."},
-        {"type": "h", "t": "٣) قائمة التغيرات في حقوق الملكية"},
-        {"type": "p", "t": "تربط بداية الفترة بنهايتها: رأس المال، والاحتياطيات، والأرباح المحتجزة، وصافي ربح الفترة، والتوزيعات، وبنود الدخل الشامل الأخرى. هي الجسر الذي يجعل صافي الربح في قائمة الدخل متسقًا مع حقوق الملكية في المركز المالي."},
-        {"type": "h", "t": "٤) قائمة التدفقات النقدية"},
-        {"type": "ul", "items": ["أنشطة التشغيل: التحصيل من العملاء، والدفع للموردين والعاملين، والضرائب.", "أنشطة الاستثمار: شراء وبيع الأصول طويلة الأجل والاستثمارات.", "أنشطة التمويل: القروض وسدادها، ورأس المال، والتوزيعات المدفوعة."]},
-        {"type": "note", "t": "الربح ليس نقدًا. منشأة تربح وتحقق تدفقًا تشغيليًا سالبًا لأنها تبيع بالأجل وتشتري نقدًا هي منشأة معرّضة للتعثر رغم قائمة دخل جيدة؛ ولهذا تُقرأ القائمتان معًا لا منفصلتين."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Statement of financial position"},
-        {"type": "p", "t": "A snapshot at one date: assets, liabilities and equity, governed by the equation Assets = Liabilities + Equity. Splitting current from non-current serves a reader who wants to know what turns into cash within the operating cycle."},
-        {"type": "h", "t": "2) Statement of profit or loss"},
-        {"type": "p", "t": "Performance over a period: revenue less expenses, then the result from continuing operations, then unusual items, then profit for the period. Separating operating results from non-recurring items lets the reader judge what will repeat."},
-        {"type": "h", "t": "3) Statement of changes in equity"},
-        {"type": "p", "t": "It reconciles the opening and closing positions: share capital, reserves, retained earnings, profit for the period, distributions and other comprehensive income. It is the bridge that keeps profit in the income statement consistent with equity in the position statement."},
-        {"type": "h", "t": "4) Statement of cash flows"},
-        {"type": "ul", "items": ["Operating activities: cash collected from customers, paid to suppliers and employees, and taxes.", "Investing activities: purchases and disposals of long-term assets and investments.", "Financing activities: loans drawn and repaid, share capital, and dividends paid."]},
-        {"type": "note", "t": "Profit is not cash. An entity that reports profit while operating cash flow is negative, because it sells on credit and buys for cash, is exposed to failure despite a healthy income statement; that is why the two statements are read together."}
-      ]
-    },
-    {
-      "h_ar": "الدورة المحاسبية وأساس الاستحقاق",
-      "h_en": "The accounting cycle and accrual",
-      "ar": [
-        {"type": "h", "t": "١) القيد المزدوج"},
-        {"type": "p", "t": "كل عملية تمس طرفين على الأقل بقيمة متساوية: زيادة أصل تقابلها زيادة التزام أو نقص أصل آخر أو زيادة في حقوق الملكية. اختلال التوازن علامة على خطأ تسجيل، لا على عملية غريبة."},
-        {"type": "h", "t": "٢) الاستحقاق مقابل النقد"},
-        {"type": "p", "t": "أساس الاستحقاق يعترف بالإيراد عند تحقق زيادة المنفعة، وبالمصروف عند نشوء الالتزام، لا عند حركة النقد. أساس النقد يعترف بالحركة فقط، ولذلك لا يصلح لقياس نتيجة الفترة، ويُستخدم في قائمة التدفقات النقدية وحدها."},
-        {"type": "h", "t": "٣) التسويات قبل الإقفال"},
-        {"type": "ul", "items": ["مصروف مستحق: نشأ في الفترة ولم يُدفع، فيُسجل بمصروف والتزام.", "إيراد مستحق: تحقق ولم يُحصل، فيُسجل بأصل وإيراد.", "مصروف مدفوع مقدمًا: يُسجل أصلًا ثم يُستهلك بالزمن أو الاستخدام.", "إيراد مقدم: يُسجل التزامًا ثم يُعترف به إيرادًا عند الأداء.", "الإهلاك والمخصصات: توزيع تكلفة أو تقدير خسارة على الفترات المستفيدة."]},
-        {"type": "h", "t": "٤) الإهلاك"},
-        {"type": "p", "t": "الإهلاك توزيع منهجي لتكلفة الأصل على عمره الإنتاجي، وليس تجميع نقد لاستبداله. القسط يُحسب بالقسط الثابت أو المتناقص أو بحسب الإنتاج، ويُعرض صافي القيمة الدفترية في المركز المالي بعد خصم مجمع الإهلاك."}
-      ],
-      "en": [
-        {"type": "h", "t": "1) Double entry"},
-        {"type": "p", "t": "Every transaction touches at least two sides of equal value: an increase in one asset is matched by an increase in a liability, a decrease in another asset, or an increase in equity. A trial balance that does not balance signals a recording error, not an unusual transaction."},
-        {"type": "h", "t": "2) Accrual versus cash"},
-        {"type": "p", "t": "The accrual basis recognises income when the benefit increase occurs and expense when the obligation arises, not when cash moves. The cash basis recognises only movements of cash, so it cannot measure the result of a period and belongs only in the cash flow statement."},
-        {"type": "h", "t": "3) Adjustments before closing"},
-        {"type": "ul", "items": ["Accrued expense: incurred but unpaid, recorded as expense and liability.", "Accrued income: earned but not collected, recorded as asset and income.", "Prepaid expense: recorded as an asset, then consumed by time or use.", "Income received in advance: recorded as a liability, then recognised as income when performed.", "Depreciation and provisions: allocating a cost or estimating a loss across the periods that benefit."]},
-        {"type": "h", "t": "4) Depreciation"},
-        {"type": "p", "t": "Depreciation is the systematic allocation of an asset's cost over its useful life, not a cash fund for replacement. The charge may be straight-line, reducing balance or units of production, and the carrying amount is shown net of accumulated depreciation in the position statement."}
-      ]
-    },
-    {
-      "h_ar": "حالة عملية",
-      "h_en": "Practice case",
-      "ar": [
-        {"type": "p", "t": "شركة «النيل» في ١ يناير: نقد ١٢٠٬٠٠٠، مخزون ١٨٠٬٠٠٠، مدينون ٢٠٠٬٠٠٠، أصول ثابتة ٣٠٠٬٠٠٠ عليها مجمع إهلاك ٦٠٬٠٠٠. دائنون ١٤٠٬٠٠٠، قرض ٢٠٠٬٠٠٠، وحقوق الملكية ٤٠٠٬٠٠٠. تحقق المعادلة: ٧٤٠٬٠٠٠ = ٣٤٠٬٠٠٠ + ٤٠٠٬٠٠٠."},
-        {"type": "p", "t": "خلال السنة: مبيعات آجلة ٦٠٠٬٠٠٠، تكلفة المبيعات ٣٦٠٬٠٠٠، مصروفات تشغيل مدفوعة نقدًا ١٢٠٬٠٠٠، إهلاك ٣٠٬٠٠٠. صافي الربح = ٦٠٠٬٠٠٠ − ٣٦٠٬٠٠٠ − ١٢٠٬٠٠٠ − ٣٠٬٠٠٠ = ٩٠٬٠٠٠."},
-        {"type": "p", "t": "الحركات النقدية: تحصيل من المدينين ٥٥٠٬٠٠٠، دفع للدائنين ٣٠٠٬٠٠٠، ومشتريات آجلة ٣٤٠٬٠٠٠. فيكون النقد آخر السنة ١٢٠٬٠٠٠ + ٥٥٠٬٠٠٠ − ٣٠٠٬٠٠٠ − ١٢٠٬٠٠٠ = ٢٥٠٬٠٠٠، والمدينون ٢٠٠٬٠٠٠ + ٦٠٠٬٠٠٠ − ٥٥٠٬٠٠٠ = ٢٥٠٬٠٠٠، والدائنون ١٤٠٬٠٠٠ + ٣٤٠٬٠٠٠ − ٣٠٠٬٠٠٠ = ١٨٠٬٠٠٠، والمخزون ١٨٠٬٠٠٠ + ٣٤٠٬٠٠٠ − ٣٦٠٬٠٠٠ = ١٦٠٬٠٠٠."},
-        {"type": "ul", "items": ["الأصول آخر السنة: نقد ٢٥٠٬٠٠٠ + مخزون ١٦٠٬٠٠٠ + مدينون ٢٥٠٬٠٠٠ + صافي أصول ثابتة ٢١٠٬٠٠٠ = ٨٧٠٬٠٠٠.", "الالتزامات: دائنون ١٨٠٬٠٠٠ + قرض ٢٠٠٬٠٠٠ = ٣٨٠٬٠٠٠، وحقوق الملكية ٤٠٠٬٠٠٠ + ٩٠٬٠٠٠ = ٤٩٠٬٠٠٠، والمجموع ٨٧٠٬٠٠٠.", "التدفق النقدي التشغيلي = ٥٥٠٬٠٠٠ − ٣٠٠٬٠٠٠ − ١٢٠٬٠٠٠ = ١٣٠٬٠٠٠."]},
-        {"type": "note", "t": "الفرق بين الربح ٩٠٬٠٠٠ والتدفق التشغيلي ١٣٠٬٠٠٠ هو ٤٠٬٠٠٠، ويتكون من: إهلاك ٣٠٬٠٠٠ + زيادة الدائنين ٤٠٬٠٠٠ − زيادة المدينين ٥٠٬٠٠٠ + نقص المخزون ٢٠٬٠٠٠. أي إعادة بناء هذا الجسر تفسر الفرق بدلًا من حفظه."}
-      ],
-      "en": [
-        {"type": "p", "t": "Nile Company on 1 January: cash 120,000, inventory 180,000, receivables 200,000, property and equipment 300,000 with accumulated depreciation of 60,000. Payables 140,000, a loan of 200,000, and equity of 400,000. The equation holds: 740,000 = 340,000 + 400,000."},
-        {"type": "p", "t": "During the year: credit sales 600,000, cost of sales 360,000, operating expenses paid in cash 120,000, depreciation 30,000. Profit = 600,000 - 360,000 - 120,000 - 30,000 = 90,000."},
-        {"type": "p", "t": "Cash movements: collected from customers 550,000, paid suppliers 300,000, credit purchases 340,000. Closing cash = 120,000 + 550,000 - 300,000 - 120,000 = 250,000; receivables = 200,000 + 600,000 - 550,000 = 250,000; payables = 140,000 + 340,000 - 300,000 = 180,000; inventory = 180,000 + 340,000 - 360,000 = 160,000."},
-        {"type": "ul", "items": ["Closing assets: cash 250,000 + inventory 160,000 + receivables 250,000 + net equipment 210,000 = 870,000.", "Liabilities: payables 180,000 + loan 200,000 = 380,000; equity 400,000 + 90,000 = 490,000; total 870,000.", "Operating cash flow = 550,000 - 300,000 - 120,000 = 130,000."]},
-        {"type": "note", "t": "The 40,000 gap between profit of 90,000 and operating cash flow of 130,000 is depreciation 30,000 + payables increase 40,000 - receivables increase 50,000 + inventory decrease 20,000. Rebuilding that bridge explains the gap instead of memorising it."}
-      ]
-    },
-    {
-      "h_ar": "نقاط للحفظ وأخطاء شائعة",
-      "h_en": "Memory and mistakes",
-      "ar": [
-        {"type": "ul", "items": ["الخلط بين المصروف والالتزام: المصروف أثره في النتيجة، والالتزام رصيد قائم في المركز المالي؛ كثير من الحالات فيها الاثنان معًا.", "إغفال الإهلاك في حساب الربح ثم إضافته لاحقًا: الإهلاك مصروف الفترة ويُضاف مرة واحدة فقط عند بناء التدفق التشغيلي.", "اعتبار التحصيل من المدينين إيرادًا: الإيراد سبق تسجيله عند البيع بالأجل، والتحصيل حركة أصل مقابل أصل.", "معالجة شراء أصل نقدًا كتدفق تشغيلي: شراء الأصل الثابت تدفق استثماري.", "نسيان أن التوزيعات لا تدخل في قائمة الدخل: هي حركة في حقوق الملكية وتدفق تمويل.", "توقيع الأرقام: نقص المخزون يزيد التدفق، وزيادة المدينين تنقصه؛ عكس الإشارة يقلب النتيجة."]},
-        {"type": "note", "t": "قاعدة المراجعة السريعة: اجعل كل رقم في الحالة يعود إلى موضعه — أصل، التزام، دخل، مصروف، أو حقوق ملكية — ثم تحقق من المعادلة. الرقم الذي لا يعود إلى موضع هو الخطأ."}
-      ],
-      "en": [
-        {"type": "ul", "items": ["Confusing an expense with a liability: the expense affects the result, the liability is a standing balance in the position statement; many situations contain both.", "Omitting depreciation from profit and then adding it back: depreciation is an expense of the period and is added back exactly once when building operating cash flow.", "Treating collections from customers as income: the income was recognised at the credit sale, and the collection is one asset replacing another.", "Classifying a cash purchase of equipment as operating: buying a non-current asset is an investing flow.", "Forgetting that distributions never enter profit or loss: they are an equity movement and a financing flow.", "Getting the signs wrong: an inventory decrease increases cash flow while a receivables increase reduces it, and flipping the sign flips the answer."]},
-        {"type": "note", "t": "A quick checking rule: send every figure in the case back to its slot - asset, liability, income, expense or equity - then test the equation. A figure that has no slot is the error."}
-      ]
-    },
-    {
-      "h_ar": "ملخص",
-      "h_en": "Summary",
-      "ar": [
-        {"type": "ul", "items": ["القوائم أربع، وكل واحدة تجيب سؤالًا مختلفًا، واتساقها معًا هو دليل الجودة.", "الملاءمة والتمثيل الصادق خاصيتان أساسيتان، والباقي معززات.", "الاعتراف بأساس الاستحقاق يسبق القياس، والتسويات هي التي تُنضج الأرقام.", "الإهلاك توزيع تكلفة لا تجميع نقد.", "الربح والتدفق النقدي يفترقان بحركات رأس المال العامل والإهلاك، والجسر بينهما هو التحليل الحقيقي.", "أي تفصيل رسمي عن امتحانات الجمعية ورسومها ومواعيدها يُراجع من موقعها الرسمي esaa.org.eg."]}
-      ],
-      "en": [
-        {"type": "ul", "items": ["There are four statements, each answering a different question, and their consistency with one another is the evidence of quality.", "Relevance and faithful representation are fundamental; the rest enhance.", "Recognition on the accrual basis comes before measurement, and adjustments are what mature the figures.", "Depreciation allocates cost; it does not accumulate cash.", "Profit and operating cash flow diverge through working capital movements and depreciation, and the bridge between them is the real analysis.", "Any official detail about the association's exams, fees or dates is checked on its official website esaa.org.eg."]}
-      ]
-    }
+ "slug": "es1-01",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
   ],
-  "ar": {
-    "title": "المحاسبة المالية: القوائم والإطار",
-    "sub": "من أين تبدأ القوائم، وما الذي يجعل الرقم صحيحًا: الإطار، والاستحقاق، والتسويات.",
-    "tree": [
-      {"t": "الإطار المفاهيمي", "kids": [{"t": "الغرض", "kids": ["مستثمرون", "مقرضون", "دائنون آخرون"]}, {"t": "الخصائص", "kids": ["الملاءمة", "التمثيل الصادق", "المعززات"]}, {"t": "العناصر", "kids": ["أصل", "التزام", "حقوق ملكية", "دخل ومصروف"]}]},
-      {"t": "القوائم الأربع", "kids": [{"t": "المركز المالي", "kids": ["متداول", "غير متداول"]}, {"t": "الأرباح", "kids": ["إيراد", "مصروف", "نتيجة النشاط"]}, {"t": "حقوق الملكية", "kids": ["رأس المال", "الاحتياطيات", "المحتجزة"]}, {"t": "التدفقات النقدية", "kids": ["تشغيل", "استثمار", "تمويل"]}]},
-      {"t": "القياس والاعتراف", "kids": [{"t": "الاستحقاق", "kids": ["مستحق", "مقدم", "إهلاك", "مخصص"]}, {"t": "الأساس", "kids": ["تكلفة تاريخية", "قيمة عادلة"]}]},
-      {"t": "التحليل", "kids": [{"t": "الربح مقابل النقد", "kids": ["رأس المال العامل", "الإهلاك"]}, {"t": "جودة الأرباح", "kids": ["الاستحقاقات", "التقديرات"]}]}
-    ],
-    "mcq": [
-      {"q": "أصول ٧٤٠٬٠٠٠ والتزامات ٣٤٠٬٠٠٠. حقوق الملكية:", "opts": ["٣٤٠٬٠٠٠", "٤٠٠٬٠٠٠", "٤٩٠٬٠٠٠", "٧٤٠٬٠٠٠"], "a": 1, "why": "حقوق الملكية هي المتبقي: ٧٤٠٬٠٠٠ − ٣٤٠٬٠٠٠ = ٤٠٠٬٠٠٠. الخيار ٣٤٠٬٠٠٠ هو الالتزامات نفسها، و٤٩٠٬٠٠٠ هي حقوق الملكية بعد ربح السنة."},
-      {"q": "مصروف استُهلك في الفترة ولم يُدفع. القيد الصحيح:", "opts": ["مصروف مقابل نقد", "مصروف مقابل التزام مستحق", "أصل مقابل التزام", "لا قيد حتى الدفع"], "a": 1, "why": "أساس الاستحقاق يعترف بالمصروف عند نشوء الالتزام، فيظهر المصروف في النتيجة والالتزام في المركز المالي حتى السداد."},
-      {"q": "إيراد قُبض مقدمًا قبل أداء الخدمة يُعرض كـ:", "opts": ["إيراد في قائمة الدخل", "التزام في المركز المالي", "أصل غير متداول", "توزيع على المالكين"], "a": 1, "why": "الخدمة لم تُؤدَّ بعد، فالواجب قائم ويُعرض التزامًا ثم يُعترف به إيرادًا عند الأداء."},
-      {"q": "شراء أصل ثابت نقدًا:", "opts": ["يزيد حقوق الملكية", "ينقص حقوق الملكية", "لا أثر على حقوق الملكية", "يزيد الإيراد"], "a": 2, "why": "أصل ينقص وأصل آخر يزيد بالتكلفة، فالمعادلة تبقى وحقوق الملكية لا تتغير؛ الحركة تدفق استثماري فقط."},
-      {"q": "الإهلاك في المحاسبة هو:", "opts": ["تجميع نقد للاستبدال", "توزيع تكلفة الأصل على عمره", "تخفيض قيمة سوقية سنوي", "مصروف يُدفع نقدًا"], "a": 1, "why": "الإهلاك توزيع منهجي للتكلفة، ولا يُنشئ نقدًا؛ ولهذا يُضاف مرة واحدة عند بناء التدفق التشغيلي."},
-      {"q": "تحصيل ٥٥٠٬٠٠٠ من مدينين رصيدهم الافتتاحي ٢٠٠٬٠٠٠ ومبيعات آجلة ٦٠٠٬٠٠٠. رصيد المدينين آخر الفترة:", "opts": ["٢٠٠٬٠٠٠", "٢٥٠٬٠٠٠", "٣٠٠٬٠٠٠", "١٥٠٬٠٠٠"], "a": 1, "why": "٢٠٠٬٠٠٠ + ٦٠٠٬٠٠٠ − ٥٥٠٬٠٠٠ = ٢٥٠٬٠٠٠، والتحصيل حركة أصل مقابل أصل لا إيراد جديد."},
-      {"q": "مخزون أول ١٨٠٬٠٠٠ ومشتريات ٣٤٠٬٠٠٠ وتكلفة مبيعات ٣٦٠٬٠٠٠. مخزون آخر الفترة:", "opts": ["١٦٠٬٠٠٠", "١٨٠٬٠٠٠", "٢٠٠٬٠٠٠", "٣٤٠٬٠٠٠"], "a": 0, "why": "١٨٠٬٠٠٠ + ٣٤٠٬٠٠٠ − ٣٦٠٬٠٠٠ = ١٦٠٬٠٠٠، وهو نقص مخزون يزيد التدفق التشغيلي."},
-      {"q": "الخاصيتان الأساسيتان للمعلومات المالية المفيدة:", "opts": ["القابلية للمقارنة والفهم", "الملاءمة والتمثيل الصادق", "التوقيت والقابلية للتحقق", "الثبات والحيطة"], "a": 1, "why": "الملاءمة والتمثيل الصادق هما الأساسيتان، والباقي معززات لا تعوّض غياب أي منهما."},
-      {"q": "زيادة رأس المال بتحصيل نقدي تُصنف في قائمة التدفقات كـ:", "opts": ["تشغيل", "استثمار", "تمويل", "لا تظهر"], "a": 2, "why": "إصدار رأس المال حركة مع المالكين تُعرض ضمن أنشطة التمويل، ولا تدخل في قائمة الدخل."},
-      {"q": "ربح ٩٠٬٠٠٠ وإهلاك ٣٠٬٠٠٠ وزيادة مدينين ٥٠٬٠٠٠ وزيادة دائنين ٤٠٬٠٠٠ ونقص مخزون ٢٠٬٠٠٠. التدفق التشغيلي:", "opts": ["٩٠٬٠٠٠", "١٣٠٬٠٠٠", "٥٠٬٠٠٠", "١١٠٬٠٠٠"], "a": 1, "why": "٩٠٬٠٠٠ + ٣٠٬٠٠٠ − ٥٠٬٠٠٠ + ٤٠٬٠٠٠ + ٢٠٬٠٠٠ = ١٣٠٬٠٠٠؛ زيادة المدينين تستهلك نقدًا فتُخصم."},
-      {"q": "أي قائمة تربط صافي الربح بحقوق الملكية في المركز المالي؟", "opts": ["قائمة التدفقات النقدية", "قائمة التغيرات في حقوق الملكية", "الإيضاحات", "قائمة المركز المالي وحدها"], "a": 1, "why": "قائمة التغيرات في حقوق الملكية هي الجسر بين ربح الفترة وأرصدة حقوق الملكية الافتتاحية والختامية."},
-      {"q": "مصروف تأمين مدفوع عن السنة القادمة يُعرض كـ:", "opts": ["مصروف مؤجل ضمن الأصول", "التزام", "توزيع", "إيراد مؤجل"], "a": 0, "why": "المنفعة لم تُستهلك بعد، فيُعرض أصلًا (مصروف مدفوع مقدمًا) ويُستهلك في الفترة التي يخدمها."}
-    ]
+  [
+   "الإطار المفاهيمي",
+   "The conceptual framework"
+  ],
+  [
+   "القوائم الأربع",
+   "The four statements"
+  ],
+  [
+   "الدورة المحاسبية وأساس الاستحقاق",
+   "The accounting cycle and accrual"
+  ],
+  [
+   "حالة عملية",
+   "Practice case"
+  ],
+  [
+   "نقاط للحفظ وأخطاء شائعة",
+   "Memory and mistakes"
+  ],
+  [
+   "الإطار بندًا بندًا: تعريف كل عنصر وشرط الاعتراف به",
+   "The framework item by item: defining and recognising each element"
+  ],
+  [
+   "قياس كل عنصر بالأرقام",
+   "Measuring each element with numbers"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas and laws"
+  ],
+  [
+   "من الرقم إلى القرار: قراءة تحليلية بالقوائم",
+   "From figure to decision: an analytical reading"
+  ],
+  [
+   "ملخص",
+   "Summary"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحاسبة المالية وسيلة لإيصال نتيجة المنشأة ومركزها المالي إلى من هو خارجها: مالك لا يدير يوميًا، ومقرض يريد أن يعرف قدرة السداد، ومصلحة ضريبية تريد وعاءً صحيحًا. كل رقم في القوائم موجود ليجيب سؤالًا عند قارئ خارجي، لا ليرضي إدارة داخلية."
+    },
+    {
+     "type": "p",
+     "t": "ولذلك يُسأل الطالب في الامتحان عن ثلاثة أشياء معًا: أي قائمة يعرض فيها البند؟ وبأي مبلغ يقاس؟ وفي أي تاريخ يُعترف به؟ الخطأ الشائع أن يُحسب الرقم صحيحًا ثم يُوضع في القائمة الخطأ أو في السنة الخطأ."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "القوائم ليست مجموعة حسابات، بل أربع لوحات كل واحدة تجيب سؤالًا مختلفًا.",
+      "الاعتراف بالبند يسبق قياسه: لا يُقاس ما لم تنشأ له حقوق أو التزامات.",
+      "الرقم الواحد يظهر في أكثر من قائمة، واتساقه بينها هو ما يجعل القوائم مقبولة."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financial accounting exists to carry a company's performance and financial position to people outside it: an owner who does not run it day to day, a lender who needs to judge repayment capacity, a tax authority that needs a correct base. Every figure in the statements answers a question for an outside reader, not a question for internal comfort."
+    },
+    {
+     "type": "p",
+     "t": "So an exam question usually tests three things together: which statement does the item belong in, at what amount is it measured, and in which period is it recognised. The common failure is getting the arithmetic right and then placing the figure in the wrong statement or the wrong year."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The statements are not a set of accounts; they are four views, each answering a different question.",
+      "Recognition comes before measurement: nothing is measured until a right or an obligation exists.",
+      "The same figure appears in more than one statement, and its consistency across them is what makes the set acceptable."
+     ]
+    }
+   ]
   },
-  "en": {
-    "title": "Financial accounting: statements and framework",
-    "sub": "Where the statements start, and what makes a figure correct: the framework, accrual and adjustments.",
-    "tree": [
-      {"t": "Conceptual framework", "kids": [{"t": "Purpose", "kids": ["Investors", "Lenders", "Other creditors"]}, {"t": "Qualities", "kids": ["Relevance", "Faithful representation", "Enhancing"]}, {"t": "Elements", "kids": ["Asset", "Liability", "Equity", "Income and expense"]}]},
-      {"t": "Four statements", "kids": [{"t": "Position", "kids": ["Current", "Non-current"]}, {"t": "Profit or loss", "kids": ["Revenue", "Expenses", "Operating result"]}, {"t": "Changes in equity", "kids": ["Capital", "Reserves", "Retained"]}, {"t": "Cash flows", "kids": ["Operating", "Investing", "Financing"]}]},
-      {"t": "Recognition and measurement", "kids": [{"t": "Accrual", "kids": ["Accrued", "Prepaid", "Depreciation", "Provisions"]}, {"t": "Basis", "kids": ["Historical cost", "Fair value"]}]},
-      {"t": "Analysis", "kids": [{"t": "Profit versus cash", "kids": ["Working capital", "Depreciation"]}, {"t": "Earnings quality", "kids": ["Accruals", "Estimates"]}]}
-    ],
-    "mcq": [
-      {"q": "Assets are 740,000 and liabilities 340,000. Equity is:", "opts": ["340,000", "400,000", "490,000", "740,000"], "a": 1, "why": "Equity is the residual: 740,000 - 340,000 = 400,000. The 340,000 option is the liabilities themselves, and 490,000 is equity after the year's profit."},
-      {"q": "An expense was consumed during the period but not yet paid. The correct entry is:", "opts": ["Expense against cash", "Expense against an accrued liability", "Asset against liability", "No entry until payment"], "a": 1, "why": "The accrual basis recognises the expense when the obligation arises, so it appears in the result and the liability appears in the position statement until settlement."},
-      {"q": "Income received in advance of performing the service is presented as:", "opts": ["Income in profit or loss", "A liability in the position statement", "A non-current asset", "A distribution to owners"], "a": 1, "why": "The service has not been performed, so an obligation exists; it is presented as a liability and recognised as income when performed."},
-      {"q": "Buying equipment for cash:", "opts": ["Increases equity", "Decreases equity", "Has no effect on equity", "Increases revenue"], "a": 2, "why": "One asset falls and another rises by the same cost, so the equation holds and equity is unchanged; the movement is an investing cash flow only."},
-      {"q": "Depreciation in accounting is:", "opts": ["A cash fund for replacement", "Allocation of the asset's cost over its life", "An annual market value write-down", "An expense paid in cash"], "a": 1, "why": "Depreciation is systematic allocation of cost and creates no cash, which is why it is added back once when building operating cash flow."},
-      {"q": "Collections of 550,000 against opening receivables of 200,000 and credit sales of 600,000. Closing receivables are:", "opts": ["200,000", "250,000", "300,000", "150,000"], "a": 1, "why": "200,000 + 600,000 - 550,000 = 250,000, and the collection is one asset replacing another rather than new income."},
-      {"q": "Opening inventory 180,000, purchases 340,000, cost of sales 360,000. Closing inventory is:", "opts": ["160,000", "180,000", "200,000", "340,000"], "a": 0, "why": "180,000 + 340,000 - 360,000 = 160,000, and that inventory decrease increases operating cash flow."},
-      {"q": "The two fundamental qualities of useful financial information are:", "opts": ["Comparability and understandability", "Relevance and faithful representation", "Timeliness and verifiability", "Consistency and prudence"], "a": 1, "why": "Relevance and faithful representation are fundamental; the others enhance information and cannot compensate for the absence of either."},
-      {"q": "Raising share capital for cash is classified in the cash flow statement as:", "opts": ["Operating", "Investing", "Financing", "Not shown"], "a": 2, "why": "Issuing capital is a transaction with owners, presented within financing activities, and it never enters profit or loss."},
-      {"q": "Profit 90,000, depreciation 30,000, receivables up 50,000, payables up 40,000, inventory down 20,000. Operating cash flow is:", "opts": ["90,000", "130,000", "50,000", "110,000"], "a": 1, "why": "90,000 + 30,000 - 50,000 + 40,000 + 20,000 = 130,000; a receivables increase consumes cash and is deducted."},
-      {"q": "Which statement links profit for the period to equity in the position statement?", "opts": ["Statement of cash flows", "Statement of changes in equity", "The notes", "The position statement alone"], "a": 1, "why": "The statement of changes in equity is the bridge between the period's profit and the opening and closing equity balances."},
-      {"q": "Insurance paid for next year is presented as:", "opts": ["A deferred expense within assets", "A liability", "A distribution", "Deferred income"], "a": 0, "why": "The benefit is unconsumed, so it is an asset (prepaid expense) and is consumed in the period it serves."}
-    ]
+  {
+   "h_ar": "الإطار المفاهيمي",
+   "h_en": "The conceptual framework",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) الغرض من القوائم"
+    },
+    {
+     "type": "p",
+     "t": "الغرض هو تقديم معلومات مالية مفيدة للمستثمرين الحاليين والمحتملين والمقرضين وغيرهم من الدائنين في قراراتهم بشأن تقديم الموارد للمنشأة. الإدارة مسؤولة أيضًا عن استخدام الموارد، وهذه المسؤولية تُقرأ من القوائم لا من التصريحات."
+    },
+    {
+     "type": "h",
+     "t": "٢) خصائص المعلومات المفيدة"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الملاءمة: المعلومة تُحدث فرقًا في القرار، ولها قيمة تنبؤية أو قيمة تأكيدية أو كلتاهما.",
+      "التمثيل الصادق: تصف الظاهرة كاملة ومحايدة وخالية من الأخطاء الجوهرية.",
+      "المعززات: القابلية للمقارنة، والقابلية للتحقق، والتوقيت المناسب، والقابلية للفهم."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الملاءمة والتمثيل الصادق هما الخاصيتان الأساسيتان؛ إذا غابت إحداهما لم تنفعهما المعززات. وعند التعارض بينهما يُبحث عن أفضل مزيج يحقق الغرض، وهو ما يفسر كثيرًا من أحكام المعايير."
+    },
+    {
+     "type": "h",
+     "t": "٣) عناصر القوائم"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الأصل: مورد يسيطر عليه المنشأة نتيجة أحداث سابقة ويُتوقع منه منفعة اقتصادية مستقبلية.",
+      "الالتزام: واجب حالي ناتج عن حدث سابق يُتوقع تسويته بتدفق خارج من المنافع.",
+      "حقوق الملكية: المتبقي من الأصول بعد خصم الالتزامات.",
+      "الدخل والمصروفات: زيادات ونقصان في المنافع الاقتصادية تُغيّر حقوق الملكية بغير معاملات المالكين."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٤) الأساس المحاسبي والفرضيات"
+    },
+    {
+     "type": "p",
+     "t": "المنشأة تُفترض مستمرة ما لم يوجد دليل على العكس؛ ولو انعدمت الاستمرارية تغيّر أساس القياس كله إلى قيم التسوية. وتُفصل وحدة المحاسبة عن مالكها، وتُقاس البنود بالتكلفة التاريخية أو بالقيمة العادلة بحسب ما يطلبه المعيار المطبق على البند."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Purpose of the statements"
+    },
+    {
+     "type": "p",
+     "t": "The purpose is to give existing and potential investors, lenders and other creditors financial information useful in deciding whether to provide resources to the entity. Management is also accountable for those resources, and that accountability is read from the statements rather than from statements of intent."
+    },
+    {
+     "type": "h",
+     "t": "2) Qualities of useful information"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Relevance: the information can make a difference to a decision, through predictive value, confirmatory value, or both.",
+      "Faithful representation: it depicts the phenomenon completely, neutrally and free from material error.",
+      "Enhancing qualities: comparability, verifiability, timeliness and understandability."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Relevance and faithful representation are the fundamental qualities; if either is missing, the enhancing qualities cannot rescue the information. Where they pull against each other, the answer is the best available mix that serves the purpose, which explains many judgements inside the standards."
+    },
+    {
+     "type": "h",
+     "t": "3) Elements of the statements"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Asset: a resource controlled by the entity as a result of past events and expected to produce future economic benefit.",
+      "Liability: a present obligation arising from a past event, expected to be settled by an outflow of benefits.",
+      "Equity: the residual interest in the assets after deducting the liabilities.",
+      "Income and expenses: increases and decreases in economic benefits that change equity other than through owner transactions."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "4) Basis and assumptions"
+    },
+    {
+     "type": "p",
+     "t": "The entity is assumed to be a going concern unless there is evidence otherwise; if the assumption fails, the whole measurement basis shifts to break-up values. The accounting unit is separate from its owner, and items are measured at historical cost or fair value according to the standard that governs the item."
+    }
+   ]
+  },
+  {
+   "h_ar": "القوائم الأربع",
+   "h_en": "The four statements",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) قائمة المركز المالي"
+    },
+    {
+     "type": "p",
+     "t": "صورة في لحظة محددة: الأصول، والالتزامات، وحقوق الملكية، مع المعادلة التي تحكمها: الأصول = الالتزامات + حقوق الملكية. التصنيف إلى متداول وغير متداول يخدم قارئًا يريد معرفة ما يمكن تحويله إلى نقد خلال دورة التشغيل."
+    },
+    {
+     "type": "h",
+     "t": "٢) قائمة الأرباح أو الدخل"
+    },
+    {
+     "type": "p",
+     "t": "أداء خلال فترة: الإيرادات ناقص المصروفات، ثم نتيجة النشاط المستمر، ثم البنود غير العادية، ثم صافي الربح. الفصل بين نتيجة التشغيل والبنود غير المتكررة يساعد القارئ على تقدير ما سيتكرر."
+    },
+    {
+     "type": "h",
+     "t": "٣) قائمة التغيرات في حقوق الملكية"
+    },
+    {
+     "type": "p",
+     "t": "تربط بداية الفترة بنهايتها: رأس المال، والاحتياطيات، والأرباح المحتجزة، وصافي ربح الفترة، والتوزيعات، وبنود الدخل الشامل الأخرى. هي الجسر الذي يجعل صافي الربح في قائمة الدخل متسقًا مع حقوق الملكية في المركز المالي."
+    },
+    {
+     "type": "h",
+     "t": "٤) قائمة التدفقات النقدية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "أنشطة التشغيل: التحصيل من العملاء، والدفع للموردين والعاملين، والضرائب.",
+      "أنشطة الاستثمار: شراء وبيع الأصول طويلة الأجل والاستثمارات.",
+      "أنشطة التمويل: القروض وسدادها، ورأس المال، والتوزيعات المدفوعة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الربح ليس نقدًا. منشأة تربح وتحقق تدفقًا تشغيليًا سالبًا لأنها تبيع بالأجل وتشتري نقدًا هي منشأة معرّضة للتعثر رغم قائمة دخل جيدة؛ ولهذا تُقرأ القائمتان معًا لا منفصلتين."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Statement of financial position"
+    },
+    {
+     "type": "p",
+     "t": "A snapshot at one date: assets, liabilities and equity, governed by the equation Assets = Liabilities + Equity. Splitting current from non-current serves a reader who wants to know what turns into cash within the operating cycle."
+    },
+    {
+     "type": "h",
+     "t": "2) Statement of profit or loss"
+    },
+    {
+     "type": "p",
+     "t": "Performance over a period: revenue less expenses, then the result from continuing operations, then unusual items, then profit for the period. Separating operating results from non-recurring items lets the reader judge what will repeat."
+    },
+    {
+     "type": "h",
+     "t": "3) Statement of changes in equity"
+    },
+    {
+     "type": "p",
+     "t": "It reconciles the opening and closing positions: share capital, reserves, retained earnings, profit for the period, distributions and other comprehensive income. It is the bridge that keeps profit in the income statement consistent with equity in the position statement."
+    },
+    {
+     "type": "h",
+     "t": "4) Statement of cash flows"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Operating activities: cash collected from customers, paid to suppliers and employees, and taxes.",
+      "Investing activities: purchases and disposals of long-term assets and investments.",
+      "Financing activities: loans drawn and repaid, share capital, and dividends paid."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Profit is not cash. An entity that reports profit while operating cash flow is negative, because it sells on credit and buys for cash, is exposed to failure despite a healthy income statement; that is why the two statements are read together."
+    }
+   ]
+  },
+  {
+   "h_ar": "الدورة المحاسبية وأساس الاستحقاق",
+   "h_en": "The accounting cycle and accrual",
+   "ar": [
+    {
+     "type": "h",
+     "t": "١) القيد المزدوج"
+    },
+    {
+     "type": "p",
+     "t": "كل عملية تمس طرفين على الأقل بقيمة متساوية: زيادة أصل تقابلها زيادة التزام أو نقص أصل آخر أو زيادة في حقوق الملكية. اختلال التوازن علامة على خطأ تسجيل، لا على عملية غريبة."
+    },
+    {
+     "type": "h",
+     "t": "٢) الاستحقاق مقابل النقد"
+    },
+    {
+     "type": "p",
+     "t": "أساس الاستحقاق يعترف بالإيراد عند تحقق زيادة المنفعة، وبالمصروف عند نشوء الالتزام، لا عند حركة النقد. أساس النقد يعترف بالحركة فقط، ولذلك لا يصلح لقياس نتيجة الفترة، ويُستخدم في قائمة التدفقات النقدية وحدها."
+    },
+    {
+     "type": "h",
+     "t": "٣) التسويات قبل الإقفال"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مصروف مستحق: نشأ في الفترة ولم يُدفع، فيُسجل بمصروف والتزام.",
+      "إيراد مستحق: تحقق ولم يُحصل، فيُسجل بأصل وإيراد.",
+      "مصروف مدفوع مقدمًا: يُسجل أصلًا ثم يُستهلك بالزمن أو الاستخدام.",
+      "إيراد مقدم: يُسجل التزامًا ثم يُعترف به إيرادًا عند الأداء.",
+      "الإهلاك والمخصصات: توزيع تكلفة أو تقدير خسارة على الفترات المستفيدة."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٤) الإهلاك"
+    },
+    {
+     "type": "p",
+     "t": "الإهلاك توزيع منهجي لتكلفة الأصل على عمره الإنتاجي، وليس تجميع نقد لاستبداله. القسط يُحسب بالقسط الثابت أو المتناقص أو بحسب الإنتاج، ويُعرض صافي القيمة الدفترية في المركز المالي بعد خصم مجمع الإهلاك."
+    }
+   ],
+   "en": [
+    {
+     "type": "h",
+     "t": "1) Double entry"
+    },
+    {
+     "type": "p",
+     "t": "Every transaction touches at least two sides of equal value: an increase in one asset is matched by an increase in a liability, a decrease in another asset, or an increase in equity. A trial balance that does not balance signals a recording error, not an unusual transaction."
+    },
+    {
+     "type": "h",
+     "t": "2) Accrual versus cash"
+    },
+    {
+     "type": "p",
+     "t": "The accrual basis recognises income when the benefit increase occurs and expense when the obligation arises, not when cash moves. The cash basis recognises only movements of cash, so it cannot measure the result of a period and belongs only in the cash flow statement."
+    },
+    {
+     "type": "h",
+     "t": "3) Adjustments before closing"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Accrued expense: incurred but unpaid, recorded as expense and liability.",
+      "Accrued income: earned but not collected, recorded as asset and income.",
+      "Prepaid expense: recorded as an asset, then consumed by time or use.",
+      "Income received in advance: recorded as a liability, then recognised as income when performed.",
+      "Depreciation and provisions: allocating a cost or estimating a loss across the periods that benefit."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "4) Depreciation"
+    },
+    {
+     "type": "p",
+     "t": "Depreciation is the systematic allocation of an asset's cost over its useful life, not a cash fund for replacement. The charge may be straight-line, reducing balance or units of production, and the carrying amount is shown net of accumulated depreciation in the position statement."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالة عملية",
+   "h_en": "Practice case",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة «النيل» في ١ يناير: نقد ١٢٠٬٠٠٠، مخزون ١٨٠٬٠٠٠، مدينون ٢٠٠٬٠٠٠، أصول ثابتة ٣٠٠٬٠٠٠ عليها مجمع إهلاك ٦٠٬٠٠٠. دائنون ١٤٠٬٠٠٠، قرض ٢٠٠٬٠٠٠، وحقوق الملكية ٤٠٠٬٠٠٠. تحقق المعادلة: ٧٤٠٬٠٠٠ = ٣٤٠٬٠٠٠ + ٤٠٠٬٠٠٠."
+    },
+    {
+     "type": "p",
+     "t": "خلال السنة: مبيعات آجلة ٦٠٠٬٠٠٠، تكلفة المبيعات ٣٦٠٬٠٠٠، مصروفات تشغيل مدفوعة نقدًا ١٢٠٬٠٠٠، إهلاك ٣٠٬٠٠٠. صافي الربح = ٦٠٠٬٠٠٠ − ٣٦٠٬٠٠٠ − ١٢٠٬٠٠٠ − ٣٠٬٠٠٠ = ٩٠٬٠٠٠."
+    },
+    {
+     "type": "p",
+     "t": "الحركات النقدية: تحصيل من المدينين ٥٥٠٬٠٠٠، دفع للدائنين ٣٠٠٬٠٠٠، ومشتريات آجلة ٣٤٠٬٠٠٠. فيكون النقد آخر السنة ١٢٠٬٠٠٠ + ٥٥٠٬٠٠٠ − ٣٠٠٬٠٠٠ − ١٢٠٬٠٠٠ = ٢٥٠٬٠٠٠، والمدينون ٢٠٠٬٠٠٠ + ٦٠٠٬٠٠٠ − ٥٥٠٬٠٠٠ = ٢٥٠٬٠٠٠، والدائنون ١٤٠٬٠٠٠ + ٣٤٠٬٠٠٠ − ٣٠٠٬٠٠٠ = ١٨٠٬٠٠٠، والمخزون ١٨٠٬٠٠٠ + ٣٤٠٬٠٠٠ − ٣٦٠٬٠٠٠ = ١٦٠٬٠٠٠."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الأصول آخر السنة: نقد ٢٥٠٬٠٠٠ + مخزون ١٦٠٬٠٠٠ + مدينون ٢٥٠٬٠٠٠ + صافي أصول ثابتة ٢١٠٬٠٠٠ = ٨٧٠٬٠٠٠.",
+      "الالتزامات: دائنون ١٨٠٬٠٠٠ + قرض ٢٠٠٬٠٠٠ = ٣٨٠٬٠٠٠، وحقوق الملكية ٤٠٠٬٠٠٠ + ٩٠٬٠٠٠ = ٤٩٠٬٠٠٠، والمجموع ٨٧٠٬٠٠٠.",
+      "التدفق النقدي التشغيلي = ٥٥٠٬٠٠٠ − ٣٠٠٬٠٠٠ − ١٢٠٬٠٠٠ = ١٣٠٬٠٠٠."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق بين الربح ٩٠٬٠٠٠ والتدفق التشغيلي ١٣٠٬٠٠٠ هو ٤٠٬٠٠٠، ويتكون من: إهلاك ٣٠٬٠٠٠ + زيادة الدائنين ٤٠٬٠٠٠ − زيادة المدينين ٥٠٬٠٠٠ + نقص المخزون ٢٠٬٠٠٠. أي إعادة بناء هذا الجسر تفسر الفرق بدلًا من حفظه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Nile Company on 1 January: cash 120,000, inventory 180,000, receivables 200,000, property and equipment 300,000 with accumulated depreciation of 60,000. Payables 140,000, a loan of 200,000, and equity of 400,000. The equation holds: 740,000 = 340,000 + 400,000."
+    },
+    {
+     "type": "p",
+     "t": "During the year: credit sales 600,000, cost of sales 360,000, operating expenses paid in cash 120,000, depreciation 30,000. Profit = 600,000 - 360,000 - 120,000 - 30,000 = 90,000."
+    },
+    {
+     "type": "p",
+     "t": "Cash movements: collected from customers 550,000, paid suppliers 300,000, credit purchases 340,000. Closing cash = 120,000 + 550,000 - 300,000 - 120,000 = 250,000; receivables = 200,000 + 600,000 - 550,000 = 250,000; payables = 140,000 + 340,000 - 300,000 = 180,000; inventory = 180,000 + 340,000 - 360,000 = 160,000."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Closing assets: cash 250,000 + inventory 160,000 + receivables 250,000 + net equipment 210,000 = 870,000.",
+      "Liabilities: payables 180,000 + loan 200,000 = 380,000; equity 400,000 + 90,000 = 490,000; total 870,000.",
+      "Operating cash flow = 550,000 - 300,000 - 120,000 = 130,000."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The 40,000 gap between profit of 90,000 and operating cash flow of 130,000 is depreciation 30,000 + payables increase 40,000 - receivables increase 50,000 + inventory decrease 20,000. Rebuilding that bridge explains the gap instead of memorising it."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory and mistakes",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الخلط بين المصروف والالتزام: المصروف أثره في النتيجة، والالتزام رصيد قائم في المركز المالي؛ كثير من الحالات فيها الاثنان معًا.",
+      "إغفال الإهلاك في حساب الربح ثم إضافته لاحقًا: الإهلاك مصروف الفترة ويُضاف مرة واحدة فقط عند بناء التدفق التشغيلي.",
+      "اعتبار التحصيل من المدينين إيرادًا: الإيراد سبق تسجيله عند البيع بالأجل، والتحصيل حركة أصل مقابل أصل.",
+      "معالجة شراء أصل نقدًا كتدفق تشغيلي: شراء الأصل الثابت تدفق استثماري.",
+      "نسيان أن التوزيعات لا تدخل في قائمة الدخل: هي حركة في حقوق الملكية وتدفق تمويل.",
+      "توقيع الأرقام: نقص المخزون يزيد التدفق، وزيادة المدينين تنقصه؛ عكس الإشارة يقلب النتيجة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة المراجعة السريعة: اجعل كل رقم في الحالة يعود إلى موضعه — أصل، التزام، دخل، مصروف، أو حقوق ملكية — ثم تحقق من المعادلة. الرقم الذي لا يعود إلى موضع هو الخطأ."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Confusing an expense with a liability: the expense affects the result, the liability is a standing balance in the position statement; many situations contain both.",
+      "Omitting depreciation from profit and then adding it back: depreciation is an expense of the period and is added back exactly once when building operating cash flow.",
+      "Treating collections from customers as income: the income was recognised at the credit sale, and the collection is one asset replacing another.",
+      "Classifying a cash purchase of equipment as operating: buying a non-current asset is an investing flow.",
+      "Forgetting that distributions never enter profit or loss: they are an equity movement and a financing flow.",
+      "Getting the signs wrong: an inventory decrease increases cash flow while a receivables increase reduces it, and flipping the sign flips the answer."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A quick checking rule: send every figure in the case back to its slot - asset, liability, income, expense or equity - then test the equation. A figure that has no slot is the error."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإطار بندًا بندًا: تعريف كل عنصر وشرط الاعتراف به",
+   "h_en": "The framework item by item: defining and recognising each element",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاعتراف ليس قرارًا إداريًا، بل اختبار لثلاثة شروط مجتمعة: أن يوجد للبند تعريف ينطبق عليه، وأن يكون القياس موثوقًا، وأن تكون المعلومة جوهرية. إذا سقط شرط واحد لم يُعترف بالبند في القوائم، ويُفصح عنه في الإيضاحات إن كان مهمًا."
+    },
+    {
+     "type": "h",
+     "t": "١) الأصل: ثلاثة شروط لا يكفي أحدها"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "السيطرة: القدرة على توجيه المنافع والمنع من انتفاع الغير بها، وليست الملكية القانونية شرطًا إذا وُجدت السيطرة الفعلية.",
+      "حدث سابق: المنفعة ناتجة عن معاملة أو تطوير تم بالفعل، لا عن نية مستقبلية.",
+      "منفعة اقتصادية مستقبلية: تدفق نقدي أو توفير تكلفة أو خدمة إنتاجية متوقعة."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "مثال تطبيقي: مصروف تدريب دُفع مقدمًا لمنفعة سنوات قادمة قد يكون أصلًا إذا كانت المنفعة متوقعة ومقاسة؛ ومصروف صيانة دوري لا يُنشئ أصلًا لأنه لا يضيف منفعة مستقبلية، بل يحافظ على منفعة قائمة."
+    },
+    {
+     "type": "h",
+     "t": "٢) الالتزام: واجب حالي لا نية مستقبلية"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "واجب حالي: نشأ بحدث ماضٍ ولا يمكن تجنبه إلا بتضحية اقتصادية.",
+      "قد يكون تعاقديًا أو قانونيًا أو ضمنيًا (التزام ناشئ عن ممارسة اعتادها العميل وتوقعها منه).",
+      "النية على الشراء في المستقبل ليست التزامًا، لأنها لا تنشأ عن حدث ماضٍ."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "٣) حقوق الملكية: المتبقي لا البند المستقل"
+    },
+    {
+     "type": "p",
+     "t": "حقوق الملكية تُقاس بالفرق، ولا تُقاس مباشرة. ولهذا فإن أي خطأ في أصل أو التزام يظهر فيها تلقائيًا. وتُفصل إلى رأس مال واحتياطيات وأرباح محتجزة لأن كل بند له قيود توزيع مختلفة."
+    },
+    {
+     "type": "h",
+     "t": "٤) الدخل والمصروف: التغير في المنافع"
+    },
+    {
+     "type": "p",
+     "t": "الدخل يشمل الإيراد والأرباح، والمصروف يشمل المصروفات التشغيلية والخسائر. والمعيار الفاصل أن التغير لا يعود إلى معاملة مع المالكين: توزيع الأرباح ليس مصروفًا، وإصدار أسهم ليس إيرادًا."
+    },
+    {
+     "type": "h",
+     "t": "٥) الاعتراف مقابل الإفصاح"
+    },
+    {
+     "type": "p",
+     "t": "إذا انطبق التعريف ولم يكن القياس موثوقًا، يُفصح عن البند دون الاعتراف به. مثال واضح: الالتزام المحتمل الذي لا يمكن تقدير مبلغه بدرجة معقولة يُفصح عنه ولا يُسجل، بينما الالتزام المؤكد المُقدَّر يُسجل."
+    },
+    {
+     "type": "note",
+     "t": "اختبار سريع لأي بند: ما تعريفه؟ ما دليله؟ ما تاريخ نشوئه؟ إن لم تُجب على الثلاثة بوضوح، فالبند لم يُفهم بعد، وأي قيد له سيكون تخمينًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Recognition is not an administrative decision but a test of three conditions together: an applicable definition, reliable measurement, and materiality. If one fails, the item is not recognised in the statements and is disclosed in the notes where it matters."
+    },
+    {
+     "type": "h",
+     "t": "1) An asset: three conditions, none sufficient alone"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Control: the ability to direct the benefits and deny others access, and legal ownership is not required where effective control exists.",
+      "Past event: the benefit results from a transaction or development already carried out, not from a future intention.",
+      "Future economic benefit: an expected cash inflow, cost saving or productive service."
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Applied: training paid in advance for future years can be an asset where the benefit is expected and measurable, while routine maintenance creates no asset because it preserves an existing benefit rather than adding a future one."
+    },
+    {
+     "type": "h",
+     "t": "2) A liability: a present obligation, not a future intention"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Present obligation: it arose from a past event and can only be avoided by an economic sacrifice.",
+      "It may be contractual, legal or constructive (arising from a practice the customer has come to expect).",
+      "An intention to buy in future is not a liability because no past event created it."
+     ]
+    },
+    {
+     "type": "h",
+     "t": "3) Equity: the residual, not a standalone item"
+    },
+    {
+     "type": "p",
+     "t": "Equity is measured as the difference and never measured directly, which is why any error in an asset or liability lands in it automatically. It is split into capital, reserves and retained earnings because each carries different distribution restrictions."
+    },
+    {
+     "type": "h",
+     "t": "4) Income and expenses: changes in benefits"
+    },
+    {
+     "type": "p",
+     "t": "Income covers revenue and gains, while expenses cover operating expenses and losses. The dividing test is that the change does not arise from a transaction with owners: a dividend is not an expense and issuing shares is not revenue."
+    },
+    {
+     "type": "h",
+     "t": "5) Recognition versus disclosure"
+    },
+    {
+     "type": "p",
+     "t": "Where the definition applies but measurement is not reliable, the item is disclosed rather than recognised. A clear case: a contingent liability whose amount cannot be reasonably estimated is disclosed, while a probable and estimable one is recorded."
+    },
+    {
+     "type": "note",
+     "t": "A fast test for any item: what is its definition, what is its evidence, and when did it arise? If the three cannot be answered clearly, the item is not yet understood and any entry for it is a guess."
+    }
+   ]
+  },
+  {
+   "h_ar": "قياس كل عنصر بالأرقام",
+   "h_en": "Measuring each element with numbers",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القياس هو تحويل التعريف إلى رقم. ولكل بند أساس قياس مقبول، والاختيار بينها ليس حرية شخصية بل قاعدة يحددها المعيار المطبق على البند."
+    },
+    {
+     "type": "calc",
+     "title": "الإهلاك بالقسط الثابت",
+     "lines": [
+      [
+       "التكلفة",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "القيمة المتبقية المقدرة",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "العمر الإنتاجي",
+       "٥ سنوات"
+      ],
+      [
+       "القسط السنوي = (٣٠٠٬٠٠٠ − ٣٠٬٠٠٠) ÷ ٥",
+       "٥٤٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الإهلاك المتناقص بمعدل ٤٠٪ على القيمة الدفترية",
+     "lines": [
+      [
+       "السنة الأولى = ٣٠٠٬٠٠٠ × ٤٠٪",
+       "١٢٠٬٠٠٠"
+      ],
+      [
+       "السنة الثانية = ١٨٠٬٠٠٠ × ٤٠٪",
+       "٧٢٬٠٠٠"
+      ],
+      [
+       "السنة الثالثة = ١٠٨٬٠٠٠ × ٤٠٪",
+       "٤٣٬٢٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أساس القياس الشائع لكل عنصر",
+     "head": [
+      "العنصر",
+      "أساس القياس",
+      "متى يُستخدم"
+     ],
+     "rows": [
+      [
+       "المخزون",
+       "الأقل بين التكلفة وصافي القيمة القابلة للتحقق",
+       "دائمًا عند إعداد القوائم"
+      ],
+      [
+       "الأصول الثابتة",
+       "التكلفة ناقص مجمع الإهلاك",
+       "النموذج الأساسي"
+      ],
+      [
+       "الأصول الثابتة (بديل)",
+       "قيمة إعادة التقييم ناقص الإهلاك",
+       "إذا سُمح بالنموذج البديل وطُبق بانتظام"
+      ],
+      [
+       "المدينون",
+       "صافي القيمة القابلة للتحصيل",
+       "بعد خصم المخصص"
+      ],
+      [
+       "الالتزامات",
+       "المبلغ المطلوب تسويته",
+       "التكلفة المطفأة للقروض"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مخصص المدينين المشكوك فيها (تقدير)",
+     "lines": [
+      [
+       "أرصدة متأخرة أكثر من ١٨٠ يومًا",
+       "٤٠٬٠٠٠"
+      ],
+      [
+       "نسبة الخسارة المقدرة على هذه الفئة",
+       "٥٠٪"
+      ],
+      [
+       "المخصص المطلوب",
+       "٢٠٬٠٠٠"
+      ],
+      [
+       "صافي المدينين بعد المخصص (من إجمالي ٢٠٠٬٠٠٠)",
+       "١٨٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القاعدة في كل قياس: اكتب الأساس أولًا، ثم الرقم. الرقم بلا أساس مكتوب لا يمكن مراجعته ولا الدفاع عنه أمام مدقق أو مصلحة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Measurement turns a definition into a figure. Each item has an acceptable measurement basis, and choosing among them is not personal freedom but a rule set by the standard that governs the item."
+    },
+    {
+     "type": "calc",
+     "title": "Straight-line depreciation",
+     "lines": [
+      [
+       "Cost",
+       "300,000"
+      ],
+      [
+       "Estimated residual value",
+       "30,000"
+      ],
+      [
+       "Useful life",
+       "5 years"
+      ],
+      [
+       "Annual charge = (300,000 - 30,000) / 5",
+       "54,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Reducing balance at 40% of carrying amount",
+     "lines": [
+      [
+       "Year 1 = 300,000 x 40%",
+       "120,000"
+      ],
+      [
+       "Year 2 = 180,000 x 40%",
+       "72,000"
+      ],
+      [
+       "Year 3 = 108,000 x 40%",
+       "43,200"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Common measurement basis by element",
+     "head": [
+      "Item",
+      "Basis",
+      "When used"
+     ],
+     "rows": [
+      [
+       "Inventory",
+       "Lower of cost and net realisable value",
+       "Always in the statements"
+      ],
+      [
+       "Property and equipment",
+       "Cost less accumulated depreciation",
+       "The cost model"
+      ],
+      [
+       "Property and equipment (alternative)",
+       "Revalued amount less depreciation",
+       "Where the alternative model is permitted and applied consistently"
+      ],
+      [
+       "Receivables",
+       "Net collectible amount",
+       "After deducting the allowance"
+      ],
+      [
+       "Liabilities",
+       "The amount required to settle",
+       "Amortised cost for borrowings"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Allowance for doubtful receivables (estimate)",
+     "lines": [
+      [
+       "Balances over 180 days",
+       "40,000"
+      ],
+      [
+       "Estimated loss rate for that band",
+       "50%"
+      ],
+      [
+       "Required allowance",
+       "20,000"
+      ],
+      [
+       "Net receivables after allowance (from 200,000 gross)",
+       "180,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule in every measurement: write the basis first, then the figure. A figure without a written basis cannot be reviewed or defended before an auditor or a tax authority."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and laws",
+   "ar": [
+    {
+     "type": "p",
+     "t": "هذه هي المعادلات التي تُبنى عليها القوائم وتُستخدم في الامتحان وفي العمل. احفظها بمعناها لا بشكلها: كل معادلة تعبّر عن علاقة اقتصادية، ومن يفهم العلاقة يستطيع إعادة بناء المعادلة إذا نسيها."
+    },
+    {
+     "type": "calc",
+     "title": "المعادلة المحاسبية",
+     "lines": [
+      [
+       "الأصول = الالتزامات + حقوق الملكية",
+       "الأساس"
+      ],
+      [
+       "حقوق الملكية = الأصول − الالتزامات",
+       "المتبقي"
+      ],
+      [
+       "الأصول المتداولة = نقد + مخزون + مدينون + مصروفات مقدمة",
+       "التفصيل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "النتيجة وحقوق الملكية",
+     "lines": [
+      [
+       "صافي الربح = الإيرادات − المصروفات",
+       "النتيجة"
+      ],
+      [
+       "الأرباح المحتجزة آخر الفترة = الافتتاحية + صافي الربح − التوزيعات",
+       "الحركة"
+      ],
+      [
+       "حقوق الملكية آخر الفترة = الافتتاحية + رأس مال جديد + صافي الربح − التوزيعات",
+       "الحركة الكاملة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الإهلاك",
+     "lines": [
+      [
+       "قسط ثابت = (التكلفة − القيمة المتبقية) ÷ العمر الإنتاجي",
+       "الأكثر استخدامًا"
+      ],
+      [
+       "قسط متناقص = القيمة الدفترية الافتتاحية × المعدل",
+       "يُنقص العبء مع الوقت"
+      ],
+      [
+       "قسط الإنتاج = (التكلفة − المتبقي) × (إنتاج الفترة ÷ الإنتاج الكلي)",
+       "بحسب الاستخدام"
+      ],
+      [
+       "صافي القيمة الدفترية = التكلفة − مجمع الإهلاك",
+       "العرض في القوائم"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التدفق النقدي التشغيلي (الطريقة غير المباشرة)",
+     "lines": [
+      [
+       "صافي الربح + الإهلاك",
+       "نقطة البداية"
+      ],
+      [
+       "− الزيادة في المدينين (أو + النقص)",
+       "رأس مال عامل"
+      ],
+      [
+       "− الزيادة في المخزون (أو + النقص)",
+       "رأس مال عامل"
+      ],
+      [
+       "+ الزيادة في الدائنين (أو − النقص)",
+       "رأس مال عامل"
+      ],
+      [
+       "= التدفق النقدي من أنشطة التشغيل",
+       "النتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "نسب تُقرأ بها القوائم",
+     "lines": [
+      [
+       "هامش الربح الإجمالي = (الإيراد − تكلفة المبيعات) ÷ الإيراد",
+       "ربحية"
+      ],
+      [
+       "هامش الربح التشغيلي = الربح التشغيلي ÷ الإيراد",
+       "ربحية تشغيلية"
+      ],
+      [
+       "نسبة التداول = الأصول المتداولة ÷ الالتزامات المتداولة",
+       "سيولة"
+      ],
+      [
+       "نسبة النقد = النقد ÷ الالتزامات المتداولة",
+       "سيولة فورية"
+      ],
+      [
+       "الرفع = إجمالي الالتزامات ÷ إجمالي الأصول",
+       "هيكل التمويل"
+      ],
+      [
+       "العائد على الأصول = صافي الربح ÷ متوسط الأصول",
+       "كفاءة"
+      ],
+      [
+       "العائد على حقوق الملكية = صافي الربح ÷ متوسط حقوق الملكية",
+       "عائد المالك"
+      ],
+      [
+       "دوران المخزون = تكلفة المبيعات ÷ متوسط المخزون",
+       "نشاط"
+      ],
+      [
+       "مدة التحصيل = (متوسط المدينين ÷ الإيراد) × ٣٦٥",
+       "نشاط"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "في الامتحان تُكتب المعادلة قبل الأرقام. من يبدأ بالأرقام يخطئ في اختيار البسط والمقام، ومن يبدأ بالمعادلة يعرف ماذا يقسم على ماذا قبل أن يمسك الآلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "These are the relationships the statements are built on and that the exam and the workplace use. Learn them by meaning rather than shape: each formula expresses an economic relation, and someone who understands the relation can rebuild the formula after forgetting it."
+    },
+    {
+     "type": "calc",
+     "title": "The accounting equation",
+     "lines": [
+      [
+       "Assets = liabilities + equity",
+       "The foundation"
+      ],
+      [
+       "Equity = assets - liabilities",
+       "The residual"
+      ],
+      [
+       "Current assets = cash + inventory + receivables + prepayments",
+       "The detail"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Result and equity",
+     "lines": [
+      [
+       "Profit = income - expenses",
+       "The result"
+      ],
+      [
+       "Closing retained earnings = opening + profit - distributions",
+       "The movement"
+      ],
+      [
+       "Closing equity = opening + new capital + profit - distributions",
+       "The full movement"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Depreciation",
+     "lines": [
+      [
+       "Straight line = (cost - residual value) / useful life",
+       "Most used"
+      ],
+      [
+       "Reducing balance = opening carrying amount x rate",
+       "Falls over time"
+      ],
+      [
+       "Units of production = (cost - residual) x (period output / total output)",
+       "By use"
+      ],
+      [
+       "Carrying amount = cost - accumulated depreciation",
+       "Presentation"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Operating cash flow (indirect method)",
+     "lines": [
+      [
+       "Profit + depreciation",
+       "Starting point"
+      ],
+      [
+       "- Increase in receivables (or + decrease)",
+       "Working capital"
+      ],
+      [
+       "- Increase in inventory (or + decrease)",
+       "Working capital"
+      ],
+      [
+       "+ Increase in payables (or - decrease)",
+       "Working capital"
+      ],
+      [
+       "= Cash flow from operating activities",
+       "The result"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Ratios for reading the statements",
+     "lines": [
+      [
+       "Gross margin = (revenue - cost of sales) / revenue",
+       "Profitability"
+      ],
+      [
+       "Operating margin = operating profit / revenue",
+       "Operating profitability"
+      ],
+      [
+       "Current ratio = current assets / current liabilities",
+       "Liquidity"
+      ],
+      [
+       "Cash ratio = cash / current liabilities",
+       "Immediate liquidity"
+      ],
+      [
+       "Leverage = total liabilities / total assets",
+       "Financing structure"
+      ],
+      [
+       "Return on assets = profit / average assets",
+       "Efficiency"
+      ],
+      [
+       "Return on equity = profit / average equity",
+       "Owner return"
+      ],
+      [
+       "Inventory turnover = cost of sales / average inventory",
+       "Activity"
+      ],
+      [
+       "Collection period = (average receivables / revenue) x 365",
+       "Activity"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "In an exam, write the formula before the numbers. Starting with numbers gets the numerator and denominator wrong, while starting with the formula tells you what divides by what before you touch the calculator."
+    }
+   ]
+  },
+  {
+   "h_ar": "من الرقم إلى القرار: قراءة تحليلية بالقوائم",
+   "h_en": "From figure to decision: an analytical reading",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القوائم لا تُقرأ بندًا بندًا فقط، بل تُقرأ علاقات. الرقم المنفرد لا يقول شيئًا؛ الذي يقول هو نسبته إلى رقم آخر، واتجاهه عبر السنوات، ومقارنته بمعيار القطاع."
+    },
+    {
+     "type": "table",
+     "title": "أرقام السنة الماضية والحالية",
+     "head": [
+      "البند",
+      "السنة السابقة",
+      "السنة الحالية"
+     ],
+     "rows": [
+      [
+       "الإيراد",
+       "١٬٠٠٠٬٠٠٠",
+       "١٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "تكلفة المبيعات",
+       "٦٠٠٬٠٠٠",
+       "٧٨٠٬٠٠٠"
+      ],
+      [
+       "صافي الربح",
+       "٩٠٬٠٠٠",
+       "٩٦٬٠٠٠"
+      ],
+      [
+       "المدينون",
+       "٢٠٠٬٠٠٠",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "المخزون",
+       "١٨٠٬٠٠٠",
+       "٢٤٠٬٠٠٠"
+      ],
+      [
+       "حقوق الملكية",
+       "٤٠٠٬٠٠٠",
+       "٤٩٦٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "القراءة بالأرقام",
+     "lines": [
+      [
+       "هامش الربح الإجمالي السابق = (١٬٠٠٠٬٠٠٠ − ٦٠٠٬٠٠٠) ÷ ١٬٠٠٠٬٠٠٠",
+       "٤٠٪"
+      ],
+      [
+       "هامش الربح الإجمالي الحالي = (١٬٢٠٠٬٠٠٠ − ٧٨٠٬٠٠٠) ÷ ١٬٢٠٠٬٠٠٠",
+       "٣٥٪"
+      ],
+      [
+       "العائد على حقوق الملكية الحالي = ٩٦٬٠٠٠ ÷ ٤٩٦٬٠٠٠",
+       "١٩٫٤٪"
+      ],
+      [
+       "نمو المدينين مقابل نمو الإيراد",
+       "٥٠٪ مقابل ٢٠٪"
+      ],
+      [
+       "نمو المخزون مقابل نمو الإيراد",
+       "٣٣٪ مقابل ٢٠٪"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الإيراد نما ٢٠٪ والربح ٦٫٧٪ فقط، والهامش الإجمالي انخفض ٥ نقاط: إما ارتفاع تكلفة أو خصومات بيع.",
+      "المدينون نما ٥٠٪ أسرع من الإيراد: تحصيل أبطأ أو بيع بالأجل بشروط أضعف.",
+      "المخزون نما ٣٣٪ أسرع من الإيراد: احتمال بطء دوران أو تقادم.",
+      "الأرقام لا تُثبت السبب، لكنها تحدد أين يُسأل. وهذا هو عمل التحليل: تحويل الأرقام إلى أسئلة محددة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة التحليل: لا تقل «الرقم مرتفع»، بل قل «مرتفع بنسبة كذا مقارنة بكذا، وهذا يستدعي التحقق من كذا». الجملة الثانية تُنتج عملًا، والأولى تُنتج انطباعًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Statements are not read line by line only; they are read through relationships. A figure alone says nothing. What speaks is its ratio to another figure, its direction across years, and its comparison with the sector benchmark."
+    },
+    {
+     "type": "table",
+     "title": "Last year and current year",
+     "head": [
+      "Item",
+      "Prior year",
+      "Current year"
+     ],
+     "rows": [
+      [
+       "Revenue",
+       "1,000,000",
+       "1,200,000"
+      ],
+      [
+       "Cost of sales",
+       "600,000",
+       "780,000"
+      ],
+      [
+       "Profit",
+       "90,000",
+       "96,000"
+      ],
+      [
+       "Receivables",
+       "200,000",
+       "300,000"
+      ],
+      [
+       "Inventory",
+       "180,000",
+       "240,000"
+      ],
+      [
+       "Equity",
+       "400,000",
+       "496,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The reading in numbers",
+     "lines": [
+      [
+       "Prior gross margin = (1,000,000 - 600,000) / 1,000,000",
+       "40%"
+      ],
+      [
+       "Current gross margin = (1,200,000 - 780,000) / 1,200,000",
+       "35%"
+      ],
+      [
+       "Current return on equity = 96,000 / 496,000",
+       "19.4%"
+      ],
+      [
+       "Receivables growth against revenue growth",
+       "50% against 20%"
+      ],
+      [
+       "Inventory growth against revenue growth",
+       "33% against 20%"
+      ]
+     ]
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Revenue grew 20% while profit grew only 6.7%, and gross margin fell 5 points: either input cost rose or selling discounts deepened.",
+      "Receivables grew 50%, faster than revenue: slower collection or weaker credit terms.",
+      "Inventory grew 33%, faster than revenue: possible slow turnover or obsolescence.",
+      "The figures do not prove the cause, but they mark where to ask. That is the work of analysis: turning numbers into specific questions."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The analysis rule: do not say \"the figure is high\"; say \"it is high by this much relative to that, which requires checking this\". The second sentence produces work, the first produces an impression."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "القوائم أربع، وكل واحدة تجيب سؤالًا مختلفًا، واتساقها معًا هو دليل الجودة.",
+      "الملاءمة والتمثيل الصادق خاصيتان أساسيتان، والباقي معززات.",
+      "الاعتراف بأساس الاستحقاق يسبق القياس، والتسويات هي التي تُنضج الأرقام.",
+      "الإهلاك توزيع تكلفة لا تجميع نقد.",
+      "الربح والتدفق النقدي يفترقان بحركات رأس المال العامل والإهلاك، والجسر بينهما هو التحليل الحقيقي.",
+      "أي تفصيل رسمي عن امتحانات الجمعية ورسومها ومواعيدها يُراجع من موقعها الرسمي esaa.org.eg."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "There are four statements, each answering a different question, and their consistency with one another is the evidence of quality.",
+      "Relevance and faithful representation are fundamental; the rest enhance.",
+      "Recognition on the accrual basis comes before measurement, and adjustments are what mature the figures.",
+      "Depreciation allocates cost; it does not accumulate cash.",
+      "Profit and operating cash flow diverge through working capital movements and depreciation, and the bridge between them is the real analysis.",
+      "Any official detail about the association's exams, fees or dates is checked on its official website esaa.org.eg."
+     ]
+    }
+   ]
   }
+ ],
+ "ar": {
+  "title": "المحاسبة المالية: القوائم والإطار",
+  "sub": "من أين تبدأ القوائم، وما الذي يجعل الرقم صحيحًا: الإطار، والاستحقاق، والتسويات.",
+  "tree": [
+   {
+    "t": "الإطار المفاهيمي",
+    "kids": [
+     {
+      "t": "الغرض",
+      "kids": [
+       "مستثمرون",
+       "مقرضون",
+       "دائنون آخرون"
+      ]
+     },
+     {
+      "t": "الخصائص",
+      "kids": [
+       "الملاءمة",
+       "التمثيل الصادق",
+       "المعززات"
+      ]
+     },
+     {
+      "t": "العناصر",
+      "kids": [
+       "أصل",
+       "التزام",
+       "حقوق ملكية",
+       "دخل ومصروف"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "القوائم الأربع",
+    "kids": [
+     {
+      "t": "المركز المالي",
+      "kids": [
+       "متداول",
+       "غير متداول"
+      ]
+     },
+     {
+      "t": "الأرباح",
+      "kids": [
+       "إيراد",
+       "مصروف",
+       "نتيجة النشاط"
+      ]
+     },
+     {
+      "t": "حقوق الملكية",
+      "kids": [
+       "رأس المال",
+       "الاحتياطيات",
+       "المحتجزة"
+      ]
+     },
+     {
+      "t": "التدفقات النقدية",
+      "kids": [
+       "تشغيل",
+       "استثمار",
+       "تمويل"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "القياس والاعتراف",
+    "kids": [
+     {
+      "t": "الاستحقاق",
+      "kids": [
+       "مستحق",
+       "مقدم",
+       "إهلاك",
+       "مخصص"
+      ]
+     },
+     {
+      "t": "الأساس",
+      "kids": [
+       "تكلفة تاريخية",
+       "قيمة عادلة"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "التحليل",
+    "kids": [
+     {
+      "t": "الربح مقابل النقد",
+      "kids": [
+       "رأس المال العامل",
+       "الإهلاك"
+      ]
+     },
+     {
+      "t": "جودة الأرباح",
+      "kids": [
+       "الاستحقاقات",
+       "التقديرات"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أصول ٧٤٠٬٠٠٠ والتزامات ٣٤٠٬٠٠٠. حقوق الملكية:",
+    "opts": [
+     "٣٤٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "٤٩٠٬٠٠٠",
+     "٧٤٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "حقوق الملكية هي المتبقي: ٧٤٠٬٠٠٠ − ٣٤٠٬٠٠٠ = ٤٠٠٬٠٠٠. الخيار ٣٤٠٬٠٠٠ هو الالتزامات نفسها، و٤٩٠٬٠٠٠ هي حقوق الملكية بعد ربح السنة."
+   },
+   {
+    "q": "مصروف استُهلك في الفترة ولم يُدفع. القيد الصحيح:",
+    "opts": [
+     "مصروف مقابل نقد",
+     "مصروف مقابل التزام مستحق",
+     "أصل مقابل التزام",
+     "لا قيد حتى الدفع"
+    ],
+    "a": 1,
+    "why": "أساس الاستحقاق يعترف بالمصروف عند نشوء الالتزام، فيظهر المصروف في النتيجة والالتزام في المركز المالي حتى السداد."
+   },
+   {
+    "q": "إيراد قُبض مقدمًا قبل أداء الخدمة يُعرض كـ:",
+    "opts": [
+     "إيراد في قائمة الدخل",
+     "التزام في المركز المالي",
+     "أصل غير متداول",
+     "توزيع على المالكين"
+    ],
+    "a": 1,
+    "why": "الخدمة لم تُؤدَّ بعد، فالواجب قائم ويُعرض التزامًا ثم يُعترف به إيرادًا عند الأداء."
+   },
+   {
+    "q": "شراء أصل ثابت نقدًا:",
+    "opts": [
+     "يزيد حقوق الملكية",
+     "ينقص حقوق الملكية",
+     "لا أثر على حقوق الملكية",
+     "يزيد الإيراد"
+    ],
+    "a": 2,
+    "why": "أصل ينقص وأصل آخر يزيد بالتكلفة، فالمعادلة تبقى وحقوق الملكية لا تتغير؛ الحركة تدفق استثماري فقط."
+   },
+   {
+    "q": "الإهلاك في المحاسبة هو:",
+    "opts": [
+     "تجميع نقد للاستبدال",
+     "توزيع تكلفة الأصل على عمره",
+     "تخفيض قيمة سوقية سنوي",
+     "مصروف يُدفع نقدًا"
+    ],
+    "a": 1,
+    "why": "الإهلاك توزيع منهجي للتكلفة، ولا يُنشئ نقدًا؛ ولهذا يُضاف مرة واحدة عند بناء التدفق التشغيلي."
+   },
+   {
+    "q": "تحصيل ٥٥٠٬٠٠٠ من مدينين رصيدهم الافتتاحي ٢٠٠٬٠٠٠ ومبيعات آجلة ٦٠٠٬٠٠٠. رصيد المدينين آخر الفترة:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "١٥٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٢٠٠٬٠٠٠ + ٦٠٠٬٠٠٠ − ٥٥٠٬٠٠٠ = ٢٥٠٬٠٠٠، والتحصيل حركة أصل مقابل أصل لا إيراد جديد."
+   },
+   {
+    "q": "مخزون أول ١٨٠٬٠٠٠ ومشتريات ٣٤٠٬٠٠٠ وتكلفة مبيعات ٣٦٠٬٠٠٠. مخزون آخر الفترة:",
+    "opts": [
+     "١٦٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٣٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٨٠٬٠٠٠ + ٣٤٠٬٠٠٠ − ٣٦٠٬٠٠٠ = ١٦٠٬٠٠٠، وهو نقص مخزون يزيد التدفق التشغيلي."
+   },
+   {
+    "q": "الخاصيتان الأساسيتان للمعلومات المالية المفيدة:",
+    "opts": [
+     "القابلية للمقارنة والفهم",
+     "الملاءمة والتمثيل الصادق",
+     "التوقيت والقابلية للتحقق",
+     "الثبات والحيطة"
+    ],
+    "a": 1,
+    "why": "الملاءمة والتمثيل الصادق هما الأساسيتان، والباقي معززات لا تعوّض غياب أي منهما."
+   },
+   {
+    "q": "زيادة رأس المال بتحصيل نقدي تُصنف في قائمة التدفقات كـ:",
+    "opts": [
+     "تشغيل",
+     "استثمار",
+     "تمويل",
+     "لا تظهر"
+    ],
+    "a": 2,
+    "why": "إصدار رأس المال حركة مع المالكين تُعرض ضمن أنشطة التمويل، ولا تدخل في قائمة الدخل."
+   },
+   {
+    "q": "ربح ٩٠٬٠٠٠ وإهلاك ٣٠٬٠٠٠ وزيادة مدينين ٥٠٬٠٠٠ وزيادة دائنين ٤٠٬٠٠٠ ونقص مخزون ٢٠٬٠٠٠. التدفق التشغيلي:",
+    "opts": [
+     "٩٠٬٠٠٠",
+     "١٣٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "١١٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٩٠٬٠٠٠ + ٣٠٬٠٠٠ − ٥٠٬٠٠٠ + ٤٠٬٠٠٠ + ٢٠٬٠٠٠ = ١٣٠٬٠٠٠؛ زيادة المدينين تستهلك نقدًا فتُخصم."
+   },
+   {
+    "q": "أي قائمة تربط صافي الربح بحقوق الملكية في المركز المالي؟",
+    "opts": [
+     "قائمة التدفقات النقدية",
+     "قائمة التغيرات في حقوق الملكية",
+     "الإيضاحات",
+     "قائمة المركز المالي وحدها"
+    ],
+    "a": 1,
+    "why": "قائمة التغيرات في حقوق الملكية هي الجسر بين ربح الفترة وأرصدة حقوق الملكية الافتتاحية والختامية."
+   },
+   {
+    "q": "مصروف تأمين مدفوع عن السنة القادمة يُعرض كـ:",
+    "opts": [
+     "مصروف مؤجل ضمن الأصول",
+     "التزام",
+     "توزيع",
+     "إيراد مؤجل"
+    ],
+    "a": 0,
+    "why": "المنفعة لم تُستهلك بعد، فيُعرض أصلًا (مصروف مدفوع مقدمًا) ويُستهلك في الفترة التي يخدمها."
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial accounting: statements and framework",
+  "sub": "Where the statements start, and what makes a figure correct: the framework, accrual and adjustments.",
+  "tree": [
+   {
+    "t": "Conceptual framework",
+    "kids": [
+     {
+      "t": "Purpose",
+      "kids": [
+       "Investors",
+       "Lenders",
+       "Other creditors"
+      ]
+     },
+     {
+      "t": "Qualities",
+      "kids": [
+       "Relevance",
+       "Faithful representation",
+       "Enhancing"
+      ]
+     },
+     {
+      "t": "Elements",
+      "kids": [
+       "Asset",
+       "Liability",
+       "Equity",
+       "Income and expense"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Four statements",
+    "kids": [
+     {
+      "t": "Position",
+      "kids": [
+       "Current",
+       "Non-current"
+      ]
+     },
+     {
+      "t": "Profit or loss",
+      "kids": [
+       "Revenue",
+       "Expenses",
+       "Operating result"
+      ]
+     },
+     {
+      "t": "Changes in equity",
+      "kids": [
+       "Capital",
+       "Reserves",
+       "Retained"
+      ]
+     },
+     {
+      "t": "Cash flows",
+      "kids": [
+       "Operating",
+       "Investing",
+       "Financing"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Recognition and measurement",
+    "kids": [
+     {
+      "t": "Accrual",
+      "kids": [
+       "Accrued",
+       "Prepaid",
+       "Depreciation",
+       "Provisions"
+      ]
+     },
+     {
+      "t": "Basis",
+      "kids": [
+       "Historical cost",
+       "Fair value"
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Analysis",
+    "kids": [
+     {
+      "t": "Profit versus cash",
+      "kids": [
+       "Working capital",
+       "Depreciation"
+      ]
+     },
+     {
+      "t": "Earnings quality",
+      "kids": [
+       "Accruals",
+       "Estimates"
+      ]
+     }
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Assets are 740,000 and liabilities 340,000. Equity is:",
+    "opts": [
+     "340,000",
+     "400,000",
+     "490,000",
+     "740,000"
+    ],
+    "a": 1,
+    "why": "Equity is the residual: 740,000 - 340,000 = 400,000. The 340,000 option is the liabilities themselves, and 490,000 is equity after the year's profit."
+   },
+   {
+    "q": "An expense was consumed during the period but not yet paid. The correct entry is:",
+    "opts": [
+     "Expense against cash",
+     "Expense against an accrued liability",
+     "Asset against liability",
+     "No entry until payment"
+    ],
+    "a": 1,
+    "why": "The accrual basis recognises the expense when the obligation arises, so it appears in the result and the liability appears in the position statement until settlement."
+   },
+   {
+    "q": "Income received in advance of performing the service is presented as:",
+    "opts": [
+     "Income in profit or loss",
+     "A liability in the position statement",
+     "A non-current asset",
+     "A distribution to owners"
+    ],
+    "a": 1,
+    "why": "The service has not been performed, so an obligation exists; it is presented as a liability and recognised as income when performed."
+   },
+   {
+    "q": "Buying equipment for cash:",
+    "opts": [
+     "Increases equity",
+     "Decreases equity",
+     "Has no effect on equity",
+     "Increases revenue"
+    ],
+    "a": 2,
+    "why": "One asset falls and another rises by the same cost, so the equation holds and equity is unchanged; the movement is an investing cash flow only."
+   },
+   {
+    "q": "Depreciation in accounting is:",
+    "opts": [
+     "A cash fund for replacement",
+     "Allocation of the asset's cost over its life",
+     "An annual market value write-down",
+     "An expense paid in cash"
+    ],
+    "a": 1,
+    "why": "Depreciation is systematic allocation of cost and creates no cash, which is why it is added back once when building operating cash flow."
+   },
+   {
+    "q": "Collections of 550,000 against opening receivables of 200,000 and credit sales of 600,000. Closing receivables are:",
+    "opts": [
+     "200,000",
+     "250,000",
+     "300,000",
+     "150,000"
+    ],
+    "a": 1,
+    "why": "200,000 + 600,000 - 550,000 = 250,000, and the collection is one asset replacing another rather than new income."
+   },
+   {
+    "q": "Opening inventory 180,000, purchases 340,000, cost of sales 360,000. Closing inventory is:",
+    "opts": [
+     "160,000",
+     "180,000",
+     "200,000",
+     "340,000"
+    ],
+    "a": 0,
+    "why": "180,000 + 340,000 - 360,000 = 160,000, and that inventory decrease increases operating cash flow."
+   },
+   {
+    "q": "The two fundamental qualities of useful financial information are:",
+    "opts": [
+     "Comparability and understandability",
+     "Relevance and faithful representation",
+     "Timeliness and verifiability",
+     "Consistency and prudence"
+    ],
+    "a": 1,
+    "why": "Relevance and faithful representation are fundamental; the others enhance information and cannot compensate for the absence of either."
+   },
+   {
+    "q": "Raising share capital for cash is classified in the cash flow statement as:",
+    "opts": [
+     "Operating",
+     "Investing",
+     "Financing",
+     "Not shown"
+    ],
+    "a": 2,
+    "why": "Issuing capital is a transaction with owners, presented within financing activities, and it never enters profit or loss."
+   },
+   {
+    "q": "Profit 90,000, depreciation 30,000, receivables up 50,000, payables up 40,000, inventory down 20,000. Operating cash flow is:",
+    "opts": [
+     "90,000",
+     "130,000",
+     "50,000",
+     "110,000"
+    ],
+    "a": 1,
+    "why": "90,000 + 30,000 - 50,000 + 40,000 + 20,000 = 130,000; a receivables increase consumes cash and is deducted."
+   },
+   {
+    "q": "Which statement links profit for the period to equity in the position statement?",
+    "opts": [
+     "Statement of cash flows",
+     "Statement of changes in equity",
+     "The notes",
+     "The position statement alone"
+    ],
+    "a": 1,
+    "why": "The statement of changes in equity is the bridge between the period's profit and the opening and closing equity balances."
+   },
+   {
+    "q": "Insurance paid for next year is presented as:",
+    "opts": [
+     "A deferred expense within assets",
+     "A liability",
+     "A distribution",
+     "Deferred income"
+    ],
+    "a": 0,
+    "why": "The benefit is unconsumed, so it is an asset (prepaid expense) and is consumed in the period it serves."
+   }
+  ]
+ }
 }

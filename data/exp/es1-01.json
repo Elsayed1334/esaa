@@ -1,0 +1,58 @@
+{
+ "sections": [
+  {
+   "h_ar": "الإطار بندًا بندًا: تعريف كل عنصر وشرط الاعتراف به",
+   "h_en": "The framework item by item: defining and recognising each element",
+   "ar": [
+    {"type": "p", "t": "الاعتراف ليس قرارًا إداريًا، بل اختبار لثلاثة شروط مجتمعة: أن يوجد للبند تعريف ينطبق عليه، وأن يكون القياس موثوقًا، وأن تكون المعلومة جوهرية. إذا سقط شرط واحد لم يُعترف بالبند في القوائم، ويُفصح عنه في الإيضاحات إن كان مهمًا."},
+    {"type": "h", "t": "١) الأصل: ثلاثة شروط لا يكفي أحدها"},
+    {"type": "ul", "items": ["السيطرة: القدرة على توجيه المنافع والمنع من انتفاع الغير بها، وليست الملكية القانونية شرطًا إذا وُجدت السيطرة الفعلية.", "حدث سابق: المنفعة ناتجة عن معاملة أو تطوير تم بالفعل، لا عن نية مستقبلية.", "منفعة اقتصادية مستقبلية: تدفق نقدي أو توفير تكلفة أو خدمة إنتاجية متوقعة."]},
+    {"type": "p", "t": "مثال تطبيقي: مصروف تدريب دُفع مقدمًا لمنفعة سنوات قادمة قد يكون أصلًا إذا كانت المنفعة متوقعة ومقاسة؛ ومصروف صيانة دوري لا يُنشئ أصلًا لأنه لا يضيف منفعة مستقبلية، بل يحافظ على منفعة قائمة."},
+    {"type": "h", "t": "٢) الالتزام: واجب حالي لا نية مستقبلية"},
+    {"type": "ul", "items": ["واجب حالي: نشأ بحدث ماضٍ ولا يمكن تجنبه إلا بتضحية اقتصادية.", "قد يكون تعاقديًا أو قانونيًا أو ضمنيًا (التزام ناشئ عن ممارسة اعتادها العميل وتوقعها منه).", "النية على الشراء في المستقبل ليست التزامًا، لأنها لا تنشأ عن حدث ماضٍ."]},
+    {"type": "h", "t": "٣) حقوق الملكية: المتبقي لا البند المستقل"},
+    {"type": "p", "t": "حقوق الملكية تُقاس بالفرق، ولا تُقاس مباشرة. ولهذا فإن أي خطأ في أصل أو التزام يظهر فيها تلقائيًا. وتُفصل إلى رأس مال واحتياطيات وأرباح محتجزة لأن كل بند له قيود توزيع مختلفة."},
+    {"type": "h", "t": "٤) الدخل والمصروف: التغير في المنافع"},
+    {"type": "p", "t": "الدخل يشمل الإيراد والأرباح، والمصروف يشمل المصروفات التشغيلية والخسائر. والمعيار الفاصل أن التغير لا يعود إلى معاملة مع المالكين: توزيع الأرباح ليس مصروفًا، وإصدار أسهم ليس إيرادًا."},
+    {"type": "h", "t": "٥) الاعتراف مقابل الإفصاح"},
+    {"type": "p", "t": "إذا انطبق التعريف ولم يكن القياس موثوقًا، يُفصح عن البند دون الاعتراف به. مثال واضح: الالتزام المحتمل الذي لا يمكن تقدير مبلغه بدرجة معقولة يُفصح عنه ولا يُسجل، بينما الالتزام المؤكد المُقدَّر يُسجل."},
+    {"type": "note", "t": "اختبار سريع لأي بند: ما تعريفه؟ ما دليله؟ ما تاريخ نشوئه؟ إن لم تُجب على الثلاثة بوضوح، فالبند لم يُفهم بعد، وأي قيد له سيكون تخمينًا."}
+   ],
+   "en": [
+    {"type": "p", "t": "Recognition is not an administrative decision but a test of three conditions together: an applicable definition, reliable measurement, and materiality. If one fails, the item is not recognised in the statements and is disclosed in the notes where it matters."},
+    {"type": "h", "t": "1) An asset: three conditions, none sufficient alone"},
+    {"type": "ul", "items": ["Control: the ability to direct the benefits and deny others access, and legal ownership is not required where effective control exists.", "Past event: the benefit results from a transaction or development already carried out, not from a future intention.", "Future economic benefit: an expected cash inflow, cost saving or productive service."]},
+    {"type": "p", "t": "Applied: training paid in advance for future years can be an asset where the benefit is expected and measurable, while routine maintenance creates no asset because it preserves an existing benefit rather than adding a future one."},
+    {"type": "h", "t": "2) A liability: a present obligation, not a future intention"},
+    {"type": "ul", "items": ["Present obligation: it arose from a past event and can only be avoided by an economic sacrifice.", "It may be contractual, legal or constructive (arising from a practice the customer has come to expect).", "An intention to buy in future is not a liability because no past event created it."]},
+    {"type": "h", "t": "3) Equity: the residual, not a standalone item"},
+    {"type": "p", "t": "Equity is measured as the difference and never measured directly, which is why any error in an asset or liability lands in it automatically. It is split into capital, reserves and retained earnings because each carries different distribution restrictions."},
+    {"type": "h", "t": "4) Income and expenses: changes in benefits"},
+    {"type": "p", "t": "Income covers revenue and gains, while expenses cover operating expenses and losses. The dividing test is that the change does not arise from a transaction with owners: a dividend is not an expense and issuing shares is not revenue."},
+    {"type": "h", "t": "5) Recognition versus disclosure"},
+    {"type": "p", "t": "Where the definition applies but measurement is not reliable, the item is disclosed rather than recognised. A clear case: a contingent liability whose amount cannot be reasonably estimated is disclosed, while a probable and estimable one is recorded."},
+    {"type": "note", "t": "A fast test for any item: what is its definition, what is its evidence, and when did it arise? If the three cannot be answered clearly, the item is not yet understood and any entry for it is a guess."}
+   ]
+  },
+  {
+   "h_ar": "قياس كل عنصر بالأرقام",
+   "h_en": "Measuring each element with numbers",
+   "ar": [
+    {"type": "p", "t": "القياس هو تحويل التعريف إلى رقم. ولكل بند أساس قياس مقبول، والاختيار بينها ليس حرية شخصية بل قاعدة يحددها المعيار المطبق على البند."},
+    {"type": "calc", "title": "الإهلاك بالقسط الثابت", "lines": [["التكلفة", "٣٠٠٬٠٠٠"], ["القيمة المتبقية المقدرة", "٣٠٬٠٠٠"], ["العمر الإنتاجي", "٥ سنوات"], ["القسط السنوي = (٣٠٠٬٠٠٠ − ٣٠٬٠٠٠) ÷ ٥", "٥٤٬٠٠٠"]]},
+    {"type": "calc", "title": "الإهلاك المتناقص بمعدل ٤٠٪ على القيمة الدفترية", "lines": [["السنة الأولى = ٣٠٠٬٠٠٠ × ٤٠٪", "١٢٠٬٠٠٠"], ["السنة الثانية = ١٨٠٬٠٠٠ × ٤٠٪", "٧٢٬٠٠٠"], ["السنة الثالثة = ١٠٨٬٠٠٠ × ٤٠٪", "٤٣٬٢٠٠"]]},
+    {"type": "table", "title": "أساس القياس الشائع لكل عنصر", "head": ["العنصر", "أساس القياس", "متى يُستخدم"], "rows": [["المخزون", "الأقل بين التكلفة وصافي القيمة القابلة للتحقق", "دائمًا عند إعداد القوائم"], ["الأصول الثابتة", "التكلفة ناقص مجمع الإهلاك", "النموذج الأساسي"], ["الأصول الثابتة (بديل)", "قيمة إعادة التقييم ناقص الإهلاك", "إذا سُمح بالنموذج البديل وطُبق بانتظام"], ["المدينون", "صافي القيمة القابلة للتحصيل", "بعد خصم المخصص"], ["الالتزامات", "المبلغ المطلوب تسويته", "التكلفة المطفأة للقروض"]]},
+    {"type": "calc", "title": "مخصص المدينين المشكوك فيها (تقدير)", "lines": [["أرصدة متأخرة أكثر من ١٨٠ يومًا", "٤٠٬٠٠٠"], ["نسبة الخسارة المقدرة على هذه الفئة", "٥٠٪"], ["المخصص المطلوب", "٢٠٬٠٠٠"], ["صافي المدينين بعد المخصص (من إجمالي ٢٠٠٬٠٠٠)", "١٨٠٬٠٠٠"]]},
+    {"type": "note", "t": "القاعدة في كل قياس: اكتب الأساس أولًا، ثم الرقم. الرقم بلا أساس مكتوب لا يمكن مراجعته ولا الدفاع عنه أمام مدقق أو مصلحة."}
+   ],
+   "en": [
+    {"type": "p", "t": "Measurement turns a definition into a figure. Each item has an acceptable measurement basis, and choosing among them is not personal freedom but a rule set by the standard that governs the item."},
+    {"type": "calc", "title": "Straight-line depreciation", "lines": [["Cost", "300,000"], ["Estimated residual value", "30,000"], ["Useful life", "5 years"], ["Annual charge = (300,000 - 30,000) / 5", "54,000"]]},
+    {"type": "calc", "title": "Reducing balance at 40% of carrying amount", "lines": [["Year 1 = 300,000 x 40%", "120,000"], ["Year 2 = 180,000 x 40%", "72,000"], ["Year 3 = 108,000 x 40%", "43,200"]]},
+    {"type": "table", "title": "Common measurement basis by element", "head": ["Item", "Basis", "When used"], "rows": [["Inventory", "Lower of cost and net realisable value", "Always in the statements"], ["Property and equipment", "Cost less accumulated depreciation", "The cost model"], ["Property and equipment (alternative)", "Revalued amount less depreciation", "Where the alternative model is permitted and applied consistently"], ["Receivables", "Net collectible amount", "After deducting the allowance"], ["Liabilities", "The amount required to settle", "Amortised cost for borrowings"]]},
+    {"type": "calc", "title": "Allowance for doubtful receivables (estimate)", "lines": [["Balances over 180 days", "40,000"], ["Estimated loss rate for that band", "50%"], ["Required allowance", "20,000"], ["Net receivables after allowance (from 200,000 gross)", "180,000"]]},
+    {"type": "note", "t": "The rule in every measurement: write the basis first, then the figure. A figure without a written basis cannot be reviewed or defended before an auditor or a tax authority."}
+   ]
+  }
+ ]
+}

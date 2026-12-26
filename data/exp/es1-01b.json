@@ -1,0 +1,44 @@
+{
+ "sections": [
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and laws",
+   "ar": [
+    {"type": "p", "t": "هذه هي المعادلات التي تُبنى عليها القوائم وتُستخدم في الامتحان وفي العمل. احفظها بمعناها لا بشكلها: كل معادلة تعبّر عن علاقة اقتصادية، ومن يفهم العلاقة يستطيع إعادة بناء المعادلة إذا نسيها."},
+    {"type": "calc", "title": "المعادلة المحاسبية", "lines": [["الأصول = الالتزامات + حقوق الملكية", "الأساس"], ["حقوق الملكية = الأصول − الالتزامات", "المتبقي"], ["الأصول المتداولة = نقد + مخزون + مدينون + مصروفات مقدمة", "التفصيل"]]},
+    {"type": "calc", "title": "النتيجة وحقوق الملكية", "lines": [["صافي الربح = الإيرادات − المصروفات", "النتيجة"], ["الأرباح المحتجزة آخر الفترة = الافتتاحية + صافي الربح − التوزيعات", "الحركة"], ["حقوق الملكية آخر الفترة = الافتتاحية + رأس مال جديد + صافي الربح − التوزيعات", "الحركة الكاملة"]]},
+    {"type": "calc", "title": "الإهلاك", "lines": [["قسط ثابت = (التكلفة − القيمة المتبقية) ÷ العمر الإنتاجي", "الأكثر استخدامًا"], ["قسط متناقص = القيمة الدفترية الافتتاحية × المعدل", "يُنقص العبء مع الوقت"], ["قسط الإنتاج = (التكلفة − المتبقي) × (إنتاج الفترة ÷ الإنتاج الكلي)", "بحسب الاستخدام"], ["صافي القيمة الدفترية = التكلفة − مجمع الإهلاك", "العرض في القوائم"]]},
+    {"type": "calc", "title": "التدفق النقدي التشغيلي (الطريقة غير المباشرة)", "lines": [["صافي الربح + الإهلاك", "نقطة البداية"], ["− الزيادة في المدينين (أو + النقص)", "رأس مال عامل"], ["− الزيادة في المخزون (أو + النقص)", "رأس مال عامل"], ["+ الزيادة في الدائنين (أو − النقص)", "رأس مال عامل"], ["= التدفق النقدي من أنشطة التشغيل", "النتيجة"]]},
+    {"type": "calc", "title": "نسب تُقرأ بها القوائم", "lines": [["هامش الربح الإجمالي = (الإيراد − تكلفة المبيعات) ÷ الإيراد", "ربحية"], ["هامش الربح التشغيلي = الربح التشغيلي ÷ الإيراد", "ربحية تشغيلية"], ["نسبة التداول = الأصول المتداولة ÷ الالتزامات المتداولة", "سيولة"], ["نسبة النقد = النقد ÷ الالتزامات المتداولة", "سيولة فورية"], ["الرفع = إجمالي الالتزامات ÷ إجمالي الأصول", "هيكل التمويل"], ["العائد على الأصول = صافي الربح ÷ متوسط الأصول", "كفاءة"], ["العائد على حقوق الملكية = صافي الربح ÷ متوسط حقوق الملكية", "عائد المالك"], ["دوران المخزون = تكلفة المبيعات ÷ متوسط المخزون", "نشاط"], ["مدة التحصيل = (متوسط المدينين ÷ الإيراد) × ٣٦٥", "نشاط"]]},
+    {"type": "note", "t": "في الامتحان تُكتب المعادلة قبل الأرقام. من يبدأ بالأرقام يخطئ في اختيار البسط والمقام، ومن يبدأ بالمعادلة يعرف ماذا يقسم على ماذا قبل أن يمسك الآلة."}
+   ],
+   "en": [
+    {"type": "p", "t": "These are the relationships the statements are built on and that the exam and the workplace use. Learn them by meaning rather than shape: each formula expresses an economic relation, and someone who understands the relation can rebuild the formula after forgetting it."},
+    {"type": "calc", "title": "The accounting equation", "lines": [["Assets = liabilities + equity", "The foundation"], ["Equity = assets - liabilities", "The residual"], ["Current assets = cash + inventory + receivables + prepayments", "The detail"]]},
+    {"type": "calc", "title": "Result and equity", "lines": [["Profit = income - expenses", "The result"], ["Closing retained earnings = opening + profit - distributions", "The movement"], ["Closing equity = opening + new capital + profit - distributions", "The full movement"]]},
+    {"type": "calc", "title": "Depreciation", "lines": [["Straight line = (cost - residual value) / useful life", "Most used"], ["Reducing balance = opening carrying amount x rate", "Falls over time"], ["Units of production = (cost - residual) x (period output / total output)", "By use"], ["Carrying amount = cost - accumulated depreciation", "Presentation"]]},
+    {"type": "calc", "title": "Operating cash flow (indirect method)", "lines": [["Profit + depreciation", "Starting point"], ["- Increase in receivables (or + decrease)", "Working capital"], ["- Increase in inventory (or + decrease)", "Working capital"], ["+ Increase in payables (or - decrease)", "Working capital"], ["= Cash flow from operating activities", "The result"]]},
+    {"type": "calc", "title": "Ratios for reading the statements", "lines": [["Gross margin = (revenue - cost of sales) / revenue", "Profitability"], ["Operating margin = operating profit / revenue", "Operating profitability"], ["Current ratio = current assets / current liabilities", "Liquidity"], ["Cash ratio = cash / current liabilities", "Immediate liquidity"], ["Leverage = total liabilities / total assets", "Financing structure"], ["Return on assets = profit / average assets", "Efficiency"], ["Return on equity = profit / average equity", "Owner return"], ["Inventory turnover = cost of sales / average inventory", "Activity"], ["Collection period = (average receivables / revenue) x 365", "Activity"]]},
+    {"type": "note", "t": "In an exam, write the formula before the numbers. Starting with numbers gets the numerator and denominator wrong, while starting with the formula tells you what divides by what before you touch the calculator."}
+   ]
+  },
+  {
+   "h_ar": "من الرقم إلى القرار: قراءة تحليلية بالقوائم",
+   "h_en": "From figure to decision: an analytical reading",
+   "ar": [
+    {"type": "p", "t": "القوائم لا تُقرأ بندًا بندًا فقط، بل تُقرأ علاقات. الرقم المنفرد لا يقول شيئًا؛ الذي يقول هو نسبته إلى رقم آخر، واتجاهه عبر السنوات، ومقارنته بمعيار القطاع."},
+    {"type": "table", "title": "أرقام السنة الماضية والحالية", "head": ["البند", "السنة السابقة", "السنة الحالية"], "rows": [["الإيراد", "١٬٠٠٠٬٠٠٠", "١٬٢٠٠٬٠٠٠"], ["تكلفة المبيعات", "٦٠٠٬٠٠٠", "٧٨٠٬٠٠٠"], ["صافي الربح", "٩٠٬٠٠٠", "٩٦٬٠٠٠"], ["المدينون", "٢٠٠٬٠٠٠", "٣٠٠٬٠٠٠"], ["المخزون", "١٨٠٬٠٠٠", "٢٤٠٬٠٠٠"], ["حقوق الملكية", "٤٠٠٬٠٠٠", "٤٩٦٬٠٠٠"]]},
+    {"type": "calc", "title": "القراءة بالأرقام", "lines": [["هامش الربح الإجمالي السابق = (١٬٠٠٠٬٠٠٠ − ٦٠٠٬٠٠٠) ÷ ١٬٠٠٠٬٠٠٠", "٤٠٪"], ["هامش الربح الإجمالي الحالي = (١٬٢٠٠٬٠٠٠ − ٧٨٠٬٠٠٠) ÷ ١٬٢٠٠٬٠٠٠", "٣٥٪"], ["العائد على حقوق الملكية الحالي = ٩٦٬٠٠٠ ÷ ٤٩٦٬٠٠٠", "١٩٫٤٪"], ["نمو المدينين مقابل نمو الإيراد", "٥٠٪ مقابل ٢٠٪"], ["نمو المخزون مقابل نمو الإيراد", "٣٣٪ مقابل ٢٠٪"]]},
+    {"type": "ul", "items": ["الإيراد نما ٢٠٪ والربح ٦٫٧٪ فقط، والهامش الإجمالي انخفض ٥ نقاط: إما ارتفاع تكلفة أو خصومات بيع.", "المدينون نما ٥٠٪ أسرع من الإيراد: تحصيل أبطأ أو بيع بالأجل بشروط أضعف.", "المخزون نما ٣٣٪ أسرع من الإيراد: احتمال بطء دوران أو تقادم.", "الأرقام لا تُثبت السبب، لكنها تحدد أين يُسأل. وهذا هو عمل التحليل: تحويل الأرقام إلى أسئلة محددة."]},
+    {"type": "note", "t": "قاعدة التحليل: لا تقل «الرقم مرتفع»، بل قل «مرتفع بنسبة كذا مقارنة بكذا، وهذا يستدعي التحقق من كذا». الجملة الثانية تُنتج عملًا، والأولى تُنتج انطباعًا."}
+   ],
+   "en": [
+    {"type": "p", "t": "Statements are not read line by line only; they are read through relationships. A figure alone says nothing. What speaks is its ratio to another figure, its direction across years, and its comparison with the sector benchmark."},
+    {"type": "table", "title": "Last year and current year", "head": ["Item", "Prior year", "Current year"], "rows": [["Revenue", "1,000,000", "1,200,000"], ["Cost of sales", "600,000", "780,000"], ["Profit", "90,000", "96,000"], ["Receivables", "200,000", "300,000"], ["Inventory", "180,000", "240,000"], ["Equity", "400,000", "496,000"]]},
+    {"type": "calc", "title": "The reading in numbers", "lines": [["Prior gross margin = (1,000,000 - 600,000) / 1,000,000", "40%"], ["Current gross margin = (1,200,000 - 780,000) / 1,200,000", "35%"], ["Current return on equity = 96,000 / 496,000", "19.4%"], ["Receivables growth against revenue growth", "50% against 20%"], ["Inventory growth against revenue growth", "33% against 20%"]]},
+    {"type": "ul", "items": ["Revenue grew 20% while profit grew only 6.7%, and gross margin fell 5 points: either input cost rose or selling discounts deepened.", "Receivables grew 50%, faster than revenue: slower collection or weaker credit terms.", "Inventory grew 33%, faster than revenue: possible slow turnover or obsolescence.", "The figures do not prove the cause, but they mark where to ask. That is the work of analysis: turning numbers into specific questions."]},
+    {"type": "note", "t": "The analysis rule: do not say \"the figure is high\"; say \"it is high by this much relative to that, which requires checking this\". The second sentence produces work, the first produces an impression."}
+   ]
+  }
+ ]
+}
