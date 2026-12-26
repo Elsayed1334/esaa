@@ -48,7 +48,11 @@ PARTS = [
    {'k':'A','ar':'المحاسبة المالية','en':'Financial accounting','pct':'—','topics':[
      ('es2-01','المحاسبة المالية (نهائي): التوحيد والأدوات','Financial accounting (final): consolidation and instruments')]},
    {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
-     ('es2-02','المراجعة (نهائي): المخاطر والأدلة والتقرير','Auditing (final): risk, evidence and the report')]},
+     ('es2-02','المراجعة (نهائي): المخاطر والأدلة والتقرير','Auditing (final): risk, evidence and the report'),
+     ('es2-06','الأهمية النسبية وخطر المراجعة','Materiality and audit risk'),
+     ('es2-07','العينات في المراجعة: الأنواع والمخاطر والاختيار','Audit sampling: types, risks and selection'),
+     ('es2-08','الإجراءات التحليلية في المراجعة','Analytical procedures in audit')
+   ]},
    {'k':'C','ar':'التمويل والإدارة المالية','en':'Finance and financial management','pct':'—','topics':[
      ('es2-03','التمويل والإدارة المالية: القرار والتمويل','Finance and financial management: decisions and funding')]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[

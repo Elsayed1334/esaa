@@ -1,0 +1,681 @@
+{
+ "slug": "es2-07",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "العينات الإحصائية والحكمية",
+   "Statistical and judgmental sampling"
+  ],
+  [
+   "طرق الاختيار",
+   "Selection methods"
+  ],
+  [
+   "التعميم وحجم العينة",
+   "Projection and sample size"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العينة هي فحص أقل من ١٠٠٪ من البنود لاستنتاج حكم على المجتمع كله. وهي ليست تنازلًا عن الدقة، بل طريقة منظمة لتقدير الخطأ بحدود ثقة معروفة."
+    },
+    {
+     "type": "p",
+     "t": "وفيها نوعان من الخطر: خطر أن ترفض مجتمعًا سليمًا (خطأ ألفا)، وخطر أن تقبل مجتمعًا به خطأ جوهري (خطأ بيتا). الثاني هو الأخطر على المراجع."
+    },
+    {
+     "type": "note",
+     "t": "خطأ بيتا = قبول مجتمع معيب. أخطر لأن نتيجته رأي غير ملائم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Sampling examines less than 100% of items to conclude on the population, with known confidence limits."
+    },
+    {
+     "type": "p",
+     "t": "Two risks: rejecting a sound population (alpha) and accepting a materially misstated one (beta). Beta is the auditor greater danger."
+    },
+    {
+     "type": "note",
+     "t": "Beta risk leads to a wrong opinion."
+    }
+   ]
+  },
+  {
+   "h_ar": "العينات الإحصائية والحكمية",
+   "h_en": "Statistical and judgmental sampling",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العينة الإحصائية تستخدم نظرية الاحتمالات وتسمح بقياس خطر العينة رقميًا. والعينة الحكمية يعتمد اختيارها على حكم المراجع بلا قياس رياضي لخطر العينة."
+    },
+    {
+     "type": "table",
+     "title": "التمييز",
+     "head": "",
+     "rows": [
+      [
+       "الوجه",
+       "إحصائية",
+       "حكمية"
+      ],
+      [
+       "الاختيار",
+       "عشوائي/منتظم/طبقى",
+       "بحكم المراجع"
+      ],
+      [
+       "خطر العينة",
+       "يُقاس",
+       "لا يُقاس"
+      ],
+      [
+       "التعميم",
+       "مسند إحصائيًا",
+       "مسند بالحكم"
+      ],
+      [
+       "الاستخدام",
+       "اختبارات الرقابة والتحقق",
+       "حالات صغيرة أو نوعية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الفرق الجوهري ليس في الجودة بل في قياس خطر العينة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Statistical sampling uses probability theory and measures sampling risk numerically; judgmental sampling relies on the auditor judgment without a numerical measure."
+    },
+    {
+     "type": "table",
+     "title": "The distinction",
+     "head": "",
+     "rows": [
+      [
+       "Aspect",
+       "Statistical",
+       "Judgmental"
+      ],
+      [
+       "Selection",
+       "Random/systematic/stratified",
+       "By the auditor judgment"
+      ],
+      [
+       "Sampling risk",
+       "Measured",
+       "Not measured"
+      ],
+      [
+       "Projection",
+       "Statistically supported",
+       "Judgmentally supported"
+      ],
+      [
+       "Use",
+       "Control and substantive tests",
+       "Small or qualitative cases"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The difference is measurement of sampling risk."
+    }
+   ]
+  },
+  {
+   "h_ar": "طرق الاختيار",
+   "h_en": "Selection methods",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الطرق: العشوائية (بجداول أرقام عشوائية أو مولّد)، والمنتظمة (مسافة ثابتة من نقطة بداية عشوائية)، والطبقية (تقسيم المجتمع لمجموعات متجانسة)، ومتعددة المراحل (وحدات ثم وحدات فرعية)."
+    },
+    {
+     "type": "table",
+     "title": "الطريقة",
+     "head": "",
+     "rows": [
+      [
+       "الطريقة",
+       "متى تُستخدم",
+       "ملاحظة"
+      ],
+      [
+       "عشوائية",
+       "مجتمع متجانس",
+       "أساس الإحصاء"
+      ],
+      [
+       "منتظمة",
+       "مجتمع مرقّم",
+       "تحتاج بداية عشوائية"
+      ],
+      [
+       "طبقية",
+       "مجتمع غير متجانس",
+       "تقلل التباين"
+      ],
+      [
+       "متعددة المراحل",
+       "مجتمع واسع جغرافيًا",
+       "وحدات متتابعة"
+      ],
+      [
+       "الحكمية",
+       "بنود مختارة",
+       "لا تعمم إحصائيًا"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "العينة المنتظمة بلا بداية عشوائية تفقد صفة الاحتمال: كل بند لا فرصة متساوية للاختيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Methods: random, systematic, stratified and multi-stage, plus judgmental selection."
+    },
+    {
+     "type": "table",
+     "title": "Method",
+     "head": "",
+     "rows": [
+      [
+       "Method",
+       "When used",
+       "Note"
+      ],
+      [
+       "Random",
+       "Homogeneous population",
+       "The statistical base"
+      ],
+      [
+       "Systematic",
+       "Numbered population",
+       "Needs a random start"
+      ],
+      [
+       "Stratified",
+       "Heterogeneous population",
+       "Reduces variability"
+      ],
+      [
+       "Multi-stage",
+       "Widely spread population",
+       "Sequential units"
+      ],
+      [
+       "Judgmental",
+       "Selected items",
+       "No statistical projection"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A systematic sample without a random start is not probabilistic."
+    }
+   ]
+  },
+  {
+   "h_ar": "التعميم وحجم العينة",
+   "h_en": "Projection and sample size",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بعد الفحص تُسقط نتائج العينة على المجتمع (التعميم)، ويُقارن الخطأ المسقط بالأهمية النسبية. وحجم العينة يتأثر بخطر العينة المقبول، والخطأ المتوقع، والأهمية النسبية، وحجم المجتمع (أثره محدود في المجتمعات الكبيرة)."
+    },
+    {
+     "type": "table",
+     "title": "العوامل",
+     "head": "",
+     "rows": [
+      [
+       "العامل",
+       "زيادته",
+       "الأثر على الحجم"
+      ],
+      [
+       "الخطر المقبول",
+       "أقل",
+       "حجم أكبر"
+      ],
+      [
+       "الخطأ المتوقع",
+       "أعلى",
+       "حجم أكبر"
+      ],
+      [
+       "الأهمية النسبية",
+       "أقل",
+       "حجم أكبر"
+      ],
+      [
+       "حجم المجتمع",
+       "أكبر",
+       "أثر ضعيف بعد حد معين"
+      ],
+      [
+       "التباين",
+       "أعلى",
+       "حجم أكبر"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "حجم المجتمع ليس العامل الحاسم: مجتمع ١٠٠٠ و١٠٠٠٠٠ قد يحتاجان عينة متقاربة عند نفس الأهمية والخطر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Sample results are projected to the population and compared with materiality. Sample size is driven by accepted sampling risk, expected error, materiality, variability and, weakly, population size."
+    },
+    {
+     "type": "table",
+     "title": "Factors",
+     "head": "",
+     "rows": [
+      [
+       "Factor",
+       "Higher",
+       "Effect on size"
+      ],
+      [
+       "Accepted risk",
+       "Lower",
+       "Larger sample"
+      ],
+      [
+       "Expected error",
+       "Higher",
+       "Larger sample"
+      ],
+      [
+       "Materiality",
+       "Lower",
+       "Larger sample"
+      ],
+      [
+       "Population size",
+       "Larger",
+       "Weak effect beyond a point"
+      ],
+      [
+       "Variability",
+       "Higher",
+       "Larger sample"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Population size is not the driver."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "خطأ ألفا = رفض سليم",
+       "خطر العينة"
+      ],
+      [
+       "خطأ بيتا = قبول معيب",
+       "خطر العينة"
+      ],
+      [
+       "إحصائية = خطر مقاس، حكمية = بلا قياس",
+       "تمييز"
+      ],
+      [
+       "منتظمة بلا بداية عشوائية ليست احتمالية",
+       "اختيار"
+      ],
+      [
+       "الخطأ المسقط يُقارن بالأهمية النسبية",
+       "تعميم"
+      ],
+      [
+       "حجم المجتمع أثر ضعيف بعد حد",
+       "حجم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: ألفا/بيتا، والفرق بين الإحصائية والحكمية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Alpha = rejecting a sound population",
+       "Sampling risk"
+      ],
+      [
+       "Beta = accepting a misstated one",
+       "Sampling risk"
+      ],
+      [
+       "Statistical measures risk, judgmental does not",
+       "Distinction"
+      ],
+      [
+       "Systematic without a random start is not probabilistic",
+       "Selection"
+      ],
+      [
+       "Projected error is compared with materiality",
+       "Projection"
+      ],
+      [
+       "Population size has a weak effect",
+       "Size"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "العينات في المراجعة: الأنواع والمخاطر والاختيار",
+  "sub": "المستوى النهائي · مادة المراجعة — مفهوم عينات المراجعة ومخاطرها (ألفا وبيتا)، وتصنيفها وأساليب إعدادها وطرق اختيارها (العشوائية والمنتظمة والطبقية ومتعددة المراحل وجداول الأرقام العشوائية)، والتعميم وعوامل حجم العينة (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "المفهوم",
+    "kids": [
+     "خطر العينة",
+     "ألفا",
+     "بيتا"
+    ]
+   },
+   {
+    "t": "الأنواع",
+    "kids": [
+     "إحصائية",
+     "حكمية"
+    ]
+   },
+   {
+    "t": "الاختيار",
+    "kids": [
+     "عشوائية",
+     "منتظمة",
+     "طبقية",
+     "متعددة المراحل"
+    ]
+   },
+   {
+    "t": "التعميم",
+    "kids": [
+     "الخطأ المسقط",
+     "الأهمية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "خطأ بيتا في العينة معناه:",
+    "opts": [
+     "قبول مجتمع به خطأ جوهري",
+     "رفض مجتمع سليم",
+     "خطأ في الاختيار العشوائي",
+     "خطأ في التبويب"
+    ],
+    "a": 0,
+    "why": "الأخطر على المراجع."
+   },
+   {
+    "q": "العينة الإحصائية تتميز بـ:",
+    "opts": [
+     "قياس خطر العينة",
+     "عدم الحاجة لحكم",
+     "الاستغناء عن الأهمية",
+     "عدم التعميم"
+    ],
+    "a": 0,
+    "why": "قياس الخطر."
+   },
+   {
+    "q": "العينة المنتظمة تحتاج:",
+    "opts": [
+     "بداية عشوائية",
+     "جدول أرقام عشوائية كاملًا",
+     "تقسيم طبقي",
+     "حجمًا كبيرًا"
+    ],
+    "a": 0,
+    "why": "لتبقى احتمالية."
+   },
+   {
+    "q": "التعميم يعني:",
+    "opts": [
+     "إسقاط خطأ العينة على المجتمع",
+     "إلغاء العينة",
+     "توسيع الأهمية",
+     "تغيير رأي المراجع"
+    ],
+    "a": 0,
+    "why": "إسقاط النتائج."
+   },
+   {
+    "q": "زيادة الأهمية النسبية تؤدي إلى:",
+    "opts": [
+     "عينة أصغر",
+     "عينة أكبر",
+     "لا أثر",
+     "إلغاء الاختبار"
+    ],
+    "a": 0,
+    "why": "علاقة عكسية."
+   },
+   {
+    "q": "أثر حجم المجتمع على حجم العينة بعد حد معين:",
+    "opts": [
+     "ضعيف",
+     "طردي قوي",
+     "معدوم تمامًا",
+     "عكسي"
+    ],
+    "a": 0,
+    "why": "أثر ضعيف."
+   },
+   {
+    "q": "العينة الطبقية تُستخدم عند:",
+    "opts": [
+     "مجتمع غير متجانس",
+     "مجتمع صغير جدًا",
+     "عدم وجود سجلات",
+     "غياب الأهمية"
+    ],
+    "a": 0,
+    "why": "تقليل التباين."
+   },
+   {
+    "q": "الخطأ المسقط يُقارن بـ:",
+    "opts": [
+     "الأهمية النسبية",
+     "حجم المجتمع",
+     "عدد الفريق",
+     "الأتعاب"
+    ],
+    "a": 0,
+    "why": "معيار الحكم."
+   }
+  ]
+ },
+ "en": {
+  "title": "Audit sampling: types, risks and selection",
+  "sub": "Final level, auditing - sampling concepts and sampling risk (alpha and beta), classification and design, selection methods (random, systematic, stratified, multi-stage, random number tables), projection and sample size drivers (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Concept",
+    "kids": [
+     "Sampling risk",
+     "Alpha",
+     "Beta"
+    ]
+   },
+   {
+    "t": "Types",
+    "kids": [
+     "Statistical",
+     "Judgmental"
+    ]
+   },
+   {
+    "t": "Selection",
+    "kids": [
+     "Random",
+     "Systematic",
+     "Stratified",
+     "Multi-stage"
+    ]
+   },
+   {
+    "t": "Projection",
+    "kids": [
+     "Projected error",
+     "Materiality"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Beta risk means:",
+    "opts": [
+     "accepting a materially misstated population",
+     "rejecting a sound one",
+     "a random selection error",
+     "a stratification error"
+    ],
+    "a": 0,
+    "why": "The dangerous one."
+   },
+   {
+    "q": "Statistical sampling is marked by:",
+    "opts": [
+     "measuring sampling risk",
+     "no judgment needed",
+     "dropping materiality",
+     "no projection"
+    ],
+    "a": 0,
+    "why": "Risk measurement."
+   },
+   {
+    "q": "Systematic selection needs:",
+    "opts": [
+     "a random start",
+     "a full random table",
+     "stratification",
+     "a large size"
+    ],
+    "a": 0,
+    "why": "To stay probabilistic."
+   },
+   {
+    "q": "Projection means:",
+    "opts": [
+     "extending sample error to the population",
+     "dropping the sample",
+     "widening materiality",
+     "changing the opinion"
+    ],
+    "a": 0,
+    "why": "Extrapolation."
+   },
+   {
+    "q": "Raising materiality leads to:",
+    "opts": [
+     "a smaller sample",
+     "a larger sample",
+     "no effect",
+     "no testing"
+    ],
+    "a": 0,
+    "why": "Inverse."
+   },
+   {
+    "q": "Population size effect beyond a point is:",
+    "opts": [
+     "weak",
+     "strongly direct",
+     "nil",
+     "inverse"
+    ],
+    "a": 0,
+    "why": "Weak."
+   },
+   {
+    "q": "Stratified sampling is used for:",
+    "opts": [
+     "a heterogeneous population",
+     "a very small one",
+     "no records",
+     "no materiality"
+    ],
+    "a": 0,
+    "why": "Reduces variability."
+   },
+   {
+    "q": "Projected error is compared with:",
+    "opts": [
+     "materiality",
+     "population size",
+     "team size",
+     "fees"
+    ],
+    "a": 0,
+    "why": "The benchmark."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة: البند ٢ «استخدام العينات في المراجعة» (مفهوم ومخاطر وتصنيف عينات المراجعة؛ مخاطر العينة في مجال الرقابة وفي اختبار التحقق؛ تصنيف العينة بهدف القبول والرفض والاستكشافية والتقدير؛ أساليب إعداد العينات وطرق اختيارها؛ جداول الأرقام العشوائية؛ منهج استخدام العينات الإحصائية). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, auditing: item 2, using sampling in audit (concepts and risks, control and substantive sampling risk, classification by purpose, design and selection methods, random number tables, statistical sampling approach). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

@@ -1,0 +1,691 @@
+{
+ "slug": "es2-06",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "تحديد الأهمية النسبية",
+   "Setting materiality"
+  ],
+  [
+   "مكونات خطر المراجعة",
+   "The components of audit risk"
+  ],
+  [
+   "الاستجابة للمخاطر",
+   "Responding to risk"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأهمية النسبية هي مقدار الخطأ الذي لو وقع لتغيّر قرار مستخدم القوائم. وخطر المراجعة هو احتمال أن يعطي المراجع رأيًا غير ملائم وهو يعتقد أنه ملائم."
+    },
+    {
+     "type": "p",
+     "t": "والمعادلة التي تحكم كل تخطيط: خطر المراجعة = الخطر الملازم × الخطر الرقابي × خطر الاكتشاف. فالخطر الملازم والرقابي في يد المنشأة، وخطر الاكتشاف هو ما يتحكم فيه المراجع بعمله."
+    },
+    {
+     "type": "note",
+     "t": "ما يتحكم فيه المراجع هو خطر الاكتشاف وحده: بالحجم والتوقيت والطبيعة. أما الملازم والرقابي فيُقيَّمَان لا يُغيَّران."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Materiality is the level of misstatement that would change a user decision. Audit risk is the chance the auditor gives an inappropriate opinion while believing it appropriate."
+    },
+    {
+     "type": "p",
+     "t": "The governing equation: audit risk = inherent risk x control risk x detection risk. The first two belong to the entity; detection risk is what the auditor controls through the nature, timing and extent of work."
+    },
+    {
+     "type": "note",
+     "t": "Only detection risk is controlled."
+    }
+   ]
+  },
+  {
+   "h_ar": "تحديد الأهمية النسبية",
+   "h_en": "Setting materiality",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تُحدد الأهمية النسبية للقوائم ككل بمعيار كمي (نسبة من رقم أساس مثل الأرباح قبل الضريبة أو الإيرادات أو إجمالي الأصول) ثم تُعدَّل بمعايير نوعية (اتجاهات، تعهدات، مصالح أطراف)."
+    },
+    {
+     "type": "table",
+     "title": "المستويات",
+     "head": "",
+     "rows": [
+      [
+       "المستوى",
+       "المعنى",
+       "الأثر"
+      ],
+      [
+       "للخطة",
+       "رقم يوجه العمل",
+       "يحدد حجم الاختبارات"
+      ],
+      [
+       "أهمية الأداء",
+       "أقل من أهمية القوائم",
+       "للتجمعات الصغيرة"
+      ],
+      [
+       "حد الإبلاغ الواضح",
+       "تحت المادة أيضًا",
+       "يُبلغ عن الأخطاء"
+      ],
+      [
+       "نوعية",
+       "تتجاوز الرقم",
+       "تعاقدية أو تنظيمية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ويجوز استخدام أهمية نسبية للمصروفات التشغيلية أو للائحة محددة عند وجود بنود حساسة."
+    },
+    {
+     "type": "note",
+     "t": "الأهمية النسبية ليست رقمًا واحدًا: خطة، وأداء، وإبلاغ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Materiality for the statements as a whole is set by a quantitative benchmark and then adjusted for qualitative factors."
+    },
+    {
+     "type": "table",
+     "title": "Levels",
+     "head": "",
+     "rows": [
+      [
+       "Level",
+       "Meaning",
+       "Effect"
+      ],
+      [
+       "Planning",
+       "Guides the work",
+       "Sets test size"
+      ],
+      [
+       "Performance",
+       "Below overall",
+       "For small aggregates"
+      ],
+      [
+       "Clearly trivial",
+       "Also below",
+       "Report threshold"
+      ],
+      [
+       "Qualitative",
+       "Beyond the number",
+       "Contractual or legal"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A lower materiality may apply to a specific account or disclosure."
+    },
+    {
+     "type": "note",
+     "t": "Materiality is not one number."
+    }
+   ]
+  },
+  {
+   "h_ar": "مكونات خطر المراجعة",
+   "h_en": "The components of audit risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخطر الملازم: طبيعة النشاط والحساب قبل الرقابة الداخلية (تقديرات، معاملات معقدة، ضغط أرباح). الخطر الرقابي: احتمال ألا تمنع الرقابة الداخلية أو تكتشف خطأً جوهريًا. وخطر الاكتشاف: احتمال ألا يكتشف المراجع الخطأ بأعماله."
+    },
+    {
+     "type": "table",
+     "title": "الخطر",
+     "head": "",
+     "rows": [
+      [
+       "المكوّن",
+       "ما يقيسه",
+       "في يد من"
+      ],
+      [
+       "ملازم (IR)",
+       "طبيعة البند",
+       "المنشأة"
+      ],
+      [
+       "رقابي (CR)",
+       "كفاءة الرقابة",
+       "المنشأة"
+      ],
+      [
+       "اكتشاف (DR)",
+       "فعالية إجراءات المراجع",
+       "المراجع"
+      ],
+      [
+       "مراجعة (AR)",
+       "خطر الرأي الخاطئ",
+       "يُخطط له"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والعلاقة عكسية بين الخطر المقبول وحجم العمل: كلما قلّ الخطر المقبول المطلوب، زادت أدلة الإثبات المطلوبة."
+    },
+    {
+     "type": "note",
+     "t": "قلّل خطر الاكتشاف المطلوب ← زد الاختبارات. علاقة عكسية ثابتة في الأسئلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Inherent risk is the nature of the activity and account before controls; control risk is the chance controls fail to prevent or detect; detection risk is the chance the auditor work misses it."
+    },
+    {
+     "type": "table",
+     "title": "Risk",
+     "head": "",
+     "rows": [
+      [
+       "Component",
+       "Measures",
+       "Controlled by"
+      ],
+      [
+       "Inherent (IR)",
+       "The nature of the item",
+       "The entity"
+      ],
+      [
+       "Control (CR)",
+       "Control effectiveness",
+       "The entity"
+      ],
+      [
+       "Detection (DR)",
+       "Auditor procedures",
+       "The auditor"
+      ],
+      [
+       "Audit (AR)",
+       "Risk of a wrong opinion",
+       "Planned"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Accepted risk and the extent of work move inversely."
+    },
+    {
+     "type": "note",
+     "t": "Lower accepted detection risk means more evidence."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستجابة للمخاطر",
+   "h_en": "Responding to risk",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بعد التقييم يستجيب المراجع على مستوى القوائم (توزيع الفريق، الإشراف، التخصص) وعلى مستوى البند (طبيعة الإجراء، التوقيت، الحجم)."
+    },
+    {
+     "type": "table",
+     "title": "الاستجابة",
+     "head": "",
+     "rows": [
+      [
+       "المستوى",
+       "الاستجابة",
+       "مثال"
+      ],
+      [
+       "القوائم",
+       "خبرة الفريق والإشراف",
+       "شريك متخصص"
+      ],
+      [
+       "البند",
+       "طبيعة الإجراء",
+       "تأكيد خارجي بدل فحص"
+      ],
+      [
+       "التوقيت",
+       "قرب نهاية الفترة",
+       "بدل اختبار مرحلي"
+      ],
+      [
+       "الحجم",
+       "زيادة العينة",
+       "تغطية أوسع"
+      ],
+      [
+       "المراجعة المزدوجة",
+       "إشراف أعلى",
+       "في المخاطر العالية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الاستجابة ليست «مزيدًا من نفس الاختبار» دائمًا: تغيير الطبيعة أقوى من زيادة الحجم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "After assessment the auditor responds at the statements level and at the assertion level through the nature, timing and extent of procedures."
+    },
+    {
+     "type": "table",
+     "title": "Response",
+     "head": "",
+     "rows": [
+      [
+       "Level",
+       "Response",
+       "Example"
+      ],
+      [
+       "Statements",
+       "Team skill and supervision",
+       "A specialist partner"
+      ],
+      [
+       "Assertion",
+       "Nature",
+       "External confirmation instead of inspection"
+      ],
+      [
+       "Timing",
+       "Closer to period end",
+       "Instead of interim"
+      ],
+      [
+       "Extent",
+       "A larger sample",
+       "Wider coverage"
+      ],
+      [
+       "Review",
+       "More supervision",
+       "In high risk areas"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Changing the nature of a procedure beats adding volume."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "خطر المراجعة AR = IR × CR × DR",
+       "نموذج الخطر"
+      ],
+      [
+       "DR = AR ÷ (IR × CR)",
+       "حل النموذج"
+      ],
+      [
+       "كلما قلّ AR المطلوب زادت الأدلة",
+       "علاقة عكسية"
+      ],
+      [
+       "الأهمية النسبية للأداء < أهمية القوائم",
+       "تدرج"
+      ],
+      [
+       "حد الإبلاغ الواضح < أهمية الأداء",
+       "تدرج"
+      ],
+      [
+       "الأهمية النوعية تتجاوز الرقم",
+       "نوعي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "خمس علاقات ومعادلة. أكثر سؤال: احسب DR من AR وIR وCR، ثم استنتج هل تزيد الاختبارات."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "AR = IR x CR x DR",
+       "The model"
+      ],
+      [
+       "DR = AR / (IR x CR)",
+       "Solving it"
+      ],
+      [
+       "Lower accepted AR means more evidence",
+       "Inverse"
+      ],
+      [
+       "Performance materiality < overall",
+       "Gradation"
+      ],
+      [
+       "Clearly trivial < performance",
+       "Gradation"
+      ],
+      [
+       "Qualitative materiality beats the number",
+       "Qualitative"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Five relations and one model."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الأهمية النسبية وخطر المراجعة",
+  "sub": "المستوى النهائي · مادة المراجعة — الأهمية النسبية ومعاييرها ومنهج تطبيقها، وخطر المراجعة ومكوناته الثلاثة والنموذج والعلاقة بالأهمية وأدلة الإثبات، والاستجابة للمخاطر (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "الأهمية",
+    "kids": [
+     "المعيار الكمي",
+     "النوعي",
+     "أهمية الأداء",
+     "حد الإبلاغ"
+    ]
+   },
+   {
+    "t": "الخطر",
+    "kids": [
+     "ملازم",
+     "رقابي",
+     "اكتشاف"
+    ]
+   },
+   {
+    "t": "النموذج",
+    "kids": [
+     "AR",
+     "DR"
+    ]
+   },
+   {
+    "t": "الاستجابة",
+    "kids": [
+     "القوائم",
+     "البند",
+     "التوقيت",
+     "الحجم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "خطر المراجعة يساوي:",
+    "opts": [
+     "الملازم × الرقابي × الاكتشاف",
+     "الملازم + الرقابي",
+     "الاكتشاف وحده",
+     "الرقابي × الاكتشاف"
+    ],
+    "a": 0,
+    "why": "نموذج الخطر."
+   },
+   {
+    "q": "ما يتحكم فيه المراجع من مكونات الخطر:",
+    "opts": [
+     "خطر الاكتشاف",
+     "الملازم",
+     "الرقابي",
+     "كلها"
+    ],
+    "a": 0,
+    "why": "بالطبيعة والتوقيت والحجم."
+   },
+   {
+    "q": "إذا زاد الخطر الملازم والرقابي مع ثبات الخطر المقبول:",
+    "opts": [
+     "يجب تقليل خطر الاكتشاف المطلوب",
+     "يزيد خطر الاكتشاف المطلوب",
+     "لا تغيير",
+     "يُلغى التخطيط"
+    ],
+    "a": 0,
+    "why": "DR = AR ÷ (IR×CR)."
+   },
+   {
+    "q": "أهمية الأداء تكون:",
+    "opts": [
+     "أقل من أهمية القوائم",
+     "أكبر",
+     "مساوية",
+     "غير محددة"
+    ],
+    "a": 0,
+    "why": "تدرج."
+   },
+   {
+    "q": "الأهمية النسبية النوعية:",
+    "opts": [
+     "تتجاوز المعيار الكمي عند وجود اعتبارات نوعية",
+     "لا وجود لها",
+     "تحل مكان الكمي دائمًا",
+     "تُحدد بالإدارة"
+    ],
+    "a": 0,
+    "why": "اعتبارات نوعية."
+   },
+   {
+    "q": "الاستجابة على مستوى القوائم تشمل:",
+    "opts": [
+     "خبرة الفريق والإشراف",
+     "تغيير رأي المراجع",
+     "زيادة الأتعاب",
+     "تغيير العميل"
+    ],
+    "a": 0,
+    "why": "استجابة عامة."
+   },
+   {
+    "q": "حد الإبلاغ الواضح:",
+    "opts": [
+     "أقل من أهمية الأداء",
+     "أكبر من أهمية القوائم",
+     "يساوي الخطر الملازم",
+     "غير لازم"
+    ],
+    "a": 0,
+    "why": "تدرج."
+   },
+   {
+    "q": "تغيير طبيعة الإجراء:",
+    "opts": [
+     "أقوى من زيادة حجم الاختبار",
+     "أضعف دائمًا",
+     "لا أثر له",
+     "ممنوع"
+    ],
+    "a": 0,
+    "why": "الطبيعة أولًا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Materiality and audit risk",
+  "sub": "Final level, auditing - materiality and its criteria, the audit risk model and its three components, the relation to materiality and evidence, and responses to assessed risk (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Materiality",
+    "kids": [
+     "Benchmark",
+     "Qualitative",
+     "Performance",
+     "Trivial"
+    ]
+   },
+   {
+    "t": "Risk",
+    "kids": [
+     "Inherent",
+     "Control",
+     "Detection"
+    ]
+   },
+   {
+    "t": "Model",
+    "kids": [
+     "AR",
+     "DR"
+    ]
+   },
+   {
+    "t": "Response",
+    "kids": [
+     "Statements",
+     "Assertion",
+     "Timing",
+     "Extent"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Audit risk equals:",
+    "opts": [
+     "inherent x control x detection",
+     "inherent + control",
+     "detection alone",
+     "control x detection"
+    ],
+    "a": 0,
+    "why": "The model."
+   },
+   {
+    "q": "The component the auditor controls:",
+    "opts": [
+     "detection risk",
+     "inherent risk",
+     "control risk",
+     "all of them"
+    ],
+    "a": 0,
+    "why": "Nature, timing, extent."
+   },
+   {
+    "q": "If inherent and control risk rise at a fixed accepted risk:",
+    "opts": [
+     "planned detection risk must fall",
+     "planned detection risk rises",
+     "no change",
+     "the plan is void"
+    ],
+    "a": 0,
+    "why": "DR = AR/(IRxCR)."
+   },
+   {
+    "q": "Performance materiality is:",
+    "opts": [
+     "lower than overall materiality",
+     "higher",
+     "equal",
+     "undefined"
+    ],
+    "a": 0,
+    "why": "Gradation."
+   },
+   {
+    "q": "Qualitative materiality:",
+    "opts": [
+     "can override the quantitative benchmark",
+     "does not exist",
+     "always replaces the benchmark",
+     "is set by management"
+    ],
+    "a": 0,
+    "why": "Qualitative factors."
+   },
+   {
+    "q": "A statements-level response includes:",
+    "opts": [
+     "team skill and supervision",
+     "changing the opinion",
+     "raising fees",
+     "changing the client"
+    ],
+    "a": 0,
+    "why": "General response."
+   },
+   {
+    "q": "The clearly trivial threshold is:",
+    "opts": [
+     "below performance materiality",
+     "above overall materiality",
+     "equal to inherent risk",
+     "not required"
+    ],
+    "a": 0,
+    "why": "Gradation."
+   },
+   {
+    "q": "Changing the nature of a procedure is:",
+    "opts": [
+     "stronger than increasing volume",
+     "always weaker",
+     "without effect",
+     "prohibited"
+    ],
+    "a": 0,
+    "why": "Nature first."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة: البند ١ «الأهمية النسبية وخطر المراجعة» (تعريف الأهمية النسبية ومفهومها، معايير تحديد درجتها، منهج التطبيق؛ تعريف خطر المراجعة ومكوناته: الخطر الضمني/الملازم، خطر الرقابة، خطر عدم الاكتشاف، والعلاقة بينها وخطر المراجعة المقبول والنماذج؛ العلاقة بين خطر المراجعة والأهمية النسبية وأدلة الإثبات؛ إجراءات المراقب لمواجهة المخاطر). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, auditing: item 1, materiality and audit risk (definition, criteria, application approach; the risk model with inherent, control and detection risk, accepted risk and models; the relation to materiality and evidence; the auditor responses). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}

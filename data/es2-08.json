@@ -1,0 +1,695 @@
+{
+ "slug": "es2-08",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "أساليب التحليل",
+   "Techniques"
+  ],
+  [
+   "الاعتماد على الإجراء",
+   "Reliance on the procedure"
+  ],
+  [
+   "الخطر والقيود",
+   "Risk and limits"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإجراءات التحليلية هي تقييم معلومات مالية بتحليل علاقات معقولة بين بيانات مالية وغير مالية. وهي أرخص وأسرع من الاختبارات التفصيلية، لكنها أقل إقناعًا في مواجهة المخاطر العالية."
+    },
+    {
+     "type": "p",
+     "t": "وهي مطلوبة في ثلاث مراحل: التخطيط (لفهم المنشأة وتحديد المخاطر)، والتنفيذ (كإجراء تحقق)، والمراجعة النهائية (لتقييم معقولية القوائم)."
+    },
+    {
+     "type": "note",
+     "t": "مطلوبة في التخطيط والمراجعة النهائية دائمًا، وفي التنفيذ اختياريًا بحسب المخاطر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Analytical procedures evaluate financial information by analysing plausible relationships among financial and non-financial data. They are cheaper than tests of detail but less persuasive where risk is high."
+    },
+    {
+     "type": "p",
+     "t": "They are required at planning, optional as substantive procedures, and required at the final review."
+    },
+    {
+     "type": "note",
+     "t": "Required at planning and at the final review."
+    }
+   ]
+  },
+  {
+   "h_ar": "أساليب التحليل",
+   "h_en": "Techniques",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأساليب تمتد من البسيط إلى النمذجة: تحليل الاتجاه، والتوزيع النسبي، والتحليل بالنسب، وتحليل الانحدار، واختبار المعقولية، ونماذج المحاكاة."
+    },
+    {
+     "type": "table",
+     "title": "الأسلوب",
+     "head": "",
+     "rows": [
+      [
+       "الأسلوب",
+       "الفكرة",
+       "القوة"
+      ],
+      [
+       "تحليل الاتجاه",
+       "مقارنة الأرقام عبر فترات",
+       "بسيط"
+      ],
+      [
+       "التوزيع النسبي",
+       "نسبة كل بند للإجمالي",
+       "يكشف الشذوذ"
+      ],
+      [
+       "النسب",
+       "نسب تشغيلية ومالية",
+       "مقارنة بقطاع"
+      ],
+      [
+       "الانحدار",
+       "علاقة رياضية بين متغيرين",
+       "أقوى إحصائيًا"
+      ],
+      [
+       "المعقولية",
+       "تقدير متوقع من بيانات",
+       "حساس للافتراض"
+      ],
+      [
+       "المحاكاة",
+       "نماذج سيناريو",
+       "للمخاطر المعقدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قوة الإجراء تزيد مع دقة التوقع: تحليل الانحدار أدق من مقارنة رقمين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Techniques run from simple to modelling: trend analysis, common size, ratio analysis, regression, reasonableness tests and simulation models."
+    },
+    {
+     "type": "table",
+     "title": "Technique",
+     "head": "",
+     "rows": [
+      [
+       "Technique",
+       "Idea",
+       "Strength"
+      ],
+      [
+       "Trend",
+       "Numbers across periods",
+       "Simple"
+      ],
+      [
+       "Common size",
+       "Item as a share of total",
+       "Reveals anomalies"
+      ],
+      [
+       "Ratios",
+       "Operating and financial",
+       "Sector comparison"
+      ],
+      [
+       "Regression",
+       "A relation between variables",
+       "Statistically stronger"
+      ],
+      [
+       "Reasonableness",
+       "An expectation from data",
+       "Sensitive to assumptions"
+      ],
+      [
+       "Simulation",
+       "Scenario models",
+       "For complex risk"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Precision of the expectation drives strength."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاعتماد على الإجراء",
+   "h_en": "Reliance on the procedure",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاعتماد على نتيجة الإجراء التحليلي يتوقف على: دقة التوقع، وموثوقية البيانات، ودرجة التجميع (بنود مجمعة أقل إقناعًا)، وقابلية تفسير الفروق."
+    },
+    {
+     "type": "table",
+     "title": "العوامل",
+     "head": "",
+     "rows": [
+      [
+       "العامل",
+       "يزيد الاعتماد عندما",
+       "ملاحظة"
+      ],
+      [
+       "دقة التوقع",
+       "يكون التوقع محسوبًا لا مقدّرًا",
+       "الأهم"
+      ],
+      [
+       "البيانات",
+       "مستقلة وموثوقة",
+       "من نظام موثوق"
+      ],
+      [
+       "التجميع",
+       "البنود غير مجمعة",
+       "تفصيل أدق"
+      ],
+      [
+       "التفسير",
+       "الفرق مفسر وموثق",
+       "بلا فرق مجهول"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا كشف الإجراء فرقًا يتجاوز الحد المقبول، فالمطلوب تحقيق وليس تجاهلًا: قد يكون مؤشرًا على تحريف جوهري."
+    },
+    {
+     "type": "note",
+     "t": "كل فرق غير مفسر يُلاحق بإجراءات إضافية، ولا يُترك «لأن الفرق صغير»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Reliance depends on the precision of the expectation, data reliability, level of aggregation and the explainability of differences."
+    },
+    {
+     "type": "table",
+     "title": "Factors",
+     "head": "",
+     "rows": [
+      [
+       "Factor",
+       "Reliance rises when",
+       "Note"
+      ],
+      [
+       "Precision",
+       "The expectation is computed",
+       "Key"
+      ],
+      [
+       "Data",
+       "Independent and reliable",
+       "From a sound system"
+      ],
+      [
+       "Aggregation",
+       "Items not aggregated",
+       "Finer detail"
+      ],
+      [
+       "Explanation",
+       "Differences explained",
+       "No open gap"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "An unexplained difference above the threshold needs investigation, not acceptance."
+    },
+    {
+     "type": "note",
+     "t": "Every unexplained difference is followed up."
+    }
+   ]
+  },
+  {
+   "h_ar": "الخطر والقيود",
+   "h_en": "Risk and limits",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإجراء التحليلي يقيس علاقة متوقعة، فهو ضعيف أمام تحريف مقصود يحافظ على العلاقة (مثل توزيع خطأ على بنود متعددة). ولهذا لا يكفي وحده في المخاطر العالية."
+    },
+    {
+     "type": "table",
+     "title": "القيود",
+     "head": "",
+     "rows": [
+      [
+       "القيد",
+       "الأثر",
+       "العلاج"
+      ],
+      [
+       "تحريف يحافظ على النسبة",
+       "لا يُكتشف",
+       "اختبارات تفصيلية"
+      ],
+      [
+       "بيانات غير موثوقة",
+       "نتيجة مضللة",
+       "فحص مصدر البيانات"
+      ],
+      [
+       "تغير هيكلي",
+       "فرق مبرر",
+       "فهم المنشأة"
+      ],
+      [
+       "بنود مجمعة",
+       "تغطي أخطاء متفرقة",
+       "تفصيل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإجراء التحليلي الجيد يكشف الشذوذ، لا التحريف المصمم ليبدو طبيعيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Analytical procedures are weak against a misstatement that preserves the expected relation, so they cannot stand alone in high risk areas."
+    },
+    {
+     "type": "table",
+     "title": "Limits",
+     "head": "",
+     "rows": [
+      [
+       "Limit",
+       "Effect",
+       "Remedy"
+      ],
+      [
+       "Relation preserved",
+       "Not detected",
+       "Tests of detail"
+      ],
+      [
+       "Unreliable data",
+       "Misleading result",
+       "Verify the source"
+      ],
+      [
+       "Structural change",
+       "A justified difference",
+       "Understand the entity"
+      ],
+      [
+       "Aggregation",
+       "Hides spread errors",
+       "Disaggregate"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Analytics catch anomalies, not designed misstatements."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "تخطيط + تنفيذ (اختياري) + مراجعة نهائية (إلزامي)",
+       "التوقيت"
+      ],
+      [
+       "قوة الإجراء = دقة التوقع",
+       "معيار"
+      ],
+      [
+       "بنود مجمعة أقل إقناعًا",
+       "تجميع"
+      ],
+      [
+       "فرق غير مفسر ← إجراءات إضافية",
+       "استجابة"
+      ],
+      [
+       "لا يكفي وحده في المخاطر العالية",
+       "قيد"
+      ],
+      [
+       "البيانات الموثوقة شرط",
+       "موثوقية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: التوقيت الإلزامي، وأثر دقة التوقع."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Planning, substantive (optional), final review (required)",
+       "Timing"
+      ],
+      [
+       "Strength = precision of the expectation",
+       "Benchmark"
+      ],
+      [
+       "Aggregated items are less persuasive",
+       "Aggregation"
+      ],
+      [
+       "An unexplained difference means more work",
+       "Response"
+      ],
+      [
+       "Not sufficient alone in high risk",
+       "Limit"
+      ],
+      [
+       "Reliable data is a condition",
+       "Reliability"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الإجراءات التحليلية في المراجعة",
+  "sub": "المستوى النهائي · مادة المراجعة — مفهوم الإجراءات التحليلية وأهميتها وأهدافها وتوقيتها، ومراحل وخطوات التطبيق، والعوامل التي تزيد فعاليتها وحدود الاعتماد عليها، وأساليبها من تحليل الاتجاه والنسب والانحدار إلى نماذج المحاكاة (على بنود ملف المنهج الرسمي).",
+  "tree": [
+   {
+    "t": "التوقيت",
+    "kids": [
+     "تخطيط",
+     "تنفيذ",
+     "مراجعة نهائية"
+    ]
+   },
+   {
+    "t": "الأساليب",
+    "kids": [
+     "اتجاه",
+     "توزيع نسبي",
+     "نسب",
+     "انحدار",
+     "معقولية",
+     "محاكاة"
+    ]
+   },
+   {
+    "t": "الاعتماد",
+    "kids": [
+     "دقة التوقع",
+     "البيانات",
+     "التجميع"
+    ]
+   },
+   {
+    "t": "القيود",
+    "kids": [
+     "تحريف محافظ",
+     "بيانات ضعيفة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الإجراءات التحليلية مطلوبة إلزاميًا في:",
+    "opts": [
+     "التخطيط والمراجعة النهائية",
+     "التنفيذ فقط",
+     "لا مرحلة",
+     "عند طلب العميل"
+    ],
+    "a": 0,
+    "why": "إلزام في مرحلتين."
+   },
+   {
+    "q": "أقوى الأساليب إحصائيًا:",
+    "opts": [
+     "تحليل الانحدار",
+     "مقارنة رقمين",
+     "التوزيع النسبي",
+     "الاتجاه"
+    ],
+    "a": 0,
+    "why": "علاقة رياضية."
+   },
+   {
+    "q": "دقة التوقع تزيد:",
+    "opts": [
+     "الاعتماد على الإجراء",
+     "حجم العينة فقط",
+     "الأتعاب",
+     "مدة المراجعة"
+    ],
+    "a": 0,
+    "why": "العامل الأهم."
+   },
+   {
+    "q": "فرق غير مفسر يتجاوز الحد:",
+    "opts": [
+     "يُحقَّق فيه بإجراءات إضافية",
+     "يُتجاهل",
+     "يُوثَّق كملاحظة فقط",
+     "يُعد تحريفًا تلقائيًا"
+    ],
+    "a": 0,
+    "why": "استجابة واجبة."
+   },
+   {
+    "q": "البنود المجمعة في التحليل:",
+    "opts": [
+     "أقل إقناعًا",
+     "أكثر إقناعًا",
+     "لا فرق",
+     "ممنوعة"
+    ],
+    "a": 0,
+    "why": "تخفي الأخطاء المتفرقة."
+   },
+   {
+    "q": "الإجراء التحليلي ضعيف أمام:",
+    "opts": [
+     "تحريف يحافظ على النسبة",
+     "خطأ كبير عشوائي",
+     "تغير هيكلي",
+     "نمو سريع"
+    ],
+    "a": 0,
+    "why": "قيد جوهري."
+   },
+   {
+    "q": "شرط الاعتماد على التحليل:",
+    "opts": [
+     "موثوقية البيانات",
+     "كثرة البيانات",
+     "قدم البيانات",
+     "مصدرها من الإدارة فقط"
+    ],
+    "a": 0,
+    "why": "موثوقية."
+   },
+   {
+    "q": "اختبار المعقولية يعني:",
+    "opts": [
+     "تقدير قيمة متوقعة من بيانات ومقارنتها",
+     "مقارنة نسبتين",
+     "نمذجة سيناريو",
+     "فحص مستندات"
+    ],
+    "a": 0,
+    "why": "توقع ومقارنة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Analytical procedures in audit",
+  "sub": "Final level, auditing - the concept, importance, objectives and timing of analytical procedures, application steps, factors raising effectiveness and limits to reliance, and the techniques from trend and ratio analysis to simulation models (following the official syllabus items).",
+  "tree": [
+   {
+    "t": "Timing",
+    "kids": [
+     "Planning",
+     "Substantive",
+     "Final review"
+    ]
+   },
+   {
+    "t": "Techniques",
+    "kids": [
+     "Trend",
+     "Common size",
+     "Ratios",
+     "Regression",
+     "Reasonableness",
+     "Simulation"
+    ]
+   },
+   {
+    "t": "Reliance",
+    "kids": [
+     "Precision",
+     "Data",
+     "Aggregation"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Preserved relation",
+     "Weak data"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Analytical procedures are required at:",
+    "opts": [
+     "planning and the final review",
+     "the substantive stage only",
+     "no stage",
+     "the client request"
+    ],
+    "a": 0,
+    "why": "Two stages."
+   },
+   {
+    "q": "The statistically strongest technique:",
+    "opts": [
+     "regression",
+     "comparing two numbers",
+     "common size",
+     "trend"
+    ],
+    "a": 0,
+    "why": "A statistical relation."
+   },
+   {
+    "q": "Precision of the expectation raises:",
+    "opts": [
+     "reliance on the procedure",
+     "sample size only",
+     "fees",
+     "duration"
+    ],
+    "a": 0,
+    "why": "The key driver."
+   },
+   {
+    "q": "An unexplained difference above the threshold:",
+    "opts": [
+     "is investigated with more work",
+     "is ignored",
+     "is only documented",
+     "is automatically a misstatement"
+    ],
+    "a": 0,
+    "why": "A required response."
+   },
+   {
+    "q": "Aggregated items in analysis are:",
+    "opts": [
+     "less persuasive",
+     "more persuasive",
+     "no different",
+     "prohibited"
+    ],
+    "a": 0,
+    "why": "They hide spread errors."
+   },
+   {
+    "q": "Analytics are weak against:",
+    "opts": [
+     "a misstatement that preserves the relation",
+     "a large random error",
+     "structural change",
+     "fast growth"
+    ],
+    "a": 0,
+    "why": "A key limit."
+   },
+   {
+    "q": "Reliance requires:",
+    "opts": [
+     "reliable data",
+     "lots of data",
+     "old data",
+     "management-only data"
+    ],
+    "a": 0,
+    "why": "Reliability."
+   },
+   {
+    "q": "A reasonableness test means:",
+    "opts": [
+     "an expected value from data, then compare",
+     "comparing two ratios",
+     "scenario modelling",
+     "vouching"
+    ],
+    "a": 0,
+    "why": "Expectation then compare."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة: البند ٣ «الإجراءات التحليلية في المراجعة» (المفهوم والأهمية والأهداف، توقيت الاستخدام، مراحل وخطوات التطبيق، العوامل التي تزيد فعالية الإجراءات، العوامل التي يتوقف عليها الاعتماد، المخاطر، نموذج قياس الاحتمالات، الأساليب: تحليل الاتجاه والتوزيع النسبي والتحليل بالنسب والانحدار واختبار المعقولية ونماذج المحاكاة). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, auditing: item 3, analytical procedures (concept, importance and objectives, timing, steps, effectiveness factors, reliance factors, risks, and the techniques: trend, common size, ratios, regression, reasonableness and simulation). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+}
