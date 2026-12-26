@@ -1,0 +1,184 @@
+{
+  "slug": "es1-03",
+  "crumb_ar": "المستوى المتوسط · محاسبة التكاليف",
+  "crumb_en": "Intermediate · Cost accounting",
+  "chips": [["الفكرة ببساطة", "The idea"], ["عناصر التكلفة", "Cost elements"], ["أنظمة التكلفة", "Costing systems"], ["التحميل والتباين", "Absorption and variances"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "محاسبة التكاليف تجيب سؤالًا واحدًا بدقة: ما تكلفة هذه الوحدة أو هذا الأمر أو هذه الخدمة؟ والدقة هنا ليست ترفًا، لأن سعر البيع وتقييم المخزون وقرار الإنتاج كلها تُبنى على هذا الرقم."},
+        {"type": "p", "t": "المشكلة الجوهرية أن بعض التكاليف مباشرة تُنسب بسهولة، وبعضها غير مباشر لا يُنسب إلا بتقدير. وكل نظام تكلفة هو في حقيقته اختيار لأساس تحميل، والاختيار الخاطئ ينتج تكلفة دقيقة حسابيًا وخاطئة اقتصاديًا."},
+        {"type": "ul", "items": ["التكلفة تُبنى من ثلاثة عناصر: مواد مباشرة، وأجور مباشرة، وتكاليف صناعية غير مباشرة.", "المعدل التقديري للتحميل يُحدد قبل الفترة، والفرق عن الفعلي يُعرض كتباين لا يُصحح عشوائيًا.", "نظام التكلفة يتبع طبيعة الإنتاج: أوامر للإنتاج المتمايز، ومراحل للإنتاج المتجانس، والأنشطة عندما تختلف المنتجات في استهلاك الموارد."]}
+      ],
+      "en": [
+        {"type": "p", "t": "Cost accounting answers one question precisely: what does this unit, this job or this service cost? Precision here is not a luxury, because price, inventory valuation and production decisions all rest on that figure."},
+        {"type": "p", "t": "The core difficulty is that some costs are direct and easy to attach, while indirect costs can only be estimated. Every costing system is, in essence, a choice of allocation base, and the wrong base produces a figure that is arithmetically exact and economically wrong."},
+        {"type": "ul", "items": ["Cost is built from three elements: direct materials, direct labour and production overhead.", "The predetermined overhead rate is set before the period, and the difference from actual is reported as a variance rather than quietly corrected.", "The system follows the nature of production: job costing for distinct output, process costing for homogeneous output, and activity-based costing where products consume resources differently."]}
+      ]
+    },
+    {
+      "h_ar": "عناصر التكلفة وتدفقها",
+      "h_en": "Cost elements and their flow",
+      "ar": [
+        {"type": "h", "t": "١) المواد"},
+        {"type": "p", "t": "تُقاس بتكلفة الشراء مضافًا إليها النقل والرسوم ناقص الخصومات. صرف المواد إلى الإنتاج يحتاج طريقة تقييم: الوارد أولًا يصرف أولًا، أو المتوسط المرجح. اختيار الطريقة يغيّر تكلفة المبيعات وقيمة المخزون معًا."},
+        {"type": "h", "t": "٢) الأجور"},
+        {"type": "ul", "items": ["أجر مباشر: يُنسب إلى الوحدة لأن العامل يعمل عليها فعليًا.", "أجر غير مباشر: وقت انتظار أو إشراف أو صيانة، يُعالج كتكلفة صناعية غير مباشرة.", "حوافز الإنتاج تُعالج كأجر مباشر إن ارتبطت بالوحدة، وكغير مباشر إن كانت عامة."]},
+        {"type": "h", "t": "٣) التكاليف الصناعية غير المباشرة"},
+        {"type": "p", "t": "إيجار المصنع، وإهلاكه، وطاقة، وصيانة، وإشراف. لا تُنسب لوحدة بذاتها، فتُجمع في مراكز تكلفة ثم تُحمّل على الإنتاج بأساس مناسب: ساعات عمل، أو ساعات آلة، أو تكلفة مواد، أو وحدات منتجة."},
+        {"type": "h", "t": "٤) تدفق التكلفة"},
+        {"type": "p", "t": "مواد وأجور وتكاليف غير مباشرة تنتقل إلى «إنتاج تحت التشغيل»، ثم إلى «مخزون تام»، ثم إلى «تكلفة المبيعات». أي خطأ في مرحلة يظهر في المرحلة التالية، ولهذا تُطابق الأرصدة الثلاثة قبل تحليل النتيجة."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Materials"},
+        {"type": "p", "t": "Measured at purchase cost plus freight and duties less discounts. Issuing materials to production needs a valuation method: first in first out, or weighted average. The choice changes cost of sales and inventory value together."},
+        {"type": "h", "t": "2) Labour"},
+        {"type": "ul", "items": ["Direct labour is charged to the unit because the worker actually works on it.", "Indirect labour, such as idle time, supervision or maintenance, is treated as production overhead.", "Production bonuses are direct where they attach to the unit and indirect where they are general."]},
+        {"type": "h", "t": "3) Production overhead"},
+        {"type": "p", "t": "Factory rent, depreciation, power, maintenance and supervision. These cannot be attached to a single unit, so they are collected in cost centres and absorbed into production on a suitable base: labour hours, machine hours, material cost or units produced."},
+        {"type": "h", "t": "4) Cost flow"},
+        {"type": "p", "t": "Materials, labour and overhead move into work in progress, then into finished goods, then into cost of sales. An error at one stage appears at the next, which is why the three balances are reconciled before the result is analysed."}
+      ]
+    },
+    {
+      "h_ar": "أنظمة التكلفة",
+      "h_en": "Costing systems",
+      "ar": [
+        {"type": "h", "t": "١) تكلفة الأوامر"},
+        {"type": "p", "t": "تُستخدم عندما يكون الإنتاج متمايزًا: كل أمر له مواصفاته، وتُجمع تكاليفه على بطاقة أمر مستقلة. التكلفة للوحدة تُحسب بقسمة تكلفة الأمر على وحداته بعد اكتماله، ولا تُعرف قبل ذلك."},
+        {"type": "h", "t": "٢) تكلفة المراحل"},
+        {"type": "p", "t": "تُستخدم في الإنتاج المتجانس المستمر: أسمنت، سكر، دهانات. تُجمع التكاليف لكل مرحلة وتُقسم على الوحدات المكافئة، لأن وحدات آخر الفترة لم تكتمل."},
+        {"type": "h", "t": "٣) الوحدات المكافئة"},
+        {"type": "p", "t": "الوحدات المكافئة = الوحدات التامة + (وحدات تحت التشغيل × نسبة الإتمام). وهي الوسيلة التي تجعل قسمة التكاليف ممكنة عندما تختلط وحدات تامة وأخرى ناقصة في نهاية الفترة."},
+        {"type": "h", "t": "٤) التكلفة على أساس الأنشطة"},
+        {"type": "p", "t": "تُستخدم عندما تستهلك المنتجات أنشطة مختلفة بنسب لا يعكسها أساس واحد. تُجمع التكاليف في مجموعات نشاط، ولكل مجموعة مسبب تكلفة: عدد مرات الإعداد، عدد الأوامر، عدد الفحوص، عدد الشحنات. النتيجة غالبًا إعادة توزيع التكلفة من المنتجات ذات الحجم الكبير إلى المنتجات الصغيرة المعقدة."},
+        {"type": "note", "t": "الخسارة الطبيعية في الإنتاج تُحمّل على الإنتاج السليم لأنها متوقعة، أما الخسارة غير الطبيعية فتُعرض كخسارة فترة. عكس المعالجة يخفي مشكلة تشغيلية داخل تكلفة المخزون."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Job costing"},
+        {"type": "p", "t": "Used where output is distinct: each job has its own specification and its costs are collected on a separate job card. Unit cost is the job cost divided by its units after completion, and it is not known before that."},
+        {"type": "h", "t": "2) Process costing"},
+        {"type": "p", "t": "Used in homogeneous continuous production: cement, sugar, paint. Costs are collected per process and divided by equivalent units, because units at the end of the period are not complete."},
+        {"type": "h", "t": "3) Equivalent units"},
+        {"type": "p", "t": "Equivalent units = completed units + (closing work in progress x degree of completion). It is what makes a division possible when finished and part-finished units are mixed at period end."},
+        {"type": "h", "t": "4) Activity-based costing"},
+        {"type": "p", "t": "Used where products consume activities in proportions that a single base does not capture. Costs are collected into activity pools, each with a cost driver: number of set-ups, number of orders, number of inspections, number of shipments. The usual result is a shift of cost from high-volume products to small, complex ones."},
+        {"type": "note", "t": "Normal loss is absorbed into good production because it is expected, while abnormal loss is reported as a loss of the period. Reversing the two hides an operating problem inside inventory cost."}
+      ]
+    },
+    {
+      "h_ar": "التحميل والتباين",
+      "h_en": "Absorption and variances",
+      "ar": [
+        {"type": "h", "t": "١) المعدل التقديري"},
+        {"type": "p", "t": "المعدل = التكاليف غير المباشرة التقديرية ÷ أساس النشاط التقديري. يُحدد قبل بداية الفترة لأن التكلفة للوحدة يجب أن تُعرف أثناء الإنتاج لا بعده."},
+        {"type": "h", "t": "٢) التحميل الفعلي"},
+        {"type": "p", "t": "التكلفة المحمّلة = المعدل التقديري × النشاط الفعلي. ثم يُقارن بالتكاليف الفعلية: إن كانت المحمّلة أقل فالتباين تحميل ناقص يزيد تكلفة المبيعات، وإن كانت أكثر فالتباين تحميل زائد يخفضها."},
+        {"type": "h", "t": "٣) أسباب التباين"},
+        {"type": "ul", "items": ["تباين إنفاق: اختلاف المبلغ الفعلي عن التقديري عند نفس مستوى النشاط.", "تباين حجم: اختلاف النشاط الفعلي عن التقديري، فيتوزع الثابت على أساس مختلف.", "تباين كفاءة: استهلاك ساعات أكثر أو أقل للعمل نفسه."]},
+        {"type": "h", "t": "٤) التحميل مقابل التكلفة المتغيرة"},
+        {"type": "p", "t": "التحميل الكامل يدخل التكاليف الثابتة في تكلفة الوحدة، وهو المطلوب لتقييم المخزون في القوائم الخارجية. التكلفة المتغيرة تستبعد الثابتة وتخدم القرارات الداخلية. الفرق بين النظامين هو مقدار التكاليف الثابتة المحمّلة، ويظهر في قيمة المخزون والربح عند اختلاف الإنتاج عن المبيعات."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) The predetermined rate"},
+        {"type": "p", "t": "Rate = budgeted overhead / budgeted activity base. It is set before the period because unit cost must be known during production, not after it."},
+        {"type": "h", "t": "2) Applied overhead"},
+        {"type": "p", "t": "Applied cost = predetermined rate x actual activity. Compared with actual overhead: if applied is lower the variance is under-absorption, which increases cost of sales; if higher it is over-absorption, which reduces it."},
+        {"type": "h", "t": "3) Causes of the variance"},
+        {"type": "ul", "items": ["Spending variance: the actual amount differs from budget at the same activity level.", "Volume variance: actual activity differs from budgeted, so fixed cost is spread over a different base.", "Efficiency variance: more or fewer hours consumed for the same work."]},
+        {"type": "h", "t": "4) Absorption versus variable costing"},
+        {"type": "p", "t": "Full absorption puts fixed cost into unit cost, which external reporting requires for inventory valuation. Variable costing excludes fixed cost and serves internal decisions. The difference between the two systems is the fixed cost absorbed, and it shows up in inventory value and profit whenever production differs from sales."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "قسم إنتاج: التكاليف غير المباشرة التقديرية ٤٨٠٬٠٠٠، وساعات الآلة التقديرية ٢٤٬٠٠٠. المعدل التقديري = ٤٨٠٬٠٠٠ ÷ ٢٤٬٠٠٠ = ٢٠ لكل ساعة آلة."},
+        {"type": "p", "t": "أمر إنتاج رقم ٧: مواد مباشرة ١٢٠٬٠٠٠، أجور مباشرة ٨٠٬٠٠٠، ساعات آلة ٥٠٠، وعدد الوحدات ٦٠٠. التكاليف المحمّلة = ٥٠٠ × ٢٠ = ١٠٬٠٠٠، وتكلفة الأمر = ١٢٠٬٠٠٠ + ٨٠٬٠٠٠ + ١٠٬٠٠٠ = ٢١٠٬٠٠٠، والتكلفة للوحدة = ٢١٠٬٠٠٠ ÷ ٦٠٠ = ٣٥٠."},
+        {"type": "p", "t": "في نهاية الفترة: التكاليف الفعلية ٥١٠٬٠٠٠، وساعات الآلة الفعلية ٢٤٬٨٠٠. المحمّل = ٢٤٬٨٠٠ × ٢٠ = ٤٩٦٬٠٠٠، والتباين = ٤٩٦٬٠٠٠ − ٥١٠٬٠٠٠ = ١٤٬٠٠٠ تحميل ناقص، يُضاف إلى تكلفة المبيعات."},
+        {"type": "p", "t": "مرحلة أخرى: بدأ الإنتاج ١٠٬٠٠٠ وحدة، تَمّ ٨٬٠٠٠، وبقي تحت التشغيل ٢٬٠٠٠ بإتمام ٥٠٪. الوحدات المكافئة = ٨٬٠٠٠ + (٢٬٠٠٠ × ٥٠٪) = ٩٬٠٠٠. تكاليف المرحلة ٩٠٬٠٠٠، فتكلفة الوحدة المكافئة = ١٠. تُخصَّص ٨٠٬٠٠٠ للوحدات التامة و١٠٬٠٠٠ لتحت التشغيل."},
+        {"type": "note", "t": "لو كانت الخسارة الطبيعية ٥٪ لكانت تكلفة الوحدة السليمة أعلى، لأن تكلفة الوحدات التالفة تُوزع على السليمة. أما خسارة غير طبيعية ٣٠٠ وحدة فتُعرض منفصلة كخسارة، لا تُخفى في المخزون."}
+      ],
+      "en": [
+        {"type": "p", "t": "A production department: budgeted overhead 480,000 and budgeted machine hours 24,000. The predetermined rate is 480,000 / 24,000 = 20 per machine hour."},
+        {"type": "p", "t": "Job 7: direct materials 120,000, direct labour 80,000, machine hours 500, units 600. Applied overhead = 500 x 20 = 10,000; job cost = 120,000 + 80,000 + 10,000 = 210,000; unit cost = 210,000 / 600 = 350."},
+        {"type": "p", "t": "At period end: actual overhead 510,000 and actual machine hours 24,800. Applied = 24,800 x 20 = 496,000, so the variance is 496,000 - 510,000 = 14,000 under-absorbed, added to cost of sales."},
+        {"type": "p", "t": "Another process: 10,000 units started, 8,000 completed, 2,000 in progress at 50%. Equivalent units = 8,000 + (2,000 x 50%) = 9,000. Process costs of 90,000 give 10 per equivalent unit: 80,000 to finished units and 10,000 to work in progress."},
+        {"type": "note", "t": "With a normal loss of 5%, the cost of a good unit would be higher because the cost of spoiled units is spread over the good ones. An abnormal loss of 300 units is reported separately as a loss and is not hidden in inventory."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["استخدام النشاط الفعلي في حساب المعدل: المعدل يُحسب على التقديري، ويُطبّق على الفعلي.", "معالجة وقت الانتظار كأجر مباشر: هو غير مباشر ويُحمّل على الإنتاج ككل.", "نسيان نسبة الإتمام في الوحدات المكافئة فتُقسم التكاليف على وحدات غير متماثلة.", "الخلط بين تحميل ناقص وتحميل زائد، وعكس أثرهما على تكلفة المبيعات.", "تحميل الخسارة غير الطبيعية على الإنتاج السليم فترتفع قيمة المخزون بلا سبب.", "استخدام أساس تحميل واحد لمنتجات شديدة الاختلاف ثم التعجب من تكلفة لا تشبه الواقع."]},
+        {"type": "note", "t": "قبل أي حساب اكتب ثلاثة أشياء: الأساس، والمعدل، والمبلغ المحمّل. معظم أخطاء التكاليف تحدث لأن أحد الثلاثة استُخدم مكان الآخر."}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Using actual activity to compute the rate: the rate uses budgeted figures and is applied to actual activity.", "Treating idle time as direct labour: it is indirect and is absorbed into production as a whole.", "Ignoring the degree of completion in equivalent units, which divides cost over units that are not alike.", "Confusing under- and over-absorption, and reversing their effect on cost of sales.", "Absorbing abnormal loss into good production, which inflates inventory for no reason.", "Using one allocation base for very different products and then wondering why the cost does not resemble reality."]},
+        {"type": "note", "t": "Before computing anything, write down three things: the base, the rate and the amount applied. Most cost accounting errors happen because one of the three is used in place of another."}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["التكلفة = مواد مباشرة + أجور مباشرة + تكاليف صناعية غير مباشرة محمّلة.", "نظام التكلفة يتبع طبيعة الإنتاج: أوامر، أو مراحل، أو أنشطة.", "الوحدات المكافئة تحل مشكلة اختلاط الوحدات التامة والناقصة.", "المعدل التقديري يُحسب قبل الفترة ويُطبّق على النشاط الفعلي، والفرق تباين.", "الخسارة الطبيعية تُحمّل على السليم وغير الطبيعية تُعرض منفصلة.", "أي تفصيل رسمي عن امتحانات الجمعية ورسومها يُراجع من esaa.org.eg."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Cost = direct materials + direct labour + absorbed production overhead.", "The system follows the nature of production: job, process or activity based.", "Equivalent units solve the mixing of complete and part-complete units.", "The predetermined rate is set before the period and applied to actual activity, with the difference reported as a variance.", "Normal loss is absorbed into good production while abnormal loss is reported separately.", "Any official detail about the association's exams and fees is checked on esaa.org.eg."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "محاسبة التكاليف: الأنظمة والتخصيص",
+    "sub": "من عناصر التكلفة إلى نظام التكلفة المناسب: أوامر، مراحل، أنشطة، وتحميل التكاليف غير المباشرة.",
+    "tree": [
+      {"t": "العناصر", "kids": [{"t": "مواد", "kids": ["شراء", "صرف", "تقييم"]}, {"t": "أجور", "kids": ["مباشرة", "غير مباشرة", "حوافز"]}, {"t": "غير مباشرة", "kids": ["إيجار", "طاقة", "إشراف", "إهلاك"]}]},
+      {"t": "الأنظمة", "kids": [{"t": "أوامر", "kids": ["بطاقة أمر", "تكلفة الوحدة بعد الإتمام"]}, {"t": "مراحل", "kids": ["وحدات مكافئة", "خسارة طبيعية"]}, {"t": "أنشطة", "kids": ["مجموعات", "مسببات التكلفة"]}]},
+      {"t": "التحميل", "kids": [{"t": "معدل تقديري", "kids": ["تقديري", "فعلي"]}, {"t": "تباين", "kids": ["ناقص", "زائد"]}, {"t": "أسس", "kids": ["ساعات آلة", "ساعات عمل", "تكلفة مواد"]}]},
+      {"t": "القرار", "kids": [{"t": "تحميل كامل", "kids": ["تقييم المخزون"]}, {"t": "متغيرة", "kids": ["قرارات داخلية"]}]}
+    ],
+    "mcq": [
+      {"q": "تكاليف غير مباشرة تقديرية ٤٨٠٬٠٠٠ وساعات آلة تقديرية ٢٤٬٠٠٠. المعدل التقديري للساعة:", "opts": ["١٥", "٢٠", "٢٤", "٤٨"], "a": 1, "why": "٤٨٠٬٠٠٠ ÷ ٢٤٬٠٠٠ = ٢٠ لكل ساعة آلة، ويُحسب على التقديري ويُطبّق على الفعلي."},
+      {"q": "أمر إنتاج: مواد ١٢٠٬٠٠٠ وأجور ٨٠٬٠٠٠ و٥٠٠ ساعة آلة بمعدل ٢٠. تكلفة الأمر:", "opts": ["٢٠٠٬٠٠٠", "٢١٠٬٠٠٠", "٢٢٠٬٠٠٠", "٢٥٠٬٠٠٠"], "a": 1, "why": "المحمّل ١٠٬٠٠٠، فالتكلفة ١٢٠٬٠٠٠ + ٨٠٬٠٠٠ + ١٠٬٠٠٠ = ٢١٠٬٠٠٠."},
+      {"q": "نفس الأمر ب٦٠٠ وحدة. تكلفة الوحدة:", "opts": ["٣٠٠", "٣٥٠", "٤٠٠", "٤٢٠"], "a": 1, "why": "٢١٠٬٠٠٠ ÷ ٦٠٠ = ٣٥٠ للوحدة."},
+      {"q": "إجمالي محمّل ٤٩٦٬٠٠٠ وفعلي ٥١٠٬٠٠٠. التباين:", "opts": ["تحميل زائد ١٤٬٠٠٠", "تحميل ناقص ١٤٬٠٠٠", "لا تباين", "تحميل ناقص ٢٤٬٠٠٠"], "a": 1, "why": "المحمّل أقل من الفعلي بـ ١٤٬٠٠٠، فهو تحميل ناقص يُضاف إلى تكلفة المبيعات."},
+      {"q": "١٠٬٠٠٠ وحدة بدأت، ٨٬٠٠٠ تامة، ٢٬٠٠٠ تحت التشغيل بإتمام ٥٠٪. الوحدات المكافئة:", "opts": ["٨٬٠٠٠", "٩٬٠٠٠", "١٠٬٠٠٠", "١١٬٠٠٠"], "a": 1, "why": "٨٬٠٠٠ + (٢٬٠٠٠ × ٥٠٪) = ٩٬٠٠٠، وهي التي تُقسم عليها تكاليف المرحلة."},
+      {"q": "تكاليف مرحلة ٩٠٬٠٠٠ ووحدات مكافئة ٩٬٠٠٠. الجزء المخصص لتحت التشغيل (٢٬٠٠٠ وحدة مكافئة):", "opts": ["٥٬٠٠٠", "١٠٬٠٠٠", "٢٠٬٠٠٠", "٤٥٬٠٠٠"], "a": 1, "why": "تكلفة الوحدة المكافئة ١٠، ولتحت التشغيل ٢٬٠٠٠ × ١٠ = ١٠٬٠٠٠، والباقي ٨٠٬٠٠٠ للتام."},
+      {"q": "وقت انتظار العمال في المصنع يُعالج كـ:", "opts": ["أجر مباشر", "تكلفة صناعية غير مباشرة", "مصروف بيع", "خسارة غير طبيعية"], "a": 1, "why": "وقت الانتظار لا يُنسب لوحدة معينة، فيُحمّل ضمن التكاليف غير المباشرة على الإنتاج ككل."},
+      {"q": "الخسارة غير الطبيعية في الإنتاج تُعرض كـ:", "opts": ["ضمن تكلفة الإنتاج السليم", "خسارة في الفترة", "أصل غير متداول", "إيراد مؤجل"], "a": 1, "why": "غير المتوقع لا يُحمّل على المخزون، بل يُعرض كخسارة حتى يظهر سببها بوضوح للإدارة."},
+      {"q": "أي نظام تكلفة يناسب إنتاج الأسمنت المستمر المتجانس؟", "opts": ["تكلفة الأوامر", "تكلفة المراحل", "تكلفة الأنشطة فقط", "التكلفة المعيارية فقط"], "a": 1, "why": "الإنتاج المتجانس المستمر يُجمّع في مراحل ويُقاس بالوحدات المكافئة، بخلاف الأوامر المتمايزة."},
+      {"q": "أهم ما يميز التكلفة على أساس الأنشطة أنها:", "opts": ["تلغي التكاليف الثابتة", "تستخدم مسببات تكلفة متعددة تعكس استهلاك الموارد", "تحسب التكلفة على أساس المبيعات", "تصلح للمنتج الواحد فقط"], "a": 1, "why": "تعدد مسببات التكلفة يعالج اختلاف استهلاك المنتجات للأنشطة، وهو ما يعجز عنه أساس تحميل واحد."},
+      {"q": "الفرق الأساسي بين التحميل الكامل والتكلفة المتغيرة هو:", "opts": ["معالجة المواد المباشرة", "معالجة التكاليف الثابتة", "معالجة الإيرادات", "طريقة تقييم المخزون فقط"], "a": 1, "why": "التحميل الكامل يُدخل الثابتة في تكلفة الوحدة، والمتغيرة تستبعدها؛ ولذلك يختلف الربح عند اختلاف الإنتاج عن المبيعات."},
+      {"q": "إذا تجاوزت الساعات الفعلية الساعات التقديرية عند نفس التكاليف التقديرية، فالتباين الناتج في التحميل:", "opts": ["تحميل ناقص", "تحميل زائد", "صفر", "لا علاقة له بالتحميل"], "a": 1, "why": "زيادة الساعات ترفع المبلغ المحمّل فوق التقديري، فينتج تحميل زائد يخفض تكلفة المبيعات."}
+    ]
+  },
+  "en": {
+    "title": "Cost accounting: systems and allocation",
+    "sub": "From cost elements to the right costing system: jobs, processes, activities and overhead absorption.",
+    "tree": [
+      {"t": "Elements", "kids": [{"t": "Materials", "kids": ["Purchase", "Issue", "Valuation"]}, {"t": "Labour", "kids": ["Direct", "Indirect", "Incentives"]}, {"t": "Overhead", "kids": ["Rent", "Power", "Supervision", "Depreciation"]}]},
+      {"t": "Systems", "kids": [{"t": "Job", "kids": ["Job card", "Unit cost on completion"]}, {"t": "Process", "kids": ["Equivalent units", "Normal loss"]}, {"t": "Activity", "kids": ["Pools", "Cost drivers"]}]},
+      {"t": "Absorption", "kids": [{"t": "Predetermined rate", "kids": ["Budgeted", "Actual"]}, {"t": "Variance", "kids": ["Under", "Over"]}, {"t": "Bases", "kids": ["Machine hours", "Labour hours", "Material cost"]}]},
+      {"t": "Decision", "kids": [{"t": "Absorption", "kids": ["Inventory valuation"]}, {"t": "Variable", "kids": ["Internal decisions"]}]}
+    ],
+    "mcq": [
+      {"q": "Budgeted overhead 480,000 and budgeted machine hours 24,000. The predetermined rate per hour is:", "opts": ["15", "20", "24", "48"], "a": 1, "why": "480,000 / 24,000 = 20 per machine hour, computed on budgeted figures and applied to actual activity."},
+      {"q": "A job uses materials 120,000, labour 80,000 and 500 machine hours at a rate of 20. Job cost is:", "opts": ["200,000", "210,000", "220,000", "250,000"], "a": 1, "why": "Applied overhead is 10,000, so cost is 120,000 + 80,000 + 10,000 = 210,000."},
+      {"q": "The same job produced 600 units. Unit cost is:", "opts": ["300", "350", "400", "420"], "a": 1, "why": "210,000 / 600 = 350 per unit."},
+      {"q": "Applied overhead is 496,000 and actual overhead 510,000. The variance is:", "opts": ["Over-absorbed 14,000", "Under-absorbed 14,000", "Nil", "Under-absorbed 24,000"], "a": 1, "why": "Applied is 14,000 below actual, which is under-absorption added to cost of sales."},
+      {"q": "10,000 units started, 8,000 completed, 2,000 in progress at 50%. Equivalent units are:", "opts": ["8,000", "9,000", "10,000", "11,000"], "a": 1, "why": "8,000 + (2,000 x 50%) = 9,000, the base for dividing process costs."},
+      {"q": "Process costs 90,000 over 9,000 equivalent units. The amount allocated to the 2,000 equivalent units in progress is:", "opts": ["5,000", "10,000", "20,000", "45,000"], "a": 1, "why": "Cost per equivalent unit is 10, so 2,000 x 10 = 10,000, leaving 80,000 with completed units."},
+      {"q": "Idle time of factory workers is treated as:", "opts": ["Direct labour", "Production overhead", "Selling expense", "Abnormal loss"], "a": 1, "why": "Idle time cannot be attached to a particular unit, so it is absorbed within overhead across production."},
+      {"q": "Abnormal loss in production is reported as:", "opts": ["Part of good production cost", "A loss of the period", "A non-current asset", "Deferred income"], "a": 1, "why": "The unexpected part is not loaded into inventory but reported as a loss so its cause stays visible to management."},
+      {"q": "Which costing system suits continuous homogeneous output such as cement?", "opts": ["Job costing", "Process costing", "Activity-based costing only", "Standard costing only"], "a": 1, "why": "Homogeneous continuous output is accumulated by process and measured in equivalent units, unlike distinct jobs."},
+      {"q": "The main feature of activity-based costing is that it:", "opts": ["Removes fixed costs", "Uses multiple cost drivers reflecting resource consumption", "Bases cost on sales", "Works only for a single product"], "a": 1, "why": "Multiple drivers capture the different ways products consume activities, which a single allocation base cannot."},
+      {"q": "The essential difference between absorption and variable costing is the treatment of:", "opts": ["Direct materials", "Fixed costs", "Revenue", "Inventory valuation method only"], "a": 1, "why": "Absorption includes fixed cost in unit cost while variable costing excludes it, so profit differs when production differs from sales."},
+      {"q": "If actual hours exceed budgeted hours while overhead is as budgeted, the resulting absorption variance is:", "opts": ["Under-absorbed", "Over-absorbed", "Nil", "Unrelated to absorption"], "a": 1, "why": "More hours raise applied overhead above budget, producing over-absorption that reduces cost of sales."}
+    ]
+  }
+}
