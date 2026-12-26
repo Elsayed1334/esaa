@@ -1,0 +1,188 @@
+{
+  "slug": "es2-04",
+  "crumb_ar": "المستوى النهائي · الضرائب المتقدمة",
+  "crumb_en": "Final · Advanced taxation",
+  "chips": [["الفكرة ببساطة", "The idea"], ["الكيانات والتوزيعات", "Entities and distributions"], ["الأسعار التحويلية", "Transfer pricing"], ["التخطيط والتهرب", "Planning and evasion"], ["حالة عملية", "Practice case"], ["نقاط للحفظ وأخطاء", "Memory and mistakes"], ["أسئلة", "Questions"], ["ملخص", "Summary"]],
+  "sections": [
+    {
+      "h_ar": "الفكرة ببساطة",
+      "h_en": "The idea",
+      "ar": [
+        {"type": "p", "t": "الضرائب المتقدمة تبدأ عندما يتعدد الأشخاص الاعتبارية داخل مجموعة واحدة. كل شركة ممول مستقل، وللمصلحة الحق في أن تنظر إلى المعاملات بينها كما لو كانت بين أطراف مستقلة، لأن المجموعة تستطيع تحريك الربح من شركة إلى أخرى دون أن يتحرك أي نقد حقيقي."},
+        {"type": "p", "t": "المحور الثاني هو التوقيت: خسائر تُرحّل، وإعفاءات تنتهي، وفروق مؤقتة تُنشئ التزامًا أو أصلًا ضريبيًا مؤجلًا. والثالث هو الحد الفاصل بين التخطيط المشروع والتهرب: الأول يستخدم نصًا قانونيًا في غايته، والثاني يستخدم صورة بلا جوهر."},
+        {"type": "ul", "items": ["كل كيان في المجموعة ممول مستقل ولو كانت القوائم موحدة.", "المعاملات بين الأطراف المرتبطة تُقاس بمبدأ السعر المحايد.", "فرق مؤقت يُنشئ ضريبة مؤجلة، والفرق الدائم لا.", "التخطيط المشروع يُفصح، والتهرب يُخفي."]}
+      ],
+      "en": [
+        {"type": "p", "t": "Advanced tax begins when there is more than one legal person in a group. Each company is a separate taxpayer, and the authority is entitled to look at transactions between them as if they were between independent parties, because a group can move profit from one company to another without any real cash moving."},
+        {"type": "p", "t": "The second axis is timing: losses carried forward, exemptions that expire, and temporary differences that create a deferred tax liability or asset. The third is the line between legitimate planning and evasion: the first uses a legal provision for its purpose, the second uses a form with no substance."},
+        {"type": "ul", "items": ["Each group company is a separate taxpayer even where the statements are consolidated.", "Transactions between related parties are measured on the arm's length principle.", "A temporary difference creates deferred tax while a permanent difference does not.", "Legitimate planning discloses; evasion conceals."]}
+      ]
+    },
+    {
+      "h_ar": "الكيانات والتوزيعات",
+      "h_en": "Entities and distributions",
+      "ar": [
+        {"type": "h", "t": "١) اختلاف المعالجة بحسب الشكل"},
+        {"type": "p", "t": "الشركة تخضع على ربحها، ثم يخضع الشريك على ما يقبضه وفق قواعد التوزيع. أما شركة الأشخاص فقد تُعامل معاملة تختلف في توقيت الخضوع ومن يتحمله. الفرق ليس تفصيلًا: نفس الربح قد يُفرض عليه مرتين أو مرة واحدة بحسب الشكل والمسار."},
+        {"type": "h", "t": "٢) التوزيعات والاحتياطيات"},
+        {"type": "p", "t": "التوزيع النقدي يختلف عن توزيع الأسهم، وكلاهما يختلف عن رد رأس المال. تصنيف التوزيع خطأً يغيّر وعاء الشركة ووعاء الشريك معًا، ويظهر الخطأ عادة عند المطابقة بين الأرباح المحتجزة والتوزيعات المعلنة."},
+        {"type": "h", "t": "٣) المعاملات بين الأطراف المرتبطة"},
+        {"type": "ul", "items": ["مبدأ السعر المحايد: تُقارن شروط المعاملة بشروط معاملة مماثلة بين طرفين مستقلين.", "الطرق الشائعة: سعر إعادة البيع، والتكلفة مضافًا إليها هامش، وهامش الربح الصافي للمعاملات، وطريقة تقسيم الربح.", "الملف المؤيد إلزامي عمليًا: دراسة السعر والالتزامات والمخاطر ووظائف كل طرف.", "التسويات تُجرى على وعاء الشركة التي حُرّف ربحها، لا على المجموعة ككل."]},
+        {"type": "h", "t": "٤) الاندماج وإعادة الهيكلة"},
+        {"type": "p", "t": "الاندماج قد ينقل الخسائر والالتزامات الضريبية إلى الكيان الباقي في حدود ما يسمح به القانون. وأي إعادة هيكلة تُجرى لغرض ضريبي بحت قد تُعاد تكييفها، ولذلك تُوثق الأسباب التجارية قبل التنفيذ لا بعده."},
+        {"type": "note", "t": "قاعدة عملية: قبل أي معاملة بين شركتين في مجموعة، اكتب سببها التجاري وسعرها ومقارنتها بالسوق. المعاملة التي لا تجد سببًا تجاريًا مكتوبًا ستجد تفسيرًا ضريبيًا في الفحص."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Treatment differs by form"},
+        {"type": "p", "t": "A company is taxed on its profit, and the shareholder is then taxed on what is received under the distribution rules. A partnership may be treated differently in when the charge arises and who bears it. The difference is not a detail: the same profit can be taxed twice or once depending on the form and the route."},
+        {"type": "h", "t": "2) Distributions and reserves"},
+        {"type": "p", "t": "A cash distribution differs from a share distribution, and both differ from a return of capital. Misclassifying a distribution changes the company's base and the shareholder's base together, and the error usually surfaces when retained earnings are reconciled to declared distributions."},
+        {"type": "h", "t": "3) Related party transactions"},
+        {"type": "ul", "items": ["Arm's length principle: the terms are compared with those of a comparable transaction between independent parties.", "Common methods: resale price, cost plus, transactional net margin, and profit split.", "Supporting documentation is practically mandatory: a study of price, obligations, risks and the functions of each party.", "Adjustments are made to the base of the company whose profit was distorted, not to the group as a whole."]},
+        {"type": "h", "t": "4) Mergers and restructuring"},
+        {"type": "p", "t": "A merger may carry losses and tax obligations to the surviving entity within the limits the law allows. A restructuring undertaken for a purely tax motive may be recharacterised, which is why the commercial reasons are documented before execution rather than after."},
+        {"type": "note", "t": "A practical rule: before any transaction between two group companies, write down its commercial reason, its price and its market comparison. A transaction with no written commercial reason will find a tax explanation on examination."}
+      ]
+    },
+    {
+      "h_ar": "التخطيط والتهرب",
+      "h_en": "Planning and evasion",
+      "ar": [
+        {"type": "h", "t": "١) الحد الفاصل"},
+        {"type": "ul", "items": ["تخطيط مشروع: استخدام نص قانوني في غايته، بإفصاح كامل ومستندات مؤيدة.", "تحايل: استخدام صورة قانونية لا تعبّر عن الجوهر لتحقيق ميزة.", "تهرب: إخفاء إيراد أو زيادة مصروف أو تقديم مستند غير صحيح.", "الفرق ليس في الحجم ولا في الذكاء، بل في الصدق الإفصاحي ووجود الجوهر."]},
+        {"type": "h", "t": "٢) أدوات التخطيط المقبولة"},
+        {"type": "p", "t": "اختيار الشكل القانوني المناسب، وتوقيت الاستثمار، والاستفادة من الإعفاءات والحوافز المنصوص عليها، والاستفادة من اتفاقيات تجنب الازدواج، كلها أدوات مشروعة ما دامت معتمدة على نص ومعلنة بمستنداتها."},
+        {"type": "h", "t": "٣) مؤشرات الخطر"},
+        {"type": "ul", "items": ["معاملات بين أطراف مرتبطة بأسعار لا تُقارن بالسوق.", "شركات بلا نشاط حقيقي أو بعاملين ومقر واحد.", "خسائر متكررة مع نمو في المبيعات.", "مستندات ناقصة أو تواريخ لا تتسق مع تسلسل الأحداث."]},
+        {"type": "h", "t": "٤) المسؤولية"},
+        {"type": "p", "t": "المسؤولية لا تقع على الشركة وحدها: قد تمتد إلى المدير والمراجع الذي يعلم ويشارك، وإلى المحاسب الذي يصدر مستندًا غير صحيح. ولهذا فإن الحد الفاصل ليس نظريًا، بل يحدد من يتحمل الغرامة ومن يحتفظ بمهنته."},
+        {"type": "note", "t": "معيار الاختبار العملي: لو كان شرح المعاملة أمام لجنة فحص مسموحًا به كتابةً وبكل تفاصيلها، فهي على الأرجح تخطيط مشروع. ولو كان الشرح يحتاج إلى إخفاء جزء، فهي ليست كذلك."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) The dividing line"},
+        {"type": "ul", "items": ["Legitimate planning: using a legal provision for its purpose, with full disclosure and supporting documents.", "Abuse: using a legal form that does not reflect substance to obtain an advantage.", "Evasion: concealing income, inflating an expense, or submitting an incorrect document.", "The difference is neither size nor cleverness, but honesty in disclosure and the presence of substance."]},
+        {"type": "h", "t": "2) Acceptable planning tools"},
+        {"type": "p", "t": "Choosing the appropriate legal form, timing an investment, using the exemptions and incentives the law provides, and applying double taxation treaties are all legitimate where they rest on a provision and are disclosed with their documents."},
+        {"type": "h", "t": "3) Risk indicators"},
+        {"type": "ul", "items": ["Related party transactions at prices that cannot be compared with the market.", "Companies with no real activity, or with a single office and two employees.", "Recurring losses alongside growing sales.", "Missing documents, or dates that do not match the sequence of events."]},
+        {"type": "h", "t": "4) Responsibility"},
+        {"type": "p", "t": "Responsibility does not rest with the company alone: it can extend to a director, to an auditor who knows and participates, and to an accountant who issues an incorrect document. The dividing line is therefore not theoretical; it decides who pays the penalty and who keeps a licence."},
+        {"type": "note", "t": "A practical test: if the transaction could be explained to an examination committee in writing, in full detail, it is probably legitimate planning. If the explanation needs part of it hidden, it is not."}
+      ]
+    },
+    {
+      "h_ar": "الوعاء المتقدم",
+      "h_en": "The advanced base",
+      "ar": [
+        {"type": "h", "t": "١) الخسائر والترحيل"},
+        {"type": "p", "t": "الخسارة تُستخدم في الحدود الزمنية والموضوعية التي يحددها القانون، وقد تُقيّد عند تغير النشاط أو الملكية. الخسارة المحاسبية لا تُرحّل تلقائيًا كخسارة ضريبية، والفرق بينهما يُحدد بتسوية."},
+        {"type": "h", "t": "٢) الإعفاءات والحوافز"},
+        {"type": "ul", "items": ["الإعفاء قد يكون دائمًا أو مؤقتًا، وكثير من الحوافز مشروط بمدة أو بنشاط أو بموقع.", "الإعفاء المؤقت يُنشئ فرقًا مؤقتًا يجب أن يُقاس ضريبيًا مؤجلًا.", "الإعفاء الدائم يُعالج في السنة نفسها ولا يُنشئ أصلًا أو التزامًا مؤجلًا."]},
+        {"type": "h", "t": "٣) الضريبة المؤجلة"},
+        {"type": "p", "t": "الأصل أو الالتزام الضريبي المؤجل = الفرق المؤقت × السعر المتوقع تطبيقه عند الانعكاس. مثال حسابي للتوضيح فقط: فرق مؤقت ٢٠٠٬٠٠٠ بسعر ٢٠٪ (سعر افتراضي للتوضيح، والسعر الحقيقي من eta.gov.eg) يُنتج ٤٠٬٠٠٠. الفرق المؤقت ينشأ من اختلاف توقيت الاعتراف، لا من اختلاف دائم في القبول."},
+        {"type": "h", "t": "٤) الفحص والاعتراض"},
+        {"type": "p", "t": "الفحص المتقدم يبدأ من تحليل النشاط والهوامش ومقارنة الأطراف المرتبطة، ثم ينتقل إلى المستندات. والاعتراض يُبنى على مستند لا على تفسير، ولهذا فإن الملف الذي أُعد أثناء المعاملة أقوى بكثير من مذكرة أُعدت بعد الفحص."},
+        {"type": "note", "t": "قاعدة الحساب: لا تُنشئ ضريبة مؤجلة إلا من فرق مؤقت. الإعفاء الدائم والغرامة المرفوضة لا يُنشئان مؤجلة، لأن أثرهما لا ينعكس في سنوات لاحقة."}
+      ],
+      "en": [
+        {"type": "h", "t": "1) Losses and carry-forward"},
+        {"type": "p", "t": "A loss is used within the time and substantive limits the law sets, and it may be restricted when the activity or ownership changes. An accounting loss is not automatically carried forward as a tax loss, and the difference is established by reconciliation."},
+        {"type": "h", "t": "2) Exemptions and incentives"},
+        {"type": "ul", "items": ["An exemption may be permanent or temporary, and many incentives are conditional on a period, an activity or a location.", "A temporary exemption creates a temporary difference that must be measured for deferred tax.", "A permanent exemption is dealt with in the same year and creates no deferred asset or liability."]},
+        {"type": "h", "t": "3) Deferred tax"},
+        {"type": "p", "t": "Deferred tax asset or liability = temporary difference x the rate expected to apply on reversal. A purely illustrative computation: a temporary difference of 200,000 at an assumed 20% (a hypothetical rate for illustration, with the real rate from eta.gov.eg) gives 40,000. The temporary difference arises from a difference in timing, not from a permanent difference in acceptance."},
+        {"type": "h", "t": "4) Examination and objection"},
+        {"type": "p", "t": "An advanced examination starts from activity analysis, margins and related party comparisons, then moves to documents. An objection is built on a document rather than an interpretation, which is why a file prepared during the transaction is far stronger than a memo written after the examination."},
+        {"type": "note", "t": "The computation rule: deferred tax arises only from a temporary difference. A permanent exemption and a disallowed fine create none, because their effect does not reverse in later years."}
+      ]
+    },
+    {
+      "h_ar": "حالة عملية",
+      "h_en": "Practice case",
+      "ar": [
+        {"type": "p", "t": "مجموعة من شركتين: «أ» مصنع و«ب» موزع. باعت «أ» لـ«ب» ١٠٬٠٠٠ وحدة بسعر ١٬٢٠٠ للوحدة، وتكلفتها ١٬٠٠٠، وسعر السوق بين أطراف مستقلة ١٬٥٠٠."},
+        {"type": "ul", "items": ["الفرق عن السعر المحايد = (١٬٥٠٠ − ١٬٢٠٠) × ١٠٬٠٠٠ = ٣٬٠٠٠٬٠٠٠.", "يُضاف هذا المبلغ إلى وعاء «أ» لأنها الشركة التي حُرّف ربحها، ويُخصم من وعاء «ب» في الحدود التي يسمح بها القانون.", "الأثر على المجموعة قد يكون صفرًا في الإجمالي، لكن الأثر على كل شركة وعلى الخسائر المرحّلة والمزايا المختلفة قد يكون جوهريًا.", "المطلوب مستنديًا: دراسة سعر ومقارنة بوظائف ومخاطر كل طرف، لا مجرد تأكيد أن السعر «داخلي»."]},
+        {"type": "p", "t": "وعلى مستوى المؤجلة: بلغت فروق الإهلاك المؤقتة ٢٠٠٬٠٠٠، والإهلاك الضريبي أسرع من المحاسبي. بافتراض سعر ٢٠٪ للتوضيح فقط، يُنشأ التزام ضريبي مؤجل ٤٠٬٠٠٠ يُعرض منفصلًا عن الالتزامات الضريبية الجارية."},
+        {"type": "p", "t": "وغرامة مخالفة ٥٠٬٠٠٠ أُضيفت إلى الوعاء ولم تُخصم. هذه فرق دائم لا يُنشئ ضريبة مؤجلة، لأن أثره لن ينعكس في سنة لاحقة."},
+        {"type": "note", "t": "لو كان تبرير السعر «لأننا مجموعة واحدة»، فهذا ليس تبريرًا قانونيًا: القانون ينظر إلى كل شركة كممول مستقل، والمجموعة ليست شخصًا ضريبيًا واحدًا ما لم ينص القانون على غير ذلك."}
+      ],
+      "en": [
+        {"type": "p", "t": "A group of two companies: A manufactures and B distributes. A sold B 10,000 units at 1,200 each, its cost is 1,000, and the arm's length market price is 1,500."},
+        {"type": "ul", "items": ["The gap from the arm's length price = (1,500 - 1,200) x 10,000 = 3,000,000.", "That amount is added to A's base, because A is the company whose profit was distorted, and deducted from B's base within the limits the law allows.", "The effect on the group total may be nil, but the effect on each company, on carried-forward losses and on different incentives can be material.", "Documentation is required: a pricing study compared with each party's functions and risks, not an assertion that the price is internal."]},
+        {"type": "p", "t": "On deferred tax: temporary depreciation differences reached 200,000, with tax depreciation faster than accounting. Assuming 20% purely for illustration, a deferred tax liability of 40,000 is recognised and presented separately from current tax liabilities."},
+        {"type": "p", "t": "A penalty of 50,000 was added back to the base and not deducted. This is a permanent difference that creates no deferred tax, because its effect will not reverse in a later year."},
+        {"type": "note", "t": "If the price were justified by saying \"we are one group\", that is not a legal justification: the law looks at each company as a separate taxpayer, and the group is not one tax person unless the law says so."}
+      ]
+    },
+    {
+      "h_ar": "نقاط للحفظ وأخطاء شائعة",
+      "h_en": "Memory and mistakes",
+      "ar": [
+        {"type": "ul", "items": ["معاملة المجموعة كشخص ضريبي واحد وإغفال التسويات بين الشركات.", "تعديل الوعاء على مستوى المجموعة بدل الشركة التي حُرّف ربحها.", "إنشاء ضريبة مؤجلة من فرق دائم كالغرامة أو الإعفاء الدائم.", "اعتبار الخسارة المحاسبية خسارة ضريبية قابلة للترحيل تلقائيًا.", "تسمية أي ميزة ضريبية تخطيطًا مشروعًا دون مستندات أو إفصاح.", "إغفال توثيق السبب التجاري لمعاملة بين أطراف مرتبطة."]},
+        {"type": "note", "t": "قبل الإجابة على أي سؤال متقدم اسأل: من الممول؟ ما نوع الفرق (دائم أم مؤقت)؟ ومن الذي يجب أن يُعدّل وعاؤه؟ الإجابات تحدد الحساب كله."}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Treating the group as a single taxpayer and omitting intercompany adjustments.", "Adjusting the base at group level instead of at the company whose profit was distorted.", "Creating deferred tax from a permanent difference such as a fine or a permanent exemption.", "Treating an accounting loss as an automatically carried-forward tax loss.", "Calling any tax advantage legitimate planning without documents or disclosure.", "Omitting documentation of the commercial reason for a related party transaction."]},
+        {"type": "note", "t": "Before answering any advanced question ask: who is the taxpayer, what kind of difference is it (permanent or temporary), and whose base must be adjusted? Those answers fix the whole computation."}
+      ]
+    },
+    {
+      "h_ar": "ملخص",
+      "h_en": "Summary",
+      "ar": [
+        {"type": "ul", "items": ["كل شركة في المجموعة ممول مستقل، والتوحيد المحاسبي لا يوحّد الوعاء الضريبي.", "المعاملات بين الأطراف المرتبطة تُقاس بمبدأ السعر المحايد وتُوثق بدراسة.", "الفرق المؤقت يُنشئ ضريبة مؤجلة، والدائم لا.", "الإعفاء المؤقت والمؤجل يُقاسان زمنيًا، والإعفاء الدائم يُعالج في سنته.", "التخطيط المشروع بإفصاح ومستندات، والتهرب بإخفاء ومستند غير صحيح.", "الغرامات والفوائد تُضاف عادة إلى الوعاء ولا تُنشئ مؤجلة.", "كل سعر أو حد رسمي يُراجع من eta.gov.eg، وتفاصيل الامتحان من esaa.org.eg."]}
+      ],
+      "en": [
+        {"type": "ul", "items": ["Each group company is a separate taxpayer, and accounting consolidation does not merge the tax base.", "Related party transactions are measured on the arm's length principle and documented by a study.", "A temporary difference creates deferred tax while a permanent one does not.", "Temporary and deferred exemptions are measured in time, while a permanent exemption is dealt with in its year.", "Legitimate planning uses disclosure and documents; evasion uses concealment and incorrect documents.", "Fines and penalties are usually added back and create no deferred tax.", "Every official rate or threshold is checked on eta.gov.eg, and exam details on esaa.org.eg."]}
+      ]
+    }
+  ],
+  "ar": {
+    "title": "الضرائب المتقدمة: الكيانات والتخطيط",
+    "sub": "الممول المستقل داخل المجموعة، والأسعار التحويلية، والفرق بين التخطيط المشروع والتهرب، والضريبة المؤجلة.",
+    "tree": [
+      {"t": "الكيانات", "kids": [{"t": "شركات", "kids": ["وعاء", "توزيعات"]}, {"t": "أشخاص", "kids": ["شريك", "توقيت"]}, {"t": "اندماج", "kids": ["خسائر", "التزامات"]}]},
+      {"t": "الأطراف المرتبطة", "kids": [{"t": "المبدأ", "kids": ["سعر محايد", "مقارنة"]}, {"t": "الطرق", "kids": ["إعادة بيع", "تكلفة مضاف", "هامش صافي", "تقسيم"]}, {"t": "التوثيق", "kids": ["وظائف", "مخاطر", "عقود"]}]},
+      {"t": "التخطيط", "kids": [{"t": "مشروع", "kids": ["نص", "إفصاح"]}, {"t": "تحايل", "kids": ["صورة بلا جوهر"]}, {"t": "تهرب", "kids": ["إخفاء", "مستند غير صحيح"]}]},
+      {"t": "المؤجلة", "kids": [{"t": "فرق مؤقت", "kids": ["أصل", "التزام"]}, {"t": "فرق دائم", "kids": ["لا مؤجلة"]}]}
+    ],
+    "mcq": [
+      {"q": "شركة في مجموعة تبيع لشركة أخرى بسعر أقل من السوق. الأثر الضريبي:", "opts": ["لا أثر لأن المجموعة واحدة", "تعديل وعاء الشركة التي حُرّف ربحها", "تعديل وعاء المشتري فقط", "إلغاء المعاملة"], "a": 1, "why": "كل شركة ممول مستقل، والتعديل يقع على وعاء البائع الذي حُرّف ربحه وفق مبدأ السعر المحايد."},
+      {"q": "١٠٬٠٠٠ وحدة بسعر ١٬٢٠٠ وسعر محايد ١٬٥٠٠. مبلغ التعديل:", "opts": ["١٬٠٠٠٬٠٠٠", "٢٬٠٠٠٬٠٠٠", "٣٬٠٠٠٬٠٠٠", "٥٬٠٠٠٬٠٠٠"], "a": 2, "why": "(١٬٥٠٠ − ١٬٢٠٠) × ١٠٬٠٠٠ = ٣٬٠٠٠٬٠٠٠ يُضاف إلى وعاء البائع."},
+      {"q": "أي طريقة ليست من طرق السعر المحايد الشائعة؟", "opts": ["سعر إعادة البيع", "التكلفة مضافًا إليها هامش", "هامش الربح الصافي", "متوسط سعر السوق للسنة الماضية"], "a": 3, "why": "الطرق المعتمدة تقارن المعاملة بمعاملة مماثلة بين مستقلين، ومتوسط سنة سابقة ليس بديلًا عن ذلك."},
+      {"q": "فرق مؤقت ٢٠٠٬٠٠٠ وسعر متوقع ٢٠٪ (افتراضي للتوضيح). الضريبة المؤجلة:", "opts": ["٢٠٬٠٠٠", "٤٠٬٠٠٠", "٢٠٠٬٠٠٠", "لا شيء"], "a": 1, "why": "٢٠٠٬٠٠٠ × ٢٠٪ = ٤٠٬٠٠٠، والسعر الحقيقي يُراجع من eta.gov.eg."},
+      {"q": "غرامة ٥٠٬٠٠٠ أُضيفت إلى الوعاء. أثرها على الضريبة المؤجلة:", "opts": ["تُنشئ أصلًا مؤجلًا", "تُنشئ التزامًا مؤجلًا", "لا تُنشئ مؤجلة لأنها فرق دائم", "تُنشئ مؤجلة بنصف المبلغ"], "a": 2, "why": "أثر الغرامة لا ينعكس في سنة لاحقة، فهي فرق دائم لا يُنتج ضريبة مؤجلة."},
+      {"q": "الإعفاء المؤقت يُعالج كـ:", "opts": ["فرق دائم", "فرق مؤقت يُقاس ضريبيًا مؤجلًا", "لا يُعالج", "خسارة مرحّلة"], "a": 1, "why": "أثره ينعكس بانتهاء مدة الإعفاء، فيُنشئ فرقًا مؤقتًا يُقاس مؤجلًا."},
+      {"q": "الخسارة المحاسبية:", "opts": ["تُرحّل تلقائيًا كخسارة ضريبية", "تُحدد قابليتها للترحيل بقواعد القانون", "تُلغى دائمًا", "تُحوّل إلى أصل مؤجل بلا قيد"], "a": 1, "why": "الترحيل الضريبي له قواعد زمنية وموضوعية، والفرق بين الخسارتين يُحدد بتسوية."},
+      {"q": "التخطيط الضريبي المشروع يتميز بـ:", "opts": ["إخفاء المعاملة", "الاعتماد على نص مع إفصاح ومستندات", "تغيير السعر دون توثيق", "شركات بلا نشاط"], "a": 1, "why": "الشرعية تقوم على النص والجوهر والإفصاح، لا على الصورة وحدها."},
+      {"q": "شركات بلا نشاط حقيقي داخل مجموعة وخسائر متكررة مع نمو المبيعات تُعد:", "opts": ["تخطيطًا مقبولًا", "مؤشرات خطر على الفحص", "أمرًا طبيعيًا", "إعفاءً تلقائيًا"], "a": 1, "why": "هذه المؤشرات تجمع بين غياب الجوهر وتحريك الربح، وهي أول ما يُفحص."},
+      {"q": "التوثيق المطلوب لمعاملة بين أطراف مرتبطة يشمل:", "opts": ["السعر فقط", "الوظائف والمخاطر والعقود ودراسة السعر", "شهادة المدير", "لا توثيق"], "a": 1, "why": "المقارنة تحتاج فهم وظائف ومخاطر كل طرف، وإلا فلا أساس للسعر المحايد."},
+      {"q": "تعديل السعر التحويلي يُجرى:", "opts": ["على وعاء المجموعة", "على وعاء الشركة التي حُرّف ربحها ثم على الطرف الآخر في الحدود المسموحة", "على قائمة الدخل الموحدة فقط", "على رأس المال"], "a": 1, "why": "لكل شركة وعاء مستقل، والتعديل يبدأ من الشركة التي حُرّف ربحها ثم يُعالج الطرف الآخر بالقواعد."},
+      {"q": "الضريبة المؤجلة تُعرض:", "opts": ["ضمن الالتزامات الضريبية الجارية", "منفصلة عن الضريبة الجارية", "في حقوق الملكية دائمًا", "داخل المخزون"], "a": 1, "why": "الضريبة المؤجلة تُعرض منفصلة عن الجارية لأن طبيعتها وتوقيتها مختلفان."}
+    ]
+  },
+  "en": {
+    "title": "Advanced tax: entities and planning",
+    "sub": "The separate taxpayer within a group, transfer pricing, the line between planning and evasion, and deferred tax.",
+    "tree": [
+      {"t": "Entities", "kids": [{"t": "Companies", "kids": ["Base", "Distributions"]}, {"t": "Partnerships", "kids": ["Partner", "Timing"]}, {"t": "Mergers", "kids": ["Losses", "Obligations"]}]},
+      {"t": "Related parties", "kids": [{"t": "Principle", "kids": ["Arm's length", "Comparison"]}, {"t": "Methods", "kids": ["Resale", "Cost plus", "Net margin", "Split"]}, {"t": "Documentation", "kids": ["Functions", "Risks", "Contracts"]}]},
+      {"t": "Planning", "kids": [{"t": "Legitimate", "kids": ["Provision", "Disclosure"]}, {"t": "Abuse", "kids": ["Form without substance"]}, {"t": "Evasion", "kids": ["Concealment", "Incorrect document"]}]},
+      {"t": "Deferred", "kids": [{"t": "Temporary", "kids": ["Asset", "Liability"]}, {"t": "Permanent", "kids": ["No deferred tax"]}]}
+    ],
+    "mcq": [
+      {"q": "One group company sells to another below market price. The tax effect is:", "opts": ["None, since the group is one entity", "An adjustment to the base of the company whose profit was distorted", "An adjustment to the buyer's base only", "Cancellation of the transaction"], "a": 1, "why": "Each company is a separate taxpayer, and the adjustment falls on the seller's base under the arm's length principle."},
+      {"q": "10,000 units at 1,200 with an arm's length price of 1,500. The adjustment is:", "opts": ["1,000,000", "2,000,000", "3,000,000", "5,000,000"], "a": 2, "why": "(1,500 - 1,200) x 10,000 = 3,000,000 added to the seller's base."},
+      {"q": "Which is not a common arm's length method?", "opts": ["Resale price", "Cost plus", "Transactional net margin", "Last year's market average"], "a": 3, "why": "The accepted methods compare the transaction with a comparable one between independents, and a prior-year average is not a substitute."},
+      {"q": "A temporary difference of 200,000 at an assumed 20% (illustrative) gives deferred tax of:", "opts": ["20,000", "40,000", "200,000", "Nil"], "a": 1, "why": "200,000 x 20% = 40,000, with the real rate checked on eta.gov.eg."},
+      {"q": "A penalty of 50,000 added back to the base has what effect on deferred tax?", "opts": ["Creates a deferred asset", "Creates a deferred liability", "None, because it is a permanent difference", "Creates half the amount"], "a": 2, "why": "The penalty's effect does not reverse in a later year, so it is a permanent difference with no deferred tax."},
+      {"q": "A temporary exemption is treated as:", "opts": ["A permanent difference", "A temporary difference measured for deferred tax", "No treatment", "A carried-forward loss"], "a": 1, "why": "Its effect reverses when the exemption period ends, so it creates a temporary difference measured for deferred tax."},
+      {"q": "An accounting loss:", "opts": ["Is carried forward automatically as a tax loss", "Has its carry-forward determined by legal rules", "Is always cancelled", "Becomes a deferred asset with no entry"], "a": 1, "why": "Tax carry-forward has time and substantive rules, and the difference between the two losses is established by reconciliation."},
+      {"q": "Legitimate tax planning is characterised by:", "opts": ["Concealing the transaction", "Reliance on a provision with disclosure and documents", "Changing prices without documentation", "Companies with no activity"], "a": 1, "why": "Legitimacy rests on the provision, the substance and disclosure, not on form alone."},
+      {"q": "Group companies with no real activity and recurring losses alongside growing sales are:", "opts": ["Acceptable planning", "Risk indicators on examination", "Normal", "An automatic exemption"], "a": 1, "why": "These indicators combine absence of substance with profit shifting, and they are examined first."},
+      {"q": "Documentation for a related party transaction must cover:", "opts": ["The price only", "Functions, risks, contracts and a pricing study", "The manager's certificate", "Nothing"], "a": 1, "why": "A comparison requires understanding each party's functions and risks, without which the arm's length price has no basis."},
+      {"q": "A transfer pricing adjustment is made:", "opts": ["To the group's base", "To the base of the company whose profit was distorted, then to the other party within the rules", "To the consolidated income statement only", "To capital"], "a": 1, "why": "Each company has a separate base, so the adjustment starts with the distorted company and then addresses the other party under the rules."},
+      {"q": "Deferred tax is presented:", "opts": ["Within current tax liabilities", "Separately from current tax", "Always in equity", "Within inventory"], "a": 1, "why": "Deferred tax is presented separately from current tax because its nature and timing differ."}
+    ]
+  }
+}
