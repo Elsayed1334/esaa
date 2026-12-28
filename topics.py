@@ -8,6 +8,8 @@ PARTS = [
      ('es1-06','المحاسبة المالية: الأصول طويلة الأجل والاضمحلال','Financial accounting: long-term assets and impairment'),
      ('es1-07','المحاسبة المالية: السياسات والأخطاء والأصول المحتفظ بها للبيع','Financial accounting: policies, errors and assets held for sale'),
      ('es1-08','المحاسبة المالية: القوائم المالية المجمعة','Financial accounting: consolidated financial statements'),
+     ('es1-53','المحاسبة المالية: عرض القوائم المالية','Financial accounting: presentation of financial statements'),
+     ('es1-54','المحاسبة المالية: الأصول غير الملموسة والأبحاث والتطوير والشهرة','Financial accounting: intangibles, R&D and goodwill'),
      ('es1-32','المخزون وعقود الإنشاء','Inventory and construction contracts'),
      ('es1-33','المخصصات والأصول والالتزامات المحتملة','Provisions, contingent assets and contingent liabilities'),
      ('es1-34','الأدوات المالية: العرض والاعتراف والقياس','Financial instruments: presentation, recognition and measurement'),
