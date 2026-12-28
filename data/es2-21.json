@@ -1,31 +1,22 @@
 {
- "slug": "es2-21",
- "crumb_ar": "المستوى النهائي · المحاسبة المالية",
- "crumb_en": "Final level · Financial accounting",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
  "chips": [
   [
    "الفكرة ببساطة",
    "The idea"
   ],
   [
-   "الأدوات المالية",
-   "Financial instruments"
+   "الإجراءات",
+   "Procedures"
   ],
   [
-   "محاسبة التغطية",
-   "Hedge accounting"
+   "مثال رقمي",
+   "Worked example"
   ],
   [
-   "الإيجار والبيع وإعادة الاستئجار",
-   "Leases and sale and leaseback"
-  ],
-  [
-   "المعادلات والقوانين",
-   "Rules"
-  ],
-  [
-   "أسئلة",
-   "Questions"
+   "نقاط للحفظ",
+   "Memory points"
   ]
  ],
  "sections": [
@@ -35,647 +26,784 @@
    "ar": [
     {
      "type": "p",
-     "t": "ثلاثة مواضيع تربطها فكرة المخاطر: الأدوات المالية هي أدوات التعرض للمخاطر، ومحاسبة التغطية هي محاولة تحييد أثرها، والإيجار هو طريقة تمويل أصل بمخاطره."
+     "t": "«مراجعة البيئة» تعني فحص المعلومات البيئية: التزامات المنشأة تجاه البيئة، والأرقام التي تنتج عنها في القوائم المالية، والبيانات التي تنشرها عن أثرها البيئي. وللموضوع ثلاث صور مختلفة يجب ألا تختلط."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث صور للمراجعة البيئية",
+     "head": [
+      "الصورة",
+      "ما يُفحص",
+      "النتيجة"
+     ],
+     "rows": [
+      [
+       "مراجعة التزام",
+       "هل تلتزم المنشأة بالتشريع والتراخيص البيئية؟",
+       "تقرير امتثال لجهة أو إدارة"
+      ],
+      [
+       "أرقام بيئية داخل القوائم",
+       "المخصصات والالتزامات المحتملة وإهلاك الأصول",
+       "رأي على القوائم ككل"
+      ],
+      [
+       "تأكيد على تقرير استدامة",
+       "بيانات الانبعاثات والمياه والطاقة المنشورة",
+       "تأكيد محدود أو معقول على التقرير"
+      ]
+     ]
     },
     {
      "type": "p",
-     "t": "والمحك في الثلاثة: من يحمل المخاطرة اقتصاديًا؟ ومن يعترف بالأصل أو الالتزام؟"
+     "t": "الخطر الأساسي في الصورة الثانية أن الالتزام البيئي غالبًا «بعيد»: يُصرف بعد سنوات، وتقديره يعتمد على تقديرات فنية، ويسهل تأجيله أو تصغيره. والمراجع لا يقيس الانبعاثات بنفسه، بل يفحص الطريقة والأساس والاتساق مع الأدلة."
     },
     {
      "type": "note",
-     "t": "السؤال الحاكم: من يتحمل مخاطر المنفعة؟ الإجابة تحدد المعالجة."
+     "t": "قاعدة: المراجع لا يتحول إلى مهندس بيئة. هو يقرر هل التقدير مبني على أساس مقبول، وهل الإفصاح كافٍ، وهل الأدلة الفنية موثوقة، ويستعين بخبير عند الحاجة مع تحمّله مسؤولية تقييم عمل الخبير."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "Three topics share the risk theme: financial instruments, hedge accounting and leases."
-    },
-    {
-     "type": "note",
-     "t": "Who carries the risk and benefit?"
-    }
-   ]
-  },
-  {
-   "h_ar": "الأدوات المالية",
-   "h_en": "Financial instruments",
-   "ar": [
-    {
-     "type": "p",
-     "t": "الأداة المالية تُعترف عندما تصبح المنشأة طرفًا في شروط العقد، وتُصنَّف أصلًا ماليًا أو التزامًا ماليًا أو أداة ملكية بحسب جوهرها لا شكلها."
+     "t": "Environmental auditing means examining environmental information: the entity's obligations towards the environment, the numbers those obligations produce in the financial statements, and the data the entity publishes about its environmental impact. The subject has three distinct forms that must not be mixed."
     },
     {
      "type": "table",
-     "title": "المراحل",
-     "head": "",
+     "title": "Three forms of environmental audit",
+     "head": [
+      "Form",
+      "What is examined",
+      "Output"
+     ],
      "rows": [
       [
-       "المرحلة",
-       "المضمون",
-       "ملاحظة"
+       "A compliance review",
+       "Does the entity comply with environmental law and its permits?",
+       "A compliance report for a regulator or management"
       ],
       [
-       "الاعتراف",
-       "طرف في العقد",
-       "تاريخ التعاقد"
+       "Environmental numbers inside the statements",
+       "Provisions, contingent liabilities, asset impairment",
+       "An opinion on the statements as a whole"
       ],
       [
-       "إلغاء الاعتراف",
-       "انتهاء الحقوق",
-       "أو التحويل"
-      ],
-      [
-       "التبويب",
-       "تكلفة مطفأة أم قيمة عادلة",
-       "بحسب نموذج العمل"
-      ],
-      [
-       "القياس",
-       "قيمة عادلة أو تكلفة",
-       "بحسب التبويب"
-      ],
-      [
-       "الاضمحلال",
-       "خسائر ائتمانية متوقعة",
-       "نموذج متوقع"
-      ],
-      [
-       "المشتقات الضمنية",
-       "فصل عن العقد الأساسي",
-       "بشروط"
+       "Assurance on a sustainability report",
+       "Published emissions, water and energy data",
+       "Limited or reasonable assurance on the report"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "وخسائر الائتمان المتوقعة تُقاس بنموذج لا ينتظر وقوع الخسارة، بل يقدرها مسبقًا بحسب التغير في المخاطر الائتمانية."
+     "t": "The main risk in the second form is that an environmental obligation is usually distant: paid years later, estimated on technical judgement, and easy to defer or understate. The auditor does not measure emissions personally; the auditor tests the method, the basis and the consistency with evidence."
     },
     {
      "type": "note",
-     "t": "التبويب هو الذي يقود القياس، لا العكس."
+     "t": "The rule: the auditor does not become an environmental engineer. The auditor decides whether the estimate rests on an acceptable basis, whether disclosure is adequate and whether the technical evidence is reliable, and uses an expert where needed while remaining responsible for evaluating the expert's work."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإجراءات",
+   "h_en": "Procedures",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ابدأ من الالتزام نفسه: هل للمنشأة تراخيص بيئية سارية؟ هل هناك مخالفات أو إنذارات أو دعاوى؟ ثم اربط كل التزام برقمه في القوائم: مخصص، أو التزام محتمل، أو إفصاح فقط."
+    },
+    {
+     "type": "table",
+     "title": "من الالتزام إلى الإجراء",
+     "head": [
+      "الالتزام",
+      "الرقم في القوائم",
+      "الإجراء"
+     ],
+     "rows": [
+      [
+       "إعادة تأهيل موقع",
+       "مخصص يُخصم إلى قيمته الحالية",
+       "فحص التقدير ومعدل الخصم وتاريخ الصرف"
+      ],
+      [
+       "تجاوز حد انبعاثات",
+       "غرامة أو التزام محتمل",
+       "مراسلات الجهة والاستشارات القانونية"
+      ],
+      [
+       "معدات معالجة ملوثات",
+       "أصل يُستهلك",
+       "فحص العمر الإنتاجي والاستخدام الفعلي"
+      ],
+      [
+       "ادعاء في تقرير الاستدامة",
+       "بيان منشور",
+       "فحص طريقة القياس ومصدر البيانات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وأضف إجراءات لا تظهر في ورقة الأرقام: زيارة الموقع، ومعاينة العدادات والسجلات، ومراجعة مراسلات الجهة البيئية، ومقابلة المسؤول عن الامتثال، وفحص تقارير المعمل إن وُجدت. هذه هي الأدلة التي تكشف التزامًا لم يُسجل."
+    },
+    {
+     "type": "note",
+     "t": "مؤشر خطر يجب ألا يُتجاهل: مخصص ثابت لا يتغير لسنوات بينما توسّع النشاط، أو التزام بيئي يُفصح عنه في تقرير الإدارة ولا يظهر له أثر في القوائم. التناقض بين المصدرين دليل على نقص، لا على سلامة."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "A financial instrument is recognised when the entity becomes party to the contract, and classified by substance into asset, liability or equity."
+     "t": "Start from the obligation itself: are the entity's environmental permits valid? Are there violations, notices or claims? Then tie each obligation to its number in the statements: a provision, a contingent liability, or disclosure only."
     },
     {
      "type": "table",
-     "title": "Stages",
-     "head": "",
+     "title": "From obligation to procedure",
+     "head": [
+      "Obligation",
+      "Number in the statements",
+      "Procedure"
+     ],
      "rows": [
       [
-       "Stage",
-       "Content",
-       "Note"
+       "Site restoration",
+       "A provision discounted to present value",
+       "Test the estimate, the discount rate and the timing of spend"
       ],
       [
-       "Recognition",
-       "Party to a contract",
-       "Trade date"
+       "An emissions exceedance",
+       "A fine or a contingent liability",
+       "Regulator correspondence and legal advice"
       ],
       [
-       "Derecognition",
-       "Rights expire",
-       "Or transfer"
+       "Pollution control equipment",
+       "An asset being depreciated",
+       "Test the useful life and the actual use"
       ],
       [
-       "Classification",
-       "Amortised cost or fair value",
-       "By business model"
-      ],
-      [
-       "Measurement",
-       "Fair value or cost",
-       "Per classification"
-      ],
-      [
-       "Impairment",
-       "Expected credit losses",
-       "A forward model"
-      ],
-      [
-       "Embedded derivatives",
-       "Separated",
-       "On conditions"
+       "A claim in the sustainability report",
+       "A published figure",
+       "Test the measurement method and the data source"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "Expected credit losses are estimated in advance rather than waiting for default."
+     "t": "Add procedures that never appear on the numbers sheet: a site visit, inspection of meters and logs, review of correspondence with the environmental regulator, an interview with the compliance officer, and review of laboratory reports where they exist. These are the evidence that reveals an obligation nobody recorded."
     },
     {
      "type": "note",
-     "t": "Classification drives measurement."
+     "t": "A risk indicator not to ignore: a provision frozen for years while activity expanded, or an environmental obligation disclosed in the management report with no trace in the statements. The contradiction between the two sources is evidence of a gap, not of health."
     }
    ]
   },
   {
-   "h_ar": "محاسبة التغطية",
-   "h_en": "Hedge accounting",
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
    "ar": [
     {
      "type": "p",
-     "t": "التغطية تربط أداة تحوط بالبند المحوط لكي يتحرك أثرهما معًا في نفس الفترة. ولها أنواع: تغطية القيمة العادلة، وتغطية التدفقات النقدية، وتغطية صافي استثمار في عملية أجنبية."
+     "t": "مصنع عليه التزام بإعادة تأهيل الموقع بعد انتهاء التشغيل. التقدير الفني لتكلفة التأهيل ٦٬٠٠٠٬٠٠٠ تُصرف بعد خمس سنوات، ومعدل الخصم المقبول ١٠٪."
     },
-    {
-     "type": "table",
-     "title": "النوع",
-     "head": "",
-     "rows": [
-      [
-       "النوع",
-       "ما يُغطى",
-       "أين يُعترف الفرق"
-      ],
-      [
-       "قيمة عادلة",
-       "أصل أو التزام محدد",
-       "الأرباح والخسائر"
-      ],
-      [
-       "تدفقات نقدية",
-       "تعرض محتمل لتدفق",
-       "الدخل الشامل ثم يُعاد"
-      ],
-      [
-       "صافي استثمار",
-       "عملية أجنبية",
-       "الدخل الشامل"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "ولا تُقبل التغطية إلا بعلاقة اقتصادية موثقة، وتحديد رسمي، واختبار فعالية. والفعالية التي تفشل تعني وقف محاسبة التغطية وليس تجاهل الخسارة."
-    },
-    {
-     "type": "note",
-     "t": "فشل الفعالية يوقف محاسبة التغطية: لا يُستمر في التغطية «لأنها كانت تعمل»."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Hedge accounting links a hedging instrument to a hedged item so their effects move together; types are fair value, cash flow and net investment hedges."
-    },
-    {
-     "type": "table",
-     "title": "Type",
-     "head": "",
-     "rows": [
-      [
-       "Type",
-       "Hedged",
-       "Where the difference goes"
-      ],
-      [
-       "Fair value",
-       "A specified item",
-       "Profit or loss"
-      ],
-      [
-       "Cash flow",
-       "A probable exposure",
-       "OCI then recycled"
-      ],
-      [
-       "Net investment",
-       "A foreign operation",
-       "OCI"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "Hedging requires a documented economic relation, formal designation and an effectiveness test; failed effectiveness stops hedge accounting."
-    },
-    {
-     "type": "note",
-     "t": "Failed effectiveness stops hedge accounting."
-    }
-   ]
-  },
-  {
-   "h_ar": "الإيجار والبيع وإعادة الاستئجار",
-   "h_en": "Leases and sale and leaseback",
-   "ar": [
-    {
-     "type": "p",
-     "t": "المستأجر يعترف بأصل حق استخدام والتزام إيجار، إلا في حالات الإعفاء المبسطة للعقود القصيرة أو منخفضة القيمة. والمؤجر يصنف العقد تمويليًا أو تشغيليًا بحسب انتقال مخاطر ومنافع الملكية."
-    },
-    {
-     "type": "table",
-     "title": "المعالجة",
-     "head": "",
-     "rows": [
-      [
-       "الطرف",
-       "الاعتراف",
-       "ملاحظة"
-      ],
-      [
-       "المستأجر",
-       "أصل حق استخدام + التزام",
-       "إهلاك + فائدة"
-      ],
-      [
-       "المؤجر التمويلي",
-       "صافي استثمار",
-       "إيراد تمويلي"
-      ],
-      [
-       "المؤجر التشغيلي",
-       "أصل باقٍ",
-       "إيراد إيجار"
-      ],
-      [
-       "البيع وإعادة الاستئجار",
-       "فرق يُعالج بشروط",
-       "حق استخدام محتفظ به"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "وفي البيع وإعادة الاستئجار: إذا انتقل البيع بشروط، يُعترف بربح أو خسارة بقدر الحقوق المنقولة، ويُقاس أصل حق الاستخدام بما يعكس الحق المحتفظ به."
-    },
-    {
-     "type": "note",
-     "t": "الإيجار التمويلي نقل مخاطر ومنافع، لا مجرد بند في العقد."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "A lessee recognises a right of use asset and a lease liability, with simplifications for short or low value leases; a lessor classifies finance or operating by transfer of risks and rewards."
-    },
-    {
-     "type": "table",
-     "title": "Treatment",
-     "head": "",
-     "rows": [
-      [
-       "Party",
-       "Recognition",
-       "Note"
-      ],
-      [
-       "Lessee",
-       "Right of use plus liability",
-       "Depreciation plus interest"
-      ],
-      [
-       "Finance lessor",
-       "Net investment",
-       "Finance income"
-      ],
-      [
-       "Operating lessor",
-       "Retained asset",
-       "Rental income"
-      ],
-      [
-       "Sale and leaseback",
-       "Difference treated on conditions",
-       "Right retained"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "In a sale and leaseback the gain is recognised to the extent of the rights transferred."
-    },
-    {
-     "type": "note",
-     "t": "A finance lease transfers risks and rewards."
-    }
-   ]
-  },
-  {
-   "h_ar": "المعادلات والقوانين",
-   "h_en": "Rules",
-   "ar": [
     {
      "type": "calc",
-     "title": "قواعد",
+     "title": "القيمة الحالية للمخصص",
      "lines": [
       [
-       "التبويب يقود القياس",
-       "أدوات"
+       "التكلفة المستقبلية",
+       "٦٬٠٠٠٬٠٠٠"
       ],
       [
-       "خسائر الائتمان المتوقعة لا تنتظر التعثر",
-       "أدوات"
+       "معامل الخصم لخمس سنوات بـ ١٠٪",
+       "٠٫٦٢٠٩"
       ],
       [
-       "تغطية: علاقة اقتصادية + تحديد + فعالية",
-       "تغطية"
+       "القيمة الحالية = ٦٬٠٠٠٬٠٠٠ × ٠٫٦٢٠٩",
+       "٣٬٧٢٥٬٥٢٧"
       ],
       [
-       "فشل الفعالية يوقف المحاسبة",
-       "تغطية"
+       "عبء فك الخصم في السنة الأولى = ١٠٪",
+       "٣٧٢٬٥٥٣"
       ],
       [
-       "المستأجر: أصل حق استخدام + التزام",
-       "إيجار"
+       "رصيد المخصص آخر السنة الأولى",
+       "٤٬٠٩٨٬٠٨٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "في السنة التالية رفع الجهة البيئية نطاق التأهيل، فأصبح التقدير ٨٬٠٠٠٬٠٠٠ تُصرف بعد أربع سنوات، والمعدل لم يتغير."
+    },
+    {
+     "type": "calc",
+     "title": "أثر التغير في التقدير",
+     "lines": [
+      [
+       "التقدير الجديد بالقيمة الحالية = ٨٬٠٠٠٬٠٠٠ × ٠٫٦٨٣٠",
+       "٥٬٤٦٤٬١٠٧"
       ],
       [
-       "التمويلي نقل مخاطر ومنافع",
-       "إيجار"
+       "الرصيد قبل التغير",
+       "٤٬٠٩٨٬٠٨٠"
+      ],
+      [
+       "الزيادة المطلوبة في المخصص",
+       "١٬٣٦٦٬٠٢٧"
+      ],
+      [
+       "الأهمية النسبية المخططة",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "الحكم",
+       "تغير جوهري يستوجب تعديلًا وإفصاحًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وللفحص الامتثالي جانب آخر: من ٤٠ قراءة انبعاثات مسجلة في السجل، تجاوزت ٣ قراءات الحد المسموح، أي ٧٫٥٪ من العينة. والعينة وحدها لا تُعمم على ١٬٢٠٠ قراءة سنوية كأنها ٩٠ قراءة مخالفة، لأن التجاوز يعتمد على ظرف التشغيل لا على التوزيع."
+    },
+    {
+     "type": "calc",
+     "title": "القراءة الصحيحة للعينة",
+     "lines": [
+      [
+       "قراءات متجاوزة",
+       "٣ من ٤٠ = ٧٫٥٪"
+      ],
+      [
+       "التعميم الحسابي على ١٬٢٠٠ قراءة",
+       "٩٠ قراءة"
+      ],
+      [
+       "الفحص الصحيح",
+       "ربط التجاوز بظروف التشغيل والحمل"
+      ],
+      [
+       "السؤال الذي يحدد الرقم",
+       "هل الغرامة على كل تجاوز أم على التجاوز المتكرر؟"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "ست قواعد. الأكثر سؤالًا: تبويب الأداة، وأنواع التغطية، ومعالجة المستأجر."
+     "t": "الخلاصة: الرقم في القوائم يتحدد من التقدير الفني ومعدل الخصم والتوقيت، لا من عدد القراءات. ومن يعامل القراءات كأنها معاملات مالية يخطئ في التقدير وفي الإفصاح معًا."
     }
    ],
    "en": [
     {
+     "type": "p",
+     "t": "A plant carries an obligation to restore its site after operations end. The technical estimate of restoration cost is 6,000,000 payable in five years, and the acceptable discount rate is 10%."
+    },
+    {
      "type": "calc",
-     "title": "Rules",
+     "title": "The present value of the provision",
      "lines": [
       [
-       "Classification drives measurement",
-       "Instruments"
+       "Future cost",
+       "6,000,000"
       ],
       [
-       "Expected losses do not wait for default",
-       "Instruments"
+       "Five-year discount factor at 10%",
+       "0.6209"
       ],
       [
-       "Hedge: economic relation, designation, effectiveness",
-       "Hedging"
+       "Present value = 6,000,000 x 0.6209",
+       "3,725,527"
       ],
       [
-       "Failed effectiveness stops the accounting",
-       "Hedging"
+       "Unwinding of the discount, year one, 10%",
+       "372,553"
       ],
       [
-       "Lessee: right of use plus liability",
-       "Leases"
+       "Provision balance at the end of year one",
+       "4,098,080"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The next year the environmental regulator widened the restoration scope, so the estimate became 8,000,000 payable in four years, with the same rate."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of the change in estimate",
+     "lines": [
+      [
+       "New estimate at present value = 8,000,000 x 0.6830",
+       "5,464,107"
       ],
       [
-       "Finance lease transfers risks and rewards",
-       "Leases"
+       "Balance before the change",
+       "4,098,080"
+      ],
+      [
+       "Increase required in the provision",
+       "1,366,027"
+      ],
+      [
+       "Planned materiality",
+       "500,000"
+      ],
+      [
+       "Judgement",
+       "A material change requiring adjustment and disclosure"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The compliance side is a separate question: of 40 emission readings in the log, 3 exceeded the permitted limit, which is 7.5% of the sample. The sample alone cannot be projected onto 1,200 annual readings as though 90 of them were breaches, because an exceedance depends on operating conditions rather than on a statistical distribution."
+    },
+    {
+     "type": "calc",
+     "title": "Reading the sample correctly",
+     "lines": [
+      [
+       "Readings above the limit",
+       "3 of 40 = 7.5%"
+      ],
+      [
+       "Arithmetic projection to 1,200 readings",
+       "90 readings"
+      ],
+      [
+       "The correct test",
+       "Link the exceedance to operating conditions and load"
+      ],
+      [
+       "The question that fixes the number",
+       "Is the penalty per breach or per repeated breach?"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "Six rules."
+     "t": "The point: the number in the statements comes from the technical estimate, the discount rate and the timing, not from the count of readings. Treating readings as if they were financial transactions gets both the estimate and the disclosure wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الأخطاء الشائعة",
+     "head": [
+      "الخطأ",
+      "الصواب"
+     ],
+     "rows": [
+      [
+       "المراجع يقيس الانبعاثات",
+       "يفحص الطريقة والمصدر والاتساق"
+      ],
+      [
+       "كل التزام بيئي مخصص",
+       "بعضه إفصاح فقط حتى يتأكد الالتزام"
+      ],
+      [
+       "الغرامة المحتملة تُسجل دائمًا",
+       "تُسجل إذا كان الالتزام محتملًا ويمكن تقديره"
+      ],
+      [
+       "الخصم يُهمل",
+       "التزام بعيد بلا خصم مبالغ فيه"
+      ],
+      [
+       "زيارة الموقع رفاهية",
+       "قد تكون الدليل الوحيد على التزام غير مسجل"
+      ],
+      [
+       "الخبير ينقل المسؤولية",
+       "المراجع يقيّم عمل الخبير ويبقى مسؤولًا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وتذكّر أن الادعاء البيئي في تقرير منشور مسؤولية مستقلة: إن كان التقرير داخل نطاق عمل المراجع فعليه أن يقرأه ويتحقق من اتساقه مع القوائم، وإن كان خارجه فعليه أن يحدد موقفه بوضوح في التقرير."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Common errors",
+     "head": [
+      "Error",
+      "Correct position"
+     ],
+     "rows": [
+      [
+       "The auditor measures emissions",
+       "The auditor tests the method, the source and consistency"
+      ],
+      [
+       "Every environmental obligation is a provision",
+       "Some are disclosure only until the obligation is confirmed"
+      ],
+      [
+       "A possible fine is always provided for",
+       "It is provided for when the obligation is probable and can be estimated"
+      ],
+      [
+       "Discounting is ignored",
+       "A distant obligation without discounting is overstated"
+      ],
+      [
+       "A site visit is optional comfort",
+       "It may be the only evidence of an unrecorded obligation"
+      ],
+      [
+       "The expert carries the responsibility",
+       "The auditor evaluates the expert's work and stays responsible"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "And remember that an environmental claim in a published report is a separate responsibility: if the report is within the scope of the audit the auditor must read it and check its consistency with the statements; if it is outside the scope the auditor must state that position clearly in the report."
     }
    ]
   }
  ],
  "ar": {
-  "title": "تقارير الأداء المالي (٢): الأدوات المالية والتغطية والإيجار",
-  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الثاني (الجزء الثاني): الأدوات المالية من الاعتراف وإلغاء الاعتراف والتبويب والقياس والاضمحلال والمشتقات الضمنية، ومبادئ محاسبة التغطية (القيمة العادلة وتغطية التدفقات النقدية وعدم الفعالية)، وتبويب الإيجار والبيع وإعادة الاستئجار.",
+  "title": "مراجعة البيئة",
+  "sub": "الالتزام البيئي وأثره على القوائم، والأدلة التي تكشف ما لم يُسجل",
   "tree": [
    {
-    "t": "أدوات",
+    "t": "الصور",
     "kids": [
-     "اعتراف",
-     "تبويب",
-     "قياس",
-     "اضمحلال"
+     "امتثال",
+     "أرقام في القوائم",
+     "تأكيد على تقرير"
     ]
    },
    {
-    "t": "تغطية",
+    "t": "الأرقام",
     "kids": [
-     "قيمة عادلة",
-     "تدفقات",
-     "صافي استثمار"
+     "مخصص",
+     "التزام محتمل",
+     "إفصاح",
+     "إهلاك"
     ]
    },
    {
-    "t": "إيجار",
+    "t": "الأدلة",
     "kids": [
-     "مستأجر",
-     "مؤجر تمويلي",
-     "تشغيلي",
-     "بيع وإعادة استئجار"
+     "تراخيص",
+     "زيارة موقع",
+     "سجلات وعدادات",
+     "خبير"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "تبويب الأداة المالية يعتمد على:",
+    "q": "مراجعة البيئة بالمعنى الأوسع تعني:",
     "opts": [
-     "جوهرها لا شكلها",
-     "اسمها",
-     "مدة العقد",
-     "العملة"
+     "فحص المعلومات البيئية والالتزامات الناتجة عنها",
+     "قياس الانبعاثات بالجهاز",
+     "إعداد تقرير الاستدامة",
+     "إصدار تراخيص بيئية"
     ],
     "a": 0,
-    "why": "الجوهر."
+    "why": "الفحص والتأكيد، لا القياس الفني."
    },
    {
-    "q": "خسائر الائتمان المتوقعة:",
+    "q": "المراجع في مواجهة تقدير فني لتكلفة التأهيل:",
     "opts": [
-     "تُقاس قبل التعثر",
-     "تُعترف عند التعثر فقط",
-     "لا تُقاس",
-     "تُهمل"
+     "يفحص الأساس والطريقة والاتساق",
+     "يقبله لأنه فني",
+     "يرفضه لأنه ليس محاسبيًا",
+     "يعيد حسابه بنفسه دائمًا"
     ],
     "a": 0,
-    "why": "نموذج متوقع."
+    "why": "تقدير فني يُفحص لا يُعاد بناؤه."
    },
    {
-    "q": "تغطية التدفقات النقدية:",
+    "q": "التزام بيئي محتمل لا يمكن تقديره بمصداقية:",
     "opts": [
-     "تُعترف الفروق في الدخل الشامل ثم تُعاد",
-     "في الأرباح مباشرة",
-     "في حقوق الملكية دائمًا",
-     "لا تُعترف"
+     "يُفصح عنه كالتزام محتمل",
+     "يُسجل بمخصص تقديري",
+     "يُهمل",
+     "يُسجل عند الصرف"
     ],
     "a": 0,
-    "why": "الدخل الشامل."
+    "why": "لا مخصص بلا تقدير موثوق."
    },
    {
-    "q": "فشل اختبار الفعالية:",
+    "q": "عبء فك الخصم في مثالنا (٣٬٧٢٥٬٥٢٧ بـ ١٠٪) يساوي:",
     "opts": [
-     "يوقف محاسبة التغطية",
-     "لا أثر له",
-     "يزيد التغطية",
-     "يُهمل"
+     "٣٧٢٬٥٥٣",
+     "٦٠٠٬٠٠٠",
+     "١٨٦٬٢٧٦",
+     "١٬٣٦٦٬٠٢٧"
     ],
     "a": 0,
-    "why": "إيقاف."
+    "why": "١٠٪ من القيمة الحالية."
    },
    {
-    "q": "المستأجر يعترف:",
+    "q": "ارتفاع التقدير من ٣٬٧٢٥٬٥٢٧ إلى ٥٬٤٦٤٬١٠٧ بعد سنة يعني زيادة قدرها:",
     "opts": [
-     "أصل حق استخدام والتزام إيجار",
-     "مصروف إيجار فقط",
-     "لا شيء",
-     "أصلًا فقط"
+     "١٬٣٦٦٬٠٢٧ بعد طرح الرصيد ٤٬٠٩٨٬٠٨٠",
+     "١٬٧٣٨٬٥٨٠",
+     "٢٬٢٧٤٬٤٧٣",
+     "لا زيادة"
     ],
     "a": 0,
-    "why": "حق استخدام."
+    "why": "المقارنة مع الرصيد بعد فك الخصم."
    },
    {
-    "q": "المؤجر في الإيجار التمويلي يعترف:",
+    "q": "تعميم نسبة ٧٫٥٪ من قراءات الانبعاثات على ١٬٢٠٠ قراءة كأنها ٩٠ مخالفة:",
     "opts": [
-     "صافي استثمار وإيراد تمويلي",
-     "إيراد إيجار عادي",
-     "لا إيراد",
-     "أصلًا مؤجرًا باقيًا"
+     "خطأ لأن التجاوز يعتمد على ظرف التشغيل",
+     "صحيح دائمًا",
+     "صحيح إن كانت العينة عشوائية",
+     "لا يهم"
     ],
     "a": 0,
-    "why": "تمويلي."
+    "why": "الظرف التشغيلي لا التوزيع الإحصائي."
    },
    {
-    "q": "المشتقات الضمنية:",
+    "q": "زيارة الموقع في مراجعة بيئية:",
     "opts": [
-     "تُفصل بشروط عن العقد الأساسي",
-     "تُهمل",
-     "تُجمع دائمًا",
-     "تُلغى"
+     "إجراء أدلة قد يكشف التزامًا غير مسجل",
+     "غير لازمة",
+     "بديل عن فحص الأرقام",
+     "من عمل الإدارة"
     ],
     "a": 0,
-    "why": "فصل بشروط."
+    "why": "المعاينة دليل."
    },
    {
-    "q": "البيع وإعادة الاستئجار:",
+    "q": "الخبير البيئي الذي يستعين به المراجع:",
     "opts": [
-     "يُعترف بالربح بقدر الحقوق المنقولة",
-     "لا ربح",
-     "الربح كله دائمًا",
-     "يُلغى البيع"
+     "يبقى المراجع مسؤولًا عن تقييم عمله",
+     "يتحمل المسؤولية كاملة",
+     "يوقّع الرأي",
+     "يُعفى المراجع من الأدلة"
     ],
     "a": 0,
-    "why": "الحقوق المنقولة."
+    "why": "المسؤولية لا تنتقل."
+   },
+   {
+    "q": "تقرير استدامة منشور داخل نطاق عمل المراجع:",
+    "opts": [
+     "يقرأه ويتحقق من اتساقه مع القوائم",
+     "يُهمل لأنه غير مالي",
+     "يُعتمد كما هو",
+     "يُرفض دائمًا"
+    ],
+    "a": 0,
+    "why": "الاتساق جزء من العمل."
+   },
+   {
+    "q": "مخصص ثابت لسنوات بينما توسّع النشاط:",
+    "opts": [
+     "مؤشر خطر على نقص التقدير",
+     "دليل كفاية",
+     "أمر طبيعي",
+     "لا علاقة له بالمراجعة"
+    ],
+    "a": 0,
+    "why": "التناقض مع الواقع مؤشر."
+   },
+   {
+    "q": "الادعاء البيئي المبالغ فيه في تقرير منشور يُسمى:",
+    "opts": [
+     "الغسل الأخضر",
+     "التحفظ",
+     "الإفصاح الكافي",
+     "الالتزام"
+    ],
+    "a": 0,
+    "why": "ادعاء بلا سند."
+   },
+   {
+    "q": "المراجع في المراجعة البيئية لا يقدم:",
+    "opts": [
+     "شهادة امتثال قانوني ملزمة للجهة",
+     "تأكيدًا على الأرقام",
+     "تقييمًا للإفصاح",
+     "فحصًا للأدلة"
+    ],
+    "a": 0,
+    "why": "الامتثال يحكمه الجهة المختصة."
    }
   ]
  },
  "en": {
-  "title": "Performance reporting (2): financial instruments, hedging and leases",
-  "sub": "Final level, financial accounting - item two, part two: financial instruments (recognition, derecognition, classification, measurement, impairment, embedded derivatives), hedge accounting principles (fair value, cash flow and ineffectiveness), and lease classification with sale and leaseback.",
+  "title": "Environmental auditing",
+  "sub": "Environmental obligations, their effect on the statements, and the evidence that reveals what was not recorded",
   "tree": [
    {
-    "t": "Instruments",
+    "t": "Forms",
     "kids": [
-     "Recognition",
-     "Classification",
-     "Measurement",
+     "Compliance",
+     "Numbers in the statements",
+     "Assurance on a report"
+    ]
+   },
+   {
+    "t": "The numbers",
+    "kids": [
+     "Provision",
+     "Contingent liability",
+     "Disclosure",
      "Impairment"
     ]
    },
    {
-    "t": "Hedging",
+    "t": "Evidence",
     "kids": [
-     "Fair value",
-     "Cash flow",
-     "Net investment"
-    ]
-   },
-   {
-    "t": "Leases",
-    "kids": [
-     "Lessee",
-     "Finance lessor",
-     "Operating",
-     "Sale and leaseback"
+     "Permits",
+     "Site visit",
+     "Logs and meters",
+     "Expert"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "Classification of a financial instrument follows:",
+    "q": "Environmental auditing in its widest sense means:",
     "opts": [
-     "its substance, not its form",
-     "its name",
-     "the term",
-     "the currency"
+     "Examining environmental information and the obligations behind it",
+     "Measuring emissions with an instrument",
+     "Preparing the sustainability report",
+     "Issuing environmental permits"
     ],
     "a": 0,
-    "why": "Substance."
+    "why": "Examination and assurance, not technical measurement."
    },
    {
-    "q": "Expected credit losses:",
+    "q": "Facing a technical restoration estimate, the auditor:",
     "opts": [
-     "are measured before default",
-     "are recognised at default only",
-     "are not measured",
-     "are ignored"
+     "Tests the basis, the method and consistency",
+     "Accepts it because it is technical",
+     "Rejects it as non-accounting",
+     "Always rebuilds it personally"
     ],
     "a": 0,
-    "why": "A forward model."
+    "why": "A technical estimate is tested, not rebuilt."
    },
    {
-    "q": "Cash flow hedges:",
+    "q": "A probable environmental obligation that cannot be reliably estimated:",
     "opts": [
-     "take differences to OCI then recycle",
-     "directly to profit",
-     "always to equity",
-     "not recognised"
+     "Is disclosed as a contingent liability",
+     "Is provided for at an estimated amount",
+     "Is ignored",
+     "Is recorded when paid"
     ],
     "a": 0,
-    "why": "OCI."
+    "why": "No provision without a reliable estimate."
    },
    {
-    "q": "A failed effectiveness test:",
+    "q": "The unwinding charge in our example (3,725,527 at 10%) equals:",
     "opts": [
-     "stops hedge accounting",
-     "has no effect",
-     "increases hedging",
-     "is ignored"
+     "372,553",
+     "600,000",
+     "186,276",
+     "1,366,027"
     ],
     "a": 0,
-    "why": "Stops it."
+    "why": "10% of the present value."
    },
    {
-    "q": "The lessee recognises:",
+    "q": "The estimate rising from 3,725,527 to 5,464,107 after a year means an increase of:",
     "opts": [
-     "a right of use asset and a lease liability",
-     "rent expense only",
-     "nothing",
-     "an asset only"
+     "1,366,027 after deducting the 4,098,080 balance",
+     "1,738,580",
+     "2,274,473",
+     "No increase"
     ],
     "a": 0,
-    "why": "Right of use."
+    "why": "Compare with the balance after unwinding."
    },
    {
-    "q": "A finance lessor recognises:",
+    "q": "Projecting 7.5% of emission readings onto 1,200 readings as 90 breaches is:",
     "opts": [
-     "a net investment and finance income",
-     "ordinary rental income",
-     "no income",
-     "a retained leased asset"
+     "Wrong, because an exceedance depends on operating conditions",
+     "Always right",
+     "Right if the sample was random",
+     "Immaterial"
     ],
     "a": 0,
-    "why": "Finance."
+    "why": "Operating conditions, not statistical distribution."
    },
    {
-    "q": "Embedded derivatives:",
+    "q": "A site visit in an environmental audit is:",
     "opts": [
-     "are separated on conditions",
-     "are ignored",
-     "are always combined",
-     "are void"
+     "An evidence procedure that may reveal an unrecorded obligation",
+     "Unnecessary",
+     "A substitute for testing the numbers",
+     "Management's job"
     ],
     "a": 0,
-    "why": "Separation."
+    "why": "Inspection is evidence."
    },
    {
-    "q": "Sale and leaseback:",
+    "q": "Where the auditor uses an environmental expert:",
     "opts": [
-     "gain recognised to the extent of rights transferred",
-     "no gain",
-     "always the full gain",
-     "the sale is void"
+     "The auditor remains responsible for evaluating the expert's work",
+     "The expert carries full responsibility",
+     "The expert signs the opinion",
+     "The auditor is excused from evidence"
     ],
     "a": 0,
-    "why": "Rights transferred."
+    "why": "Responsibility does not transfer."
+   },
+   {
+    "q": "A published sustainability report inside the audit scope:",
+    "opts": [
+     "Is read and checked for consistency with the statements",
+     "Is ignored as non-financial",
+     "Is accepted as published",
+     "Is always rejected"
+    ],
+    "a": 0,
+    "why": "Consistency is part of the work."
+   },
+   {
+    "q": "A provision unchanged for years while activity expanded is:",
+    "opts": [
+     "A risk indicator of understatement",
+     "Evidence of adequacy",
+     "Normal",
+     "Irrelevant to the audit"
+    ],
+    "a": 0,
+    "why": "The contradiction with reality is an indicator."
+   },
+   {
+    "q": "An exaggerated environmental claim in a published report is called:",
+    "opts": [
+     "Greenwashing",
+     "Conservatism",
+     "Adequate disclosure",
+     "Compliance"
+    ],
+    "a": 0,
+    "why": "A claim without support."
+   },
+   {
+    "q": "In an environmental audit the auditor does not provide:",
+    "opts": [
+     "A binding legal compliance certificate for the regulator",
+     "Assurance on the numbers",
+     "An assessment of disclosure",
+     "Testing of evidence"
+    ],
+    "a": 0,
+    "why": "Compliance is the regulator's determination."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البند ٢ — الجزء الثاني (الأدوات المالية: الاعتراف وإلغاء الاعتراف والتبويب والقياس والأرباح والخسائر والاضمحلال والمشتقات الضمنية البسيطة؛ مبادئ محاسبة التغطية: القيمة العادلة وتغطية التدفقات النقدية وعدم الفعالية؛ تبويب الإيجار والبيع وإعادة الاستئجار وعقود التأجير التمويلي). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, financial accounting: item 2, part two (financial instruments: recognition, derecognition, classification, measurement, gains and losses, impairment, simple embedded derivatives; hedge accounting: fair value, cash flow and ineffectiveness; lease classification, sale and leaseback and finance leases). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ١٣: «مراجعة البيئة». الشرح والأمثلة والأسئلة من تأليفنا. التشريع البيئي المصري والمشروعات التي تتطلب تقييم أثر بيئي تُقرأ من الموقع الرسمي لجهاز شئون البيئة: https://www.eeaa.gov.eg/ — ولا ننقل رقم قانون أو حد قياس من الذاكرة.",
+ "source_en": "Official ESAA syllabus, final level, auditing, item 13: environmental auditing. Explanations, examples and questions are ours. Egyptian environmental legislation and the projects requiring an environmental impact assessment are read from the official Egyptian Environmental Affairs Agency site: https://www.eeaa.gov.eg/ - no statute number or measurement limit is taken from memory.",
+ "slug": "es2-21"
 }
