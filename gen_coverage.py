@@ -27,7 +27,6 @@ ROWS = [
 # عدد البنود الرسمية لكل مادة، والبنود التي لا موضوع لها بعد (من ref/inter-audit.md وref/final-audit.md)
 ITEMS = {
  (0,'A'): (19, [
-   ('البند ١١ — المخزون (٢) وعقود الإنشاء (٨)', 'Item 11 - Inventories (IAS 2) and construction contracts (IAS 11)'),
    ('البند ١٢ — المخصصات والأصول والالتزامات المحتملة (٢٨)', 'Item 12 - Provisions, contingent assets and liabilities (IAS 37)'),
    ('البند ١٣ — الأدوات المالية (٣٢، ٣٩: العرض والاعتراف والقياس)', 'Item 13 - Financial instruments (IAS 32/39: presentation, recognition, measurement)'),
    ('البند ١٤ — الإيراد (١١)', 'Item 14 - Revenue (IAS 11/18 recognition)'),
