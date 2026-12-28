@@ -20,6 +20,10 @@
    "Issuance and initial pricing"
   ],
   [
+   "الاسترداد قبل الاستحقاق",
+   "Redemption before maturity"
+  ],
+  [
    "المعادلات والقوانين",
    "Rules"
   ],
@@ -346,6 +350,126 @@
     {
      "type": "note",
      "t": "The effective yield differs from the coupon when the issue price differs from par."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاسترداد قبل الاستحقاق",
+   "h_en": "Redemption before maturity",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المُصدر قد يحتفظ بحق استرداد السند قبل تاريخ الاستحقاق (سند قابل للاسترداد)، ويمارس الحق عادة حين تنخفض أسعار الفائدة فيقترض بسعر أرخص. والمستثمر يقابل ذلك بعائد أعلى لأن عمر السند قد يُقطع."
+    },
+    {
+     "type": "table",
+     "title": "أثره على الطرفين",
+     "head": [
+      "الطرف",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "المُصدر",
+       "إعادة تمويل أرخص"
+      ],
+      [
+       "المستثمر",
+       "خطر إعادة استثمار"
+      ],
+      [
+       "السعر",
+       "علاوة استرداد تُدفع"
+      ],
+      [
+       "العائد",
+       "يُقاس حتى تاريخ الاسترداد"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال توضيحي",
+     "lines": [
+      [
+       "القيمة الاسمية",
+       "١٬٠٠٠"
+      ],
+      [
+       "علاوة استرداد ٥٪",
+       "١٬٠٥٠ مدفوعة"
+      ],
+      [
+       "لو استُرد بعد ٣ سنوات",
+       "العائد يُحسب حتى ذلك التاريخ"
+      ],
+      [
+       "الفرق عن الاستحقاق",
+       "عمر أقصر وعائد مختلف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: عائد الاسترداد (YTC) ليس عائد الاستحقاق (YTM). من يقارن السندين بعائد الاستحقاق وحده يغفل خطر الاسترداد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An issuer may hold the right to redeem a bond before maturity (a callable bond), usually exercising it when rates fall so it can borrow more cheaply. The investor is compensated with a higher yield because the bond's life may be cut short."
+    },
+    {
+     "type": "table",
+     "title": "The effect on each side",
+     "head": [
+      "Party",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "The issuer",
+       "Cheaper refinancing"
+      ],
+      [
+       "The investor",
+       "Reinvestment risk"
+      ],
+      [
+       "The price",
+       "A redemption premium is paid"
+      ],
+      [
+       "The yield",
+       "Measured to the redemption date"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "An illustrative example",
+     "lines": [
+      [
+       "Face value",
+       "1,000"
+      ],
+      [
+       "A 5% redemption premium",
+       "1,050 paid"
+      ],
+      [
+       "If redeemed after three years",
+       "Yield computed to that date"
+      ],
+      [
+       "The difference from maturity",
+       "A shorter life and a different yield"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: yield to call is not yield to maturity. Comparing bonds on yield to maturity alone ignores redemption risk."
     }
    ]
   },

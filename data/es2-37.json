@@ -16,6 +16,10 @@
    "Lessor decision and sale-leaseback"
   ],
   [
+   "الاستئجار التشغيلي مقابل التمويلي",
+   "Operating against finance lease"
+  ],
+  [
    "المعادلات والقوانين",
    "Formulas"
   ],
@@ -230,6 +234,144 @@
     {
      "type": "note",
      "t": "Sale and leaseback costs ownership and salvage."
+    }
+   ]
+  },
+  {
+   "h_ar": "الاستئجار التشغيلي مقابل التمويلي",
+   "h_en": "An operating lease against a finance lease",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الفرق ليس في الاسم بل في من يتحمل مخاطر الأصل: في التمويلي تنتقل مخاطر ومنافع الملكية تقريبًا للمستأجر فيُرسمل الأصل، وفي التشغيلي تبقى مع المؤجر فيبقى الإيجار مصروفًا."
+    },
+    {
+     "type": "table",
+     "title": "مقارنة",
+     "head": [
+      "الوجه",
+      "تمويلي",
+      "تشغيلي"
+     ],
+     "rows": [
+      [
+       "الملكية",
+       "تنتقل فعليًا",
+       "تبقى للمؤجر"
+      ],
+      [
+       "الأصل",
+       "يُرسمل",
+       "لا يُرسمل"
+      ],
+      [
+       "المصروف",
+       "إهلاك وفائدة",
+       "إيجار"
+      ],
+      [
+       "المدة",
+       "معظم العمر",
+       "أقصر من العمر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر التصنيف",
+     "lines": [
+      [
+       "إيجار سنوي",
+       "١٠٠٬٠٠٠ لثلاث سنوات"
+      ],
+      [
+       "القيمة الحالية بمعدل ٨٪ (معامل ٢٫٥٧٧١)",
+       "٢٥٧٬٧١٠"
+      ],
+      [
+       "في التمويلي",
+       "أصل ٢٥٧٬٧١٠ + التزام"
+      ],
+      [
+       "في التشغيلي",
+       "مصروف ١٠٠٬٠٠٠ سنويًا"
+      ],
+      [
+       "الفرق",
+       "في الميزانية والربح"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: قرار الاستئجار يُقارن على التدفق النقدي والقيمة الحالية، لا على تصنيف محاسبي وحده. والتصنيف يغيّر شكل القوائم لا الجدوى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The difference is not the label but who bears the asset's risk: in a finance lease the risks and rewards of ownership pass largely to the lessee and the asset is capitalised; in an operating lease they stay with the lessor and the rent stays an expense."
+    },
+    {
+     "type": "table",
+     "title": "A comparison",
+     "head": [
+      "Aspect",
+      "Finance",
+      "Operating"
+     ],
+     "rows": [
+      [
+       "Ownership",
+       "Effectively passes",
+       "Stays with the lessor"
+      ],
+      [
+       "The asset",
+       "Capitalised",
+       "Not capitalised"
+      ],
+      [
+       "The expense",
+       "Depreciation and interest",
+       "Rent"
+      ],
+      [
+       "The term",
+       "Most of the life",
+       "Shorter than the life"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of classification",
+     "lines": [
+      [
+       "Annual rent",
+       "100,000 for three years"
+      ],
+      [
+       "Present value at 8% (factor 2.5771)",
+       "257,710"
+      ],
+      [
+       "Under a finance lease",
+       "An asset of 257,710 plus a liability"
+      ],
+      [
+       "Under an operating lease",
+       "An expense of 100,000 a year"
+      ],
+      [
+       "The difference",
+       "In the balance sheet and profit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a leasing decision is compared on cash flow and present value, not on accounting classification alone. The classification changes the statements' shape, not the economics."
     }
    ]
   },
