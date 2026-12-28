@@ -1,0 +1,527 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التصدير ليس كالبيع المحلي: الدولة تشجع التصدير فتجعله بسعر صفري ويُسمح بخصم المدخلات، بخلاف الإعفاء. والاستيراد من غير مقيم قد يُلزم المستورد بالتقييم الذاتي. البند ده عن الاتجاهين."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث حالات",
+     "head": [
+      "الحالة",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "تصدير سلعة أو خدمة",
+       "سعر صفري + خصم"
+      ],
+      [
+       "استيراد من غير مقيم",
+       "تقييم ذاتي غالبًا"
+      ],
+      [
+       "خدمة محلية",
+       "السعر العام"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: السعر الصفري يختلف عن الإعفاء في اتجاه الخصم فقط، وهو فرق يحدد تكلفة المنشأة. من يعامل التصدير كإعفاء يخسر خصم مدخلاته."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Export is not like a local sale: the state encourages it by taxing at a zero rate with input tax creditable, unlike an exemption. An import from a non-resident may require the importer to self-assess. This item covers both directions."
+    },
+    {
+     "type": "table",
+     "title": "Three cases",
+     "head": [
+      "Case",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Exporting goods or services",
+       "Zero rate with a credit"
+      ],
+      [
+       "Importing from a non-resident",
+       "Usually self-assessment"
+      ],
+      [
+       "A local service",
+       "The general rate"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a zero rate differs from an exemption only in the credit - and that difference sets the business's cost. Treating an export as exempt loses the input credit."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شرط السعر الصفري أن يتحقق التصدير بمستنداته: بيان جمركي أو مستند تصدير معتمد. وبلا مستند، قد يُعامل التوريد بالسعر العام رغم أن البضاعة خرجت."
+    },
+    {
+     "type": "table",
+     "title": "شروط ومستندات",
+     "head": [
+      "الشرط",
+      "المستند"
+     ],
+     "rows": [
+      [
+       "خروج البضاعة",
+       "بيان جمركي"
+      ],
+      [
+       "الخدمة لغير مقيم",
+       "عقد وإثبات"
+      ],
+      [
+       "التحصيل",
+       "كشف بنكي"
+      ],
+      [
+       "الخصم",
+       "فواتير المدخلات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي الاستيراد، يُحسب الوعاء من قيمة الاستيراد مضافًا إليها الرسوم، ثم تُفرض الضريبة، ويُوردها المستورد. والخطأ الشائع إغفال الرسوم الجمركية عند بناء الوعاء."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل كل خدمة لغير مقيم تُعد تصديرًا؟ لا؛ الشرط أن تُستهلك خارج البلاد بمستند، وليس مجرد أن الدافع أجنبي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The zero rate requires the export to be evidenced: a customs declaration or an approved export document. Without it, the supply may be treated at the general rate even though the goods left."
+    },
+    {
+     "type": "table",
+     "title": "Conditions and documents",
+     "head": [
+      "Condition",
+      "Document"
+     ],
+     "rows": [
+      [
+       "Goods leaving",
+       "A customs declaration"
+      ],
+      [
+       "A service to a non-resident",
+       "A contract and evidence"
+      ],
+      [
+       "Collection",
+       "A bank statement"
+      ],
+      [
+       "The credit",
+       "Input invoices"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "On import, the base is the import value plus duties, then tax is charged and remitted by the importer. The common error is omitting customs duties when building the base."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is every service to a non-resident an export? No; the condition is consumption outside the country, evidenced, not merely that the payer is foreign."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: صادرات ١٬٠٠٠٬٠٠٠ بضريبة صفرية ومدخلات عليها ضريبة ٥٦٬٠٠٠، ومقارنتها بتوريد محلي بنفس القيمة. السعر ١٤٪ للتوضيح."
+    },
+    {
+     "type": "calc",
+     "title": "التصدير (سعر صفري)",
+     "lines": [
+      [
+       "قيمة التصدير",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ضريبة المخرجات ٠٪",
+       "صفر"
+      ],
+      [
+       "ضريبة المدخلات",
+       "٥٦٬٠٠٠"
+      ],
+      [
+       "الرصيد الدائن (يُسترد أو يُرحّل)",
+       "٥٦٬٠٠٠"
+      ],
+      [
+       "التكلفة الصافية",
+       "صفر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الإعفاء بدلًا من الصفري",
+     "lines": [
+      [
+       "قيمة التوريد المعفى",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ضريبة المخرجات",
+       "صفر"
+      ],
+      [
+       "ضريبة المدخلات",
+       "لا تُخصم"
+      ],
+      [
+       "التكلفة",
+       "٥٦٬٠٠٠"
+      ],
+      [
+       "الفرق عن الصفري",
+       "٥٦٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: السعر الصفري يعيد ٥٦٬٠٠٠ أو يُرحّلها، والإعفاء يجعلها تكلفة. نفس الرقم ونفس النشاط، والفرق في المعالجة فقط — وهذا هو السؤال المتكرر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: exports of 1,000,000 at a zero rate with input tax of 56,000, compared with a local supply of the same value. The 14% rate is illustrative."
+    },
+    {
+     "type": "calc",
+     "title": "The export (zero rate)",
+     "lines": [
+      [
+       "Export value",
+       "1,000,000"
+      ],
+      [
+       "Output tax at 0%",
+       "Nil"
+      ],
+      [
+       "Input tax",
+       "56,000"
+      ],
+      [
+       "A credit balance (refunded or carried)",
+       "56,000"
+      ],
+      [
+       "The net cost",
+       "Nil"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Exemption instead of the zero rate",
+     "lines": [
+      [
+       "The exempt supply value",
+       "1,000,000"
+      ],
+      [
+       "Output tax",
+       "Nil"
+      ],
+      [
+       "Input tax",
+       "Not creditable"
+      ],
+      [
+       "The cost",
+       "56,000"
+      ],
+      [
+       "The difference from the zero rate",
+       "56,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the zero rate refunds or carries the 56,000 while an exemption turns it into cost. Same figure, same activity, different treatment - and that is the recurring question."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الخدمات المصدرة والمستوردة",
+  "sub": "السعر الصفري، والمستندات، وقيمة الاستيراد",
+  "tree": [
+   {
+    "t": "التصدير",
+    "kids": [
+     "صفري",
+     "مستند",
+     "خصم"
+    ]
+   },
+   {
+    "t": "الاستيراد",
+    "kids": [
+     "قيمة",
+     "رسوم",
+     "تقييم ذاتي"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التصدير يُعامل:",
+    "opts": [
+     "بسعر صفري مع خصم",
+     "بالإعفاء بلا خصم",
+     "بالسعر العام",
+     "بلا ضريبة مطلقًا"
+    ],
+    "a": 0,
+    "why": "تشجيع التصدير."
+   },
+   {
+    "q": "ضريبة مدخلات ٥٦٬٠٠٠ في الصفري:",
+    "opts": [
+     "تُسترد أو تُرحّل",
+     "تُهمل",
+     "تصير تكلفة",
+     "تُضاعف"
+    ],
+    "a": 0,
+    "why": "رصيد دائن."
+   },
+   {
+    "q": "في الإعفاء نفس المدخلات:",
+    "opts": [
+     "تكلفة",
+     "تُسترد",
+     "تُرحّل",
+     "تُضاعف"
+    ],
+    "a": 0,
+    "why": "لا خصم."
+   },
+   {
+    "q": "الفرق بين الصفري والإعفاء:",
+    "opts": [
+     "٥٦٬٠٠٠",
+     "صفر",
+     "١٤٬٠٠٠",
+     "١٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "قيمة الخصم."
+   },
+   {
+    "q": "قيمة الاستيراد تُبنى من:",
+    "opts": [
+     "قيمة الاستيراد + الرسوم",
+     "السعر المعلن فقط",
+     "الربح",
+     "رأس المال"
+    ],
+    "a": 0,
+    "why": "إغفال الرسوم خطأ."
+   },
+   {
+    "q": "بلا مستند تصدير:",
+    "opts": [
+     "قد يُعامل بالسعر العام",
+     "يُعفى تلقائيًا",
+     "لا ضريبة",
+     "يُلغى التوريد"
+    ],
+    "a": 0,
+    "why": "الإثبات شرط."
+   },
+   {
+    "q": "خدمة لغير مقيم:",
+    "opts": [
+     "تُعد تصديرًا إن استُهلكت بالخارج",
+     "تصديرًا دائمًا",
+     "محلية دائمًا",
+     "معفاة"
+    ],
+    "a": 0,
+    "why": "مكان الاستهلاك."
+   },
+   {
+    "q": "المستورد يورد الضريبة:",
+    "opts": [
+     "بتقييم ذاتي",
+     "لا يوردها",
+     "عبر المورد",
+     "عبر المصلحة"
+    ],
+    "a": 0,
+    "why": "الالتزام عليه."
+   }
+  ]
+ },
+ "en": {
+  "title": "Exported and imported services",
+  "sub": "The zero rate, the documents, and the import value",
+  "tree": [
+   {
+    "t": "Export",
+    "kids": [
+     "Zero",
+     "Document",
+     "Credit"
+    ]
+   },
+   {
+    "t": "Import",
+    "kids": [
+     "Value",
+     "Duties",
+     "Self-assessment"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An export is treated:",
+    "opts": [
+     "At a zero rate with a credit",
+     "As exempt with no credit",
+     "At the general rate",
+     "With no tax at all"
+    ],
+    "a": 0,
+    "why": "Export is encouraged."
+   },
+   {
+    "q": "Input tax of 56,000 under the zero rate is:",
+    "opts": [
+     "Refunded or carried",
+     "Ignored",
+     "A cost",
+     "Doubled"
+    ],
+    "a": 0,
+    "why": "A credit balance."
+   },
+   {
+    "q": "Under an exemption the same input tax is:",
+    "opts": [
+     "A cost",
+     "Refunded",
+     "Carried",
+     "Doubled"
+    ],
+    "a": 0,
+    "why": "No credit."
+   },
+   {
+    "q": "The difference between the zero rate and exemption is:",
+    "opts": [
+     "56,000",
+     "Nil",
+     "14,000",
+     "1,000,000"
+    ],
+    "a": 0,
+    "why": "The credit value."
+   },
+   {
+    "q": "The import base is built from:",
+    "opts": [
+     "Import value plus duties",
+     "The stated price only",
+     "Profit",
+     "Capital"
+    ],
+    "a": 0,
+    "why": "Omitting duties is an error."
+   },
+   {
+    "q": "Without an export document:",
+    "opts": [
+     "It may be treated at the general rate",
+     "It is automatically exempt",
+     "No tax applies",
+     "The supply is cancelled"
+    ],
+    "a": 0,
+    "why": "Evidence is a condition."
+   },
+   {
+    "q": "A service to a non-resident:",
+    "opts": [
+     "Is an export where consumed abroad",
+     "Is always an export",
+     "Is always local",
+     "Is exempt"
+    ],
+    "a": 0,
+    "why": "Place of consumption."
+   },
+   {
+    "q": "The importer remits the tax:",
+    "opts": [
+     "By self-assessment",
+     "Never",
+     "Through the supplier",
+     "Through the authority"
+    ],
+    "a": 0,
+    "why": "The duty is theirs."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الرابع (القيمة المضافة)، البند ٥: «التحاسب الضريبي للخدمات المصدرة والمستوردة من وإلى غير المقيمين». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part four (VAT), item 5: exported and imported services and non-residents. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-75"
+}

@@ -1,0 +1,535 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التسجيل هو البوابة: من يسجل يصبح ممولًا يورد الضريبة ويخصم مدخلاته. والخدمات بالعملة الأجنبية تحتاج تحويلًا بسعر مناسب، والتوريد الإلكتروني غيّر شكل الالتزام (إقرار ودفع بلا ورق)."
+    },
+    {
+     "type": "table",
+     "title": "ثلاثة محاور",
+     "head": [
+      "المحور",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "التسجيل",
+       "بداية الالتزام"
+      ],
+      [
+       "العملة",
+       "سعر التحويل"
+      ],
+      [
+       "التوريد الإلكتروني",
+       "إقرار ودفع آلي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التسجيل ليس اختيارًا تجاريًا. تجاوز الحد المقرر يُلزم بالتسجيل، والتأخر فيه يُنتج التزامًا عن فترة لم تكن مسجلًا فيها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Registration is the gateway: whoever registers becomes a taxpayer who remits tax and credits inputs. Foreign-currency services need conversion at an appropriate rate, and electronic filing changed the shape of the duty (a return and payment without paper)."
+    },
+    {
+     "type": "table",
+     "title": "Three axes",
+     "head": [
+      "Axis",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Registration",
+       "Where the duty begins"
+      ],
+      [
+       "Currency",
+       "The conversion rate"
+      ],
+      [
+       "Electronic filing",
+       "Automated return and payment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: registration is not a commercial choice. Crossing the set threshold requires it, and late registration creates a liability for the period before."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التسجيل يترتب على بلوغ حد أعمال محدد في فترة معينة، ويُقرأ الحد من القانون. وبعد التسجيل تصبح الفواتير والإقرارات إلزامية في مواعيدها."
+    },
+    {
+     "type": "table",
+     "title": "ما يجب ضبطه",
+     "head": [
+      "العنصر",
+      "المطلوب"
+     ],
+     "rows": [
+      [
+       "الحد",
+       "يُقرأ من القانون"
+      ],
+      [
+       "الفاتورة",
+       "بيانات كاملة"
+      ],
+      [
+       "الإقرار",
+       "دوري في موعده"
+      ],
+      [
+       "العملة الأجنبية",
+       "سعر تحويل موثق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي العملة الأجنبية، يُستخدم سعر البنك المركزي في تاريخ مناسب ويُوثق. والاختلاف في السعر بين تاريخ الفاتورة وتاريخ السداد يُعالج بحسب النص، لا باجتهاد."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل التأخر في التسجيل يعفي من ضريبة الفترة السابقة؟ لا؛ الالتزام يبقى ويُحسب من تاريخ وجوب التسجيل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Registration follows reaching a set turnover threshold in a defined period, with the threshold read from the law. After registration, invoices and returns become mandatory on their dates."
+    },
+    {
+     "type": "table",
+     "title": "What must be controlled",
+     "head": [
+      "Element",
+      "Requirement"
+     ],
+     "rows": [
+      [
+       "The threshold",
+       "Read from the law"
+      ],
+      [
+       "The invoice",
+       "Complete particulars"
+      ],
+      [
+       "The return",
+       "Periodic and on time"
+      ],
+      [
+       "Foreign currency",
+       "A documented conversion rate"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "For foreign currency, the central bank rate at an appropriate date is used and documented. A rate difference between the invoice date and the settlement date is treated per the text, not by judgement."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: does late registration exempt the earlier period's tax? No; the liability remains and is computed from the date registration was due."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: خدمة بـ ١٠٬٠٠٠ دولار، سعر التحويل عند الفاتورة ٥٠، وعند السداد ٥٢. السعر العام ١٤٪ للتوضيح."
+    },
+    {
+     "type": "calc",
+     "title": "التحويل والضريبة",
+     "lines": [
+      [
+       "القيمة بالدولار",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "سعر الفاتورة",
+       "٥٠"
+      ],
+      [
+       "القيمة بالجنيه",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "الضريبة ١٤٪",
+       "٧٠٬٠٠٠"
+      ],
+      [
+       "لو استُخدم سعر السداد ٥٢",
+       "٥٢٠٬٠٠٠ قيمة و٧٢٬٨٠٠ ضريبة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الفرق ٢٬٨٠٠ ناتج عن اختيار سعر مختلف. والقاعدة أن يُوثّق السعر المستخدم وتاريخه، وأن يُطبق بثبات، وإلا صار الرقم قابلًا للتغيير بحسب المصلحة."
+    },
+    {
+     "type": "calc",
+     "title": "أثر اختيار السعر",
+     "lines": [
+      [
+       "بسعر ٥٠",
+       "٧٠٬٠٠٠"
+      ],
+      [
+       "بسعر ٥٢",
+       "٧٢٬٨٠٠"
+      ],
+      [
+       "الفرق",
+       "٢٬٨٠٠"
+      ],
+      [
+       "الشرط",
+       "سعر موثق وثابت"
+      ],
+      [
+       "المرجع",
+       "سعر البنك المركزي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٧٠٬٠٠٠ بسعر الفاتورة و٧٢٬٨٠٠ بسعر السداد، والفرق ٢٬٨٠٠ يوضح لماذا يُوثّق السعر. والسعر الحقيقي للضريبة يُقرأ من القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a service of 10,000 dollars, with an exchange rate of 50 at the invoice and 52 at settlement. The 14% rate is illustrative."
+    },
+    {
+     "type": "calc",
+     "title": "Conversion and tax",
+     "lines": [
+      [
+       "The value in dollars",
+       "10,000"
+      ],
+      [
+       "The invoice rate",
+       "50"
+      ],
+      [
+       "The value in pounds",
+       "500,000"
+      ],
+      [
+       "Tax at 14%",
+       "70,000"
+      ],
+      [
+       "At the settlement rate of 52",
+       "520,000 value and 72,800 tax"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The 2,800 difference comes from choosing a different rate. The rule is that the rate used and its date are documented and applied consistently, otherwise the figure becomes adjustable by the authority."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of the rate choice",
+     "lines": [
+      [
+       "At 50",
+       "70,000"
+      ],
+      [
+       "At 52",
+       "72,800"
+      ],
+      [
+       "The difference",
+       "2,800"
+      ],
+      [
+       "The condition",
+       "A documented, consistent rate"
+      ],
+      [
+       "The reference",
+       "The central bank rate"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 70,000 at the invoice rate and 72,800 at the settlement rate, and the 2,800 shows why the rate is documented. The real tax rate is read from the law."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التسجيل والخدمات بالعملة الأجنبية والتوريد الإلكتروني",
+  "sub": "الحد، والفاتورة، وسعر التحويل",
+  "tree": [
+   {
+    "t": "التسجيل",
+    "kids": [
+     "حد",
+     "فاتورة",
+     "إقرار"
+    ]
+   },
+   {
+    "t": "العملة",
+    "kids": [
+     "سعر",
+     "تاريخ",
+     "توثيق"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "التسجيل يترتب على:",
+    "opts": [
+     "بلوغ الحد",
+     "الاختيار",
+     "الربح",
+     "عدد العاملين"
+    ],
+    "a": 0,
+    "why": "حد أعمال."
+   },
+   {
+    "q": "١٠٬٠٠٠ × ٥٠ يساوي:",
+    "opts": [
+     "٥٠٠٬٠٠٠",
+     "٥٢٠٬٠٠٠",
+     "٧٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "القيمة بالجنيه."
+   },
+   {
+    "q": "٥٠٠٬٠٠٠ × ١٤٪ يساوي:",
+    "opts": [
+     "٧٠٬٠٠٠",
+     "٧٢٬٨٠٠",
+     "٢٬٨٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الضريبة."
+   },
+   {
+    "q": "١٠٬٠٠٠ × ٥٢ يساوي:",
+    "opts": [
+     "٥٢٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٧٢٬٨٠٠",
+     "٥٢٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "بسعر السداد."
+   },
+   {
+    "q": "الفرق في الضريبة:",
+    "opts": [
+     "٢٬٨٠٠",
+     "٧٠٬٠٠٠",
+     "١٬٤٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "٧٢٫٨ − ٧٠."
+   },
+   {
+    "q": "سعر التحويل يجب أن يكون:",
+    "opts": [
+     "موثقًا وثابتًا",
+     "أعلى سعر",
+     "أدنى سعر",
+     "بلا مرجع"
+    ],
+    "a": 0,
+    "why": "قابلية الدفاع."
+   },
+   {
+    "q": "التأخر في التسجيل:",
+    "opts": [
+     "لا يعفي الفترة السابقة",
+     "يعفيها",
+     "يُلغي الالتزام",
+     "يُخفض الضريبة"
+    ],
+    "a": 0,
+    "why": "الالتزام من تاريخ الوجوب."
+   },
+   {
+    "q": "التوريد الإلكتروني:",
+    "opts": [
+     "إقرار ودفع آلي",
+     "اختياري",
+     "لا وجود له",
+     "للشركات الكبيرة فقط"
+    ],
+    "a": 0,
+    "why": "شكل الالتزام تغيّر."
+   }
+  ]
+ },
+ "en": {
+  "title": "Registration, foreign-currency services and electronic remittance",
+  "sub": "The threshold, the invoice, and the conversion rate",
+  "tree": [
+   {
+    "t": "Registration",
+    "kids": [
+     "Threshold",
+     "Invoice",
+     "Return"
+    ]
+   },
+   {
+    "t": "Currency",
+    "kids": [
+     "Rate",
+     "Date",
+     "Evidence"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Registration follows:",
+    "opts": [
+     "Crossing the threshold",
+     "A choice",
+     "Profit",
+     "Headcount"
+    ],
+    "a": 0,
+    "why": "A turnover threshold."
+   },
+   {
+    "q": "10,000 x 50 equals:",
+    "opts": [
+     "500,000",
+     "520,000",
+     "70,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "The value in pounds."
+   },
+   {
+    "q": "500,000 x 14% equals:",
+    "opts": [
+     "70,000",
+     "72,800",
+     "2,800",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "The tax."
+   },
+   {
+    "q": "10,000 x 52 equals:",
+    "opts": [
+     "520,000",
+     "500,000",
+     "72,800",
+     "52,000"
+    ],
+    "a": 0,
+    "why": "At the settlement rate."
+   },
+   {
+    "q": "The difference in tax is:",
+    "opts": [
+     "2,800",
+     "70,000",
+     "1,400",
+     "Nil"
+    ],
+    "a": 0,
+    "why": "72.8 minus 70."
+   },
+   {
+    "q": "The conversion rate must be:",
+    "opts": [
+     "Documented and consistent",
+     "The highest",
+     "The lowest",
+     "Without a reference"
+    ],
+    "a": 0,
+    "why": "Defensibility."
+   },
+   {
+    "q": "Late registration:",
+    "opts": [
+     "Does not exempt the earlier period",
+     "Exempts it",
+     "Cancels the liability",
+     "Reduces the tax"
+    ],
+    "a": 0,
+    "why": "The duty runs from the due date."
+   },
+   {
+    "q": "Electronic filing is:",
+    "opts": [
+     "An automated return and payment",
+     "Optional",
+     "Nonexistent",
+     "For large companies only"
+    ],
+    "a": 0,
+    "why": "The duty's shape changed."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الرابع (القيمة المضافة)، البند ٦: «التسجيل والخدمات بالعملة الأجنبية وتوريد الضريبة إلكترونيًا». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part four (VAT), item 6: registration, foreign-currency services and electronic remittance. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-76"
+}

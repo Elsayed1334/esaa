@@ -148,7 +148,10 @@ PARTS = [
      ('es2-70','إعفاء التوزيعات بين شركات المجموعة','Relief on distributions within a group'),
      ('es2-71','المبالغ المسددة لغير المقيمين','Amounts paid to non-residents'),
      ('es2-72','الضريبة المؤجلة ومعيار المحاسبة ٢٤','Deferred tax and accounting standard 24'),
-     ('es2-73','عرض الضريبة المؤجلة في الإقرار والقوائم','Presenting deferred tax')
+     ('es2-73','عرض الضريبة المؤجلة في الإقرار والقوائم','Presenting deferred tax'),
+     ('es2-74','مشكلات قياس القيمة في القيمة المضافة','Problems in measuring value for VAT'),
+     ('es2-75','الخدمات المصدرة والمستوردة','Exported and imported services'),
+     ('es2-76','التسجيل والخدمات بالعملة الأجنبية','Registration and foreign-currency services')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),
