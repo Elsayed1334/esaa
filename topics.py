@@ -81,8 +81,10 @@ PARTS = [
      ('es2-21','تقارير الأداء المالي (٢): الأدوات المالية والتغطية والإيجار','Performance reporting (2): financial instruments, hedging and leases'),
      ('es2-22','تقارير الأداء المالي (٣): القطاعات ومزايا العاملين والمخصصات والأطراف ذات العلاقة','Performance reporting (3): segments, employee benefits, provisions and related parties'),
      ('es2-23','القوائم المالية للمجموعة: تجميع الأعمال والتابعة والزميلة والإلغاء','Group statements: business combinations, subsidiaries, associates and eliminations'),
-     ('es2-24','المنشآت المتخصصة والصغيرة وأثر تغيير التشريعات المحاسبية','Specialised and small entities and the effect of changing accounting legislation'),
-     ('es2-25','تقييم المركز المالي والأداء والتطورات الجارية','Assessing financial position and performance, and current developments')
+     ('es2-24','المنشآت المتخصصة وغير الهادفة للربح والمنشآت الصغيرة والمتوسطة','Specialised and not-for-profit entities, and small and medium-sized entities'),
+     ('es2-25','تقييم المركز المالي والأداء المالي','Assessing financial position and financial performance'),
+     ('es2-51','أثر تغيير التشريعات المحاسبية','The effect of a change in accounting rules'),
+     ('es2-52','التطورات الجارية في التقارير المالية','Current developments in financial reporting')
    ]},
    {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
      ('es2-02','المراجعة (نهائي): المخاطر والأدلة والتقرير','Auditing (final): risk, evidence and the report'),

@@ -1,0 +1,633 @@
+{
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Memory points"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التقارير المالية مش واقفة: فيه أربع حركات كبرى بتغيّر شكلها الآن — تقارير الاستدامة، والتقارير الرقمية، والتكامل بين القوائم والشرح، والتوسع في القياس بالقيمة العادلة. والمحاسب اللي مش عارفهم بيتفاجئ بيهم في شغله."
+    },
+    {
+     "type": "table",
+     "title": "أربع حركات",
+     "head": [
+      "الحركة",
+      "ماذا تعني"
+     ],
+     "rows": [
+      [
+       "تقارير الاستدامة",
+       "معلومات غير مالية جنب المالية"
+      ],
+      [
+       "التقارير الرقمية",
+       "وسم البيانات (XBRL) بدل الورق"
+      ],
+      [
+       "التقرير المتكامل",
+       "ربط الاستراتيجية بالرقم"
+      ],
+      [
+       "القيمة العادلة",
+       "توسع في القياس السوقي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: أي معلومة جديدة تبقى بلا قيمة لو مش قابلة للتحقق. فالاتجاه العام مش «معلومات أكتر»، لكن «معلومات موثقة وقابلة للمقارنة»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financial reporting is not standing still: four movements are reshaping it now - sustainability reporting, digital reporting, integrated reporting, and the widening use of fair value. An accountant who has not met them will meet them at work instead."
+    },
+    {
+     "type": "table",
+     "title": "Four movements",
+     "head": [
+      "Movement",
+      "What it means"
+     ],
+     "rows": [
+      [
+       "Sustainability reporting",
+       "Non-financial information beside the financial"
+      ],
+      [
+       "Digital reporting",
+       "Tagged data (XBRL) instead of paper"
+      ],
+      [
+       "Integrated reporting",
+       "Connecting strategy to the number"
+      ],
+      [
+       "Fair value",
+       "Wider market-based measurement"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: new information is worth nothing unless it can be verified. The direction is not more information but information that is documented and comparable."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تقارير الاستدامة انتقلت من تقارير تطوعية إلى معايير: مجلس معايير الاستدامة الدولية (ISSB) أصدر معياري الإفصاح العام والمناخ، والاتجاه أن تُقرأ جنب القوائم لا بدلًا عنها. والتقارير الرقمية تعني أن القوائم تُوسم بمفردات معيارية، فيصبح استخراج الأرقام ومقارنتها آليًا."
+    },
+    {
+     "type": "table",
+     "title": "ما يتغيّر في العمل اليومي",
+     "head": [
+      "المجال",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "الإفصاح",
+       "بيانات مناخية ومخاطر"
+      ],
+      [
+       "الأنظمة",
+       "ملفات موسمة إلزامية"
+      ],
+      [
+       "المراجعة",
+       "تأكيد على معلومات غير مالية"
+      ],
+      [
+       "المقارنة",
+       "أرقام آلية بين الشركات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي المقابل فيه ضغوط معاكسة: إرهاق الإفصاح (طول القوائم بلا فائدة)، وتقديرات القيمة العادلة في أسواق بلا سعر، والأصول الرقمية اللي مش داخلة في معيار قائم. والمحاسب مطالب إنه يفرّق بين «معلومة جديدة» و«معلومة مفيدة»."
+    },
+    {
+     "type": "note",
+     "t": "والمصدر الرسمي: معايير الإفصاح عن الاستدامة تُقرأ من موقع مؤسسة IFRS: https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ — ولا ننقل نصوصها هنا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Sustainability reporting has moved from voluntary reports to standards: the International Sustainability Standards Board has issued its general disclosure and climate standards, and the direction is that they are read beside the financial statements, not instead of them. Digital reporting means statements are tagged with standardised elements, so numbers can be extracted and compared automatically."
+    },
+    {
+     "type": "table",
+     "title": "What changes in daily work",
+     "head": [
+      "Area",
+      "The effect"
+     ],
+     "rows": [
+      [
+       "Disclosure",
+       "Climate and risk data"
+      ],
+      [
+       "Systems",
+       "Tagged filings become mandatory"
+      ],
+      [
+       "Audit",
+       "Assurance over non-financial information"
+      ],
+      [
+       "Comparison",
+       "Automated numbers across companies"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Counter-pressures exist too: disclosure overload (long statements that inform no one), fair value estimates in markets with no price, and digital assets that no existing standard fits cleanly. The accountant has to separate new information from useful information."
+    },
+    {
+     "type": "note",
+     "t": "The official source: the sustainability disclosure standards are read from the IFRS Foundation site: https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ - we do not reproduce their text here."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي على قيمة المعلومة غير المالية: منشأة عندها انبعاثات ٥٠٬٠٠٠ طن، والتكلفة الحالية للطن ٢٠٠، وسعر الكربون المتوقع ٣٠٠ بعد ثلاث سنوات."
+    },
+    {
+     "type": "calc",
+     "title": "من المعلومة إلى الالتزام",
+     "lines": [
+      [
+       "الانبعاثات",
+       "٥٠٬٠٠٠ طن"
+      ],
+      [
+       "التكلفة الحالية = ٥٠٬٠٠٠ × ٢٠٠",
+       "١٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "بسعر ٣٠٠",
+       "١٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٥٬٠٠٠٬٠٠٠ (٥٠٪)"
+      ],
+      [
+       "الأثر على الهامش",
+       "يُقاس على الربح التشغيلي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الرقم ده مش في القوائم بالضرورة، لكنه بيغيّر تقييم المخاطر والقرار. ولهذا الإفصاح عنه مفيد: المستثمر يقدر يقدّر أثر سعر الكربون بدل ما يخمّنه."
+    },
+    {
+     "type": "note",
+     "t": "والقاعدة: الإفصاح الجيد يقول المنهج والافتراض وحدود عدم اليقين. رقم بلا منهج هو رأي مكتوب بصيغة رقم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example of the value of non-financial information: an entity emits 50,000 tonnes, the current cost per tonne is 200 and the expected carbon price in three years is 300."
+    },
+    {
+     "type": "calc",
+     "title": "From information to exposure",
+     "lines": [
+      [
+       "Emissions",
+       "50,000 tonnes"
+      ],
+      [
+       "Current cost = 50,000 x 200",
+       "10,000,000"
+      ],
+      [
+       "At 300",
+       "15,000,000"
+      ],
+      [
+       "The difference",
+       "5,000,000 (50%)"
+      ],
+      [
+       "Effect on margin",
+       "Measured against operating profit"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "That number may not sit in the statements, but it changes the risk assessment and the decision. Disclosing it is useful because the investor can estimate the carbon price effect instead of guessing it."
+    },
+    {
+     "type": "note",
+     "t": "The rule: good disclosure states the method, the assumption and the limits of uncertainty. A number with no method is an opinion written as a figure."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "table",
+     "title": "ما يُسأل عنه",
+     "head": [
+      "السؤال",
+      "الجواب"
+     ],
+     "rows": [
+      [
+       "تقارير الاستدامة",
+       "معايير ISSB جنب القوائم"
+      ],
+      [
+       "التقارير الرقمية",
+       "وسم البيانات"
+      ],
+      [
+       "إرهاق الإفصاح",
+       "طول بلا فائدة"
+      ],
+      [
+       "القيمة العادلة",
+       "مفيدة حيث يوجد سوق"
+      ],
+      [
+       "الأصول الرقمية",
+       "فجوة معيارية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وللاختبار: أي سؤال عن «التطورات» يُجاب بمبدأ لا بتفصيل — هل المعلومة قابلة للتحقق؟ وهل قابلة للمقارنة؟ وهل تُغيّر قرارًا؟ الإجابة على الثلاثة تحدد قيمتها."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "What is examined",
+     "head": [
+      "Question",
+      "The answer"
+     ],
+     "rows": [
+      [
+       "Sustainability reporting",
+       "ISSB standards beside the statements"
+      ],
+      [
+       "Digital reporting",
+       "Tagged data"
+      ],
+      [
+       "Disclosure overload",
+       "Length that informs no one"
+      ],
+      [
+       "Fair value",
+       "Useful where a market exists"
+      ],
+      [
+       "Digital assets",
+       "A standards gap"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "For the exam: a question on current developments is answered by a principle, not a detail. Is the information verifiable? Is it comparable? Does it change a decision? Those three answers settle its value."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التطورات الجارية في التقارير المالية",
+  "sub": "الاستدامة، والتقارير الرقمية، والقيمة العادلة",
+  "tree": [
+   {
+    "t": "الحركات",
+    "kids": [
+     "استدامة",
+     "رقمي",
+     "متكامل",
+     "قيمة عادلة"
+    ]
+   },
+   {
+    "t": "الأثر",
+    "kids": [
+     "إفصاح",
+     "أنظمة",
+     "مراجعة"
+    ]
+   },
+   {
+    "t": "الحدود",
+    "kids": [
+     "إرهاق",
+     "تقدير",
+     "فجوة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "معايير الإفصاح عن الاستدامة صادرة من:",
+    "opts": [
+     "مجلس ISSB",
+     "FASB",
+     "IASB فقط",
+     "SEC"
+    ],
+    "a": 0,
+    "why": "مجلس الاستدامة الدولي."
+   },
+   {
+    "q": "تقارير الاستدامة تُقرأ:",
+    "opts": [
+     "جنب القوائم المالية",
+     "بدلًا منها",
+     "في المرفقات فقط",
+     "لا تُقرأ"
+    ],
+    "a": 0,
+    "why": "مكملة لا بديلة."
+   },
+   {
+    "q": "التقارير الرقمية تعني:",
+    "opts": [
+     "وسم البيانات",
+     "طباعة أفضل",
+     "صورًا",
+     "ترجمة"
+    ],
+    "a": 0,
+    "why": "وسم معياري."
+   },
+   {
+    "q": "٥٠٬٠٠٠ طن × ٢٠٠ يساوي:",
+    "opts": [
+     "١٠٬٠٠٠٬٠٠٠",
+     "١٥٬٠٠٠٬٠٠٠",
+     "٥٬٠٠٠٬٠٠٠",
+     "٢٠٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "التكلفة الحالية."
+   },
+   {
+    "q": "وبسعر ٣٠٠ يصبح الأثر:",
+    "opts": [
+     "١٥٬٠٠٠٬٠٠٠",
+     "١٠٬٠٠٠٬٠٠٠",
+     "٢٠٬٠٠٠٬٠٠٠",
+     "٥٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "السعر الأعلى."
+   },
+   {
+    "q": "الفرق بينهما:",
+    "opts": [
+     "٥٬٠٠٠٬٠٠٠",
+     "٢٬٥٠٠٬٠٠٠",
+     "١٠٬٠٠٠٬٠٠٠",
+     "لا فرق"
+    ],
+    "a": 0,
+    "why": "٥ مليون."
+   },
+   {
+    "q": "إرهاق الإفصاح يعني:",
+    "opts": [
+     "طولًا بلا فائدة",
+     "قصرًا مخلًّا",
+     "إلغاء الإفصاح",
+     "ترجمة ناقصة"
+    ],
+    "a": 0,
+    "why": "كم لا قيمة."
+   },
+   {
+    "q": "الإفصاح الجيد يذكر:",
+    "opts": [
+     "المنهج والافتراض",
+     "الرقم فقط",
+     "الشعار",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "قابلية التحقق."
+   },
+   {
+    "q": "الأصول الرقمية في المعايير الحالية:",
+    "opts": [
+     "فجوة تحتاج حكمًا",
+     "معيار خاص كامل",
+     "ممنوعة",
+     "خارج النطاق"
+    ],
+    "a": 0,
+    "why": "لا معيار مخصص."
+   },
+   {
+    "q": "القيمة العادلة مفيدة حين:",
+    "opts": [
+     "يوجد سوق يمكن الاعتماد عليه",
+     "لا يوجد سوق",
+     "دائمًا",
+     "لا تُستخدم"
+    ],
+    "a": 0,
+    "why": "وجود سوق."
+   }
+  ]
+ },
+ "en": {
+  "title": "Current developments in financial reporting",
+  "sub": "Sustainability, digital reporting and fair value",
+  "tree": [
+   {
+    "t": "The movements",
+    "kids": [
+     "Sustainability",
+     "Digital",
+     "Integrated",
+     "Fair value"
+    ]
+   },
+   {
+    "t": "The effect",
+    "kids": [
+     "Disclosure",
+     "Systems",
+     "Audit"
+    ]
+   },
+   {
+    "t": "The limits",
+    "kids": [
+     "Overload",
+     "Estimation",
+     "Gaps"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The sustainability disclosure standards are issued by:",
+    "opts": [
+     "The ISSB",
+     "The FASB",
+     "The IASB alone",
+     "The SEC"
+    ],
+    "a": 0,
+    "why": "The sustainability board."
+   },
+   {
+    "q": "Sustainability reports are read:",
+    "opts": [
+     "Beside the financial statements",
+     "Instead of them",
+     "In an appendix only",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "Complementary, not a substitute."
+   },
+   {
+    "q": "Digital reporting means:",
+    "opts": [
+     "Tagged data",
+     "Better printing",
+     "Images",
+     "Translation"
+    ],
+    "a": 0,
+    "why": "Standardised tagging."
+   },
+   {
+    "q": "50,000 tonnes x 200 equals:",
+    "opts": [
+     "10,000,000",
+     "15,000,000",
+     "5,000,000",
+     "20,000,000"
+    ],
+    "a": 0,
+    "why": "The current cost."
+   },
+   {
+    "q": "At 300 the exposure becomes:",
+    "opts": [
+     "15,000,000",
+     "10,000,000",
+     "20,000,000",
+     "5,000,000"
+    ],
+    "a": 0,
+    "why": "The higher price."
+   },
+   {
+    "q": "The difference is:",
+    "opts": [
+     "5,000,000",
+     "2,500,000",
+     "10,000,000",
+     "None"
+    ],
+    "a": 0,
+    "why": "5 million."
+   },
+   {
+    "q": "Disclosure overload means:",
+    "opts": [
+     "Length that informs no one",
+     "Being too short",
+     "Abolishing disclosure",
+     "Poor translation"
+    ],
+    "a": 0,
+    "why": "Volume without value."
+   },
+   {
+    "q": "Good disclosure states:",
+    "opts": [
+     "The method and the assumption",
+     "The number only",
+     "The logo",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Verifiability."
+   },
+   {
+    "q": "Digital assets under current standards are:",
+    "opts": [
+     "A gap needing judgement",
+     "Fully covered",
+     "Prohibited",
+     "Out of scope"
+    ],
+    "a": 0,
+    "why": "No dedicated standard."
+   },
+   {
+    "q": "Fair value is useful when:",
+    "opts": [
+     "A reliable market exists",
+     "No market exists",
+     "Always",
+     "Never"
+    ],
+    "a": 0,
+    "why": "A market is needed."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة، البند ٧: «التطورات الجارية». الشرح والأمثلة والأسئلة من تأليفنا. نصوص معايير المراجعة تُقرأ من مصدرها الرسمي: https://www.iaasb.org/",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing, item 7: current developments. Explanations, examples and questions are ours. Auditing standard texts are read from their official source: https://www.iaasb.org/",
+ "slug": "es2-52"
+}
