@@ -10,6 +10,8 @@ PARTS = [
      ('es1-08','المحاسبة المالية: القوائم المالية المجمعة','Financial accounting: consolidated financial statements'),
      ('es1-53','المحاسبة المالية: عرض القوائم المالية','Financial accounting: presentation of financial statements'),
      ('es1-54','المحاسبة المالية: الأصول غير الملموسة والأبحاث والتطوير والشهرة','Financial accounting: intangibles, R&D and goodwill'),
+     ('es1-55','المحاسبة المالية: الاضمحلال ووحدات توليد النقد','Financial accounting: impairment and cash generating units'),
+     ('es1-56','المحاسبة المالية: الميزانية المجمعة','Financial accounting: the consolidated statement of financial position'),
      ('es1-32','المخزون وعقود الإنشاء','Inventory and construction contracts'),
      ('es1-33','المخصصات والأصول والالتزامات المحتملة','Provisions, contingent assets and contingent liabilities'),
      ('es1-34','الأدوات المالية: العرض والاعتراف والقياس','Financial instruments: presentation, recognition and measurement'),
@@ -39,7 +41,7 @@ PARTS = [
      ('es1-49','المراجعة: المنشآت التي تقدم خدمات','Auditing: service organisations'),
      ('es1-50','المراجعة: الأطراف ذوو العلاقة','Auditing: related parties'),
      ('es1-51','المراجعة: واجبات مراقب الحسابات ومسؤولياته','Auditing: the auditor duties and responsibilities'),
-     ('es1-52','المراجعة: الميثاق العام لآداب المهنة','Auditing: the general code of professional ethics')
+     ('es1-52','المراجعة: الميثاق العام لآداب المهنة','Auditing: the general code of professional ethics'),
    ]},
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
      ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions'),

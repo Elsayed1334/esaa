@@ -1,0 +1,743 @@
+{
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Memory points"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الميزانية المجمعة تعرض الشركة الأم وشركاتها التابعة كمنشأة واحدة. والسبب أن المستخدم يريد رؤية ما تسيطر عليه المجموعة، لا ما تملكه كل شركة على حدة."
+    },
+    {
+     "type": "table",
+     "title": "شروط التجميع",
+     "head": [
+      "الشرط",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "السيطرة",
+       "قدرة على توجيه الأنشطة ذات الصلة"
+      ],
+      [
+       "أغلبية حقوق التصويت",
+       "مؤشر قوي على السيطرة"
+      ],
+      [
+       "حقوق أخرى",
+       "اتفاقيات أو مجلس إدارة فعلي"
+      ],
+      [
+       "استبعاد",
+       "إن انتفت السيطرة لا تجميع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتجميع يجمع البنود المتشابهة، ويستبعد المعاملات الداخلية والأرباح غير المحققة، ويعرض حصة الأقلية (حقوق غير مسيطرة) داخل حقوق الملكية منفصلة عن حصة الأم."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا يُعترف بربح من بيع داخل المجموعة. البيع بين شركتين تابعتين لا يغيّر شيئًا من موقع المجموعة تجاه الغير، فإثبات الربح يعني إثبات ما لم يحدث."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The consolidated statement presents the parent and its subsidiaries as one entity. The reason is that the reader wants to see what the group controls, not what each company owns separately."
+    },
+    {
+     "type": "table",
+     "title": "Conditions for consolidation",
+     "head": [
+      "Condition",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Control",
+       "The ability to direct the relevant activities"
+      ],
+      [
+       "A majority of voting rights",
+       "A strong indicator of control"
+      ],
+      [
+       "Other rights",
+       "Agreements or an effective board"
+      ],
+      [
+       "Exclusion",
+       "No control means no consolidation"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Consolidation adds like items, eliminates intra-group transactions and unrealised profits, and presents the non-controlling interest within equity, separate from the parent's share."
+    },
+    {
+     "type": "note",
+     "t": "The rule: no profit is recognised on a sale within the group. A sale between two subsidiaries changes nothing in the group's position towards outsiders, so recognising profit recognises what did not happen."
+    }
+   ]
+  },
+  {
+   "h_ar": "خطوات التجميع",
+   "h_en": "The consolidation steps",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخطوات خمس: تحديد تاريخ الاستحواذ، وقياس صافي الأصول العادلة، وحساب الشهرة، وتحديد حقوق غير المسيطرة، ثم الاستبعادات. وأي خطأ في واحدة يظهر في الشهرة أو في حقوق الملكية."
+    },
+    {
+     "type": "table",
+     "title": "الحسابات",
+     "head": [
+      "البند",
+      "كيف يُحسب"
+     ],
+     "rows": [
+      [
+       "الشهرة",
+       "المقابل + حقوق غير مسيطرة − صافي أصول عادلة"
+      ],
+      [
+       "حقوق غير مسيطرة",
+       "نسبتها من صافي الأصول العادلة"
+      ],
+      [
+       "الاستبعاد الداخلي",
+       "إلغاء المديونية والمبيعات والربح غير المحقق"
+      ],
+      [
+       "المخزون",
+       "يُخفض بمقدار الربح غير المحقق"
+      ],
+      [
+       "الأرباح المحتجزة",
+       "حصة الأم من أرباح التابعة بعد الاستحواذ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولا تُجمع التابعة إذا كانت السيطرة مؤقتة أو كانت الأموال محجوزة بقيود تمنع تحويلها، وإنما تُعامل وفق معيار الاستثمارات. والاستثناء يُفصح عنه بأساسه."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُجمع التابعة التي تُحقق خسائر؟ نعم، الخسائر لا تُلغي السيطرة. أما حقوق غير المسيطرة فقد تصبح سالبة إذا استوعبت الخسائر حصتها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "There are five steps: fix the acquisition date, measure the fair value of net assets, compute goodwill, determine the non-controlling interest, then eliminate. An error in any one shows up in goodwill or in equity."
+    },
+    {
+     "type": "table",
+     "title": "The computations",
+     "head": [
+      "Item",
+      "How it is computed"
+     ],
+     "rows": [
+      [
+       "Goodwill",
+       "Consideration plus NCI less fair value of net assets"
+      ],
+      [
+       "Non-controlling interest",
+       "Its share of the fair value of net assets"
+      ],
+      [
+       "Intra-group elimination",
+       "Cancel the balances, sales and unrealised profit"
+      ],
+      [
+       "Inventory",
+       "Reduced by the unrealised profit"
+      ],
+      [
+       "Retained earnings",
+       "The parent's share of post-acquisition profits"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A subsidiary is not consolidated where control is temporary or where restrictions block the transfer of funds; it is treated under the investments standard instead, with the basis disclosed."
+    },
+    {
+     "type": "note",
+     "t": "A frequent question: is a loss-making subsidiary consolidated? Yes, losses do not remove control. The non-controlling interest may become negative where losses absorb its share."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "A worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "استحوذت الأم على ٨٠٪ من التابعة مقابل ٨٬٠٠٠٬٠٠٠، وصافي أصول التابعة بالقيمة العادلة ٩٬٠٠٠٬٠٠٠. وبعد التجميع ظهر بيع داخلي ١٬٠٠٠٬٠٠٠ بربح ٢٠٠٬٠٠٠ ما زال المخزون كله في المجموعة."
+    },
+    {
+     "type": "calc",
+     "title": "الشهرة وحقوق غير المسيطرة",
+     "lines": [
+      [
+       "المقابل المدفوع",
+       "٨٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "حصة الأم من صافي الأصول = ٩٬٠٠٠٬٠٠٠ × ٨٠٪",
+       "٧٬٢٠٠٬٠٠٠"
+      ],
+      [
+       "الشهرة = ٨٬٠٠٠٬٠٠٠ − ٧٬٢٠٠٬٠٠٠",
+       "٨٠٠٬٠٠٠"
+      ],
+      [
+       "حقوق غير مسيطرة = ٩٬٠٠٠٬٠٠٠ × ٢٠٪",
+       "١٬٨٠٠٬٠٠٠"
+      ],
+      [
+       "مجموع حقوق الملكية المجمعة",
+       "حصة الأم + ١٬٨٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والربح غير المحقق ٢٠٠٬٠٠٠ يُستبعد كاملًا من المخزون ومن الربح، لا بنسبة ٨٠٪، لأنه ربح لم يخرج من المجموعة."
+    },
+    {
+     "type": "calc",
+     "title": "أثر الاستبعاد",
+     "lines": [
+      [
+       "المبيعات الداخلية",
+       "١٬٠٠٠٬٠٠٠ تُلغى"
+      ],
+      [
+       "الربح غير المحقق",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "المخزون بعد الاستبعاد",
+       "يُخفض ٢٠٠٬٠٠٠"
+      ],
+      [
+       "الربح المجمع",
+       "يُخفض ٢٠٠٬٠٠٠"
+      ],
+      [
+       "نصيب غير المسيطر من الأثر",
+       "لا يُحمّل به لأن الربح لم يُحقق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الشهرة ٨٠٠٬٠٠٠ وحقوق غير مسيطرة ١٬٨٠٠٬٠٠٠ نتيجتان لنفس الأرقام بترتيب مختلف. والربح الداخلي يُلغى كاملًا لا بنسبة الملكية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The parent acquired 80% of a subsidiary for 8,000,000, with the subsidiary's net assets at fair value of 9,000,000. After consolidation an intra-group sale of 1,000,000 appears with a profit of 200,000, and all the inventory is still inside the group."
+    },
+    {
+     "type": "calc",
+     "title": "Goodwill and the non-controlling interest",
+     "lines": [
+      [
+       "Consideration paid",
+       "8,000,000"
+      ],
+      [
+       "Parent's share of net assets = 9,000,000 x 80%",
+       "7,200,000"
+      ],
+      [
+       "Goodwill = 8,000,000 - 7,200,000",
+       "800,000"
+      ],
+      [
+       "Non-controlling interest = 9,000,000 x 20%",
+       "1,800,000"
+      ],
+      [
+       "Total consolidated equity",
+       "The parent's share plus 1,800,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The unrealised profit of 200,000 is eliminated in full from inventory and from profit, not at 80%, because the profit never left the group."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of elimination",
+     "lines": [
+      [
+       "Intra-group sales",
+       "1,000,000 eliminated"
+      ],
+      [
+       "Unrealised profit",
+       "200,000"
+      ],
+      [
+       "Inventory after elimination",
+       "Reduced by 200,000"
+      ],
+      [
+       "Consolidated profit",
+       "Reduced by 200,000"
+      ],
+      [
+       "The NCI share of the effect",
+       "Not charged, because the profit was not realised"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: goodwill of 800,000 and NCI of 1,800,000 are two results from the same figures in a different order. And intra-group profit is eliminated in full, not in proportion to ownership."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خلطات",
+     "head": [
+      "الخلط",
+      "التصحيح"
+     ],
+     "rows": [
+      [
+       "التجميع يعني الملكية الكاملة",
+       "التجميع يعني السيطرة"
+      ],
+      [
+       "الربح الداخلي يُلغى بنسبة الملكية",
+       "يُلغى كاملًا"
+      ],
+      [
+       "حقوق غير مسيطرة ضمن الالتزامات",
+       "ضمن حقوق الملكية"
+      ],
+      [
+       "التابعة الخاسرة لا تُجمع",
+       "تُجمع"
+      ],
+      [
+       "الشهرة = المقابل − حصة الأم",
+       "نعم عند قياس حقوق غير مسيطرة بالحصة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ الثلاثية: سيطرة، صافي أصول عادلة، استبعاد كامل. أي سؤال في الميزانية المجمعة يعود إلى واحدة منها."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Confusions",
+     "head": [
+      "Confusion",
+      "Correction"
+     ],
+     "rows": [
+      [
+       "Consolidation means full ownership",
+       "Consolidation means control"
+      ],
+      [
+       "Intra-group profit is eliminated pro rata",
+       "Eliminated in full"
+      ],
+      [
+       "NCI sits within liabilities",
+       "Within equity"
+      ],
+      [
+       "A loss-making subsidiary is not consolidated",
+       "It is consolidated"
+      ],
+      [
+       "Goodwill = consideration less the parent's share",
+       "Yes where NCI is measured at its share"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember the triad: control, fair value of net assets, full elimination. Every question in the consolidated position comes back to one of the three."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الميزانية المجمعة",
+  "sub": "السيطرة، والشهرة، وحقوق غير المسيطرة، والاستبعادات",
+  "tree": [
+   {
+    "t": "السيطرة",
+    "kids": [
+     "تصويت",
+     "اتفاقيات",
+     "مجلس"
+    ]
+   },
+   {
+    "t": "الحسابات",
+    "kids": [
+     "شهرة",
+     "حقوق غير مسيطرة",
+     "أرباح محتجزة"
+    ]
+   },
+   {
+    "t": "الاستبعاد",
+    "kids": [
+     "مبيعات",
+     "أرصدة",
+     "ربح غير محقق"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "شرط التجميع الأساسي:",
+    "opts": [
+     "السيطرة",
+     "الملكية الكاملة",
+     "نفس النشاط",
+     "نفس البلد"
+    ],
+    "a": 0,
+    "why": "السيطرة."
+   },
+   {
+    "q": "حقوق غير المسيطرة تُعرض:",
+    "opts": [
+     "ضمن حقوق الملكية",
+     "ضمن الالتزامات",
+     "ضمن الأصول",
+     "خارج القوائم"
+    ],
+    "a": 0,
+    "why": "جزء من الحقوق."
+   },
+   {
+    "q": "المقابل ٨٬٠٠٠٬٠٠٠ وحصة الأم ٧٬٢٠٠٬٠٠٠ تعني شهرة:",
+    "opts": [
+     "٨٠٠٬٠٠٠",
+     "٧٬٢٠٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠",
+     "لا شهرة"
+    ],
+    "a": 0,
+    "why": "الفرق."
+   },
+   {
+    "q": "صافي أصول ٩٬٠٠٠٬٠٠٠ و٢٠٪ تعني حقوقًا غير مسيطرة:",
+    "opts": [
+     "١٬٨٠٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "٧٬٢٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٪ من ٩ ملايين."
+   },
+   {
+    "q": "الربح غير المحقق ٢٠٠٬٠٠٠ يُستبعد:",
+    "opts": [
+     "كاملًا",
+     "بنسبة ٨٠٪",
+     "بنسبة ٢٠٪",
+     "لا يُستبعد"
+    ],
+    "a": 0,
+    "why": "لم يخرج من المجموعة."
+   },
+   {
+    "q": "المبيعات الداخلية في التجميع:",
+    "opts": [
+     "تُلغى",
+     "تُجمع",
+     "تُفصح فقط",
+     "تُؤجل"
+    ],
+    "a": 0,
+    "why": "استبعاد كامل."
+   },
+   {
+    "q": "تابعة تُحقق خسائر:",
+    "opts": [
+     "تُجمع",
+     "لا تُجمع",
+     "تُستبعد",
+     "تُصفى"
+    ],
+    "a": 0,
+    "why": "الخسارة لا تُلغي السيطرة."
+   },
+   {
+    "q": "الأرباح المحتجزة المجمعة تشمل:",
+    "opts": [
+     "حصة الأم من أرباح ما بعد الاستحواذ",
+     "كل أرباح التابعة",
+     "لا شيء",
+     "الأرباح قبل الاستحواذ"
+    ],
+    "a": 0,
+    "why": "بعد الاستحواذ فقط."
+   },
+   {
+    "q": "السؤال الذي يحدد الشهرة:",
+    "opts": [
+     "صافي الأصول بالقيمة العادلة",
+     "القيمة الدفترية",
+     "القيمة السوقية للتابعة",
+     "رأي الإدارة"
+    ],
+    "a": 0,
+    "why": "العادلة."
+   },
+   {
+    "q": "استبعاد التابعة يجوز عند:",
+    "opts": [
+     "انتفاء السيطرة",
+     "صغر حجمها",
+     "خسارتها",
+     "رغبة الإدارة"
+    ],
+    "a": 0,
+    "why": "السيطرة هي المعيار."
+   },
+   {
+    "q": "المخزون بعد استبعاد ربح داخلي:",
+    "opts": [
+     "يُخفض بمقدار الربح",
+     "يرتفع",
+     "لا يتغير",
+     "يُلغى"
+    ],
+    "a": 0,
+    "why": "تكلفة المجموعة."
+   },
+   {
+    "q": "الشهرة في الميزانية المجمعة:",
+    "opts": [
+     "أصل غير ملموس يُختبر",
+     "يُطفأ سنويًا",
+     "مصروف",
+     "التزام"
+    ],
+    "a": 0,
+    "why": "أصل يُختبر."
+   }
+  ]
+ },
+ "en": {
+  "title": "The consolidated statement of financial position",
+  "sub": "Control, goodwill, the non-controlling interest, and eliminations",
+  "tree": [
+   {
+    "t": "Control",
+    "kids": [
+     "Voting",
+     "Agreements",
+     "Board"
+    ]
+   },
+   {
+    "t": "Computations",
+    "kids": [
+     "Goodwill",
+     "NCI",
+     "Retained earnings"
+    ]
+   },
+   {
+    "t": "Elimination",
+    "kids": [
+     "Sales",
+     "Balances",
+     "Unrealised profit"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The core condition for consolidation is:",
+    "opts": [
+     "Control",
+     "Full ownership",
+     "The same activity",
+     "The same country"
+    ],
+    "a": 0,
+    "why": "Control."
+   },
+   {
+    "q": "The non-controlling interest is presented:",
+    "opts": [
+     "Within equity",
+     "Within liabilities",
+     "Within assets",
+     "Off the statements"
+    ],
+    "a": 0,
+    "why": "Part of equity."
+   },
+   {
+    "q": "Consideration of 8,000,000 with a parent share of 7,200,000 gives goodwill of:",
+    "opts": [
+     "800,000",
+     "7,200,000",
+     "1,800,000",
+     "None"
+    ],
+    "a": 0,
+    "why": "The difference."
+   },
+   {
+    "q": "Net assets of 9,000,000 at 20% gives NCI of:",
+    "opts": [
+     "1,800,000",
+     "800,000",
+     "7,200,000",
+     "900,000"
+    ],
+    "a": 0,
+    "why": "20% of 9 million."
+   },
+   {
+    "q": "An unrealised profit of 200,000 is eliminated:",
+    "opts": [
+     "In full",
+     "At 80%",
+     "At 20%",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "It never left the group."
+   },
+   {
+    "q": "Intra-group sales in consolidation are:",
+    "opts": [
+     "Eliminated",
+     "Added",
+     "Disclosed only",
+     "Deferred"
+    ],
+    "a": 0,
+    "why": "Full elimination."
+   },
+   {
+    "q": "A loss-making subsidiary:",
+    "opts": [
+     "Is consolidated",
+     "Is not consolidated",
+     "Is excluded",
+     "Is liquidated"
+    ],
+    "a": 0,
+    "why": "Losses do not remove control."
+   },
+   {
+    "q": "Consolidated retained earnings include:",
+    "opts": [
+     "The parent's share of post-acquisition profits",
+     "All subsidiary profits",
+     "Nothing",
+     "Pre-acquisition profits"
+    ],
+    "a": 0,
+    "why": "Post-acquisition only."
+   },
+   {
+    "q": "The figure that drives goodwill is:",
+    "opts": [
+     "Net assets at fair value",
+     "Carrying amount",
+     "The subsidiary's market value",
+     "Management's view"
+    ],
+    "a": 0,
+    "why": "Fair value."
+   },
+   {
+    "q": "Excluding a subsidiary is permitted where:",
+    "opts": [
+     "Control is absent",
+     "It is small",
+     "It makes losses",
+     "Management wishes"
+    ],
+    "a": 0,
+    "why": "Control is the test."
+   },
+   {
+    "q": "Inventory after eliminating an intra-group profit:",
+    "opts": [
+     "Is reduced by the profit",
+     "Rises",
+     "Is unchanged",
+     "Is written off"
+    ],
+    "a": 0,
+    "why": "Group cost."
+   },
+   {
+    "q": "Goodwill in the consolidated position is:",
+    "opts": [
+     "An intangible asset that is tested",
+     "Amortised annually",
+     "An expense",
+     "A liability"
+    ],
+    "a": 0,
+    "why": "An asset tested for impairment."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة، البند ٨: «الميزانية المجمعة». الشرح والأمثلة والأسئلة من تأليفنا. نصوص معايير المراجعة تُقرأ من مصدرها الرسمي: https://www.iaasb.org/",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing, item 8: the consolidated statement of financial position. Explanations, examples and questions are ours. Auditing standard texts are read from their official source: https://www.iaasb.org/",
+ "slug": "es1-56"
+}
