@@ -24,6 +24,23 @@ ROWS = [
  ]),
 ]
 
+# عدد البنود الرسمية لكل مادة، والبنود التي لا موضوع لها بعد (من ref/inter-audit.md وref/final-audit.md)
+ITEMS = {
+ (0,'A'): (19, [
+   ('البند ١١ — المخزون (٢) وعقود الإنشاء (٨)', 'Item 11 - Inventories (IAS 2) and construction contracts (IAS 11)'),
+   ('البند ١٢ — المخصصات والأصول والالتزامات المحتملة (٢٨)', 'Item 12 - Provisions, contingent assets and liabilities (IAS 37)'),
+   ('البند ١٣ — الأدوات المالية (٣٢، ٣٩: العرض والاعتراف والقياس)', 'Item 13 - Financial instruments (IAS 32/39: presentation, recognition, measurement)'),
+   ('البند ١٤ — الإيراد (١١)', 'Item 14 - Revenue (IAS 11/18 recognition)'),
+   ('البند ١٥ — التأجير التمويلي (٢٠)', 'Item 15 - Leases (IAS 17)'),
+   ('البند ١٦ — المحاسبة عن الضرائب (٢٤: الجارية والمؤجلة)', 'Item 16 - Accounting for taxes (IAS 12: current and deferred)'),
+   ('البند ١٧ — نصيب السهم في الأرباح (٢٢)', 'Item 17 - Earnings per share (IAS 33)'),
+   ('البند ١٨ — قائمة التدفقات النقدية (٤)', 'Item 18 - Statement of cash flows (IAS 7)'),
+   ('البند ١٩ — التحليل المالي وتفسير القوائم', 'Item 19 - Financial analysis and interpretation of statements'),
+ ]),
+ (0,'B'): (17, []), (0,'C'): (7, []), (0,'D'): (5, []), (0,'E'): (8, []),
+ (1,'A'): (7, []), (1,'B'): (14, []), (1,'C'): (10, []), (1,'D'): (5, []), (1,'E'): (3, []),
+}
+
 def sec_topics(part_i, k):
     for s in topics.PARTS[part_i]['sections']:
         if s.get('k') == k:
@@ -37,10 +54,17 @@ body = ['<h1><span class="ar">تغطية المنهج الرسمي</span><span c
         '<th><span class="ar">المستوى</span><span class="en">Level</span></th>'
         '<th><span class="ar">المادة الرسمية</span><span class="en">Official subject</span></th>'
         '<th><span class="ar">الوزن</span><span class="en">Weight</span></th>'
+        '<th><span class="ar">بنود رسمية</span><span class="en">Official items</span></th>'
+        '<th><span class="ar">بنود بدون موضوع</span><span class="en">Items with no topic</span></th>'
         '<th><span class="ar">موضوعاتنا</span><span class="en">Our topics</span></th>'
         '<th><span class="ar">المنهج الرسمي</span><span class="en">Official syllabus</span></th></tr></thead><tbody>']
 
 total = 0
+total_items = 0
+total_missing = 0
+
+def AR(n):
+    return str(n).translate(str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩'))
 for lv_ar, lv_en, part_i, items in ROWS:
     for i, (ar, en, k, pdf) in enumerate(items):
         lv_cell = ('<td rowspan="%d"><b>%s</b><br><span class="en">%s</span></td>' % (len(items), lv_ar, lv_en)) if i == 0 else ''
@@ -51,11 +75,20 @@ for lv_ar, lv_en, part_i, items in ROWS:
                 lis.append('<li><a href="%s.html">%s<br><span class="en">%s</span></a></li>' % (slug, tar, ten))
                 total += 1
         topic = '<ul class="cov">%s</ul>' % ''.join(lis) if lis else ('<span class="ar">قيد الكتابة</span><span class="en">In progress</span>')
-        body.append('<tr>%s<td><b>%s</b><br><span class="en">%s</span></td><td>%s</td><td>%s</td><td><a href="%s" target="_blank" rel="noopener">PDF</a></td></tr>'
-                    % (lv_cell, ar, en, '<span class="ar">غير معلن رسميًا</span><span class="en">Not published officially</span>', topic, pdf))
+        nitems, missing = ITEMS.get((part_i, k), (0, []))
+        total_items += nitems; total_missing += len(missing)
+        ncell = '<b>%s</b>' % AR(nitems)
+        if missing:
+            miss_cell = ('<b class="gapn">%s</b>' % (AR(len(missing)) + ' من ' + AR(nitems))) + \
+                        '<ul class="cov gap">%s</ul>' % ''.join('<li><span class="ar">%s</span><span class="en">%s</span></li>' % (a, e) for a, e in missing)
+        else:
+            miss_cell = '<span class="ok">٠</span>'
+        body.append('<tr>%s<td><b>%s</b><br><span class="en">%s</span></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td><a href="%s" target="_blank" rel="noopener">PDF</a></td></tr>'
+                    % (lv_cell, ar, en, '<span class="ar">غير معلن رسميًا</span><span class="en">Not published officially</span>', ncell, miss_cell, topic, pdf))
 body.append('</tbody></table></div>'
-            '<p class="fine"><span class="ar">إجمالي الموضوعات المنشورة على الصفحة: %d.</span>'
-            '<span class="en">Total published topics listed: %d.</span></p></section>' % (total, total))
+            '<p class="fine"><span class="ar">إجمالي الموضوعات المنشورة على الصفحة: %s. وإجمالي البنود الرسمية في المنهجين: %s بندًا، منها %s بلا موضوع مكتوب بعد، وكلها معروضة بالاسم في عمود «بنود بدون موضوع».</span>'
+            '<span class="en">Total published topics listed: %s. Total official syllabus items across both levels: %s, of which %s have no written topic yet, each named in the items-with-no-topic column.</span></p></section>'
+            % (AR(total), AR(total_items), AR(total_missing), AR(total), AR(total_items), AR(total_missing)))
 body.append('<section class="sec"><h2><span class="ar">المصدر</span><span class="en">Source</span></h2>'
             '<p class="fine"><span class="ar">جمعية المحاسبين والمراجعين المصرية — صفحة المناهج العلمية: <a href="https://emdash.esaa.org.eg/qualification/syllabi" target="_blank" rel="noopener">emdash.esaa.org.eg/qualification/syllabi</a>، وملفات المنهج لكل مادة على موقع الجمعية <a href="https://esaa.org.eg/trainees/%d8%a7%d9%84%d9%85%d9%86%d9%87%d8%ac/" target="_blank" rel="noopener">esaa.org.eg</a>.</span>'
             '<span class="en">Egyptian Society of Accountants and Auditors - scientific syllabi page and the per-subject syllabus files on the Society site.</span></p></section>')
@@ -64,6 +97,6 @@ body.append('<section class="sec"><h2><span class="ar">قاعدة المحتوى
             '<div class="en"><p>Every topic is written from scratch against the official subject items: explanations, examples, numbers and questions are ours, with no text copied from the Society materials or any copyrighted book, and no past exam questions republished. Any official figure appears only with a link to its official source.</p></div></section>')
 
 html = B.page('تغطية المنهج الرسمي — إتقان ESAA', 'Official ESAA syllabus coverage: every official subject mapped to the published topics that cover it.', SITE + '/coverage.html', ''.join(body))
-html = html.replace('</style>', '.cov{margin:0;padding-inline-start:1.1em}.cov li{margin:.25em 0}@media (max-width:640px){.tw{overflow:visible}.covtable thead{display:none}.covtable,.covtable tbody,.covtable tr,.covtable td{display:block;width:auto}.covtable tr{border:1px solid #e3ddcf;border-radius:12px;margin:.7em 0;padding:.7em .8em;background:#fff}.covtable td{border:0;padding:.25em 0;text-align:start}.covtable td:empty{display:none}}</style>', 1)
+html = html.replace('</style>', '.cov{margin:0;padding-inline-start:1.1em}.cov li{margin:.25em 0}@media (max-width:640px){.tw{overflow:visible}.covtable thead{display:none}.covtable,.covtable tbody,.covtable tr,.covtable td{display:block;width:auto}.covtable tr{border:1px solid #e3ddcf;border-radius:12px;margin:.7em 0;padding:.7em .8em;background:#fff}.covtable td{border:0;padding:.25em 0;text-align:start}.covtable td:empty{display:none}}.gap li{color:#8a2b1f}.gapn{color:#8a2b1f}.ok{color:#2e6b3e;font-weight:700}</style>', 1)
 open(os.path.join(ROOT, 'coverage.html'), 'w', encoding='utf-8').write(html)
 print('coverage.html topics listed:', total)
