@@ -1,31 +1,22 @@
 {
- "slug": "es2-13",
- "crumb_ar": "المستوى النهائي · الضرائب",
- "crumb_en": "Final level · Taxation",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
  "chips": [
   [
    "الفكرة ببساطة",
    "The idea"
   ],
   [
-   "تسعير المعاملات بين الأطراف المرتبطة",
-   "Transfer pricing"
+   "الإجراءات",
+   "Procedures"
   ],
   [
-   "الازدواج الدولي والخسائر بالخارج",
-   "Double taxation and foreign losses"
+   "مثال رقمي",
+   "Worked example"
   ],
   [
-   "ترحيل الخسائر",
-   "Loss carry-forward"
-  ],
-  [
-   "المعادلات والقوانين",
-   "Rules"
-  ],
-  [
-   "أسئلة",
-   "Questions"
+   "نقاط للحفظ",
+   "Memory points"
   ]
  ],
  "sections": [
@@ -35,643 +26,776 @@
    "ar": [
     {
      "type": "p",
-     "t": "ثلاثة بنود تحمي الوعاء الضريبي من التآكل: تسعير المعاملات بين الأطراف المرتبطة، ومعالجة الازدواج الدولي، وأحكام ترحيل الخسائر. وكلها تفترض أن الربح يمكن أن ينتقل بين الدول أو بين السنوات."
+     "t": "التقدير المحاسبي رقم لا يمكن قياسه بدقة، فيُقدَّر بمدى. ومهمة المراجع ليست أن يجد «الرقم الصحيح» بل أن يحكم على معقولية تقدير الإدارة في ضوء المعيار المحاسبي والأدلة، وأن يكتشف ما إذا كان التقدير متحيزًا في اتجاه واحد."
     },
     {
      "type": "p",
-     "t": "والمبدأ المشترك: الضريبة تُفرض حيث ينشأ الربح اقتصاديًا، لا حيث يُكتب محاسبيًا."
+     "t": "والتحيز ليس اتهامًا بالنصب بل ظاهرة إحصائية: إدارة تختار دائمًا الطرف المتفائل من المدى تُنتج تقديرًا متحيزًا ولو كان كل اختيار منفردًا مبرَّرًا. والمراجع يقيس الاتجاه عبر السنوات وعبر البنود لا في تقدير واحد."
+    },
+    {
+     "type": "table",
+     "title": "مخاطر التقدير",
+     "head": [
+      "العامل",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "درجة عدم اليقين",
+       "كلما زاد المدى زادت المخاطرة"
+      ],
+      [
+       "تعقيد النموذج",
+       "افتراضات أكثر تعني أخطاء أكثر"
+      ],
+      [
+       "الأهمية النسبية",
+       "تقدير كبير يغيّر الصورة"
+      ],
+      [
+       "التحيز المحتمل",
+       "اختيار طرف المدى بانتظام"
+      ],
+      [
+       "البيانات المتاحة",
+       "غياب بيانات سوقية يرفع المخاطرة"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "سؤال المراجعة في كل بند: هل السعر أو التوقيت يعكس الحقيقة الاقتصادية؟"
+     "t": "قاعدة: التقدير المعقول ليس الرقم الأوسط في المدى، بل الرقم الذي يدعمه دليل. والمدى نفسه تقدير، فلا يُستخدم كبديل عن الفحص."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "Three items protect the base from erosion: transfer pricing, double taxation relief and loss carry-forward rules."
+     "t": "An accounting estimate is a number that cannot be measured precisely, so it is estimated as a range. The auditor's task is not to find the right number but to judge whether management's estimate is reasonable under the accounting standard and the evidence, and to detect whether it is biased in one direction."
     },
     {
      "type": "p",
-     "t": "The common principle: tax follows where profit arises economically."
+     "t": "Bias is not an accusation of fraud but a statistical phenomenon: management that always picks the optimistic end of the range produces a biased estimate even when each individual choice is defensible. The auditor measures the direction across years and across items, not in one estimate."
+    },
+    {
+     "type": "table",
+     "title": "The risks in an estimate",
+     "head": [
+      "Factor",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "The degree of uncertainty",
+       "a wider range means more risk"
+      ],
+      [
+       "Model complexity",
+       "more assumptions mean more error"
+      ],
+      [
+       "Materiality",
+       "a large estimate changes the picture"
+      ],
+      [
+       "Possible bias",
+       "a consistent choice of one end"
+      ],
+      [
+       "Available data",
+       "no market data raises the risk"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "Does price or timing reflect economic reality?"
+     "t": "The rule: a reasonable estimate is not the midpoint of the range but the number the evidence supports. The range is itself an estimate, so it does not replace the work."
     }
    ]
   },
   {
-   "h_ar": "تسعير المعاملات بين الأطراف المرتبطة",
-   "h_en": "Transfer pricing",
-   "ar": [
-    {
-     "type": "p",
-     "t": "المنهج يذكر خمس طرق لتسعير المعاملات بين الأطراف المرتبطة، والالتزام بقواعد التسعير، وكيفية إعداد الملف المحلي والملف الرئيسي والملفات الزمنية."
-    },
-    {
-     "type": "table",
-     "title": "الطرق",
-     "head": "",
-     "rows": [
-      [
-       "الطريقة",
-       "الأساس",
-       "ملاحظة"
-      ],
-      [
-       "سعر المقارن غير المراقب",
-       "مقارنة بسعر السوق",
-       "الأقرب للمبدأ"
-      ],
-      [
-       "سعر إعادة البيع",
-       "هامش على إعادة البيع",
-       "للموزعين"
-      ],
-      [
-       "التكلفة زائد",
-       "تكلفة + هامش",
-       "للخدمات والتصنيع"
-      ],
-      [
-       "هامش الربح الصافي",
-       "صافي ربح مقارن",
-       "عند تعذر المقارنة"
-      ],
-      [
-       "تجزئة الربح",
-       "توزيع الربح الاقتصادي",
-       "للمعاملات المتكاملة"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "والملفات: المحلي للمعاملات المحلية، والرئيسي للمجموعة عالميًا، والزمني لكل دولة. وتُعد وفق الحدود التي يحددها النص والقواعد."
-    },
-    {
-     "type": "note",
-     "t": "الملفات ليست شكليات: هي الدليل على أن السعر كان على أساس السوق."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The syllabus names five methods for pricing related party transactions, the compliance duty, and the local, master and country files."
-    },
-    {
-     "type": "table",
-     "title": "Methods",
-     "head": "",
-     "rows": [
-      [
-       "Method",
-       "Basis",
-       "Note"
-      ],
-      [
-       "Comparable uncontrolled price",
-       "Market comparison",
-       "Closest to the principle"
-      ],
-      [
-       "Resale price",
-       "Margin on resale",
-       "For distributors"
-      ],
-      [
-       "Cost plus",
-       "Cost plus a margin",
-       "For services and manufacturing"
-      ],
-      [
-       "Transactional net margin",
-       "A comparable net margin",
-       "When comparables are lacking"
-      ],
-      [
-       "Profit split",
-       "Split of economic profit",
-       "For integrated transactions"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "The files are evidence that the price was arm length."
-    }
-   ]
-  },
-  {
-   "h_ar": "الازدواج الدولي والخسائر بالخارج",
-   "h_en": "Double taxation and foreign losses",
-   "ar": [
-    {
-     "type": "p",
-     "t": "عند تحقيق دخل في الخارج وسداد ضريبة أجنبية، يعالج القانون الازدواج: بالخصم أو الإعفاء أو الخصم من الضريبة المستحقة، وبحدود. وإذا تحققت خسائر بالخارج، فمعالجتها ليست كمعالجة الأرباح."
-    },
-    {
-     "type": "table",
-     "title": "الحالة",
-     "head": "",
-     "rows": [
-      [
-       "الحالة",
-       "المعالجة",
-       "ملاحظة"
-      ],
-      [
-       "ربح بالخارج + ضريبة أجنبية",
-       "تفادي الازدواج بحدود",
-       "طريقة الخصم"
-      ],
-      [
-       "خسارة بالخارج",
-       "قواعد خاصة",
-       "قد لا تُخصم محليًا"
-      ],
-      [
-       "تغيير الملكية",
-       "أحكام ترحيل الخسائر",
-       "قد تُقيَّد"
-      ],
-      [
-       "ترحيل الخسائر",
-       "بمدد وشروط",
-       "من النص"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "وجود خسارة في الخارج لا يعني خصمها تلقائيًا من وعاء محلي: القاعدة تحمي الوعاء من نقل الخسائر."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Foreign income taxed abroad is relieved by credit, exemption or deduction within limits, while foreign losses follow separate rules."
-    },
-    {
-     "type": "table",
-     "title": "Case",
-     "head": "",
-     "rows": [
-      [
-       "Case",
-       "Treatment",
-       "Note"
-      ],
-      [
-       "Foreign profit and tax",
-       "Relief within limits",
-       "Credit method"
-      ],
-      [
-       "Foreign loss",
-       "Special rules",
-       "May not be deducted"
-      ],
-      [
-       "Change of ownership",
-       "Loss carry rules",
-       "May be restricted"
-      ],
-      [
-       "Carry forward",
-       "Periods and conditions",
-       "From the text"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "A foreign loss is not automatically deductible."
-    }
-   ]
-  },
-  {
-   "h_ar": "ترحيل الخسائر",
-   "h_en": "Loss carry-forward",
-   "ar": [
-    {
-     "type": "p",
-     "t": "الخسارة الضريبية تُرحّل بمدد وحدود يحددها النص، ولها أحكام خاصة عند التغيير في ملكية رأس المال: قد تُقيَّد أو تُلغى لعدم السماح بشراء الخسائر."
-    },
-    {
-     "type": "table",
-     "title": "القواعد",
-     "head": "",
-     "rows": [
-      [
-       "القاعدة",
-       "المضمون",
-       "الغرض"
-      ],
-      [
-       "الترحيل",
-       "بمدة محددة",
-       "عدالة عبر الزمن"
-      ],
-      [
-       "تغيير الملكية",
-       "قيود",
-       "منع تداول الخسائر"
-      ],
-      [
-       "ترتيب الخصم",
-       "من الأقدم عادة",
-       "اتساق"
-      ],
-      [
-       "الحد السنوي",
-       "نسبة من الربح",
-       "حماية الوعاء"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "تغيير الملكية ليس تفصيلًا: هو البند الذي يُسأل عنه في حالات الاستحواذ."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "A tax loss is carried forward within periods and limits set by the text, with special rules on a change in share ownership."
-    },
-    {
-     "type": "table",
-     "title": "Rules",
-     "head": "",
-     "rows": [
-      [
-       "Rule",
-       "Content",
-       "Purpose"
-      ],
-      [
-       "Carry forward",
-       "A set period",
-       "Fairness over time"
-      ],
-      [
-       "Ownership change",
-       "Restrictions",
-       "Prevent loss trading"
-      ],
-      [
-       "Order",
-       "Oldest first usually",
-       "Consistency"
-      ],
-      [
-       "Annual cap",
-       "A share of profit",
-       "Protect the base"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "Ownership change is the exam point in acquisitions."
-    }
-   ]
-  },
-  {
-   "h_ar": "المعادلات والقوانين",
-   "h_en": "Rules",
+   "h_ar": "إجراءات المراجع",
+   "h_en": "The auditor's procedures",
    "ar": [
     {
      "type": "calc",
-     "title": "قواعد",
+     "title": "ثلاثة مسارات",
      "lines": [
       [
-       "خمس طرق: المقارن غير المراقب، إعادة البيع، التكلفة زائد، صافي الهامش، تجزئة الربح",
-       "تسعير"
+       "١. فحص كيف أعدّت الإدارة التقدير",
+       "البيانات والافتراضات والنموذج"
       ],
       [
-       "ثلاثة ملفات: محلي، رئيسي، زمني",
-       "تسعير"
+       "٢. مراجعة أحداث لاحقة تحسم التقدير",
+       "تحصيلات فعلية أو تسويات"
       ],
       [
-       "تفادي الازدواج بحدود",
-       "دولي"
-      ],
-      [
-       "خسارة الخارج ليست خصمًا تلقائيًا",
-       "دولي"
-      ],
-      [
-       "ترحيل الخسائر بمدد وشروط",
-       "خسائر"
-      ],
-      [
-       "تغيير الملكية قد يُقيّد الترحيل",
-       "خسائر"
+       "٣. إعداد تقدير مستقل ومقارنته",
+       "بمدى معقول يحدده المراجع"
       ]
      ]
     },
     {
+     "type": "table",
+     "title": "مؤشرات التحيز",
+     "head": [
+      "المؤشر",
+      "الدلالة"
+     ],
+     "rows": [
+      [
+       "التقدير دائمًا في طرف متحفظ",
+       "تحيز منهجي في الاتجاه الآخر"
+      ],
+      [
+       "تغيّر الافتراضات بلا سبب موثق",
+       "تعديل للنتيجة لا للواقع"
+      ],
+      [
+       "اختيار نقطة من المدى بلا دليل",
+       "تفضيل النتيجة"
+      ],
+      [
+       "مقارنة بالتقديرات السابقة",
+       "نمط متكرر في اتجاه واحد"
+      ],
+      [
+       "ضغط لتحقيق هدف أرباح",
+       "دافع للتحيز"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولا يُطلب من المراجع أن يعيد بناء كل تقدير من الصفر: يُطلب أن يصل إلى نتيجة مدعومة. والإجراء يختلف بحسب المخاطرة: تقدير بسيط ببيانات كافية يُفحص بالتحليل والمراجعة، وتقدير معقد بمخاطرة عالية يحتاج تقديرًا مستقلًا أو خبيرًا."
+    },
+    {
      "type": "note",
-     "t": "ست قواعد. الأكثر سؤالًا: طرق التسعير والملفات، وقيود ترحيل الخسائر."
+     "t": "قاعدة: إن خرج تقدير الإدارة عن مدى المراجع المعقول، فالنتيجة تحريف محتمل يُجمع مع غيره ويُقيَّم إجمالًا قبل الحكم على القوائم. التحريف الفردي الصغير ليس صغيرًا إذا تكرر في الاتجاه نفسه."
     }
    ],
    "en": [
     {
      "type": "calc",
-     "title": "Rules",
+     "title": "Three routes",
      "lines": [
       [
-       "Five methods: CUP, resale, cost plus, net margin, profit split",
-       "Pricing"
+       "1. Review how management made the estimate",
+       "data, assumptions and model"
       ],
       [
-       "Three files: local, master, country",
-       "Pricing"
+       "2. Review subsequent events that settle it",
+       "actual collections or settlements"
       ],
       [
-       "Relief within limits",
-       "International"
+       "3. Develop an independent estimate and compare",
+       "against a reasonable range the auditor sets"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Indicators of bias",
+     "head": [
+      "Indicator",
+      "What it suggests"
+     ],
+     "rows": [
+      [
+       "The estimate always at the prudent end",
+       "systematic bias in the other direction"
       ],
       [
-       "A foreign loss is not an automatic deduction",
-       "International"
+       "Assumptions changed with no documented reason",
+       "adjusting the answer, not the facts"
       ],
       [
-       "Carry forward within periods and conditions",
-       "Losses"
+       "A point in the range chosen with no support",
+       "a preferred outcome"
       ],
       [
-       "Ownership change may restrict it",
-       "Losses"
+       "Comparison with prior estimates",
+       "a repeated pattern in one direction"
+      ],
+      [
+       "Pressure to hit an earnings target",
+       "an incentive to bias"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The auditor is not asked to rebuild every estimate from scratch but to reach a supported conclusion. The work varies with risk: a simple estimate with sufficient data is examined by analysis and review, and a complex, high-risk estimate needs an independent estimate or a specialist."
+    },
+    {
+     "type": "note",
+     "t": "The rule: where management's estimate falls outside the auditor's reasonable range, the result is a likely misstatement, accumulated with others and judged in aggregate before concluding on the statements. A small individual misstatement is not small when it repeats in one direction."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مخصص ضمانات: الإدارة قدّرت ٤٥ مليونًا بناءً على نسبة مطالبات ٣٪ من مبيعات ١٫٥ مليار. والمراجع بنى مدى معقولًا من ٤٤ إلى ٥٨ مليونًا بنسب مطالبات ٢٫٩٪ إلى ٣٫٩٪."
+    },
+    {
+     "type": "calc",
+     "title": "الحساب",
+     "lines": [
+      [
+       "تقدير الإدارة = ٣٪ × ١٫٥ مليار",
+       "٤٥ مليونًا"
+      ],
+      [
+       "حد المراجع الأدنى = ٢٫٩٪ × ١٫٥ مليار",
+       "٤٣٫٥ مليونًا"
+      ],
+      [
+       "حد المراجع الأعلى = ٣٫٩٪ × ١٫٥ مليار",
+       "٥٨٫٥ مليونًا"
+      ],
+      [
+       "تقدير الإدارة داخل المدى لكن قريبًا من طرفه",
+       "دلالة تحيز محتمل"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الاختبار الثاني",
+     "lines": [
+      [
+       "المطالبات الفعلية في السنة التالية",
+       "٥٢ مليونًا"
+      ],
+      [
+       "الفرق عن التقدير = ٥٢ − ٤٥",
+       "٧ ملايين نقص في المخصص"
+      ],
+      [
+       "نسبة الفرق إلى المخصص",
+       "١٥٫٦٪"
+      ],
+      [
+       "نسبة الفرق إلى الأهمية النسبية",
+       "بحسب ما يحدده المراجع"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "Six rules."
+     "t": "القراءة: التقدير داخل المدى لا يعني السلامة. اقترابه المستمر من الطرف المنخفض مع مطالبات فعلية أعلى يعني تحيزًا، والتحيز المتكرر يُعالج كتحريف محتمل لا كتقدير مقبول."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A warranty provision: management estimated 45 million on a 3% claims rate over sales of 1.5 billion. The auditor built a reasonable range of 44 to 58 million using claims rates of 2.9% to 3.9%."
+    },
+    {
+     "type": "calc",
+     "title": "The arithmetic",
+     "lines": [
+      [
+       "Management's estimate, 3% x 1.5 billion",
+       "45 million"
+      ],
+      [
+       "The auditor's lower bound, 2.9% x 1.5 billion",
+       "43.5 million"
+      ],
+      [
+       "The auditor's upper bound, 3.9% x 1.5 billion",
+       "58.5 million"
+      ],
+      [
+       "The estimate sits inside the range but near its edge",
+       "a sign of possible bias"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The second test",
+     "lines": [
+      [
+       "Actual claims in the following year",
+       "52 million"
+      ],
+      [
+       "The gap to the estimate, 52 - 45",
+       "7 million under-provided"
+      ],
+      [
+       "The gap as a share of the provision",
+       "15.6%"
+      ],
+      [
+       "The gap against materiality",
+       "as the auditor sets it"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: an estimate inside the range is not automatically sound. A repeated position at the low end against higher actual claims is bias, and repeated bias is treated as a likely misstatement rather than an acceptable estimate."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التقدير رقم بمدى لا رقم دقيق.",
+      "المطلوب معقولية التقدير لا الرقم الصحيح.",
+      "التحيز ظاهرة اتجاهية لا اتهام.",
+      "ثلاثة مسارات: فحص الإعداد، أحداث لاحقة، تقدير مستقل.",
+      "المدى المعقول يحدده المراجع بالدليل.",
+      "داخل المدى لا يعني السلامة.",
+      "الاقتراب المتكرر من طرف واحد مؤشر تحيز.",
+      "التحريفات المحتملة تُجمع وتُقيَّم إجمالًا.",
+      "التقدير المعقد يحتاج خبيرًا أو تقديرًا مستقلًا.",
+      "الافتراضات تُختبر وتُوثَّق أسباب تغيّرها."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "تقدير الإدارة",
+       "٤٥ مليونًا"
+      ],
+      [
+       "حد أدنى",
+       "٤٣٫٥"
+      ],
+      [
+       "حد أعلى",
+       "٥٨٫٥"
+      ],
+      [
+       "المطالبات الفعلية",
+       "٥٢"
+      ],
+      [
+       "النقص في المخصص",
+       "٧ ملايين"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "An estimate is a number with a range, not a precise figure.",
+      "The test is reasonableness, not the right number.",
+      "Bias is directional, not an accusation.",
+      "Three routes: review the process, subsequent events, an independent estimate.",
+      "The auditor sets the reasonable range from evidence.",
+      "Inside the range does not mean sound.",
+      "A repeated position at one edge indicates bias.",
+      "Likely misstatements are accumulated and judged in aggregate.",
+      "A complex estimate needs a specialist or an independent estimate.",
+      "Assumptions are tested and changes documented."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Management's estimate",
+       "45 million"
+      ],
+      [
+       "Lower bound",
+       "43.5"
+      ],
+      [
+       "Upper bound",
+       "58.5"
+      ],
+      [
+       "Actual claims",
+       "52"
+      ],
+      [
+       "Under-provision",
+       "7 million"
+      ]
+     ]
     }
    ]
   }
  ],
  "ar": {
-  "title": "تسعير المعاملات بين الأطراف المرتبطة والازدواج الدولي وترحيل الخسائر",
-  "sub": "المستوى النهائي · مادة الضرائب — الجزء الأول (٤-٦): الطرق الخمسة لتسعير المعاملات بين الأطراف المرتبطة والملف المحلي والرئيسي والزمني، ومعالجة الازدواج الضريبي والخسائر بالخارج، وأحكام ترحيل الخسائر عند التغيير في ملكية رأس المال.",
+  "title": "مراجعة التقديرات المحاسبية",
+  "sub": "المستوى النهائي · المراجعة — البند ٥ من منهج الجمعية: مخاطر التقدير، والمسارات الثلاثة لفحصه، ومؤشرات التحيز، ومثال رقمي كامل على مخصص الضمانات.",
   "tree": [
    {
-    "t": "تسعير",
+    "t": "المفهوم",
     "kids": [
-     "المقارن",
-     "إعادة البيع",
-     "التكلفة زائد",
-     "صافي الهامش",
-     "تجزئة"
+     "المدى",
+     "عدم اليقين",
+     "التحيز",
+     "الأهمية"
     ]
    },
    {
-    "t": "الملفات",
+    "t": "الإجراءات",
     "kids": [
-     "محلي",
-     "رئيسي",
-     "زمني"
+     "فحص الإعداد",
+     "أحداث لاحقة",
+     "تقدير مستقل",
+     "خبير"
     ]
    },
    {
-    "t": "دولي",
+    "t": "التحيز",
     "kids": [
-     "خصم الضريبة",
-     "خسارة الخارج"
+     "الاتجاه",
+     "التكرار",
+     "الدافع",
+     "التوثيق"
     ]
    },
    {
-    "t": "خسائر",
+    "t": "النتيجة",
     "kids": [
-     "الترحيل",
-     "تغيير الملكية"
+     "داخل المدى",
+     "خارج المدى",
+     "تجميع",
+     "الحكم"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "عدد طرق تسعير المعاملات في المنهج:",
+    "q": "التقدير المحاسبي:",
     "opts": [
-     "خمس",
-     "ثلاث",
-     "سبع",
-     "اثنتان"
+     "رقم بمدى",
+     "رقم دقيق",
+     "لا يخضع للمراجعة",
+     "رأي إداري حر"
     ],
     "a": 0,
-    "why": "خمس طرق."
+    "why": "طبيعته."
    },
    {
-    "q": "الملف الزمني يُعد:",
+    "q": "المطلوب من المراجع:",
     "opts": [
-     "لكل دولة",
-     "مرة للمجموعة",
-     "للمعاملات المحلية",
-     "لا يُعد"
+     "معقولية التقدير",
+     "الرقم الصحيح",
+     "إعادة بناء كل تقدير",
+     "اعتماد الإدارة"
     ],
     "a": 0,
-    "why": "لكل دولة."
+    "why": "حكم لا استبدال."
    },
    {
-    "q": "سعر المقارن غير المراقب يقارن بـ:",
+    "q": "التحيز يُقاس:",
     "opts": [
-     "سعر السوق لمعاملة مماثلة",
-     "هامش إعادة البيع",
-     "التكلفة",
-     "الربح"
+     "بالاتجاه عبر الزمن والبنود",
+     "بتقدير واحد",
+     "بعدد الموظفين",
+     "بالميزانية"
     ],
     "a": 0,
-    "why": "مقارنة سوقية."
+    "why": "ظاهرة اتجاهية."
    },
    {
-    "q": "الضريبة الأجنبية تُعالج:",
+    "q": "تقدير الإدارة ٣٪ × ١٫٥ مليار:",
     "opts": [
-     "بتفادي الازدواج بحدود",
-     "بالإلغاء الكامل",
-     "بلا معالجة",
-     "بالخصم الكامل دائمًا"
+     "٤٥ مليونًا",
+     "١٥ مليونًا",
+     "٥٨٫٥",
+     "٤٣٫٥"
     ],
     "a": 0,
-    "why": "حدود."
+    "why": "الحساب المباشر."
    },
    {
-    "q": "خسارة محققة بالخارج:",
+    "q": "تقدير داخل المدى:",
     "opts": [
-     "لها قواعد خاصة وقد لا تُخصم",
-     "تُخصم تلقائيًا",
+     "لا يعني السلامة",
+     "يعني السلامة",
+     "يُلغي الفحص",
+     "يُقبل دائمًا"
+    ],
+    "a": 0,
+    "why": "الموضع داخل المدى مهم."
+   },
+   {
+    "q": "الاقتراب المتكرر من الطرف المنخفض:",
+    "opts": [
+     "مؤشر تحيز",
+     "دليل دقة",
+     "لا معنى له",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "نمط لا صدفة."
+   },
+   {
+    "q": "التحريفات المحتملة:",
+    "opts": [
+     "تُجمع وتُقيَّم إجمالًا",
      "تُهمل",
-     "تُضاعف"
+     "تُقيَّم فردًا فردًا فقط",
+     "تُبلَّغ فقط"
     ],
     "a": 0,
-    "why": "حماية الوعاء."
+    "why": "الأثر التراكمي."
    },
    {
-    "q": "تغيير ملكية رأس المال وأثره على ترحيل الخسائر:",
+    "q": "تقدير معقد عالي المخاطرة:",
     "opts": [
-     "قد يُقيّد الترحيل",
+     "يحتاج تقديرًا مستقلًا أو خبيرًا",
+     "يُقبل بلا فحص",
+     "يُترك للإدارة",
+     "يُلغى"
+    ],
+    "a": 0,
+    "why": "مخاطرة أعلى."
+   },
+   {
+    "q": "تغيّر الافتراضات بلا سبب موثق:",
+    "opts": [
+     "مؤشر تحيز",
+     "دليل تحسّن",
      "لا أثر",
-     "يُضاعف",
-     "يُلغى النص"
+     "مطلوب"
     ],
     "a": 0,
-    "why": "منع تداول الخسائر."
+    "why": "تعديل النتيجة."
    },
    {
-    "q": "طريقة تجزئة الربح تُستخدم عند:",
+    "q": "المدى المعقول يحدده:",
     "opts": [
-     "معاملات متكاملة يصعب فصلها",
-     "غياب أي ربح",
-     "المعاملات المحلية فقط",
-     "الخدمات البسيطة"
+     "المراجع بالدليل",
+     "الإدارة",
+     "المُصدر",
+     "السوق"
     ],
     "a": 0,
-    "why": "تكامل."
+    "why": "حكم مهني مدعوم."
    },
    {
-    "q": "الملفات الغرض منها:",
+    "q": "الأحداث اللاحقة:",
     "opts": [
-     "إثبات أن السعر على أساس السوق",
-     "زيادة الأتعاب",
-     "تأخير الإقرار",
-     "إعفاء الشركة"
+     "دليل قوي على التقدير",
+     "لا تُستخدم",
+     "تُهمل",
+     "تكفي وحدها"
     ],
     "a": 0,
-    "why": "إثبات."
+    "why": "تحسم التقدير."
+   },
+   {
+    "q": "مطالبات فعلية ٥٢ وتقدير ٤٥:",
+    "opts": [
+     "نقص ٧ ملايين",
+     "زيادة ٧",
+     "لا فرق",
+     "تحريف صفر"
+    ],
+    "a": 0,
+    "why": "٥٢ − ٤٥."
    }
   ]
  },
  "en": {
-  "title": "Transfer pricing, international double taxation and loss carry-forward",
-  "sub": "Final level, taxation - part one, items 4 to 6: the five transfer pricing methods and the local, master and country files; double taxation relief and foreign losses; and loss carry-forward on a change in share ownership.",
+  "title": "Reviewing accounting estimates",
+  "sub": "Final level · Auditing — syllabus item 5: the risks in an estimate, three routes to examine it, indicators of bias, and a full worked example on a warranty provision.",
   "tree": [
    {
-    "t": "Pricing",
+    "t": "The concept",
     "kids": [
-     "CUP",
-     "Resale",
-     "Cost plus",
-     "Net margin",
-     "Split"
+     "The range",
+     "Uncertainty",
+     "Bias",
+     "Materiality"
     ]
    },
    {
-    "t": "Files",
+    "t": "Procedures",
     "kids": [
-     "Local",
-     "Master",
-     "Country"
+     "Review the process",
+     "Subsequent events",
+     "Independent estimate",
+     "A specialist"
     ]
    },
    {
-    "t": "International",
+    "t": "Bias",
     "kids": [
-     "Credit",
-     "Foreign loss"
+     "Direction",
+     "Repetition",
+     "Incentive",
+     "Documentation"
     ]
    },
    {
-    "t": "Losses",
+    "t": "The result",
     "kids": [
-     "Carry forward",
-     "Ownership change"
+     "Inside the range",
+     "Outside it",
+     "Aggregation",
+     "Judgment"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "The number of transfer pricing methods:",
+    "q": "An accounting estimate is:",
     "opts": [
-     "five",
-     "three",
-     "seven",
-     "two"
+     "A number with a range",
+     "A precise figure",
+     "Outside audit",
+     "A free management view"
     ],
     "a": 0,
-    "why": "Five."
+    "why": "Its nature."
    },
    {
-    "q": "The country file is prepared:",
+    "q": "The auditor is required to judge:",
     "opts": [
-     "per country",
-     "once for the group",
-     "for local deals",
-     "not at all"
+     "Reasonableness",
+     "The right number",
+     "Every estimate from scratch",
+     "Management's view"
     ],
     "a": 0,
-    "why": "Per country."
+    "why": "Judgment, not substitution."
    },
    {
-    "q": "The comparable uncontrolled price compares with:",
+    "q": "Bias is measured:",
     "opts": [
-     "a market price for a similar deal",
-     "a resale margin",
-     "cost",
-     "profit"
+     "By direction across time and items",
+     "By one estimate",
+     "By headcount",
+     "By budget"
     ],
     "a": 0,
-    "why": "Market comparison."
+    "why": "A directional phenomenon."
    },
    {
-    "q": "Foreign tax is relieved:",
+    "q": "A 3% rate on 1.5 billion gives:",
     "opts": [
-     "within limits",
-     "by full elimination",
-     "not at all",
-     "by full deduction always"
+     "45 million",
+     "15 million",
+     "58.5",
+     "43.5"
     ],
     "a": 0,
-    "why": "Limits."
+    "why": "The direct calculation."
    },
    {
-    "q": "A foreign loss:",
+    "q": "An estimate inside the range:",
     "opts": [
-     "has special rules and may not be deductible",
-     "is automatically deductible",
-     "is ignored",
-     "is doubled"
+     "Is not automatically sound",
+     "Is sound",
+     "Removes the work",
+     "Is always accepted"
     ],
     "a": 0,
-    "why": "Base protection."
+    "why": "Position within the range matters."
    },
    {
-    "q": "A change in share ownership:",
+    "q": "A repeated position at the low end:",
     "opts": [
-     "may restrict loss carry-forward",
-     "has no effect",
-     "doubles it",
-     "voids the text"
+     "Indicates bias",
+     "Proves precision",
+     "Means nothing",
+     "Is required"
     ],
     "a": 0,
-    "why": "Anti loss trading."
+    "why": "A pattern, not chance."
    },
    {
-    "q": "The profit split method fits:",
+    "q": "Likely misstatements are:",
     "opts": [
-     "integrated transactions hard to separate",
-     "a loss situation",
-     "local deals only",
-     "simple services"
+     "Accumulated and judged in aggregate",
+     "Ignored",
+     "Judged only individually",
+     "Only reported"
     ],
     "a": 0,
-    "why": "Integration."
+    "why": "Cumulative effect."
    },
    {
-    "q": "The files exist to:",
+    "q": "A complex, high-risk estimate:",
     "opts": [
-     "evidence that the price is arm length",
-     "raise fees",
-     "delay filing",
-     "exempt the company"
+     "Needs an independent estimate or a specialist",
+     "Is accepted unexamined",
+     "Is left to management",
+     "Is removed"
     ],
     "a": 0,
-    "why": "Evidence."
+    "why": "Higher risk."
+   },
+   {
+    "q": "Assumptions changed with no documented reason:",
+    "opts": [
+     "Indicate bias",
+     "Show improvement",
+     "Have no effect",
+     "Are required"
+    ],
+    "a": 0,
+    "why": "Adjusting the answer."
+   },
+   {
+    "q": "The reasonable range is set by:",
+    "opts": [
+     "The auditor on evidence",
+     "Management",
+     "The issuer",
+     "The market"
+    ],
+    "a": 0,
+    "why": "A supported judgment."
+   },
+   {
+    "q": "Subsequent events are:",
+    "opts": [
+     "Strong evidence on the estimate",
+     "Unusable",
+     "Ignored",
+     "Sufficient alone"
+    ],
+    "a": 0,
+    "why": "They settle the estimate."
+   },
+   {
+    "q": "Actual claims of 52 against an estimate of 45:",
+    "opts": [
+     "A 7 million under-provision",
+     "A 7 million over-provision",
+     "No difference",
+     "Zero misstatement"
+    ],
+    "a": 0,
+    "why": "52 - 45."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الأول، البنود ٤-٦ (الطرق الخمسة لتسعير المعاملات بين الأطراف المرتبطة والالتزام بقواعد التسعير وإعداد الملف المحلي والرئيسي والملفات الزمنية؛ معالجة الازدواج الضريبي عند سداد الضريبة الأجنبية والخسائر المحققة بالخارج؛ أحكام ترحيل الخسائر عند التغيير في ملكية رأس المال). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والمدد والنسب تُقرأ من النص، والشرح من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, taxation: part one, items 4 to 6 (the five transfer pricing methods, the pricing compliance duty and the local, master and country files; double taxation relief on foreign tax and foreign losses; loss carry-forward on a change in share ownership). Official syllabus file: https://esaa.org.eg/trainees/ - periods and ratios are read from the text; explanation is our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ٥: «مراجعة التقديرات المحاسبية». الشرح والأمثلة والأسئلة من تأليفنا، ومعيار التقديرات المحاسبية يُقرأ من نصه الرسمي الصادر عن المجلس الدولي لمعايير التأكد.",
+ "source_en": "Official ESAA syllabus, final level, auditing, item 5: review of accounting estimates. Explanations, examples and questions are ours; the standard on accounting estimates is read from its official text issued by the IAASB.",
+ "slug": "es2-13"
 }

@@ -1,35 +1,22 @@
 {
- "slug": "es2-12",
- "crumb_ar": "المستوى النهائي · الضرائب",
- "crumb_en": "Final level · Taxation",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
  "chips": [
   [
    "الفكرة ببساطة",
    "The idea"
   ],
   [
-   "الأحكام العامة والنطاق",
-   "General rules and scope"
+   "إجراءات المراجع",
+   "Procedures"
   ],
   [
-   "تحديد وقياس الوعاء",
-   "Determining and measuring the base"
+   "مثال رقمي",
+   "Worked example"
   ],
   [
-   "المشكلات الخاصة في القياس",
-   "Special measurement issues"
-  ],
-  [
-   "إعادة التقييم وتغيير الشكل",
-   "Revaluation and change of form"
-  ],
-  [
-   "المعادلات والقوانين",
-   "Rules"
-  ],
-  [
-   "أسئلة",
-   "Questions"
+   "نقاط للحفظ",
+   "Memory points"
   ]
  ],
  "sections": [
@@ -39,787 +26,776 @@
    "ar": [
     {
      "type": "p",
-     "t": "الضريبة على أرباح الأشخاص الاعتبارية تُفرض على الربح المحاسبي بعد تعديله بالقواعد القانونية. فالقوائم المالية نقطة البداية، والوعاء الضريبي نقطة الوصول، والفرق بينهما هو «التعديلات الضريبية»."
+     "t": "الاستمرارية ليست رأيًا في مستقبل الشركة، بل حكم على قدرتها على الوفاء بالتزاماتها خلال فترة التقييم — اثنا عشر شهرًا على الأقل من تاريخ القوائم في المعتاد. والسؤال العملي: هل توجد حالة عدم يقين جوهرية تثير شكًا كبيرًا في هذه القدرة؟"
     },
     {
      "type": "p",
-     "t": "والمادة في المستوى النهائي لا تسأل عن التعريف بل عن القياس: أي بند يُقبل، وأي بند يُستبعد، وأي بند يُرحّل، وكيف يُعالج عند تغيير الشكل أو الاندماج."
+     "t": "والمسؤولية مزدوجة: الإدارة تُعدّ التقييم وتفصح، والمراجع يقيّمه ويستنتج. ولا يحل المراجع محل الإدارة في إعداد التقييم، لكنه لا يقبله بلا فحص. والفرق بين الرأيين يُدار بالدليل لا بالتفاؤل."
+    },
+    {
+     "type": "table",
+     "title": "المؤشرات",
+     "head": [
+      "المجموعة",
+      "أمثلة"
+     ],
+     "rows": [
+      [
+       "مالية",
+       "صافي التزامات متداولة سالب، قروض قريبة الاستحقاق بلا تجديد، إخلال بتعهدات مالية، خسائر متكررة"
+      ],
+      [
+       "تشغيلية",
+       "فقدان عميل رئيسي، نقص في الإمداد، مشكلات عمالية، اعتماد على منتج واحد"
+      ],
+      [
+       "أخرى",
+       "دعاوى قضائية، تغيّر تشريعي، كوارث، توقف تمويل حكومي"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "ابدأ دائمًا من: الربح المحاسبي ← التعديلات ← الوعاء ← الضريبة ← الإقرار. أي بند لا تعرف مكانه، ضعه في التعديلات واسأل عن نصه."
+     "t": "قاعدة: وجود مؤشر لا يعني عدم الاستمرارية. المؤشر يفتح الفحص، والدليل وحده يقرر النتيجة. من يستنتج من المؤشر مباشرة يخطئ في الاتجاهين."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "The tax on corporate profits applies to accounting profit adjusted by legal rules: the statements are the start, the taxable base the end, and the adjustments the bridge."
+     "t": "Going concern is not a view on a company's future but a judgment on its ability to meet obligations over the assessment period, normally at least twelve months from the reporting date. The practical question: is there a material uncertainty that casts significant doubt on that ability?"
     },
     {
      "type": "p",
-     "t": "At final level the question is measurement, not definition: which item is included, excluded, carried forward, and how it is treated on a change of form or a merger."
+     "t": "Responsibility is shared: management prepares the assessment and discloses, and the auditor evaluates it and concludes. The auditor does not replace management in preparing the assessment but does not accept it unexamined. The gap between the two views is settled by evidence rather than optimism."
+    },
+    {
+     "type": "table",
+     "title": "The indicators",
+     "head": [
+      "Group",
+      "Examples"
+     ],
+     "rows": [
+      [
+       "Financial",
+       "Net current liabilities, borrowings due shortly with no renewal, covenant breach, recurring losses"
+      ],
+      [
+       "Operating",
+       "Loss of a major customer, supply shortage, labour problems, dependence on one product"
+      ],
+      [
+       "Other",
+       "Litigation, a change in law, a disaster, withdrawal of public funding"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "Accounting profit, adjustments, base, tax, return."
+     "t": "The rule: an indicator does not mean the entity is not a going concern. The indicator opens the work, and evidence alone decides the conclusion. Concluding from the indicator alone errs in both directions."
     }
    ]
   },
   {
-   "h_ar": "الأحكام العامة والنطاق",
-   "h_en": "General rules and scope",
-   "ar": [
-    {
-     "type": "p",
-     "t": "النطاق يشمل شركات الأموال والأشخاص والهيئات وغيرها من الأشخاص الاعتبارية، ويستثنى ما يعفيه القانون. والقانون يحدد المكلف والإقرار وموعده والمسؤولية عن التقديم، ودور المحاسب في الاعتماد والمراجعة."
-    },
-    {
-     "type": "table",
-     "title": "ما يُفحص",
-     "head": "",
-     "rows": [
-      [
-       "العنصر",
-       "السؤال",
-       "ملاحظة"
-      ],
-      [
-       "الشخص الاعتباري",
-       "خاضع أم معفى؟",
-       "النص هو المرجع"
-      ],
-      [
-       "المكلف",
-       "من يقدم الإقرار؟",
-       "قد يختلف عن الممول"
-      ],
-      [
-       "الوعاء",
-       "الربح المعدل",
-       "لا الربح المحاسبي"
-      ],
-      [
-       "السعر",
-       "يُقرأ من النص",
-       "لا يُحفظ من ذاكرة"
-      ],
-      [
-       "الإقرار",
-       "الموعد والشكل",
-       "من القانون واللائحة"
-      ],
-      [
-       "الاعتماد",
-       "دور المحاسب",
-       "مسؤولية مهنية"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "كل رقم في هذا الباب (سعر، حد، موعد) يُقرأ من القانون واللائحة السارية، لا من ذاكرة أو كتاب قديم."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Scope covers companies, partnerships, entities and other legal persons, with exemptions set by law, and the law fixes the taxpayer, the return and its date, and the accountant role."
-    },
-    {
-     "type": "table",
-     "title": "Checks",
-     "head": "",
-     "rows": [
-      [
-       "Element",
-       "Question",
-       "Note"
-      ],
-      [
-       "Legal person",
-       "Taxable or exempt",
-       "The text governs"
-      ],
-      [
-       "Taxpayer",
-       "Who files",
-       "May differ from the beneficiary"
-      ],
-      [
-       "Base",
-       "Adjusted profit",
-       "Not accounting profit"
-      ],
-      [
-       "Rate",
-       "Read from the text",
-       "Never from memory"
-      ],
-      [
-       "Return",
-       "Date and form",
-       "Law and regulations"
-      ],
-      [
-       "Certification",
-       "Accountant role",
-       "Professional duty"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "Every figure is read from the law in force."
-    }
-   ]
-  },
-  {
-   "h_ar": "تحديد وقياس الوعاء",
-   "h_en": "Determining and measuring the base",
-   "ar": [
-    {
-     "type": "p",
-     "t": "الوعاء هو صافي الربح المعدل: تُضاف المصروفات غير المقبولة، وتُخصم الإيرادات المعفاة، وتُعالج فروق الإهلاك والمخصصات والاحتياطيات بقواعد القانون."
-    },
-    {
-     "type": "table",
-     "title": "التعديل",
-     "head": "",
-     "rows": [
-      [
-       "البند",
-       "المعالجة",
-       "ملاحظة"
-      ],
-      [
-       "مصروف غير مقبول",
-       "يُضاف",
-       "لا يُخصم ضريبيًا"
-      ],
-      [
-       "إيراد معفى",
-       "يُخصم",
-       "بشرطه"
-      ],
-      [
-       "إهلاك",
-       "بحسب القواعد",
-       "قد يختلف عن المحاسبي"
-      ],
-      [
-       "مخصص",
-       "بحدود القانون",
-       "لا كل مخصص"
-      ],
-      [
-       "غرامات",
-       "لا تُخصم عادة",
-       "إلا بنص"
-      ],
-      [
-       "تبرعات",
-       "بشرط وحد",
-       "يُقرأ من النص"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "والقاعدة العملية: كل بند في قائمة الدخل يحتاج سندًا في القانون لقبوله أو استبعاده، ولا يُقبل «لأنه مصروف فعلي» بلا نص."
-    },
-    {
-     "type": "note",
-     "t": "مصروف فعلي ≠ مصروف مقبول ضريبيًا. هذه أكثر نقطة تُخطئ فيها الإجابات."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The base is adjusted net profit: disallowed expenses added back, exempt income deducted, and depreciation, provisions and reserves treated per the law."
-    },
-    {
-     "type": "table",
-     "title": "Adjustment",
-     "head": "",
-     "rows": [
-      [
-       "Item",
-       "Treatment",
-       "Note"
-      ],
-      [
-       "Disallowed expense",
-       "Added back",
-       "Not deductible"
-      ],
-      [
-       "Exempt income",
-       "Deducted",
-       "With its condition"
-      ],
-      [
-       "Depreciation",
-       "Per the rules",
-       "May differ from accounting"
-      ],
-      [
-       "Provisions",
-       "Within the law limits",
-       "Not all provisions"
-      ],
-      [
-       "Fines",
-       "Generally not deductible",
-       "Unless stated"
-      ],
-      [
-       "Donations",
-       "Conditional and capped",
-       "Read the text"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "Every line needs a legal basis for acceptance or exclusion; being a real expense is not enough."
-    },
-    {
-     "type": "note",
-     "t": "A real expense is not automatically deductible."
-    }
-   ]
-  },
-  {
-   "h_ar": "المشكلات الخاصة في القياس",
-   "h_en": "Special measurement issues",
-   "ar": [
-    {
-     "type": "p",
-     "t": "المنهج يحدد حالات خاصة: عوائد المدينة والدائنة للبنوك وشركات التأمين، والتأجير التمويلي والعقاري، والتمويل الاستهلاكي، والمرابحة، ومخصصات الخسائر المتوقعة وفق معيار ٤٧، وتوزيعات أرباح ومكافآت أعضاء مجالس الإدارة ومقابل حضور المساهمين."
-    },
-    {
-     "type": "table",
-     "title": "الحالة",
-     "head": "",
-     "rows": [
-      [
-       "الحالة",
-       "جوهر المعالجة",
-       "ملاحظة"
-      ],
-      [
-       "عوائد المدينة/الدائنة",
-       "معالجة خاصة للبنوك والتأمين",
-       "ليست كأي مصروف"
-      ],
-      [
-       "تأجير تمويلي",
-       "توزيع العائد والاستهلاك",
-       "المادة ٥٢/١ والقوانين ذات الصلة"
-      ],
-      [
-       "تأجير عقاري",
-       "معالجة العائد",
-       "يُقرأ النص"
-      ],
-      [
-       "مرابحة",
-       "معالجة الفرق",
-       "بحسب العقد"
-      ],
-      [
-       "خسائر متوقعة",
-       "معيار ٤٧ والحدود الضريبية",
-       "ليس كل مخصص"
-      ],
-      [
-       "مكافآت المجلس",
-       "وعاء خاص",
-       "حدود من النص"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "هذه البنود تُسأل لأنها تُخطئ فيها القوائم: المعالجة المحاسبية صحيحة، والمعالجة الضريبية مختلفة."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The syllabus names special cases: debit and credit returns for banks and insurers, finance and property leasing, consumer finance, murabaha, expected credit loss provisions under standard 47, and board distributions and attendance allowances."
-    },
-    {
-     "type": "table",
-     "title": "Case",
-     "head": "",
-     "rows": [
-      [
-       "Case",
-       "Core treatment",
-       "Note"
-      ],
-      [
-       "Bank and insurer returns",
-       "Special treatment",
-       "Not an ordinary expense"
-      ],
-      [
-       "Finance lease",
-       "Split of finance charge",
-       "Article 52/1 and related laws"
-      ],
-      [
-       "Property lease",
-       "Treatment of the return",
-       "Read the text"
-      ],
-      [
-       "Murabaha",
-       "Treatment of the margin",
-       "Per the contract"
-      ],
-      [
-       "Expected losses",
-       "Standard 47 within tax limits",
-       "Not every provision"
-      ],
-      [
-       "Board remuneration",
-       "A separate base",
-       "Limits in the text"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "Accounting treatment can be right while the tax treatment differs."
-    }
-   ]
-  },
-  {
-   "h_ar": "إعادة التقييم وتغيير الشكل",
-   "h_en": "Revaluation and change of form",
-   "ar": [
-    {
-     "type": "p",
-     "t": "عند تغيير الشكل القانوني أو إعادة التقييم قد تنشأ أرباح دفترية لا يقابلها نقد. والقانون يعالج هذه الأرباح: هل تُفرض فورًا، أو تُؤجل، أو تُستثنى، وبأي شروط."
-    },
-    {
-     "type": "table",
-     "title": "الحالة",
-     "head": "",
-     "rows": [
-      [
-       "الحالة",
-       "السؤال",
-       "ملاحظة"
-      ],
-      [
-       "إعادة تقييم",
-       "ربح دفتري",
-       "هل يُفرض؟"
-      ],
-      [
-       "تغيير الشكل",
-       "هل ينشئ واقعة ضريبية؟",
-       "النص"
-      ],
-      [
-       "الدمج",
-       "معالجة الفروق",
-       "قواعد خاصة"
-      ],
-      [
-       "توزيعات",
-       "من أين تُوزع؟",
-       "ربح بعد الضريبة"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "الربح الدفتري من إعادة التقييم ليس نقدًا في يد الشركة: لذلك يعالجه النص بخصوصية لا كربح تشغيلي."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "A change of legal form or a revaluation can create book gains with no cash. The law decides whether they are taxed now, deferred or excluded, and on what conditions."
-    },
-    {
-     "type": "table",
-     "title": "Case",
-     "head": "",
-     "rows": [
-      [
-       "Case",
-       "Question",
-       "Note"
-      ],
-      [
-       "Revaluation",
-       "A book gain",
-       "Taxed?"
-      ],
-      [
-       "Change of form",
-       "A taxable event?",
-       "The text"
-      ],
-      [
-       "Merger",
-       "Treatment of differences",
-       "Special rules"
-      ],
-      [
-       "Distributions",
-       "From what",
-       "After-tax profit"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "A revaluation gain is not cash in hand."
-    }
-   ]
-  },
-  {
-   "h_ar": "المعادلات والقوانين",
-   "h_en": "Rules",
+   "h_ar": "إجراءات المراجع",
+   "h_en": "The auditor's procedures",
    "ar": [
     {
      "type": "calc",
-     "title": "المعادلات",
+     "title": "التسلسل",
      "lines": [
       [
-       "الوعاء = الربح المحاسبي + المصروفات غير المقبولة − الإيرادات المعفاة ± فروق الإهلاك والمخصصات",
-       "الوعاء"
+       "١. فهم تقييم الإدارة وأساسه",
+       "الفرضيات والمدة والبيانات"
       ],
       [
-       "الضريبة = الوعاء × السعر المقرر",
-       "الضريبة"
+       "٢. تقييم العملية",
+       "من أعدّها، وهل راجعها الحوكمة"
       ],
       [
-       "مصروف فعلي ≠ مصروف مقبول",
-       "قاعدة"
+       "٣. اختبار البيانات والافتراضات",
+       "بما فيها التدفقات المتوقعة"
       ],
       [
-       "كل بند يحتاج سندًا نصيًا",
-       "قاعدة"
+       "٤. النظر في أحداث لاحقة",
+       "قروض جديدة أو سحب تمويل"
       ],
       [
-       "الربح الدفتري ليس نقدًا",
-       "إعادة تقييم"
+       "٥. طلب إقرارات مكتوبة",
+       "عن الخطط والنية"
       ],
       [
-       "الأرقام من النص لا من الذاكرة",
-       "قاعدة"
+       "٦. الاستنتاج",
+       "لا شك / شك جوهري / أساس غير مناسب"
       ]
      ]
     },
     {
+     "type": "table",
+     "title": "الاستنتاج وأثره في التقرير",
+     "head": [
+      "الاستنتاج",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "لا شك جوهري",
+       "رأي غير معدَّل"
+      ],
+      [
+       "شك جوهري مع إفصاح كافٍ",
+       "رأي غير معدَّل مع فقرة «حالة عدم يقين جوهرية»"
+      ],
+      [
+       "شك جوهري مع إفصاح غير كافٍ",
+       "رأي معدَّل (تحفظ)"
+      ],
+      [
+       "أساس الاستمرارية غير مناسب",
+       "رأي معاكس"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والفقرة الخاصة بحالة عدم اليقين الجوهرية ليست تحفظًا ولا تعديلًا للرأي: هي إشارة صريحة إلى أن القوائم أُعدت على أساس الاستمرارية مع وجود شك، وأن الإفصاح كافٍ. والخلط بينها وبين التحفظ خطأ شائع في الاختبار وفي الممارسة."
+    },
+    {
      "type": "note",
-     "t": "المعادلة الأولى هي عمود المادة كلها: احفظ اتجاه كل تعديل (إضافة أم خصم)."
+     "t": "قاعدة: الحكم على كفاية الإفصاح جزء من الاستنتاج. شك جوهري مع إفصاح ناقص لا يُنتج رأيًا غير معدَّل مع فقرة، بل رأيًا معدَّلًا لأن الإفصاح نفسه غير كافٍ."
     }
    ],
    "en": [
     {
      "type": "calc",
-     "title": "Formulas",
+     "title": "The sequence",
      "lines": [
       [
-       "Base = accounting profit + disallowed - exempt +/- depreciation and provisions",
-       "Base"
+       "1. Understand management's assessment and its basis",
+       "assumptions, period, data"
       ],
       [
-       "Tax = base x the set rate",
-       "Tax"
+       "2. Evaluate the process",
+       "who prepared it, and whether governance reviewed it"
       ],
       [
-       "A real expense is not automatically deductible",
-       "Rule"
+       "3. Test the data and assumptions",
+       "including the forecast cash flows"
       ],
       [
-       "Every item needs a legal basis",
-       "Rule"
+       "4. Consider subsequent events",
+       "new borrowing or a withdrawal of funding"
       ],
       [
-       "A book gain is not cash",
-       "Revaluation"
+       "5. Obtain written representations",
+       "on plans and intent"
       ],
       [
-       "Figures come from the text",
-       "Rule"
+       "6. Conclude",
+       "no doubt, material uncertainty, or an inappropriate basis"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The conclusion and its effect",
+     "head": [
+      "Conclusion",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "No material uncertainty",
+       "An unmodified opinion"
+      ],
+      [
+       "Material uncertainty with adequate disclosure",
+       "An unmodified opinion with a material uncertainty paragraph"
+      ],
+      [
+       "Material uncertainty with inadequate disclosure",
+       "A modified (qualified) opinion"
+      ],
+      [
+       "The going concern basis is inappropriate",
+       "An adverse opinion"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The material uncertainty paragraph is neither a qualification nor a modification of the opinion: it points explicitly to statements prepared on a going concern basis where doubt exists and disclosure is adequate. Confusing it with a qualification is a common error in exams and in practice."
+    },
+    {
+     "type": "note",
+     "t": "The rule: judging the adequacy of disclosure is part of the conclusion. Material uncertainty with inadequate disclosure does not produce an unmodified opinion with a paragraph, but a modified opinion, because the disclosure itself is insufficient."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة قوائمها بتاريخ ٣١ ديسمبر. الأصول المتداولة ٤٢٠، والالتزامات المتداولة ٥٦٠. قرض ٣٠٠ يستحق في سبتمبر من السنة التالية. التدفق النقدي المتوقع للسنة القادمة ٩٠ صافيًا، والاحتياطي النقدي ٢٥. ولم تُبرم اتفاقية تجديد."
+    },
+    {
+     "type": "calc",
+     "title": "المؤشرات الكمية",
+     "lines": [
+      [
+       "نسبة التداول = ٤٢٠ ÷ ٥٦٠",
+       "٠٫٧٥"
+      ],
+      [
+       "رأس المال العامل = ٤٢٠ − ٥٦٠",
+       "−١٤٠"
+      ],
+      [
+       "السيولة المتاحة قبل السداد = ٢٥ + ٩٠",
+       "١١٥"
+      ],
+      [
+       "القرض المستحق ٣٠٠ مقابل سيولة ١١٥",
+       "فجوة ١٨٥"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الأثر على الاستنتاج",
+     "lines": [
+      [
+       "هل توجد خطة تمويل موثقة؟",
+       "شرط لاستمرار الأساس"
+      ],
+      [
+       "هل توجد موافقة مبدئية من المُقرض؟",
+       "دليل يحتاج تأكيدًا كتابيًا"
+      ],
+      [
+       "هل الإفصاح يذكر الفجوة والمخاطرة؟",
+       "شرط لكفاية الإفصاح"
+      ],
+      [
+       "النتيجة بلا خطة ولا إفصاح",
+       "شك جوهري وإفصاح غير كافٍ ← تحفظ"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "The first formula carries the subject."
+     "t": "لاحظ أن الأرقام لا تحكم وحدها: فجوة ١٨٥ لا تعني توقفًا، لكنها تعني أن الأساس يحتاج خطة موثقة وتأكيدًا من المُقرض وإفصاحًا صريحًا. غياب الثلاثة هو ما يحوّل الشك إلى تحفظ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company with a 31 December reporting date. Current assets 420 and current liabilities 560. A 300 loan falls due in September of the following year. The forecast net cash flow for the coming year is 90 and cash held is 25. No renewal facility has been signed."
+    },
+    {
+     "type": "calc",
+     "title": "The quantitative indicators",
+     "lines": [
+      [
+       "Current ratio, 420 / 560",
+       "0.75"
+      ],
+      [
+       "Working capital, 420 - 560",
+       "-140"
+      ],
+      [
+       "Liquidity before repayment, 25 + 90",
+       "115"
+      ],
+      [
+       "The 300 loan against liquidity of 115",
+       "a gap of 185"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect on the conclusion",
+     "lines": [
+      [
+       "Is there a documented funding plan?",
+       "a condition for the basis to hold"
+      ],
+      [
+       "Is there a lender's indicative agreement?",
+       "evidence needing written confirmation"
+      ],
+      [
+       "Does the disclosure state the gap and the risk?",
+       "a condition of adequate disclosure"
+      ],
+      [
+       "The result with no plan and no disclosure",
+       "material uncertainty and inadequate disclosure, so a qualification"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Note that the numbers do not decide alone: a gap of 185 does not mean failure, but it means the basis needs a documented plan, a lender confirmation and explicit disclosure. The absence of all three is what turns doubt into a qualification."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "فترة التقييم: ١٢ شهرًا على الأقل من تاريخ القوائم.",
+      "المؤشرات مالية وتشغيلية وأخرى.",
+      "المؤشر لا يقرر النتيجة، الدليل يقررها.",
+      "المراجع يقيّم تقييم الإدارة ولا يعده بدلًا عنها.",
+      "شك جوهري + إفصاح كافٍ = رأي غير معدَّل مع فقرة.",
+      "شك جوهري + إفصاح ناقص = رأي معدَّل.",
+      "أساس غير مناسب = رأي معاكس.",
+      "الإقرارات المكتوبة عن الخطط والنية جزء من الدليل.",
+      "الأحداث اللاحقة قد تحسم الشك أو تنفيه.",
+      "كفاية الإفصاح جزء من الاستنتاج لا ملحق له."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "نسبة التداول",
+       "٠٫٧٥"
+      ],
+      [
+       "رأس المال العامل",
+       "−١٤٠"
+      ],
+      [
+       "السيولة المتاحة",
+       "١١٥"
+      ],
+      [
+       "القرض المستحق",
+       "٣٠٠"
+      ],
+      [
+       "الفجوة",
+       "١٨٥"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The assessment period is at least twelve months from the reporting date.",
+      "Indicators are financial, operating and other.",
+      "An indicator does not decide; evidence does.",
+      "The auditor evaluates management's assessment, not replaces it.",
+      "Material uncertainty with adequate disclosure gives an unmodified opinion with a paragraph.",
+      "Material uncertainty with inadequate disclosure gives a modified opinion.",
+      "An inappropriate basis gives an adverse opinion.",
+      "Written representations on plans and intent are part of the evidence.",
+      "Subsequent events may settle or remove the doubt.",
+      "Adequacy of disclosure is part of the conclusion, not an annex."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Current ratio",
+       "0.75"
+      ],
+      [
+       "Working capital",
+       "-140"
+      ],
+      [
+       "Liquidity available",
+       "115"
+      ],
+      [
+       "The loan due",
+       "300"
+      ],
+      [
+       "The gap",
+       "185"
+      ]
+     ]
     }
    ]
   }
  ],
  "ar": {
-  "title": "الضريبة على أرباح الأشخاص الاعتبارية: النطاق وقياس الوعاء",
-  "sub": "المستوى النهائي · مادة الضرائب — الجزء الأول (١-٣): الأحكام العامة والنطاق والإقرار ودور المحاسب، وقواعد تحديد وقياس الوعاء، والمعالجة الضريبية للمشكلات الخاصة (البنوك والتأمين والتأجير والمرابحة ومخصصات الخسائر المتوقعة ومكافآت المجالس)، وأرباح إعادة التقييم وتغيير الشكل.",
+  "title": "الاستمرارية: تقييم الإدارة وفحص المراجع",
+  "sub": "المستوى النهائي · المراجعة — البند ٤ من منهج الجمعية: مؤشرات الاستمرارية، وإجراءات المراجع، وأثر الاستنتاج في التقرير، بمثال رقمي كامل.",
   "tree": [
    {
-    "t": "النطاق",
+    "t": "المفهوم",
     "kids": [
-     "الأشخاص",
-     "الإعفاءات",
-     "الإقرار"
+     "فترة التقييم",
+     "الشك الجوهري",
+     "مسؤولية الإدارة",
+     "مسؤولية المراجع"
     ]
    },
    {
-    "t": "الوعاء",
+    "t": "المؤشرات",
     "kids": [
-     "إضافات",
-     "خصومات",
-     "إهلاك",
-     "مخصصات"
+     "مالية",
+     "تشغيلية",
+     "أخرى",
+     "الفحص"
     ]
    },
    {
-    "t": "حالات خاصة",
+    "t": "الإجراءات",
     "kids": [
-     "بنوك وتأمين",
-     "تأجير",
-     "مرابحة",
-     "مكافآت"
+     "فهم التقييم",
+     "اختبار الافتراضات",
+     "أحداث لاحقة",
+     "إقرارات"
     ]
    },
    {
-    "t": "إعادة التقييم",
+    "t": "الاستنتاج",
     "kids": [
-     "ربح دفتري",
-     "تغيير الشكل"
+     "غير معدَّل",
+     "فقرة شك",
+     "تحفظ",
+     "معاكس"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "الوعاء الضريبي يبدأ من:",
+    "q": "فترة تقييم الاستمرارية في المعتاد:",
     "opts": [
-     "الربح المحاسبي المعدل",
-     "الإيرادات",
-     "رأس المال",
-     "النقدية"
+     "١٢ شهرًا على الأقل من تاريخ القوائم",
+     "٣ أشهر",
+     "٥ سنوات",
+     "حتى نهاية السنة المالية فقط"
     ],
     "a": 0,
-    "why": "الربح المعدل."
+    "why": "المدة المعيارية."
    },
    {
-    "q": "مصروف فعلي غير مقبول ضريبيًا:",
+    "q": "من يُعدّ تقييم الاستمرارية:",
     "opts": [
-     "يُضاف للربح",
-     "يُخصم",
+     "الإدارة",
+     "المراجع",
+     "الجمعية العمومية",
+     "المُقرض"
+    ],
+    "a": 0,
+    "why": "المراجع يقيّمه."
+   },
+   {
+    "q": "نسبة تداول ٠٫٧٥ ورأس مال عامل سالب:",
+    "opts": [
+     "مؤشر يستدعي الفحص",
+     "دليل على التوقف",
+     "لا معنى له",
+     "يُلغي التقييم"
+    ],
+    "a": 0,
+    "why": "مؤشر لا نتيجة."
+   },
+   {
+    "q": "شك جوهري مع إفصاح كافٍ:",
+    "opts": [
+     "رأي غير معدَّل مع فقرة",
+     "رأي معاكس",
+     "تحفظ",
+     "لا رأي"
+    ],
+    "a": 0,
+    "why": "الفقرة ليست تعديلًا."
+   },
+   {
+    "q": "شك جوهري مع إفصاح ناقص:",
+    "opts": [
+     "رأي معدَّل",
+     "رأي غير معدَّل",
      "لا أثر",
-     "يُرحّل تلقائيًا"
+     "رأي معاكس"
     ],
     "a": 0,
-    "why": "يُضاف."
+    "why": "الإفصاح غير كافٍ."
    },
    {
-    "q": "الإيراد المعفى:",
+    "q": "أساس الاستمرارية غير مناسب:",
     "opts": [
-     "يُخصم من الوعاء بشرطه",
-     "يُضاف",
-     "يُهمل",
-     "يُضاعف"
+     "رأي معاكس",
+     "تحفظ",
+     "فقرة",
+     "غير معدَّل"
     ],
     "a": 0,
-    "why": "خصم."
+    "why": "الأثر الأشد."
    },
    {
-    "q": "المخصصات ضريبيًا:",
+    "q": "المراجع يحل محل الإدارة في إعداد التقييم:",
     "opts": [
-     "بقدر ما يجيزه القانون",
-     "كلها",
-     "لا شيء",
-     "بحسب الإدارة"
+     "لا",
+     "نعم",
+     "عند الغياب",
+     "دائمًا"
     ],
     "a": 0,
-    "why": "حدود قانونية."
+    "why": "الفحص لا الإعداد."
    },
    {
-    "q": "ربح إعادة التقييم:",
+    "q": "الإقرارات المكتوبة عن النية:",
     "opts": [
-     "ربح دفتري بلا نقد ويعالجه النص بخصوصية",
-     "نقد محقق",
-     "لا وجود له",
-     "يُوزع دائمًا"
+     "جزء من الدليل",
+     "لا قيمة لها",
+     "بديل عن الفحص",
+     "ممنوعة"
     ],
     "a": 0,
-    "why": "طبيعة خاصة."
+    "why": "دليل إضافي."
    },
    {
-    "q": "مكافآت أعضاء مجلس الإدارة:",
+    "q": "فجوة ١٨٥ بين قرض ٣٠٠ وسيولة ١١٥:",
     "opts": [
-     "لها معالجة ووعاء خاص",
-     "مصروف عادي",
-     "معفاة دائمًا",
-     "لا تُخصم مطلقًا"
+     "تحتاج خطة وتأكيدًا وإفصاحًا",
+     "تعني التوقف",
+     "تُهمل",
+     "تُحل تلقائيًا"
     ],
     "a": 0,
-    "why": "وعاء خاص."
+    "why": "الأرقام تفتح الفحص."
    },
    {
-    "q": "السعر والحدود والمواعيد:",
+    "q": "الأحداث اللاحقة:",
     "opts": [
-     "تُقرأ من القانون واللائحة",
-     "من ذاكرة المحاسب",
-     "من القوائم",
-     "من السوق"
+     "قد تحسم الشك",
+     "لا تُنظر",
+     "تُهمل بعد التاريخ",
+     "تكفي وحدها"
     ],
     "a": 0,
-    "why": "النص."
+    "why": "دليل قوي."
    },
    {
-    "q": "تغيير الشكل القانوني:",
+    "q": "كفاية الإفصاح:",
     "opts": [
-     "قد ينشئ واقعة ضريبية بقواعد خاصة",
-     "لا أثر ضريبي دائمًا",
-     "يُلغي الشركة",
-     "يعفيها"
+     "جزء من الاستنتاج",
+     "ملحق اختياري",
+     "مسؤولية الجمعية",
+     "لا تُفحص"
     ],
     "a": 0,
-    "why": "قواعد خاصة."
+    "why": "تحدد نوع الرأي."
+   },
+   {
+    "q": "المؤشر التشغيلي مثال:",
+    "opts": [
+     "فقدان عميل رئيسي",
+     "إخلال بتعهد",
+     "دعوى قضائية",
+     "تغيّر تشريعي"
+    ],
+    "a": 0,
+    "why": "تشغيلي لا مالي."
    }
   ]
  },
  "en": {
-  "title": "Tax on corporate profits: scope and measuring the base",
-  "sub": "Final level, taxation - part one, items 1 to 3: general rules, scope, the return and the accountant role; rules for determining and measuring the base; the tax treatment of special cases (banks and insurance, leasing, murabaha, expected loss provisions, board remuneration); and revaluation gains and change of form.",
+  "title": "Going concern: management's assessment and the auditor's evaluation",
+  "sub": "Final level · Auditing — syllabus item 4: indicators, the auditor's procedures, the effect on the report, with a full worked example.",
   "tree": [
    {
-    "t": "Scope",
+    "t": "The concept",
     "kids": [
-     "Persons",
-     "Exemptions",
-     "Return"
+     "The assessment period",
+     "Significant doubt",
+     "Management's duty",
+     "The auditor's duty"
     ]
    },
    {
-    "t": "Base",
+    "t": "Indicators",
     "kids": [
-     "Add-backs",
-     "Deductions",
-     "Depreciation",
-     "Provisions"
+     "Financial",
+     "Operating",
+     "Other",
+     "The work"
     ]
    },
    {
-    "t": "Special cases",
+    "t": "Procedures",
     "kids": [
-     "Banks",
-     "Leasing",
-     "Murabaha",
-     "Remuneration"
+     "Understand the assessment",
+     "Test assumptions",
+     "Subsequent events",
+     "Representations"
     ]
    },
    {
-    "t": "Revaluation",
+    "t": "Conclusion",
     "kids": [
-     "Book gain",
-     "Change of form"
+     "Unmodified",
+     "A doubt paragraph",
+     "Qualified",
+     "Adverse"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "The taxable base starts from:",
+    "q": "The going concern assessment period is normally:",
     "opts": [
-     "adjusted accounting profit",
-     "revenue",
-     "capital",
-     "cash"
+     "At least twelve months from the reporting date",
+     "Three months",
+     "Five years",
+     "The financial year only"
     ],
     "a": 0,
-    "why": "Adjusted profit."
+    "why": "The standard period."
    },
    {
-    "q": "A real but disallowed expense is:",
+    "q": "Who prepares the assessment?",
     "opts": [
-     "added back",
-     "deducted",
-     "ignored",
-     "carried forward"
+     "Management",
+     "The auditor",
+     "The general meeting",
+     "The lender"
     ],
     "a": 0,
-    "why": "Add back."
+    "why": "The auditor evaluates it."
    },
    {
-    "q": "Exempt income is:",
+    "q": "A current ratio of 0.75 with negative working capital is:",
     "opts": [
-     "deducted within its condition",
-     "added",
-     "ignored",
-     "doubled"
+     "An indicator that calls for work",
+     "Proof of failure",
+     "Meaningless",
+     "A reason to stop"
     ],
     "a": 0,
-    "why": "Deduction."
+    "why": "An indicator, not a conclusion."
    },
    {
-    "q": "Provisions for tax are:",
+    "q": "Material uncertainty with adequate disclosure:",
     "opts": [
-     "within the law limits",
-     "all allowed",
-     "none",
-     "as management decides"
+     "An unmodified opinion with a paragraph",
+     "An adverse opinion",
+     "A qualification",
+     "No opinion"
     ],
     "a": 0,
-    "why": "Legal limits."
+    "why": "The paragraph is not a modification."
    },
    {
-    "q": "A revaluation gain is:",
+    "q": "Material uncertainty with inadequate disclosure:",
     "opts": [
-     "a book gain without cash, treated specially",
-     "realised cash",
-     "non-existent",
-     "always distributed"
+     "A modified opinion",
+     "An unmodified opinion",
+     "No effect",
+     "An adverse opinion"
     ],
     "a": 0,
-    "why": "Special nature."
+    "why": "The disclosure is insufficient."
    },
    {
-    "q": "Board remuneration has:",
+    "q": "An inappropriate going concern basis gives:",
     "opts": [
-     "a special treatment and base",
-     "ordinary expense treatment",
-     "a full exemption",
-     "no deduction"
+     "An adverse opinion",
+     "A qualification",
+     "A paragraph",
+     "An unmodified opinion"
     ],
     "a": 0,
-    "why": "Special base."
+    "why": "The heaviest effect."
    },
    {
-    "q": "Rates, limits and dates:",
+    "q": "The auditor replaces management in preparing the assessment:",
     "opts": [
-     "come from the law and regulations",
-     "from memory",
-     "from the statements",
-     "from the market"
+     "No",
+     "Yes",
+     "Where absent",
+     "Always"
     ],
     "a": 0,
-    "why": "The text."
+    "why": "Evaluation, not preparation."
    },
    {
-    "q": "A change of legal form:",
+    "q": "Written representations on intent are:",
     "opts": [
-     "may be a taxable event under special rules",
-     "has no tax effect",
-     "dissolves the company",
-     "exempts it"
+     "Part of the evidence",
+     "Worthless",
+     "A substitute for work",
+     "Banned"
     ],
     "a": 0,
-    "why": "Special rules."
+    "why": "Supporting evidence."
+   },
+   {
+    "q": "A gap of 185 between a 300 loan and 115 of liquidity:",
+    "opts": [
+     "Needs a plan, a confirmation and disclosure",
+     "Means failure",
+     "Is ignored",
+     "Resolves itself"
+    ],
+    "a": 0,
+    "why": "Numbers open the work."
+   },
+   {
+    "q": "Subsequent events:",
+    "opts": [
+     "May settle the doubt",
+     "Are not considered",
+     "Are ignored after the date",
+     "Suffice alone"
+    ],
+    "a": 0,
+    "why": "Strong evidence."
+   },
+   {
+    "q": "Adequacy of disclosure is:",
+    "opts": [
+     "Part of the conclusion",
+     "An optional annex",
+     "The Society's duty",
+     "Not examined"
+    ],
+    "a": 0,
+    "why": "It sets the opinion type."
+   },
+   {
+    "q": "An operating indicator is:",
+    "opts": [
+     "Loss of a major customer",
+     "A covenant breach",
+     "Litigation",
+     "A change in law"
+    ],
+    "a": 0,
+    "why": "Operating rather than financial."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الأول «الضريبة على أرباح الأشخاص الاعتبارية»، البنود ١-٣ (الأحكام العامة والنطاق والإعفاءات والإقرار ودور المحاسب؛ القواعد القانونية لتحديد وقياس الوعاء والمعالجة الضريبية للمشكلات الخاصة؛ الأرباح الناتجة من إعادة التقييم عند تغيير الشكل القانوني). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والسعر والحدود والمواعيد تُقرأ من نص القانون واللائحة، والشرح والأمثلة من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, taxation: part one, tax on corporate profits, items 1 to 3 (general rules, scope, exemptions, the return and the accountant role; legal rules for measuring the base and the special cases; revaluation gains on a change of legal form). Official syllabus file: https://esaa.org.eg/trainees/ - rates, limits and dates are read from the law and regulations; explanation is our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ٤: «الاستمرارية». الشرح والأمثلة والأسئلة من تأليفنا، والمعايير المشار إليها تُقرأ من نصها الرسمي الصادر عن المجلس الدولي لمعايير التأكد (IAASB) وعن الجمعية.",
+ "source_en": "Official ESAA syllabus, final level, auditing, item 4: going concern. Explanations, examples and questions are ours; the standards referred to are read from their official text issued by the IAASB and the Society.",
+ "slug": "es2-12"
 }
