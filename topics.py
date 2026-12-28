@@ -10,7 +10,8 @@ PARTS = [
      ('es1-08','المحاسبة المالية: القوائم المالية المجمعة','Financial accounting: consolidated financial statements'),
      ('es1-32','المخزون وعقود الإنشاء','Inventory and construction contracts'),
      ('es1-33','المخصصات والأصول والالتزامات المحتملة','Provisions, contingent assets and contingent liabilities'),
-     ('es1-34','الأدوات المالية: العرض والاعتراف والقياس','Financial instruments: presentation, recognition and measurement')
+     ('es1-34','الأدوات المالية: العرض والاعتراف والقياس','Financial instruments: presentation, recognition and measurement'),
+     ('es1-35','الإيراد','Revenue')
    ]},
    {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
      ('es1-02','المراجعة: الإطار والأدلة والتقرير','Auditing: framework, evidence and the report'),

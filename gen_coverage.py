@@ -27,7 +27,6 @@ ROWS = [
 # عدد البنود الرسمية لكل مادة، والبنود التي لا موضوع لها بعد (من ref/inter-audit.md وref/final-audit.md)
 ITEMS = {
  (0,'A'): (19, [
-   ('البند ١٤ — الإيراد (١١)', 'Item 14 - Revenue (IAS 11/18 recognition)'),
    ('البند ١٥ — التأجير التمويلي (٢٠)', 'Item 15 - Leases (IAS 17)'),
    ('البند ١٦ — المحاسبة عن الضرائب (٢٤: الجارية والمؤجلة)', 'Item 16 - Accounting for taxes (IAS 12: current and deferred)'),
    ('البند ١٧ — نصيب السهم في الأرباح (٢٢)', 'Item 17 - Earnings per share (IAS 33)'),
