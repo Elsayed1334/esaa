@@ -1,0 +1,745 @@
+{
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Memory points"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاعتبارات الخاصة تعني مهمة على جزء من القوائم: قائمة واحدة (مركز مالي أو دخل) أو عنصر أو حساب أو بند محدد. وما يتغير هو نطاق العمل والأهمية، لا أهداف التأكيد."
+    },
+    {
+     "type": "table",
+     "title": "ما يتغير وما لا يتغير",
+     "head": [
+      "البند",
+      "الحكم"
+     ],
+     "rows": [
+      [
+       "هدف التأكيد",
+       "لا يتغير: دليل كافٍ ورأي"
+      ],
+      [
+       "الأهمية النسبية",
+       "تُقاس على ما يُؤكد عليه"
+      ],
+      [
+       "الإطار المحاسبي",
+       "يجب أن يكون مقبولًا ومعلنًا"
+      ],
+      [
+       "التجميع والعرض",
+       "يُفحص في حدود القائمة أو البند"
+      ],
+      [
+       "قيد التوزيع",
+       "يُذكر عند الحاجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: المراجع لا يفترض أن جزءًا من القوائم صحيح لأن الكل صحيح، ولا العكس. كل مهمة تُخطط لذاتها، وإن استفادت من فهم سابق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Specific considerations means an engagement on part of the statements: a single statement (financial position or income) or a specific element, account or item. What changes is the scope and materiality, not the objectives of assurance."
+    },
+    {
+     "type": "table",
+     "title": "What changes and what does not",
+     "head": [
+      "Item",
+      "Position"
+     ],
+     "rows": [
+      [
+       "The assurance objective",
+       "Unchanged: sufficient evidence and an opinion"
+      ],
+      [
+       "Materiality",
+       "Measured on what is being assured"
+      ],
+      [
+       "The framework",
+       "Must be acceptable and disclosed"
+      ],
+      [
+       "Aggregation and presentation",
+       "Tested within the statement or item"
+      ],
+      [
+       "A distribution restriction",
+       "Stated where needed"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: the auditor does not assume a part is right because the whole is, nor the reverse. Each engagement is planned on its own, even where earlier understanding helps."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في القائمة الواحدة يُسأل: هل الإطار يسمح بعرض قائمة واحدة؟ هل الإفصاح يوضح أنها ليست مجموعة كاملة؟ هل البنود المترابطة (مثل الذمم والالتزامات) ما زالت متسقة؟"
+    },
+    {
+     "type": "table",
+     "title": "اختبارات القائمة الواحدة والبند",
+     "head": [
+      "الاختبار",
+      "السؤال"
+     ],
+     "rows": [
+      [
+       "اكتمال القائمة",
+       "هل كل بنودها معروضة؟"
+      ],
+      [
+       "الترابط",
+       "هل تتفق مع السجلات والسنة السابقة؟"
+      ],
+      [
+       "الإفصاح",
+       "هل يوضح أن القوائم غير كاملة؟"
+      ],
+      [
+       "الأساس",
+       "هل هو مقبول ومعلن؟"
+      ],
+      [
+       "الأهمية",
+       "هل قيست على القائمة أو البند؟"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي البند المحدد، الخطر الأكبر أن يُفهم الرقم بلا سياقه: مخزون بلا تكلفة مبيعات، أو إيراد بلا مدينين. ولهذا يزيد وزن الإفصاح والسياق في هذا النوع من المهام."
+    },
+    {
+     "type": "note",
+     "t": "والاستنتاج قد يكون معدلًا إذا كان البند نفسه محرفًا جوهريًا، حتى لو كانت بقية القوائم سليمة. الرأي يتبع ما أُكد عليه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "For a single statement the questions are: does the framework allow a single statement? Does disclosure make clear it is not a complete set? Are linked items (receivables and liabilities, for example) still consistent?"
+    },
+    {
+     "type": "table",
+     "title": "Tests for a single statement and an element",
+     "head": [
+      "Test",
+      "Question"
+     ],
+     "rows": [
+      [
+       "Completeness of the statement",
+       "Are all its lines presented?"
+      ],
+      [
+       "Linkage",
+       "Do they agree with the records and the prior year?"
+      ],
+      [
+       "Disclosure",
+       "Does it state that the statements are not complete?"
+      ],
+      [
+       "The basis",
+       "Is it acceptable and disclosed?"
+      ],
+      [
+       "Materiality",
+       "Was it measured on the statement or the item?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "With a specific element the greatest risk is a figure read without its context: inventory without cost of sales, or revenue without receivables. Disclosure and context therefore weigh more heavily in this kind of engagement."
+    },
+    {
+     "type": "note",
+     "t": "The conclusion may be modified where the item itself is materially misstated, even if the rest of the statements is sound. The opinion follows what was assured."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "A worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مهمة على قائمة المركز المالي فقط: أصول ١٢٠٬٠٠٠٬٠٠٠، والتزامات ٨٥٬٠٠٠٬٠٠٠، والمخزون ١٨٬٠٠٠٬٠٠٠. ثم مهمة على بند المخزون وحده."
+    },
+    {
+     "type": "calc",
+     "title": "حساب القائمة الواحدة",
+     "lines": [
+      [
+       "الأصول",
+       "١٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الالتزامات",
+       "٨٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "حقوق الملكية = ١٢٠ − ٨٥",
+       "٣٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "المخزون إلى الأصول = ١٨ ÷ ١٢٠",
+       "١٥٪"
+      ],
+      [
+       "الأهمية على القائمة",
+       "تُقاس على الأصول أو الحقوق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي مهمة البند وحده، الأهمية تُقاس على المخزون ١٨٬٠٠٠٬٠٠٠، فيصبح حدّ ٥٪ منه ٩٠٠٬٠٠٠ بدلًا من ٦٬٠٠٠٬٠٠٠ على الأصول."
+    },
+    {
+     "type": "calc",
+     "title": "أثر تغيير الأهمية",
+     "lines": [
+      [
+       "الأهمية على الأصول ١٢٠٬٠٠٠٬٠٠٠ بـ ٥٪",
+       "٦٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الأهمية على المخزون ١٨٬٠٠٠٬٠٠٠ بـ ٥٪",
+       "٩٠٠٬٠٠٠"
+      ],
+      [
+       "فرق الحساسية",
+       "٦٫٧ مرة أدق"
+      ],
+      [
+       "الأثر على العمل",
+       "عينة أوسع وفحص أعمق للبند"
+      ],
+      [
+       "المبرر",
+       "المستخدم يقرأ البند وحده"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: نفس الشركة ونفس الأرقام، وحساسية مختلفة تمامًا. من يستخدم أهمية القوائم في مهمة بند واحد يقبل تحريفًا جوهريًا في ذلك البند."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An engagement on the statement of financial position alone: assets 120,000,000, liabilities 85,000,000, inventory 18,000,000. Then an engagement on inventory alone."
+    },
+    {
+     "type": "calc",
+     "title": "Computing the single statement",
+     "lines": [
+      [
+       "Assets",
+       "120,000,000"
+      ],
+      [
+       "Liabilities",
+       "85,000,000"
+      ],
+      [
+       "Equity = 120 - 85",
+       "35,000,000"
+      ],
+      [
+       "Inventory to assets = 18 / 120",
+       "15%"
+      ],
+      [
+       "Materiality on the statement",
+       "Measured on assets or equity"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In the element engagement, materiality is measured on inventory of 18,000,000, so a 5% threshold becomes 900,000 rather than 6,000,000 on assets."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of changing materiality",
+     "lines": [
+      [
+       "Materiality on assets of 120,000,000 at 5%",
+       "6,000,000"
+      ],
+      [
+       "Materiality on inventory of 18,000,000 at 5%",
+       "900,000"
+      ],
+      [
+       "Difference in sensitivity",
+       "6.7 times tighter"
+      ],
+      [
+       "Effect on the work",
+       "A wider sample and deeper testing of the item"
+      ],
+      [
+       "The justification",
+       "The user reads the item alone"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the same company and the same figures, with a completely different sensitivity. Using statement materiality in an element engagement accepts a material misstatement of that element."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خلطات",
+     "head": [
+      "الخلط",
+      "التصحيح"
+     ],
+     "rows": [
+      [
+       "قائمة واحدة تعني قوائم كاملة",
+       "إفصاح يوضح النقص"
+      ],
+      [
+       "أهمية القوائم تصلح للبند",
+       "تُقاس على البند"
+      ],
+      [
+       "سلامة القوائم تعني سلامة البند",
+       "كل مهمة تُخطط لذاتها"
+      ],
+      [
+       "البند بلا سياق مقبول",
+       "الإفصاح والسياق جزء من العمل"
+      ],
+      [
+       "لا قيد توزيع في هذه المهام",
+       "يُذكر عند الحاجة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ الأثر الرقمي: أهمية البند قد تكون أضيق من أهمية القوائم بستة أضعاف أو أكثر، وهذا يغيّر حجم العينة لا شكل الرأي فقط."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Confusions",
+     "head": [
+      "Confusion",
+      "Correction"
+     ],
+     "rows": [
+      [
+       "A single statement means a full set",
+       "Disclosure must state what is missing"
+      ],
+      [
+       "Statement materiality works for an element",
+       "Measure it on the element"
+      ],
+      [
+       "Sound statements mean a sound element",
+       "Each engagement is planned on its own"
+      ],
+      [
+       "An element without context is acceptable",
+       "Disclosure and context are part of the work"
+      ],
+      [
+       "No distribution restriction in these engagements",
+       "Stated where needed"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember the numeric effect: element materiality can be six times tighter than statement materiality, which changes the sample size and not only the wording of the opinion."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الاعتبارات الخاصة: القائمة الواحدة والعناصر المحددة",
+  "sub": "ما يتغير في النطاق والأهمية، وما لا يتغير في الهدف",
+  "tree": [
+   {
+    "t": "النطاق",
+    "kids": [
+     "قائمة واحدة",
+     "عنصر",
+     "حساب",
+     "بند"
+    ]
+   },
+   {
+    "t": "ما يتغير",
+    "kids": [
+     "الأهمية",
+     "التجميع",
+     "الإفصاح"
+    ]
+   },
+   {
+    "t": "ما لا يتغير",
+    "kids": [
+     "الدليل",
+     "الرأي",
+     "الاستقلال"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الاعتبارات الخاصة تعني مهمة على:",
+    "opts": [
+     "جزء من القوائم",
+     "القوائم كاملة",
+     "الرقابة الداخلية",
+     "التقرير الضريبي"
+    ],
+    "a": 0,
+    "why": "جزء لا كل."
+   },
+   {
+    "q": "الأهمية في مهمة البند تُقاس على:",
+    "opts": [
+     "البند",
+     "الأصول",
+     "الإيراد",
+     "رأس المال"
+    ],
+    "a": 0,
+    "why": "ما يُؤكد عليه."
+   },
+   {
+    "q": "أصول ١٢٠٬٠٠٠٬٠٠٠ والتزامات ٨٥٬٠٠٠٬٠٠٠ تعني حقوقًا:",
+    "opts": [
+     "٣٥٬٠٠٠٬٠٠٠",
+     "٢٥٬٠٠٠٬٠٠٠",
+     "٤٥٬٠٠٠٬٠٠٠",
+     "٢٠٥٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٢٠ − ٨٥."
+   },
+   {
+    "q": "المخزون ١٨٬٠٠٠٬٠٠٠ إلى الأصول ١٢٠٬٠٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "١٥٪",
+     "١٨٪",
+     "١٢٪",
+     "٢٠٪"
+    ],
+    "a": 0,
+    "why": "١٨ ÷ ١٢٠."
+   },
+   {
+    "q": "أهمية ٥٪ على المخزون ١٨٬٠٠٠٬٠٠٠ تساوي:",
+    "opts": [
+     "٩٠٠٬٠٠٠",
+     "٦٬٠٠٠٬٠٠٠",
+     "١٨٠٬٠٠٠",
+     "٩٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥٪ من ١٨ مليون."
+   },
+   {
+    "q": "قائمة واحدة يجب أن:",
+    "opts": [
+     "تفصح بأنها ليست مجموعة كاملة",
+     "تُسمى القوائم المالية",
+     "تُهمل الإفصاح",
+     "تُعرض بلا أساس"
+    ],
+    "a": 0,
+    "why": "منع الالتباس."
+   },
+   {
+    "q": "سلامة القوائم تعني سلامة البند:",
+    "opts": [
+     "غير صحيح",
+     "صحيح",
+     "صحيح دائمًا",
+     "لا علاقة"
+    ],
+    "a": 0,
+    "why": "كل مهمة مستقلة."
+   },
+   {
+    "q": "هدف التأكيد في المهام الخاصة:",
+    "opts": [
+     "لا يتغير",
+     "يتغير كليًا",
+     "يُلغى",
+     "يصبح مطلقًا"
+    ],
+    "a": 0,
+    "why": "النطاق يتغير لا الهدف."
+   },
+   {
+    "q": "إذا كان البند محرفًا جوهريًا:",
+    "opts": [
+     "الاستنتاج معدل",
+     "الاستنتاج غير معدل",
+     "تُلغى المهمة",
+     "لا إفصاح"
+    ],
+    "a": 0,
+    "why": "الرأي يتبع ما أُكد."
+   },
+   {
+    "q": "الإطار في المهام الخاصة يجب أن يكون:",
+    "opts": [
+     "مقبولًا ومعلنًا",
+     "أي إطار",
+     "غير معلن",
+     "إطارًا ضريبيًا فقط"
+    ],
+    "a": 0,
+    "why": "شرط التأكيد."
+   },
+   {
+    "q": "الإفصاح في مهمة البند:",
+    "opts": [
+     "أثقل وزنًا لأن السياق ناقص",
+     "أقل وزنًا",
+     "غير لازم",
+     "بديل عن الدليل"
+    ],
+    "a": 0,
+    "why": "السياق جزء من الفهم."
+   },
+   {
+    "q": "الاستفادة من فهم سابق للمنشأة:",
+    "opts": [
+     "مقبولة مع تخطيط مستقل للمهمة",
+     "بديل عن التخطيط",
+     "ممنوعة",
+     "تحدد الرأي"
+    ],
+    "a": 0,
+    "why": "فهم يخدم لا يغني."
+   }
+  ]
+ },
+ "en": {
+  "title": "Specific considerations: a single statement and specific elements",
+  "sub": "What changes in scope and materiality, and what does not change in the objective",
+  "tree": [
+   {
+    "t": "Scope",
+    "kids": [
+     "One statement",
+     "Element",
+     "Account",
+     "Item"
+    ]
+   },
+   {
+    "t": "What changes",
+    "kids": [
+     "Materiality",
+     "Aggregation",
+     "Disclosure"
+    ]
+   },
+   {
+    "t": "What does not",
+    "kids": [
+     "Evidence",
+     "Opinion",
+     "Independence"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Specific considerations means an engagement on:",
+    "opts": [
+     "Part of the statements",
+     "The statements in full",
+     "Internal control",
+     "A tax return"
+    ],
+    "a": 0,
+    "why": "A part, not the whole."
+   },
+   {
+    "q": "Materiality in an element engagement is measured on:",
+    "opts": [
+     "The element",
+     "Assets",
+     "Revenue",
+     "Equity"
+    ],
+    "a": 0,
+    "why": "What is assured."
+   },
+   {
+    "q": "Assets of 120,000,000 and liabilities of 85,000,000 give equity of:",
+    "opts": [
+     "35,000,000",
+     "25,000,000",
+     "45,000,000",
+     "205,000,000"
+    ],
+    "a": 0,
+    "why": "120 - 85."
+   },
+   {
+    "q": "Inventory of 18,000,000 against assets of 120,000,000 is:",
+    "opts": [
+     "15%",
+     "18%",
+     "12%",
+     "20%"
+    ],
+    "a": 0,
+    "why": "18 / 120."
+   },
+   {
+    "q": "A 5% materiality on inventory of 18,000,000 is:",
+    "opts": [
+     "900,000",
+     "6,000,000",
+     "180,000",
+     "9,000,000"
+    ],
+    "a": 0,
+    "why": "5% of 18 million."
+   },
+   {
+    "q": "A single statement must:",
+    "opts": [
+     "Disclose that it is not a complete set",
+     "Be titled the financial statements",
+     "Omit disclosure",
+     "Be presented without a basis"
+    ],
+    "a": 0,
+    "why": "To prevent confusion."
+   },
+   {
+    "q": "Sound statements mean a sound element:",
+    "opts": [
+     "Untrue",
+     "True",
+     "Always true",
+     "Unrelated"
+    ],
+    "a": 0,
+    "why": "Each engagement stands alone."
+   },
+   {
+    "q": "The assurance objective in specific engagements:",
+    "opts": [
+     "Does not change",
+     "Changes entirely",
+     "Disappears",
+     "Becomes absolute"
+    ],
+    "a": 0,
+    "why": "Scope changes, not the objective."
+   },
+   {
+    "q": "If the element is materially misstated:",
+    "opts": [
+     "The conclusion is modified",
+     "The conclusion is unmodified",
+     "The engagement is cancelled",
+     "No disclosure is needed"
+    ],
+    "a": 0,
+    "why": "The opinion follows what was assured."
+   },
+   {
+    "q": "The framework in specific engagements must be:",
+    "opts": [
+     "Acceptable and disclosed",
+     "Any framework",
+     "Undisclosed",
+     "Tax based only"
+    ],
+    "a": 0,
+    "why": "A condition of assurance."
+   },
+   {
+    "q": "Disclosure in an element engagement:",
+    "opts": [
+     "Weighs more because context is missing",
+     "Weighs less",
+     "Is unnecessary",
+     "Replaces evidence"
+    ],
+    "a": 0,
+    "why": "Context is part of understanding."
+   },
+   {
+    "q": "Using earlier understanding of the entity:",
+    "opts": [
+     "Is acceptable with independent planning of the engagement",
+     "Replaces planning",
+     "Is prohibited",
+     "Determines the opinion"
+    ],
+    "a": 0,
+    "why": "It serves, it does not replace."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة، البند ١٣: «الاعتبارات الخاصة». الشرح والأمثلة والأسئلة من تأليفنا. نصوص معايير المراجعة تُقرأ من مصدرها الرسمي: https://www.iaasb.org/",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing, item 13: specific considerations. Explanations, examples and questions are ours. Auditing standard texts are read from their official source: https://www.iaasb.org/",
+ "slug": "es1-48"
+}

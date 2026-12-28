@@ -32,7 +32,9 @@ PARTS = [
      ('es1-44','المراجعة: إجراءات مواجهة المخاطر المقدرة','Auditing: responses to assessed risks'),
      ('es1-45','المراجعة: الاستنتاجات وتقرير المراجع','Auditing: conclusions and the auditor report'),
      ('es1-46','المراجعة: المخصص المحدود ومراجعة المعلومات المرحلية','Auditing: the limited scope review engagement'),
-     ('es1-47','المراجعة: التقارير لأغراض خاصة','Auditing: special purpose reports')
+     ('es1-47','المراجعة: التقارير لأغراض خاصة','Auditing: special purpose reports'),
+     ('es1-48','المراجعة: الاعتبارات الخاصة — القائمة الواحدة والعناصر المحددة','Auditing: specific considerations - single statement and elements'),
+     ('es1-49','المراجعة: المنشآت التي تقدم خدمات','Auditing: service organisations')
    ]},
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
      ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions'),
