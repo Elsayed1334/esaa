@@ -91,9 +91,9 @@ PARTS = [
      ('es2-06','الأهمية النسبية وخطر المراجعة','Materiality and audit risk'),
      ('es2-07','العينات في المراجعة: الأنواع والمخاطر والاختيار','Audit sampling: types, risks and selection'),
      ('es2-08','الإجراءات التحليلية في المراجعة','Analytical procedures in audit'),
-     ('es2-09','الاستمرارية والتقديرات والقيمة العادلة والمعلومات المستقبلية','Going concern, estimates, fair value and prospective information'),
-     ('es2-10','مهام التأكد الأخرى والإجراءات المتفق عليها وفجوة التوقعات','Other assurance, agreed-upon procedures and the expectation gap'),
-     ('es2-11','التشغيل الإلكتروني ومراجعة البيئة والمشكلات المعاصرة','Electronic processing, environmental audit and contemporary issues'),
+     ('es2-09','الاستمرارية والتقديرات والقيمة العادلة — نظرة عامة','Continuity, estimates and fair value - an overview'),
+     ('es2-10','مهام التأكد والإجراءات المتفق عليها وفجوة التوقعات — نظرة عامة','Assurance engagements and the expectation gap - an overview'),
+     ('es2-11','التشغيل الإلكتروني والبيئة والمشكلات المعاصرة — نظرة عامة','Electronic systems, environment and current problems - an overview'),
      ('es2-12','الاستمرارية: تقييم الإدارة وفحص المراجع','Going concern: management assessment and the auditor evaluation'),
      ('es2-13','مراجعة التقديرات المحاسبية','Reviewing accounting estimates'),
      ('es2-14','مراجعة قياس القيمة العادلة','Reviewing fair value measurement'),
@@ -154,7 +154,11 @@ PARTS = [
      ('es2-76','التسجيل والخدمات بالعملة الأجنبية','Registration and foreign-currency services'),
      ('es2-77','الخصم على توريد السلع والتقييم','Input credit on supplies and apportionment'),
      ('es2-78','رد الضريبة والرصيد الدائن','VAT refunds and credit balances'),
-     ('es2-79','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities')
+     ('es2-79','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities'),
+     ('es2-80','فجوة التوقعات في المراجعة','The audit expectation gap'),
+     ('es2-81','المراجعة في ظل التشغيل الإلكتروني','Auditing in an electronic environment'),
+     ('es2-82','مراجعة البيئة والالتزام بالقوانين','Auditing the environment and compliance'),
+     ('es2-83','المشكلات المعاصرة في المراجعة','Current problems in auditing')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),
