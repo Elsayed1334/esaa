@@ -1,0 +1,573 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الوعاء المستقل نشاط يُحاسب ضريبيًا على حدة، بسعر مقرر له، ولا يُجمع مع الوعاء العام للشركة ولا يُخصم منه. والفكرة إن بعض الأنشطة تُفرض عليها ضريبة بنسبتها بغض النظر عن نتيجة الشركة ككل."
+    },
+    {
+     "type": "table",
+     "title": "الفرق عن الوعاء العام",
+     "head": [
+      "الوجه",
+      "الوعاء العام",
+      "الوعاء المستقل"
+     ],
+     "rows": [
+      [
+       "الأساس",
+       "ربح النشاط كله",
+       "إيراد النشاط المحدد"
+      ],
+      [
+       "السعر",
+       "السعر العام",
+       "سعر مقرر خاص"
+      ],
+      [
+       "الخسائر",
+       "تُخصم وتُرحّل",
+       "لا تُخلط بالعام"
+      ],
+      [
+       "الإقرار",
+       "وعاء واحد",
+       "وعاء منفصل"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الوعاء المستقل لا يتأثر بخسارة الوعاء العام، ولا تُستخدم خسارته لتخفيض الوعاء العام. الخلط بينهما يخفض الضريبة خطأً."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A separate tax base is an activity taxed on its own, at a rate set for it, neither combined with the company's general base nor deducted from it. The idea is that certain activities bear a tax at their own rate regardless of the company's overall result."
+    },
+    {
+     "type": "table",
+     "title": "How it differs from the general base",
+     "head": [
+      "Aspect",
+      "General base",
+      "Separate base"
+     ],
+     "rows": [
+      [
+       "The basis",
+       "Profit of the whole activity",
+       "Revenue of the defined activity"
+      ],
+      [
+       "The rate",
+       "The general rate",
+       "A specific set rate"
+      ],
+      [
+       "Losses",
+       "Deducted and carried",
+       "Not mixed with the general"
+      ],
+      [
+       "The return",
+       "One base",
+       "A separate base"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a separate base is unaffected by a loss in the general base, and its own loss is not used to reduce the general base. Mixing them understates the tax."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التطبيق العملي يحتاج ثلاثة قرارات: هل النشاط من الأنشطة التي لها وعاء مستقل؟ ما إيراده الخاضع تحديدًا؟ وما السعر المقرر له؟ والثلاثة تُقرأ من القانون، لا تُستنتج من القوائم."
+    },
+    {
+     "type": "table",
+     "title": "ما يُحسب وما يُستبعد",
+     "head": [
+      "البند",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "إيراد النشاط المستقل",
+       "يُحسب في وعائه"
+      ],
+      [
+       "مصروفاته المرتبطة",
+       "تُخصم منه إن سمح النص"
+      ],
+      [
+       "خسائر الوعاء العام",
+       "لا تُخصم منه"
+      ],
+      [
+       "خسارته",
+       "لا تُخصم من العام"
+      ],
+      [
+       "الإفصاح",
+       "وعاء منفصل في الإقرار"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والخطأ الشائع في الامتحان: حساب الوعاء المستقل على «صافي ربح الشركة» بدلًا من إيراد النشاط المحدد. والصواب أن الوعاء المستقل يُبنى من نشاطه هو، ثم يُضاف ناتجه إلى الالتزام الكلي بلا خلط."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يُسمح بترحيل خسارة الوعاء المستقل؟ الأثر بحسب النص الخاص به، ولا يُفترض أنه يتبع قواعد الوعاء العام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In practice three decisions are needed: is the activity one with a separate base? What is its taxable revenue exactly? And what is the rate set for it? All three are read from the law; none is inferred from the statements."
+    },
+    {
+     "type": "table",
+     "title": "What is counted and what is excluded",
+     "head": [
+      "Item",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Revenue of the separate activity",
+       "Counted in its own base"
+      ],
+      [
+       "Its related expenses",
+       "Deducted where the text allows"
+      ],
+      [
+       "Losses of the general base",
+       "Not deducted from it"
+      ],
+      [
+       "Its own loss",
+       "Not deducted from the general"
+      ],
+      [
+       "Disclosure",
+       "A separate base in the return"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The common exam error is computing the separate base on the company's net profit rather than on the defined activity's revenue. The correct approach builds the base from its own activity, then adds the result to the total liability without mixing."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: may a separate base's loss be carried forward? The effect follows its own text; it is not assumed to follow the general base's rules."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: نشاط له وعاء مستقل بإيراد ٥٬٠٠٠٬٠٠٠ ومصروفات مرتبطة ٣٬٠٠٠٬٠٠٠، والشركة كلها ربحها العام ٢٠٬٠٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "بناء الوعاء المستقل",
+     "lines": [
+      [
+       "إيراد النشاط المستقل",
+       "٥٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "المصروفات المرتبطة",
+       "(٣٬٠٠٠٬٠٠٠)"
+      ],
+      [
+       "وعاء النشاط",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الضريبة = الوعاء × السعر المقرر",
+       "يُقرأ من القانون"
+      ],
+      [
+       "الوعاء العام",
+       "٢٠٬٠٠٠٬٠٠٠ × السعر العام"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو خُصم وعاء النشاط من الوعاء العام خطأً، لانخفض الوعاء العام ٢٬٠٠٠٬٠٠٠ بلا سند. والصحيح أن الاثنين يُحسبان كل على حدة ثم يُجمع الالتزام."
+    },
+    {
+     "type": "calc",
+     "title": "أثر الخلط (خطأ)",
+     "lines": [
+      [
+       "الوعاء العام الصحيح",
+       "٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الوعاء المستقل",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "لو خُصم من العام",
+       "١٨٬٠٠٠٬٠٠٠ — خطأ"
+      ],
+      [
+       "الفرق في الوعاء العام",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الصواب",
+       "حساب كل وعاء على حدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الوعاء المستقل لا يُخصم من العام ولا يُضاف إليه في الوعاء نفسه؛ يُحسب منفصلًا ويُجمع الالتزام النهائي فقط. والسعران يُقرآن من القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: an activity with a separate base, revenue of 5,000,000 and related expenses of 3,000,000, while the company's general profit is 20,000,000."
+    },
+    {
+     "type": "calc",
+     "title": "Building the separate base",
+     "lines": [
+      [
+       "Revenue of the separate activity",
+       "5,000,000"
+      ],
+      [
+       "Related expenses",
+       "(3,000,000)"
+      ],
+      [
+       "The activity's base",
+       "2,000,000"
+      ],
+      [
+       "Tax = base x the set rate",
+       "Read from the law"
+      ],
+      [
+       "The general base",
+       "20,000,000 x the general rate"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Deducting the activity's base from the general base would cut the general base by 2,000,000 with no basis. The right approach computes each separately and then adds the liabilities."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of mixing (an error)",
+     "lines": [
+      [
+       "The correct general base",
+       "20,000,000"
+      ],
+      [
+       "The separate base",
+       "2,000,000"
+      ],
+      [
+       "Deducted from the general",
+       "18,000,000 - wrong"
+      ],
+      [
+       "The error in the general base",
+       "2,000,000"
+      ],
+      [
+       "The correct approach",
+       "Compute each base separately"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: a separate base is neither deducted from nor merged into the general base; it is computed on its own and only the final liabilities are added. Both rates are read from the law."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التحاسب الضريبي للأوعية المستقلة",
+  "sub": "وعاء منفصل بسعر مقرر، بلا خلط مع الوعاء العام",
+  "tree": [
+   {
+    "t": "الوعاء",
+    "kids": [
+     "نشاط محدد",
+     "إيراد",
+     "مصروف"
+    ]
+   },
+   {
+    "t": "السعر",
+    "kids": [
+     "مقرر",
+     "يُقرأ"
+    ]
+   },
+   {
+    "t": "الفصل",
+    "kids": [
+     "لا خصم",
+     "لا خلط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الوعاء المستقل يُحسب على:",
+    "opts": [
+     "نشاطه المحدد",
+     "ربح الشركة",
+     "رأس المال",
+     "الإيراد الكلي"
+    ],
+    "a": 0,
+    "why": "نشاط محدد."
+   },
+   {
+    "q": "٥٬٠٠٠٬٠٠٠ إيراد و٣٬٠٠٠٬٠٠٠ مصروف تعني وعاءً:",
+    "opts": [
+     "٢٬٠٠٠٬٠٠٠",
+     "٨٬٠٠٠٬٠٠٠",
+     "٣٬٠٠٠٬٠٠٠",
+     "٥٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٥ − ٣."
+   },
+   {
+    "q": "خسارة الوعاء العام تُخصم من المستقل:",
+    "opts": [
+     "لا",
+     "نعم",
+     "أحيانًا",
+     "دائمًا"
+    ],
+    "a": 0,
+    "why": "فصل تام."
+   },
+   {
+    "q": "سعر الوعاء المستقل:",
+    "opts": [
+     "مقرر له ويُقرأ",
+     "السعر العام",
+     "صفر",
+     "سعر السوق"
+    ],
+    "a": 0,
+    "why": "سعر خاص."
+   },
+   {
+    "q": "الوعاء المستقل يُخصم من العام:",
+    "opts": [
+     "لا",
+     "نعم",
+     "بنصفه",
+     "بحسب الربح"
+    ],
+    "a": 0,
+    "why": "لا خلط."
+   },
+   {
+    "q": "الالتزام النهائي:",
+    "opts": [
+     "يجمع الوعاءين بعد حسابهما",
+     "يخصم أحدهما",
+     "يختار الأكبر",
+     "لا يُحسب"
+    ],
+    "a": 0,
+    "why": "الجمع بعد الفصل."
+   },
+   {
+    "q": "الإقرار يعرض:",
+    "opts": [
+     "وعاء منفصل",
+     "وعاءً واحدًا",
+     "لا وعاء",
+     "الإيراد فقط"
+    ],
+    "a": 0,
+    "why": "عرض منفصل."
+   },
+   {
+    "q": "٢٠٬٠٠٠٬٠٠٠ عام و٢٬٠٠٠٬٠٠٠ مستقل لو خُلطا خطأً يصبح العام:",
+    "opts": [
+     "١٨٬٠٠٠٬٠٠٠",
+     "٢٢٬٠٠٠٬٠٠٠",
+     "٢٠٬٠٠٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "خصم بلا سند."
+   }
+  ]
+ },
+ "en": {
+  "title": "The tax treatment of separate tax bases",
+  "sub": "A separate base at its own rate, never mixed with the general base",
+  "tree": [
+   {
+    "t": "The base",
+    "kids": [
+     "Defined activity",
+     "Revenue",
+     "Expense"
+    ]
+   },
+   {
+    "t": "The rate",
+    "kids": [
+     "Set",
+     "Read"
+    ]
+   },
+   {
+    "t": "Separation",
+    "kids": [
+     "No deduction",
+     "No mixing"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A separate base is computed on:",
+    "opts": [
+     "Its defined activity",
+     "The company's profit",
+     "Capital",
+     "Total revenue"
+    ],
+    "a": 0,
+    "why": "A defined activity."
+   },
+   {
+    "q": "Revenue of 5,000,000 with expenses of 3,000,000 gives a base of:",
+    "opts": [
+     "2,000,000",
+     "8,000,000",
+     "3,000,000",
+     "5,000,000"
+    ],
+    "a": 0,
+    "why": "5 minus 3."
+   },
+   {
+    "q": "A loss in the general base is deducted from the separate base:",
+    "opts": [
+     "No",
+     "Yes",
+     "Sometimes",
+     "Always"
+    ],
+    "a": 0,
+    "why": "Fully separate."
+   },
+   {
+    "q": "The separate base's rate is:",
+    "opts": [
+     "Set for it and read",
+     "The general rate",
+     "Zero",
+     "The market rate"
+    ],
+    "a": 0,
+    "why": "Its own rate."
+   },
+   {
+    "q": "The separate base is deducted from the general base:",
+    "opts": [
+     "No",
+     "Yes",
+     "Half of it",
+     "Depending on profit"
+    ],
+    "a": 0,
+    "why": "No mixing."
+   },
+   {
+    "q": "The final liability:",
+    "opts": [
+     "Adds the two bases after computing each",
+     "Deducts one",
+     "Takes the larger",
+     "Is not computed"
+    ],
+    "a": 0,
+    "why": "Add after separating."
+   },
+   {
+    "q": "The return shows:",
+    "opts": [
+     "A separate base",
+     "One base",
+     "No base",
+     "Revenue only"
+    ],
+    "a": 0,
+    "why": "Separate presentation."
+   },
+   {
+    "q": "20,000,000 general and 2,000,000 separate, wrongly mixed, gives a general base of:",
+    "opts": [
+     "18,000,000",
+     "22,000,000",
+     "20,000,000",
+     "2,000,000"
+    ],
+    "a": 0,
+    "why": "A deduction with no basis."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الأول، البند ١١: «التحاسب الضريبي للأوعية المستقلة». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part one, item 11: the tax treatment of separate tax bases. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-55"
+}

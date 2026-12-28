@@ -1,0 +1,553 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخسارة الضريبية تُرحّل لتخصم من أرباح لاحقة، لكن هذا الحق مش مطلق: لما ملكية رأس المال تتغير تغيرًا جوهريًا، القانون يقيّد الترحيل حتى لا تُشترى شركة خاسرة من أجل خسائرها فقط. البند ده عن حدوده."
+    },
+    {
+     "type": "table",
+     "title": "ما يقرره القانون",
+     "head": [
+      "السؤال",
+      "المصدر"
+     ],
+     "rows": [
+      [
+       "هل يُسمح بالترحيل بعد التغيير؟",
+       "نص القانون"
+      ],
+      [
+       "نسبة التغيير التي تُفعّل القيد؟",
+       "نص القانون"
+      ],
+      [
+       "هل تُلغى الخسائر أم تُقيّد؟",
+       "نص القانون"
+      ],
+      [
+       "الإفصاح في الإقرار؟",
+       "نعم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الخسارة حق مرتبط بالشخص الاعتباري ونشاطه، لا سلعة تُنقل مع الأسهم. وأي إجابة تفترض أن الخسائر تنتقل بحرية تُعد خطأً."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A tax loss is carried forward against later profits, but that right is not absolute: where the ownership of the capital changes materially, the law restricts the carry-forward so that a loss-making company is not bought for its losses alone. This item is about those limits."
+    },
+    {
+     "type": "table",
+     "title": "What the law decides",
+     "head": [
+      "Question",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Is carry-forward allowed after the change?",
+       "The legal text"
+      ],
+      [
+       "What change triggers the restriction?",
+       "The legal text"
+      ],
+      [
+       "Are the losses cancelled or restricted?",
+       "The legal text"
+      ],
+      [
+       "Disclosure in the return?",
+       "Yes"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a loss is a right tied to the entity and its activity, not a commodity that travels with the shares. Any answer that assumes losses move freely is wrong."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الترحيل العادي يعمل بترتيب: تُخصم الخسارة من أرباح السنة التالية، وما تبقى يُرحّل، مع حدود زمنية يحددها القانون. وعند تغيير الملكية يُسأل أولًا: هل التغيير جوهري بالمعنى الذي يعنيه النص؟ ثم: ما أثر ذلك على الرصيد المرحّل؟"
+    },
+    {
+     "type": "table",
+     "title": "ترتيب الحساب",
+     "head": [
+      "الخطوة",
+      "ما يُفعل"
+     ],
+     "rows": [
+      [
+       "١",
+       "تحديد الخسارة المرحلة الافتتاحية"
+      ],
+      [
+       "٢",
+       "فحص تغيير الملكية"
+      ],
+      [
+       "٣",
+       "تطبيق قيد القانون إن انطبق"
+      ],
+      [
+       "٤",
+       "خصم المسموح من ربح السنة"
+      ],
+      [
+       "٥",
+       "ترحيل الباقي والإفصاح"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولاحظ الفرق بين خسارة محاسبية وخسارة ضريبية: الأولى نتيجة القوائم، والثانية تُحسب بعد التعديلات. الترحيل يتعلق بالضريبية، والخلط بينهما ينتج رقمًا خاطئًا من أول خطوة."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تغيير الملكية يلغي الخسائر تلقائيًا؟ ليس تلقائيًا — الأثر بحسب النص وبحسب نسبة التغيير وطبيعته، ولهذا يُقرأ النص قبل الحساب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Ordinary carry-forward works in order: the loss is set against the next year's profit, the remainder is carried forward, within the time limits the law sets. On a change of ownership the first question is whether the change is material in the sense the text means, and the second is what that does to the carried balance."
+    },
+    {
+     "type": "table",
+     "title": "The order of the calculation",
+     "head": [
+      "Step",
+      "What is done"
+     ],
+     "rows": [
+      [
+       "1",
+       "Establish the opening carried loss"
+      ],
+      [
+       "2",
+       "Test the change of ownership"
+      ],
+      [
+       "3",
+       "Apply the legal restriction where it bites"
+      ],
+      [
+       "4",
+       "Deduct what is allowed from the year's profit"
+      ],
+      [
+       "5",
+       "Carry the rest forward and disclose"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Note the difference between an accounting loss and a tax loss: the first comes from the statements, the second is computed after adjustments. Carry-forward concerns the tax loss, and mixing them produces a wrong number at the first step."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: does a change of ownership cancel the losses automatically? Not automatically - the effect depends on the text, the size of the change and its nature, which is why the text is read before the arithmetic."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: خسارة ضريبية مرحلة ٢٬٠٠٠٬٠٠٠، وربح السنة ٥٠٠٬٠٠٠، وتغيّرت الملكية تغيرًا يفرض قيدًا على الترحيل."
+    },
+    {
+     "type": "calc",
+     "title": "قبل التغيير (ترحيل عادي)",
+     "lines": [
+      [
+       "خسارة مرحلة",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ربح السنة",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "الوعاء",
+       "صفر"
+      ],
+      [
+       "الخسارة المرحلة بعد السنة",
+       "١٬٥٠٠٬٠٠٠"
+      ],
+      [
+       "الضريبة",
+       "صفر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "بعد التغيير (مع قيد القانون)",
+     "lines": [
+      [
+       "ربح السنة",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "الخسارة المتاحة بعد القيد",
+       "تُحدد بنص القانون"
+      ],
+      [
+       "الوعاء الخاضع",
+       "بحسب ما يسمح به النص"
+      ],
+      [
+       "الضريبة",
+       "الوعاء × السعر المقرر (يُقرأ)"
+      ],
+      [
+       "الإفصاح",
+       "بيان التغيير وأثره"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: نفس الخسارة ونفس الربح، لكن النتيجة الضريبية اختلفت لأن حق الترحيل تغيّر. المثال يوضح الميكانيكا، والمبلغ المسموح يبقى رهن نص القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a carried tax loss of 2,000,000, profit for the year of 500,000, and a change of ownership that restricts carry-forward."
+    },
+    {
+     "type": "calc",
+     "title": "Before the change (ordinary carry-forward)",
+     "lines": [
+      [
+       "Carried loss",
+       "2,000,000"
+      ],
+      [
+       "Profit for the year",
+       "500,000"
+      ],
+      [
+       "The tax base",
+       "Nil"
+      ],
+      [
+       "Loss carried after the year",
+       "1,500,000"
+      ],
+      [
+       "Tax",
+       "Nil"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "After the change (with the legal restriction)",
+     "lines": [
+      [
+       "Profit for the year",
+       "500,000"
+      ],
+      [
+       "Loss available after the restriction",
+       "Set by the legal text"
+      ],
+      [
+       "The taxable base",
+       "Per what the text allows"
+      ],
+      [
+       "Tax",
+       "Base x the applicable rate (read)"
+      ],
+      [
+       "Disclosure",
+       "State the change and its effect"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: same loss, same profit, a different tax result because the right to carry forward changed. The example shows the mechanics; the amount allowed stays a matter of the legal text."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "ترحيل الخسائر عند التغيير في ملكية رأس المال",
+  "sub": "حق الترحيل وحدوده، وترتيب الحساب",
+  "tree": [
+   {
+    "t": "الخسارة",
+    "kids": [
+     "محاسبية",
+     "ضريبية"
+    ]
+   },
+   {
+    "t": "التغيير",
+    "kids": [
+     "نسبة",
+     "طبيعة"
+    ]
+   },
+   {
+    "t": "الأثر",
+    "kids": [
+     "قيد",
+     "ترحيل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الخسارة المرحلة تُخصم من:",
+    "opts": [
+     "أرباح لاحقة",
+     "الإيراد فقط",
+     "رأس المال",
+     "الاحتياطي"
+    ],
+    "a": 0,
+    "why": "ترحيل للأمام."
+   },
+   {
+    "q": "٢٬٠٠٠٬٠٠٠ خسارة و٥٠٠٬٠٠٠ ربح تعني وعاءً:",
+    "opts": [
+     "صفرًا",
+     "٥٠٠٬٠٠٠",
+     "١٬٥٠٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "تخصم كاملة."
+   },
+   {
+    "q": "الخسارة المتبقية بعد السنة:",
+    "opts": [
+     "١٬٥٠٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٢٬٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢ − ٠٫٥."
+   },
+   {
+    "q": "تغيير الملكية أثره:",
+    "opts": [
+     "بحسب نص القانون",
+     "إلغاء تلقائي",
+     "لا أثر",
+     "زيادة الخسارة"
+    ],
+    "a": 0,
+    "why": "النص هو الحاكم."
+   },
+   {
+    "q": "الترحيل يتعلق بالخسارة:",
+    "opts": [
+     "الضريبية",
+     "المحاسبية فقط",
+     "الاثنتين معًا",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "الضريبية بعد التعديلات."
+   },
+   {
+    "q": "الخسارة سلعة تُنقل مع الأسهم:",
+    "opts": [
+     "لا",
+     "نعم",
+     "أحيانًا",
+     "دائمًا"
+    ],
+    "a": 0,
+    "why": "مرتبطة بالنشاط."
+   },
+   {
+    "q": "قبل الحساب يجب:",
+    "opts": [
+     "قراءة النص",
+     "تطبيق السعر",
+     "إعداد القوائم",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "النص يحدد القيد."
+   },
+   {
+    "q": "الإفصاح عن التغيير:",
+    "opts": [
+     "مطلوب",
+     "اختياري",
+     "ممنوع",
+     "لا معنى له"
+    ],
+    "a": 0,
+    "why": "قابلية التحقق."
+   }
+  ]
+ },
+ "en": {
+  "title": "Carrying losses forward when the ownership of capital changes",
+  "sub": "The right to carry forward, its limits, and the order of the calculation",
+  "tree": [
+   {
+    "t": "The loss",
+    "kids": [
+     "Accounting",
+     "Tax"
+    ]
+   },
+   {
+    "t": "The change",
+    "kids": [
+     "Size",
+     "Nature"
+    ]
+   },
+   {
+    "t": "Effect",
+    "kids": [
+     "Restriction",
+     "Carry-forward"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A carried loss is set against:",
+    "opts": [
+     "Later profits",
+     "Revenue only",
+     "Capital",
+     "Reserves"
+    ],
+    "a": 0,
+    "why": "Carried forward."
+   },
+   {
+    "q": "A loss of 2,000,000 against profit of 500,000 gives a base of:",
+    "opts": [
+     "Nil",
+     "500,000",
+     "1,500,000",
+     "2,000,000"
+    ],
+    "a": 0,
+    "why": "Fully absorbed."
+   },
+   {
+    "q": "The loss remaining after the year is:",
+    "opts": [
+     "1,500,000",
+     "2,000,000",
+     "500,000",
+     "2,500,000"
+    ],
+    "a": 0,
+    "why": "2 minus 0.5."
+   },
+   {
+    "q": "The effect of a change of ownership is:",
+    "opts": [
+     "Per the legal text",
+     "An automatic cancellation",
+     "No effect",
+     "An increase in the loss"
+    ],
+    "a": 0,
+    "why": "The text governs."
+   },
+   {
+    "q": "Carry-forward concerns the loss that is:",
+    "opts": [
+     "Tax",
+     "Accounting only",
+     "Both together",
+     "Neither"
+    ],
+    "a": 0,
+    "why": "The tax loss after adjustments."
+   },
+   {
+    "q": "A loss is a commodity that travels with the shares:",
+    "opts": [
+     "No",
+     "Yes",
+     "Sometimes",
+     "Always"
+    ],
+    "a": 0,
+    "why": "It is tied to the activity."
+   },
+   {
+    "q": "Before the arithmetic you must:",
+    "opts": [
+     "Read the legal text",
+     "Apply the rate",
+     "Prepare the statements",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "The text sets the restriction."
+   },
+   {
+    "q": "Disclosing the change is:",
+    "opts": [
+     "Required",
+     "Optional",
+     "Prohibited",
+     "Pointless"
+    ],
+    "a": 0,
+    "why": "Verifiability."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الأول، البند ٦: «أحكام ترحيل الخسائر في حالة التغيير في ملكية رأس المال». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part one, item 6: carrying losses forward where the ownership of capital changes. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-54"
+}

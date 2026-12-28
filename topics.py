@@ -127,7 +127,10 @@ PARTS = [
      ('es2-47','الضريبة المستقطعة من المنبع','Withholding tax'),
      ('es2-48','الضريبة المؤجلة: القياس والمراجعة والإفصاح','Deferred tax: measurement, audit and disclosure'),
      ('es2-49','الضريبة على القيمة المضافة: النطاق والخصم وحالات التطبيق','Value added tax: scope, credit and application cases'),
-     ('es2-50','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities')
+     ('es2-50','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities'),
+     ('es2-53','إعادة التقييم عند تغيير الشكل القانوني','Revaluation on a change of legal form'),
+     ('es2-54','ترحيل الخسائر عند التغيير في ملكية رأس المال','Carrying losses forward when ownership of capital changes'),
+     ('es2-55','التحاسب الضريبي للأوعية المستقلة','The tax treatment of separate tax bases')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),
