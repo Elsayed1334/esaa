@@ -30,7 +30,8 @@ PARTS = [
      ('es1-42','المراجعة: أدلة المراجعة','Auditing: audit evidence'),
      ('es1-43','المراجعة: فهم المنشأة وتقييم المخاطر','Auditing: understanding the entity and assessing risk'),
      ('es1-44','المراجعة: إجراءات مواجهة المخاطر المقدرة','Auditing: responses to assessed risks'),
-     ('es1-45','المراجعة: الاستنتاجات وتقرير المراجع','Auditing: conclusions and the auditor report')
+     ('es1-45','المراجعة: الاستنتاجات وتقرير المراجع','Auditing: conclusions and the auditor report'),
+     ('es1-46','المراجعة: المخصص المحدود ومراجعة المعلومات المرحلية','Auditing: the limited scope review engagement')
    ]},
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
      ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions'),
