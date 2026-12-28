@@ -108,7 +108,7 @@ dump('es1-44',{"crumb_ar":CR,"crumb_en":CE,"chips":CH,"sections":S,
  {"q":"الاعتماد على رقابة في فترة لاحقة يستلزم:","opts":["فحصها في تلك الفترة","الاعتماد على الفحص القديم","إقرار الإدارة","لا شيء"],"a":0,"why":"الاعتماد يتجدد."},
  {"q":"زيادة عدد العينات وحدها استجابة:","opts":["غير كافية لخطر نوعي","دائمًا كافية","بديل عن تغيير الطبيعة","ممنوعة"],"a":0,"why":"المدى بُعد واحد."},
  {"q":"الإجراء الموضوعي يثبت:","opts":["أن الرصيد صحيح","أن الرقابة تعمل","أن الإدارة كفؤة","أن النظام آمن"],"a":0,"why":"مباشر على البند."},
- {"q":"استجابة مخاطر تقنية قبل الاعتماد على تقرير نظام:","opts":["فحص إعدادات الوصول وسجل التغيير","سؤال الإدارة","قراءة العقد","لا استجابة"],"a":0,"why":"فحص الرقابة العامة."}],
+ {"q":"استجابة مخاطر تقنية قبل الاعتماد على تقرير نظام:","opts":["فحص إعدادات الوصول وسجل التغيير","سؤال الإدارة","قراءة العقد","لا استجابة"],"a":0,"why":"فحص الرقابة العامة."}]},
  "en":{"title":"Responses to assessed risks","sub":"The two levels of response, and choosing between tests of controls and substantive procedures","tree":[{"t":"Levels","kids":["Statements","Assertion"]},{"t":"Dimensions","kids":["Nature","Timing","Extent"]},{"t":"Routes","kids":["Test of controls","Substantive","Unpredictability"]}],"mcq":[
  {"q":"Responses to risk operate at:","opts":["The financial statement level and the assertion level","One level only","The fee level","The client level only"],"a":0,"why":"Two levels."},
  {"q":"A response has three dimensions:","opts":["Nature, timing and extent","Price, time and team","Sample, size and language","Client, year and report"],"a":0,"why":"The familiar dimensions."},

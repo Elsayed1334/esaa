@@ -28,7 +28,8 @@ PARTS = [
      ('es1-14','المراجعة: واجبات المراجع ومسؤولياته والآداب المهنية','Auditing: auditor duties, liability and professional ethics'),
      ('es1-41','المراجعة: أهداف ومسؤوليات مراجعة القوائم المالية','Auditing: objectives and responsibilities of the audit'),
      ('es1-42','المراجعة: أدلة المراجعة','Auditing: audit evidence'),
-     ('es1-43','المراجعة: فهم المنشأة وتقييم المخاطر','Auditing: understanding the entity and assessing risk')
+     ('es1-43','المراجعة: فهم المنشأة وتقييم المخاطر','Auditing: understanding the entity and assessing risk'),
+     ('es1-44','المراجعة: إجراءات مواجهة المخاطر المقدرة','Auditing: responses to assessed risks')
    ]},
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
      ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions'),
