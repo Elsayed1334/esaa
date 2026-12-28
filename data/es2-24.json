@@ -16,10 +16,6 @@
    "Small and medium entities"
   ],
   [
-   "أثر تغيير التشريعات المحاسبية",
-   "The effect of changing accounting legislation"
-  ],
-  [
    "المعادلات والقوانين",
    "Rules"
   ],
@@ -252,112 +248,6 @@
    ]
   },
   {
-   "h_ar": "أثر تغيير التشريعات المحاسبية",
-   "h_en": "The effect of changing accounting legislation",
-   "ar": [
-    {
-     "type": "p",
-     "t": "تطبيق معيار جديد ليس تعديلًا فنيًا فقط: يغيّر الأرقام، ويغيّر الهيكل التنظيمي وإجراءات العمل، ويحتاج خطط تحول واختبار أنظمة وتدريبًا، ويؤثر على المؤشرات والتعهدات التعاقدية."
-    },
-    {
-     "type": "table",
-     "title": "الأثر",
-     "head": "",
-     "rows": [
-      [
-       "المستوى",
-       "الأثر",
-       "ملاحظة"
-      ],
-      [
-       "الأرقام",
-       "قياس واعتراف جديد",
-       "مقارنات معادة"
-      ],
-      [
-       "الأنظمة",
-       "تعديل برامج",
-       "اختبار"
-      ],
-      [
-       "الهيكل",
-       "أدوار ومسؤوليات",
-       "تدريب"
-      ],
-      [
-       "التعهدات",
-       "Covenants",
-       "قد تُخترق"
-      ],
-      [
-       "الإفصاح",
-       "سياسات وانتقال",
-       "شفافية"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "والتغيرات المقترحة تُناقش بأثرها على الأداء والميزانية قبل الإلزام: من يتحمل التكلفة، ومن يحصل على المنفعة، وهل التوقيت مناسب."
-    },
-    {
-     "type": "note",
-     "t": "أي إجابة عن «أثر معيار جديد» تُقبل إذا ذكرت الأثر على الأرقام وعلى النظم والهيكل معًا."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Applying a new standard changes numbers, systems, structure and work procedures, and affects ratios and contractual covenants."
-    },
-    {
-     "type": "table",
-     "title": "Effect",
-     "head": "",
-     "rows": [
-      [
-       "Level",
-       "Effect",
-       "Note"
-      ],
-      [
-       "Numbers",
-       "New recognition and measurement",
-       "Restated comparatives"
-      ],
-      [
-       "Systems",
-       "Software changes",
-       "Testing"
-      ],
-      [
-       "Structure",
-       "Roles and duties",
-       "Training"
-      ],
-      [
-       "Covenants",
-       "Ratios",
-       "May be breached"
-      ],
-      [
-       "Disclosure",
-       "Policies and transition",
-       "Transparency"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "Proposed changes are debated for their effect on performance and the balance sheet before they become mandatory."
-    },
-    {
-     "type": "note",
-     "t": "Cover numbers, systems and structure."
-    }
-   ]
-  },
-  {
    "h_ar": "المعادلات والقوانين",
    "h_en": "Rules",
    "ar": [
@@ -435,8 +325,8 @@
   }
  ],
  "ar": {
-  "title": "المنشآت المتخصصة والصغيرة وأثر تغيير التشريعات المحاسبية",
-  "sub": "المستوى النهائي · مادة المحاسبة المالية — البندان الرابع والخامس: المنشآت المتخصصة وغير الهادفة للربح وأساليب تقييم أدائها ومتطلبات تقاريرها، ومتطلبات التقارير للمنشآت صغيرة ومتوسطة الحجم واعتبارات تطوير معاييرها، وأثر تغيير التشريعات المحاسبية على التقارير المالية والهيكل التنظيمي والتغيرات المقترحة.",
+  "title": "المنشآت المتخصصة وغير الهادفة للربح والمنشآت الصغيرة والمتوسطة",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الرابع: المنشآت المتخصصة وغير الهادفة للربح (تقييم الأداء ومتطلبات التقارير)، والمنشآت الصغيرة والمتوسطة (متطلبات التقارير واعتبارات تطوير معاييرها).",
   "tree": [
    {
     "t": "متخصصة",
@@ -556,8 +446,8 @@
   ]
  },
  "en": {
-  "title": "Specialised and small entities and the effect of changing accounting legislation",
-  "sub": "Final level, financial accounting - items four and five: specialised and not-for-profit entities, their performance measures and reporting requirements; reporting requirements for small and medium entities and the considerations in developing their standards; and the effect of changing accounting legislation on reporting, structure and proposed changes.",
+  "title": "Specialised and not-for-profit entities, and small and medium-sized entities",
+  "sub": "Final level · Financial accounting - item 4: specialised and not-for-profit entities (performance assessment and reporting requirements), and small and medium-sized entities (reporting requirements and the considerations in developing their standards).",
   "tree": [
    {
     "t": "Specialised",
@@ -676,6 +566,6 @@
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البندان ٤ و٥ (المنشآت المتخصصة وغير الهادفة للربح: الأساليب المختلفة لتقييم الأداء ومتطلبات التقارير وتطبيق المنهج العام؛ متطلبات التقارير المالية للمنشآت صغيرة ومتوسطة الحجم والاعتبارات العامة في تطوير معاييرها وحلول مشكلة الفروق؛ أثر تغيير التشريعات المحاسبية على التقارير المالية والهيكل التنظيمي والتغيرات المقترحة). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, financial accounting: items 4 and 5 (specialised and not-for-profit entities: performance measures, reporting requirements and applying the general framework; reporting for small and medium entities, the considerations in developing their standards and solutions to the gap; the effect of changing accounting legislation on reporting, structure and proposed changes). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية، البند ٤: «المنشآت المتخصصة وغير الهادفة للربح والمنشآت الصغيرة والمتوسطة». الشرح والأمثلة والأسئلة من تأليفنا. نصوص المعايير تُقرأ من مصادرها الرسمية: https://www.ifrs.org/ — والبند الخامس (أثر تغيير التشريعات المحاسبية) له صفحة مستقلة: es2-51.html",
+ "source_en": "Official ESAA syllabus, final level, financial accounting, item 4: \"specialised and not-for-profit entities, and small and medium-sized entities\". Explanations, examples and questions are ours. Standard texts are read from their official sources: https://www.ifrs.org/ - item 5 (the effect of a change in accounting rules) has its own page: es2-51.html"
 }

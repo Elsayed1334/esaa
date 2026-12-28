@@ -16,10 +16,6 @@
    "Analysis and interpretation"
   ],
   [
-   "حدود المعلومات والتطورات الجارية",
-   "Information limits and current developments"
-  ],
-  [
    "المعادلات والقوانين",
    "Formulas"
   ],
@@ -272,8 +268,8 @@
    ]
   },
   {
-   "h_ar": "حدود المعلومات والتطورات الجارية",
-   "h_en": "Information limits and current developments",
+   "h_ar": "حدود المعلومات المالية",
+   "h_en": "The limits of financial information",
    "ar": [
     {
      "type": "p",
@@ -315,14 +311,6 @@
        "معلومات إضافية"
       ]
      ]
-    },
-    {
-     "type": "p",
-     "t": "والتطورات الجارية: تقارير البيئة والمسؤولية الاجتماعية، والتقارب بين المعايير المحلية والدولية، ومقارنة متطلبات المعايير المحلية، والمشاكل الجارية في التقارير المالية."
-    },
-    {
-     "type": "note",
-     "t": "التقارب يعني تقليل الفروق لا إلغاء الخصوصية المحلية: المقارنة تحتاج فهم الفروق لا تجاهلها."
     }
    ],
    "en": [
@@ -366,14 +354,6 @@
        "Extra information"
       ]
      ]
-    },
-    {
-     "type": "p",
-     "t": "Current developments: environmental and social reporting, convergence with international standards, comparison of local requirements, and current reporting problems."
-    },
-    {
-     "type": "note",
-     "t": "Convergence narrows differences, it does not remove local character."
     }
    ]
   },
@@ -455,8 +435,8 @@
   }
  ],
  "ar": {
-  "title": "تقييم المركز المالي والأداء والتطورات الجارية",
-  "sub": "المستوى النهائي · مادة المحاسبة المالية — البندان السادس والسابع: تصميم سياسات محاسبية ملائمة، وتحليل وتفسير المعلومات المالية وقياس الأداء واستنباط النتائج مع مراعاة محدودية المعلومات؛ وتقارير البيئة والتقارير الاجتماعية، والاقتراب بين المعايير المحلية والدولية ومقارنة المتطلبات المحلية ومشاكل التقارير المالية الجارية.",
+  "title": "تقييم المركز المالي والأداء المالي",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند السادس: تصميم سياسات محاسبية ملائمة، وتحليل وتفسير المعلومات المالية وقياس الأداء واستنباط النتائج مع مراعاة محدودية المعلومات.",
   "tree": [
    {
     "t": "سياسات",
@@ -585,8 +565,8 @@
   ]
  },
  "en": {
-  "title": "Assessing financial position and performance, and current developments",
-  "sub": "Final level, financial accounting - items six and seven: designing suitable accounting policies, analysing and interpreting financial information and measuring performance within information limits; and environmental and social reporting, convergence with international standards, comparison of local requirements and current reporting problems.",
+  "title": "Assessing financial position and financial performance",
+  "sub": "Final level · Financial accounting - item 6: designing suitable accounting policies, and analysing and interpreting financial information, measuring performance and drawing conclusions while allowing for the limits of that information.",
   "tree": [
    {
     "t": "Policies",
@@ -714,6 +694,6 @@
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البندان ٦ و٧ (تصميم سياسات محاسبية ملائمة لتحقيق متطلبات التقارير؛ تحليل وتفسير المعلومات المالية وقياس الأداء واستنباط النتائج مع الأخذ في الاعتبار محدودية المعلومات؛ التطورات الجارية: تقارير البيئة والتقارير الاجتماعية، الاقتراب بين المعايير المحلية والدولية، مقارنة متطلبات المعايير المحلية، مشاكل التقارير المالية الجارية). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأرقام من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, financial accounting: items 6 and 7 (designing suitable accounting policies; analysing and interpreting financial information, measuring performance and drawing conclusions within information limits; current developments: environmental and social reporting, convergence with international standards, comparison of local requirements and current reporting problems). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and figures are our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية، البند ٦: «تقييم المركز المالي والأداء المالي». الشرح والأمثلة والأسئلة من تأليفنا. نصوص المعايير تُقرأ من مصادرها الرسمية: https://www.ifrs.org/ — والبند السابع (التطورات الجارية) له صفحة مستقلة: es2-52.html",
+ "source_en": "Official ESAA syllabus, final level, financial accounting, item 6: \"assessing financial position and financial performance\". Explanations, examples and questions are ours. Standard texts are read from their official sources: https://www.ifrs.org/ - item 7 (current developments) has its own page: es2-52.html"
 }
