@@ -1,31 +1,22 @@
 {
- "slug": "es2-15",
- "crumb_ar": "المستوى النهائي · الضرائب",
- "crumb_en": "Final level · Taxation",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
  "chips": [
   [
    "الفكرة ببساطة",
    "The idea"
   ],
   [
-   "المبالغ الخاضعة والخاضعون",
-   "Covered payments and persons"
+   "الإجراءات",
+   "Procedures"
   ],
   [
-   "ما لا يعد مقابل خدمات",
-   "What is not service consideration"
+   "مثال رقمي",
+   "Worked example"
   ],
   [
-   "مصروفات الفرع وعوائد الأذون",
-   "Branch expenses and bill yields"
-  ],
-  [
-   "المعادلات والقوانين",
-   "Rules"
-  ],
-  [
-   "أسئلة",
-   "Questions"
+   "نقاط للحفظ",
+   "Memory points"
   ]
  ],
  "sections": [
@@ -35,657 +26,758 @@
    "ar": [
     {
      "type": "p",
-     "t": "الضريبة المستقطعة من المنبع ليست ضريبة إضافية، بل طريقة تحصيل مقدمة: يُلزم القانون من يدفع مبلغًا لغير مقيم (أو في حالات محددة) بأن يقتطع جزءًا ويسدده للمصلحة."
+     "t": "المعلومات المالية المستقبلية أرقام عن فترة لم تحدث، تُبنى على افتراضات. ومهمة المراجع ليست أن يقول إن الأرقام ستتحقق — وهذا مستحيل — بل أن يقول إنها جُمعت على أساس الافتراضات المعلنة، وإن الافتراضات معقولة في سياقها، وإن العرض متسق مع القوائم التاريخية."
     },
     {
      "type": "p",
-     "t": "وخصيصتها أن الالتزام يقع على «المدفوع له» ضريبيًا وعلى «الدافع» إجراءً: فالدافع مسؤول عن الاستقطاع والتوريد في المواعيد."
+     "t": "ولهذا يكون التقرير بحدود صريحة: لا رأي على قابلية التحقق. ومن يقرأ تقريرًا يفهم منه ضمانًا للنتيجة يكون قد أساء القراءة، والمراجع مسؤول عن أن يكون التقرير واضحًا في هذا الحد."
+    },
+    {
+     "type": "table",
+     "title": "نوعان من المعلومات",
+     "head": [
+      "النوع",
+      "الأساس"
+     ],
+     "rows": [
+      [
+       "توقع (forecast)",
+       "افتراضات تعكس ما تتوقعه الإدارة فعلًا"
+      ],
+      [
+       "تصور (projection)",
+       "افتراضات افتراضية «ماذا لو» لا بالضرورة الواقع المتوقع"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "سؤالان في كل حالة: هل المبلغ من النوع الخاضع؟ ومن المكلف بالاستقطاع؟"
+     "t": "قاعدة: الافتراضات تُصنَّف إلى افتراضات عامة وافتراضات خاصة بالمنشأة. المراجع يقيّم المعقولية في إطارها، ولا يقيّم حسن النية وحده."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "Withholding is not an extra tax but a collection method: the payer must deduct part of a payment to a non-resident and remit it."
+     "t": "Prospective financial information is a set of numbers for a period that has not happened, built on assumptions. The auditor's task is not to say the numbers will be achieved, which is impossible, but that they were compiled on the disclosed assumptions, that the assumptions are reasonable in their context, and that the presentation is consistent with the historical statements."
     },
     {
      "type": "p",
-     "t": "The liability is the recipient, the duty to withhold sits with the payer."
+     "t": "The report is therefore explicitly bounded: no opinion on achievability. A reader who takes the report as a guarantee of the outcome has misread it, and the auditor is responsible for making that limit clear."
+    },
+    {
+     "type": "table",
+     "title": "Two kinds",
+     "head": [
+      "Type",
+      "The basis"
+     ],
+     "rows": [
+      [
+       "A forecast",
+       "assumptions reflecting what management actually expects"
+      ],
+      [
+       "A projection",
+       "hypothetical what-if assumptions, not necessarily the expected outcome"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "Is the payment of a covered type, and who must withhold?"
+     "t": "The rule: assumptions are classified as general and entity-specific. The auditor judges reasonableness within that frame, not good faith alone."
     }
    ]
   },
   {
-   "h_ar": "المبالغ الخاضعة والخاضعون",
-   "h_en": "Covered payments and persons",
-   "ar": [
-    {
-     "type": "p",
-     "t": "يخضع للاستقطاع ما يسدده المقيم لغير المقيم مقابل خدمات أو نشاط داخل مصر، بسعر يحدده النص، مع حالات إعفاء وتفسير لما يُعد «مقابل خدمات»."
-    },
-    {
-     "type": "table",
-     "title": "ما يُفحص",
-     "head": "",
-     "rows": [
-      [
-       "العنصر",
-       "السؤال",
-       "ملاحظة"
-      ],
-      [
-       "صفة الطرف",
-       "مقيم أم غير مقيم؟",
-       "أساس الخضوع"
-      ],
-      [
-       "مصدر المبلغ",
-       "داخل مصر؟",
-       "مكان النشاط"
-      ],
-      [
-       "نوع المبلغ",
-       "مقابل خدمة؟",
-       "تفسير النص"
-      ],
-      [
-       "الإعفاء",
-       "هل ينطبق؟",
-       "بشرطه"
-      ],
-      [
-       "السعر",
-       "من النص",
-       "لا من الذاكرة"
-      ],
-      [
-       "الموعد",
-       "توريد الاستقطاع",
-       "من اللائحة"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "الخلط الشائع: مبلغ مسدد مقابل سلعة ليس كمسدد مقابل خدمة. التفسير هو الذي يحسم."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Withholding covers payments by a resident to a non-resident for services or activity in Egypt, at the rate in the text, with exemptions and an interpretation of what counts as service consideration."
-    },
-    {
-     "type": "table",
-     "title": "Checks",
-     "head": "",
-     "rows": [
-      [
-       "Element",
-       "Question",
-       "Note"
-      ],
-      [
-       "Party",
-       "Resident or non-resident",
-       "Basis of charge"
-      ],
-      [
-       "Source",
-       "In Egypt",
-       "Place of activity"
-      ],
-      [
-       "Type",
-       "Service consideration",
-       "Text interpretation"
-      ],
-      [
-       "Exemption",
-       "Applies?",
-       "With its condition"
-      ],
-      [
-       "Rate",
-       "From the text",
-       "Not from memory"
-      ],
-      [
-       "Due date",
-       "Remittance",
-       "From the regulations"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "A payment for goods differs from a payment for services."
-    }
-   ]
-  },
-  {
-   "h_ar": "ما لا يعد مقابل خدمات",
-   "h_en": "What is not service consideration",
-   "ar": [
-    {
-     "type": "p",
-     "t": "القانون يحدد أنواعًا لا تُعد من مقابل الخدمات فلا يقع عليها الاستقطاع بهذا الوصف. والمنهج يذكر أنها عشرة أنواع، وتُقرأ من النص لا من الذاكرة."
-    },
-    {
-     "type": "table",
-     "title": "التمييز",
-     "head": "",
-     "rows": [
-      [
-       "الحالة",
-       "الوصف",
-       "الأثر"
-      ],
-      [
-       "توريد سلع",
-       "ثمن بضاعة",
-       "ليس خدمة"
-      ],
-      [
-       "دفعات رأسمالية",
-       "شراء أصل",
-       "ليس خدمة"
-      ],
-      [
-       "مبالغ محددة بنص",
-       "استثناء صريح",
-       "لا استقطاع"
-      ],
-      [
-       "خدمة فعلية",
-       "مقابل خدمة",
-       "يقع الاستقطاع"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "والقاعدة العملية: ابحث عن النص الذي يستثني، لا عن النص الذي يفرض فقط. فالإعفاء والاستثناء جزء من القاعدة."
-    },
-    {
-     "type": "note",
-     "t": "لا تُعدّد الأنواع العشرة من ذاكرتك: تُقرأ من النص الساري."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The law lists types that are not service consideration and so fall outside withholding on that basis; the syllabus says ten types, to be read from the text."
-    },
-    {
-     "type": "table",
-     "title": "Distinction",
-     "head": "",
-     "rows": [
-      [
-       "Case",
-       "Description",
-       "Effect"
-      ],
-      [
-       "Supply of goods",
-       "Goods price",
-       "Not a service"
-      ],
-      [
-       "Capital payments",
-       "Asset purchase",
-       "Not a service"
-      ],
-      [
-       "Statutory exclusions",
-       "An explicit carve-out",
-       "No withholding"
-      ],
-      [
-       "Actual service",
-       "Service consideration",
-       "Withholding applies"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "Look for the carve-out, not only the charge."
-    }
-   ]
-  },
-  {
-   "h_ar": "مصروفات الفرع وعوائد الأذون",
-   "h_en": "Branch expenses and bill yields",
-   "ar": [
-    {
-     "type": "p",
-     "t": "اعتماد مصروفات تصيب الفرع أو الشركة التابعة في مصروفات المركز الرئيسي له شروط: إثبات الصلة بالنشاط، وعدم تجاوز الحدود، وتوافر المستندات، والالتزام بقواعد التسعير بين الأطراف المرتبطة."
-    },
-    {
-     "type": "table",
-     "title": "الشروط",
-     "head": "",
-     "rows": [
-      [
-       "الشرط",
-       "المضمون",
-       "ملاحظة"
-      ],
-      [
-       "الصلة بالنشاط",
-       "مصروف يخدم الفرع",
-       "إثبات"
-      ],
-      [
-       "الحد",
-       "بما لا يخالف النص",
-       "قواعد التسعير"
-      ],
-      [
-       "المستندات",
-       "فواتير وعقود",
-       "إثبات"
-      ],
-      [
-       "الإفصاح",
-       "في الإقرار",
-       "شفافية"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "وعوائد أذون وسندات الخزانة تُحاسب في وعاء مستقل وفق القانون ١٨ لسنة ٢٠١٩، ولها معاملة في الاستقطاع عند الدفع لغير المقيم."
-    },
-    {
-     "type": "note",
-     "t": "مصروف المركز الرئيسي لا يُعتمد تلقائيًا: يحتاج إثبات صلة وحدودًا ومستندات."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Charging head office expenses to a branch or subsidiary is conditional on a link to the activity, limits, documentation and transfer pricing rules."
-    },
-    {
-     "type": "table",
-     "title": "Conditions",
-     "head": "",
-     "rows": [
-      [
-       "Condition",
-       "Content",
-       "Note"
-      ],
-      [
-       "Activity link",
-       "Serves the branch",
-       "Evidence"
-      ],
-      [
-       "Limit",
-       "Within the text",
-       "Pricing rules"
-      ],
-      [
-       "Documents",
-       "Invoices and contracts",
-       "Proof"
-      ],
-      [
-       "Disclosure",
-       "In the return",
-       "Transparency"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "Treasury bill and bond yields are computed on a separate base under law 18 of 2019."
-    },
-    {
-     "type": "note",
-     "t": "Head office costs need a link, limits and documents."
-    }
-   ]
-  },
-  {
-   "h_ar": "المعادلات والقوانين",
-   "h_en": "Rules",
+   "h_ar": "إجراءات المراجع",
+   "h_en": "The auditor's procedures",
    "ar": [
     {
      "type": "calc",
-     "title": "قواعد",
+     "title": "التسلسل",
      "lines": [
       [
-       "الاستقطاع تحصيل لا ضريبة إضافية",
-       "طبيعة"
+       "١. الغرض والاستخدام المقصود",
+       "تحدد مستوى الفحص"
       ],
       [
-       "الدافع مسؤول عن الاستقطاع والتوريد",
-       "مسؤولية"
+       "٢. فحص التجميع",
+       "الحساب واتساق البنود"
       ],
       [
-       "مقابل خدمة ≠ ثمن سلعة",
-       "تمييز"
+       "٣. تقييم الافتراضات",
+       "مقارنة بالأداء التاريخي والسوق"
       ],
       [
-       "الاستثناءات تُقرأ من النص",
-       "تفسير"
+       "٤. الاتساق مع القوائم التاريخية",
+       "نقطة البداية والتصنيف"
       ],
       [
-       "مصروفات المركز: صلة + حدود + مستندات",
-       "اعتماد"
+       "٥. العرض والإفصاح",
+       "تصنيف الافتراضات وتاريخ الإعداد"
       ],
       [
-       "عوائد الأذون والسندات وعاء مستقل (١٨/٢٠١٩)",
-       "وعاء"
+       "٦. التقرير",
+       "رأي سلبي أو إيجابي بحسب نوع المهمة"
       ]
      ]
     },
     {
+     "type": "table",
+     "title": "ما لا يفعله المراجع",
+     "head": [
+      "الحد",
+      "السبب"
+     ],
+     "rows": [
+      [
+       "لا يضمن تحقق الأرقام",
+       "المستقبل غير قابل للضمان"
+      ],
+      [
+       "لا يعبّر عن رأي في جدوى المشروع",
+       "خارج نطاق المهمة"
+      ],
+      [
+       "لا يقبل افتراضًا لمجرد أن الإدارة تؤمن به",
+       "المعقولية تحتاج دليلًا"
+      ],
+      [
+       "لا يخفي افتراضًا جوهريًا",
+       "الإفصاح شرط"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفرق مهم بين مهمة الفحص ومهمة الإجراءات المتفق عليها: الفحص يعطي رأيًا عن التجميع والمعقولية، والإجراءات المتفق عليها تعطي تقريرًا بالنتائج الواقعية بلا رأي. والخلط بينهما في التقرير يضلل القارئ."
+    },
+    {
      "type": "note",
-     "t": "ست قواعد. الأكثر سؤالًا: من يتحمل الالتزام، والتمييز بين السلعة والخدمة."
+     "t": "قاعدة: إن كانت الافتراضات غير معقولة أو التجميع غير متسق، فالنتيجة رأي سلبي أو تحفظ بحسب الجسامة، لا تقرير بلا رأي مع ملاحظة."
     }
    ],
    "en": [
     {
      "type": "calc",
-     "title": "Rules",
+     "title": "The sequence",
      "lines": [
       [
-       "Withholding is collection, not an extra tax",
-       "Nature"
+       "1. Purpose and intended use",
+       "they set the level of work"
       ],
       [
-       "The payer owes the deduction and remittance",
-       "Duty"
+       "2. Test the compilation",
+       "the arithmetic and the consistency of items"
       ],
       [
-       "Service consideration is not a goods price",
-       "Distinction"
+       "3. Evaluate the assumptions",
+       "against historical performance and the market"
       ],
       [
-       "Exclusions come from the text",
-       "Interpretation"
+       "4. Consistency with historical statements",
+       "the starting point and classification"
       ],
       [
-       "Head office costs: link, limits, documents",
-       "Acceptance"
+       "5. Presentation and disclosure",
+       "assumption classification and date of preparation"
       ],
       [
-       "Bill and bond yields: a separate base (18 of 2019)",
-       "Base"
+       "6. The report",
+       "an adverse or a positive conclusion depending on the engagement"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "What the auditor does not do",
+     "head": [
+      "The limit",
+      "The reason"
+     ],
+     "rows": [
+      [
+       "Guarantee the figures",
+       "the future cannot be guaranteed"
+      ],
+      [
+       "Express a view on the project's viability",
+       "outside the engagement"
+      ],
+      [
+       "Accept an assumption because management believes it",
+       "reasonableness needs evidence"
+      ],
+      [
+       "Conceal a significant assumption",
+       "disclosure is a condition"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "An important difference separates an examination from an agreed-upon procedures engagement: the examination gives an opinion on compilation and reasonableness, and agreed-upon procedures give a report of factual findings with no opinion. Mixing them in a report misleads the reader."
+    },
+    {
+     "type": "note",
+     "t": "The rule: where assumptions are unreasonable or the compilation inconsistent, the result is an adverse opinion or a qualification by severity, not a no-opinion report with a note."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة تعرض توقعات سنة قادمة: مبيعات ١٢٠ مليونًا بنمو ٢٠٪، وهامش إجمالي ٣٠٪، ومصاريف ثابتة ٢٤ مليونًا. والمبيعات التاريخية نمت ٦٪ سنويًا، والهامش ٢٦٪."
+    },
+    {
+     "type": "calc",
+     "title": "بناء التوقع",
+     "lines": [
+      [
+       "الهامش الإجمالي = ١٢٠ × ٣٠٪",
+       "٣٦ مليونًا"
+      ],
+      [
+       "الربح التشغيلي = ٣٦ − ٢٤",
+       "١٢ مليونًا"
+      ],
+      [
+       "لو تحقق النمو التاريخي ٦٪ بدل ٢٠٪",
+       "مبيعات ١٠٦ ملايين"
+      ],
+      [
+       "وبهامش ٢٦٪ ومصاريف ٢٤",
+       "٥٫٥ مليون ربح تشغيلي"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "أثر الافتراض",
+     "lines": [
+      [
+       "الفرق في الربح التشغيلي = ١٢ − ٥٫٥",
+       "٦٫٥ مليون"
+      ],
+      [
+       "نسبة الفرق إلى الربح المتوقع",
+       "٥٤٪"
+      ],
+      [
+       "هل يوجد دليل على نمو ٢٠٪؟",
+       "عقود أو سوق جديد موثق"
+      ],
+      [
+       "بلا دليل",
+       "افتراض غير مدعوم ← تحفظ أو رأي سلبي"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "Six rules."
+     "t": "القراءة: التوقع ليس خطأً حسابيًا، بل افتراضه الرئيسي يخالف التاريخ بلا دليل. والفرق ٥٤٪ في الربح يعني أن الافتراض جوهري، فيصبح الحكم على معقوليته هو جوهر المهمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company presents next-year projections: sales of 120 million at 20% growth, a 30% gross margin and fixed costs of 24 million. Historical sales grew 6% a year at a 26% margin."
+    },
+    {
+     "type": "calc",
+     "title": "Building the projection",
+     "lines": [
+      [
+       "Gross profit, 120 x 30%",
+       "36 million"
+      ],
+      [
+       "Operating profit, 36 - 24",
+       "12 million"
+      ],
+      [
+       "At the historical 6% growth instead of 20%",
+       "sales of 106 million"
+      ],
+      [
+       "With a 26% margin and costs of 24",
+       "operating profit of 5.5 million"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect of the assumption",
+     "lines": [
+      [
+       "The gap in operating profit, 12 - 5.5",
+       "6.5 million"
+      ],
+      [
+       "The gap as a share of projected profit",
+       "54%"
+      ],
+      [
+       "Is there evidence for 20% growth?",
+       "contracts or a documented new market"
+      ],
+      [
+       "With no evidence",
+       "an unsupported assumption, so a qualification or adverse opinion"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the projection is not an arithmetic error, but its key assumption contradicts history without evidence. A 54% gap in profit makes the assumption material, so judging its reasonableness is the heart of the engagement."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "المعلومات المستقبلية تُقيَّم على افتراضاتها لا على تحققها.",
+      "لا رأي على قابلية التحقق.",
+      "توقع = ما تتوقعه الإدارة، تصور = ماذا لو.",
+      "الافتراضات عامة وخاصة بالمنشأة.",
+      "الاتساق مع القوائم التاريخية شرط.",
+      "التجميع يُفحص حسابيًا.",
+      "الافتراض الجوهري بلا دليل ينتج تحفظًا أو رأيًا سلبيًا.",
+      "الإجراءات المتفق عليها لا تعطي رأيًا.",
+      "تصنيف الافتراضات وتاريخ الإعداد إفصاح إلزامي.",
+      "الغرض والاستخدام المقصود يحددان مستوى الفحص."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "المبيعات المتوقعة",
+       "١٢٠"
+      ],
+      [
+       "الهامش",
+       "٣٠٪"
+      ],
+      [
+       "الربح التشغيلي",
+       "١٢"
+      ],
+      [
+       "بالنمو التاريخي",
+       "١٠٦"
+      ],
+      [
+       "الربح بالافتراض التاريخي",
+       "٥٫٥"
+      ],
+      [
+       "الفرق",
+       "٥٤٪"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Prospective information is judged on its assumptions, not on achievement.",
+      "No opinion on achievability.",
+      "A forecast is what management expects, a projection is a what-if.",
+      "Assumptions are general and entity-specific.",
+      "Consistency with the historical statements is a condition.",
+      "The compilation is tested arithmetically.",
+      "A material assumption without evidence produces a qualification or an adverse opinion.",
+      "Agreed-upon procedures give no opinion.",
+      "Classification of assumptions and the date of preparation are required disclosure.",
+      "Purpose and intended use set the level of work."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Projected sales",
+       "120"
+      ],
+      [
+       "The margin",
+       "30%"
+      ],
+      [
+       "Operating profit",
+       "12"
+      ],
+      [
+       "At historical growth",
+       "106"
+      ],
+      [
+       "Profit on the historical basis",
+       "5.5"
+      ],
+      [
+       "The gap",
+       "54%"
+      ]
+     ]
     }
    ]
   }
  ],
  "ar": {
-  "title": "الضريبة المستقطعة من المنبع",
-  "sub": "المستوى النهائي · مادة الضرائب — الجزء الثاني: ماهية المبالغ المسددة للخارج لغير المقيمين وسعر الضريبة والخاضعون والإعفاءات وتفسير مقابل الخدمات، والأنواع التي لا تعد من مقابل الخدمات، وشروط اعتماد مصروفات الفرع والشركة التابعة، والتحاسب على عوائد أذون وسندات الخزانة كوعاء مستقل وفق قانون ١٨ لسنة ٢٠١٩.",
+  "title": "اختبار المعلومات المالية المستقبلية",
+  "sub": "المستوى النهائي · المراجعة — البند ٧ من منهج الجمعية: التوقع والتصور، وتقييم الافتراضات والاتساق، وحدود التقرير، بمثال رقمي كامل.",
   "tree": [
    {
-    "t": "النطاق",
+    "t": "المفهوم",
     "kids": [
-     "غير المقيم",
-     "مصدر المبلغ",
-     "نوع المبلغ"
+     "توقع",
+     "تصور",
+     "الافتراضات",
+     "الحدود"
     ]
    },
    {
-    "t": "الاستثناءات",
+    "t": "الإجراءات",
     "kids": [
-     "سلع",
-     "دفعات رأسمالية",
-     "نص صريح"
+     "الغرض",
+     "التجميع",
+     "الافتراضات",
+     "الاتساق"
     ]
    },
    {
-    "t": "المسؤولية",
+    "t": "التقرير",
     "kids": [
-     "الدافع",
-     "التوريد"
-    ]
-   },
-   {
-    "t": "الأذون",
-    "kids": [
-     "وعاء مستقل",
-     "١٨/٢٠١٩"
+     "رأي",
+     "تحفظ",
+     "سلبي",
+     "إجراءات متفق عليها"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "المسؤول عن استقطاع الضريبة وتوريدها:",
+    "q": "المعلومات المستقبلية تُقيَّم على:",
     "opts": [
-     "الدافع",
-     "المدفوع له وحده",
-     "المصلحة",
-     "المراجع"
+     "افتراضاتها",
+     "تحققها",
+     "عددها",
+     "شكلها"
     ],
     "a": 0,
-    "why": "الدافع."
+    "why": "لا يمكن تقييم المستقبل."
    },
    {
-    "q": "ثمن سلعة مدفوع لغير مقيم:",
+    "q": "رأي المراجع على قابلية التحقق:",
     "opts": [
-     "ليس مقابل خدمة فلا يقع عليه الاستقطاع بهذا الوصف",
-     "يُستقطع دائمًا",
-     "يُعفى دائمًا",
-     "يُضاعف"
+     "لا يعبّر عنه",
+     "يعبّر عنه دائمًا",
+     "يعبّر عنه في التصور",
+     "في التوقع فقط"
     ],
     "a": 0,
-    "why": "تمييز."
+    "why": "حد التقرير."
    },
    {
-    "q": "الاستثناءات في هذا الباب:",
+    "q": "التصور (projection):",
     "opts": [
-     "تُقرأ من النص الساري",
-     "تُحفظ من الذاكرة",
-     "تُهمل",
-     "يحددها الدافع"
+     "افتراضات «ماذا لو»",
+     "ما تتوقعه الإدارة",
+     "قوائم تاريخية",
+     "ميزانية معتمدة"
     ],
     "a": 0,
-    "why": "النص."
+    "why": "افتراضية."
    },
    {
-    "q": "مصروفات المركز الرئيسي تُعتمد:",
+    "q": "التوقع (forecast):",
     "opts": [
-     "بشروط الصلة والحدود والمستندات",
-     "تلقائيًا",
-     "لا تُعتمد أبدًا",
-     "بحسب رأي الإدارة"
+     "ما تتوقعه الإدارة",
+     "ماذا لو",
+     "تصور حر",
+     "لا افتراضات"
     ],
     "a": 0,
-    "why": "شروط."
+    "why": "توقع فعلي."
    },
    {
-    "q": "عوائد أذون وسندات الخزانة تُحاسب:",
+    "q": "الاتساق المطلوب:",
     "opts": [
-     "في وعاء مستقل وفق قانون ١٨ لسنة ٢٠١٩",
-     "ضمن النشاط",
-     "معفاة دائمًا",
-     "بلا نص"
+     "مع القوائم التاريخية",
+     "مع توقعات السوق",
+     "مع المنافسين",
+     "لا اتساق"
     ],
     "a": 0,
-    "why": "وعاء مستقل."
+    "why": "نقطة البداية."
    },
    {
-    "q": "سعر الاستقطاع:",
+    "q": "افتراض جوهري بلا دليل:",
     "opts": [
-     "يُقرأ من النص",
-     "ثابت تاريخيًا",
-     "من القوائم",
-     "يحدده العميل"
+     "تحفظ أو رأي سلبي",
+     "تقرير بلا رأي",
+     "قبول",
+     "إغفال"
     ],
     "a": 0,
-    "why": "النص."
+    "why": "المعقولية تحتاج دليلًا."
    },
    {
-    "q": "الاستقطاع في جوهره:",
+    "q": "الإجراءات المتفق عليها:",
     "opts": [
-     "طريقة تحصيل مقدمة",
-     "ضريبة إضافية",
-     "غرامة",
-     "رسم خدمة"
+     "لا تعطي رأيًا",
+     "تعطي رأيًا",
+     "تعطي ضمانًا مطلقًا",
+     "تساوي الفحص"
     ],
     "a": 0,
-    "why": "تحصيل."
+    "why": "فرق جوهري."
    },
    {
-    "q": "تفسير «مقابل خدمات»:",
+    "q": "١٢٠ × ٣٠٪ =",
     "opts": [
-     "مسألة نصية لا تقديرية",
-     "مسألة تقديرية دائمًا",
-     "لا يهم",
-     "يحددها السوق"
+     "٣٦",
+     "٢٤",
+     "١٢",
+     "٣٠"
     ],
     "a": 0,
-    "why": "النص."
+    "why": "الهامش."
+   },
+   {
+    "q": "٣٦ − ٢٤ =",
+    "opts": [
+     "١٢",
+     "٦",
+     "٢٤",
+     "٣٦"
+    ],
+    "a": 0,
+    "why": "الربح التشغيلي."
+   },
+   {
+    "q": "نمو ٦٪ بدل ٢٠٪ على مبيعات ١٠٠:",
+    "opts": [
+     "١٠٦",
+     "١٢٠",
+     "٩٤",
+     "١١٠"
+    ],
+    "a": 0,
+    "why": "الحساب."
+   },
+   {
+    "q": "الإفصاح الإلزامي يشمل:",
+    "opts": [
+     "تصنيف الافتراضات وتاريخ الإعداد",
+     "أسماء الإدارة",
+     "المنافسين",
+     "التكاليف فقط"
+    ],
+    "a": 0,
+    "why": "شفافية الافتراض."
+   },
+   {
+    "q": "مستوى الفحص يحدده:",
+    "opts": [
+     "الغرض والاستخدام المقصود",
+     "حجم الشركة",
+     "الربح",
+     "عدد الصفحات"
+    ],
+    "a": 0,
+    "why": "الغرض أولًا."
    }
   ]
  },
  "en": {
-  "title": "Withholding tax",
-  "sub": "Final level, taxation - part two: payments abroad to non-residents, the rate, the persons charged, exemptions and the interpretation of service consideration; the types that are not service consideration; conditions for accepting branch and subsidiary expenses; and treasury bill and bond yields as a separate base under law 18 of 2019.",
+  "title": "Examining prospective financial information",
+  "sub": "Final level · Auditing — syllabus item 7: forecast and projection, evaluating assumptions and consistency, the limits of the report, with a full worked example.",
   "tree": [
    {
-    "t": "Scope",
+    "t": "The concept",
     "kids": [
-     "Non-resident",
-     "Source",
-     "Type"
+     "Forecast",
+     "Projection",
+     "Assumptions",
+     "Limits"
     ]
    },
    {
-    "t": "Exclusions",
+    "t": "Procedures",
     "kids": [
-     "Goods",
-     "Capital",
-     "Text"
+     "Purpose",
+     "Compilation",
+     "Assumptions",
+     "Consistency"
     ]
    },
    {
-    "t": "Duty",
+    "t": "The report",
     "kids": [
-     "Payer",
-     "Remittance"
-    ]
-   },
-   {
-    "t": "Bills",
-    "kids": [
-     "Separate base",
-     "18 of 2019"
+     "Opinion",
+     "Qualification",
+     "Adverse",
+     "Agreed-upon procedures"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "The party owing the deduction and remittance is:",
+    "q": "Prospective information is judged on:",
     "opts": [
-     "the payer",
-     "the recipient alone",
-     "the authority",
-     "the auditor"
+     "Its assumptions",
+     "Whether it happened",
+     "Its length",
+     "Its format"
     ],
     "a": 0,
-    "why": "The payer."
+    "why": "The future cannot be judged."
    },
    {
-    "q": "A goods price paid to a non-resident:",
+    "q": "The auditor expresses a view on achievability:",
     "opts": [
-     "is not service consideration, so no withholding on that basis",
-     "is always withheld",
-     "is always exempt",
-     "is doubled"
+     "No",
+     "Always",
+     "For projections",
+     "For forecasts only"
     ],
     "a": 0,
-    "why": "Distinction."
+    "why": "A limit of the report."
    },
    {
-    "q": "Exclusions here:",
+    "q": "A projection is:",
     "opts": [
-     "are read from the text in force",
-     "come from memory",
-     "are ignored",
-     "are set by the payer"
+     "A what-if set of assumptions",
+     "What management expects",
+     "Historical statements",
+     "An approved budget"
     ],
     "a": 0,
-    "why": "The text."
+    "why": "Hypothetical."
    },
    {
-    "q": "Head office expenses are accepted:",
+    "q": "A forecast is:",
     "opts": [
-     "with link, limits and documents",
-     "automatically",
-     "never",
-     "by management opinion"
+     "What management expects",
+     "A what-if",
+     "A free projection",
+     "Free of assumptions"
     ],
     "a": 0,
-    "why": "Conditions."
+    "why": "An actual expectation."
    },
    {
-    "q": "Treasury bill and bond yields:",
+    "q": "The required consistency is with:",
     "opts": [
-     "sit on a separate base under law 18 of 2019",
-     "stay in the activity",
-     "are always exempt",
-     "have no rule"
+     "The historical statements",
+     "Market forecasts",
+     "Competitors",
+     "Nothing"
     ],
     "a": 0,
-    "why": "Separate base."
+    "why": "The starting point."
    },
    {
-    "q": "The withholding rate:",
+    "q": "A material assumption without evidence gives:",
     "opts": [
-     "is read from the text",
-     "is fixed historically",
-     "comes from the statements",
-     "is set by the client"
+     "A qualification or adverse opinion",
+     "A no-opinion report",
+     "Acceptance",
+     "Omission"
     ],
     "a": 0,
-    "why": "The text."
+    "why": "Reasonableness needs evidence."
    },
    {
-    "q": "Withholding in essence is:",
+    "q": "Agreed-upon procedures:",
     "opts": [
-     "an advance collection method",
-     "an extra tax",
-     "a penalty",
-     "a service fee"
+     "Give no opinion",
+     "Give an opinion",
+     "Give absolute assurance",
+     "Equal an examination"
     ],
     "a": 0,
-    "why": "Collection."
+    "why": "A key difference."
    },
    {
-    "q": "Interpreting service consideration:",
+    "q": "120 x 30% equals:",
     "opts": [
-     "is a textual matter",
-     "is always judgmental",
-     "does not matter",
-     "follows the market"
+     "36",
+     "24",
+     "12",
+     "30"
     ],
     "a": 0,
-    "why": "The text."
+    "why": "The margin."
+   },
+   {
+    "q": "36 - 24 equals:",
+    "opts": [
+     "12",
+     "6",
+     "24",
+     "36"
+    ],
+    "a": 0,
+    "why": "Operating profit."
+   },
+   {
+    "q": "6% growth instead of 20% on sales of 100:",
+    "opts": [
+     "106",
+     "120",
+     "94",
+     "110"
+    ],
+    "a": 0,
+    "why": "The arithmetic."
+   },
+   {
+    "q": "Required disclosure includes:",
+    "opts": [
+     "Classification of assumptions and the date of preparation",
+     "Management names",
+     "Competitors",
+     "Costs only"
+    ],
+    "a": 0,
+    "why": "Transparency of the assumption."
+   },
+   {
+    "q": "The level of work is set by:",
+    "opts": [
+     "Purpose and intended use",
+     "Company size",
+     "Profit",
+     "Page count"
+    ],
+    "a": 0,
+    "why": "Purpose first."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الثاني «الضريبة المستقطعة من المنبع» (ماهية المبالغ المسددة للخارج لغير المقيمين وسعر الضريبة والخاضعون والإعفاءات وتفسير مقابل الخدمات؛ ما هي المبالغ التي لا تعد من مقابل الخدمات — عشرة أنواع؛ شروط اعتماد مصروفات الفرع والشركة التابعة في مصروفات المركز الرئيسي؛ التحاسب الضريبي لعوائد أذون وسندات الخزانة كوعاء مستقل وفق القانون ١٨ لسنة ٢٠١٩). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والسعر والأنواع تُقرأ من النص، والشرح من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, taxation: part two, withholding tax (payments abroad to non-residents, the rate, the charged persons, exemptions and the interpretation of service consideration; the types that are not service consideration; conditions for accepting branch and subsidiary expenses; treasury bill and bond yields as a separate base under law 18 of 2019). Official syllabus file: https://esaa.org.eg/trainees/ - the rate and the types are read from the text; explanation is our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ٧: «اختبار المعلومات المالية المستقبلية». الشرح والأمثلة والأسئلة من تأليفنا، والمعيار المتعلق بفحص المعلومات المستقبلية يُقرأ من نصه الرسمي.",
+ "source_en": "Official ESAA syllabus, final level, auditing, item 7: examining prospective financial information. Explanations, examples and questions are ours; the related standard is read from its official text.",
+ "slug": "es2-15"
 }
