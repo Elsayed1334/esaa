@@ -36,7 +36,8 @@ PARTS = [
      ('es1-48','المراجعة: الاعتبارات الخاصة — القائمة الواحدة والعناصر المحددة','Auditing: specific considerations - single statement and elements'),
      ('es1-49','المراجعة: المنشآت التي تقدم خدمات','Auditing: service organisations'),
      ('es1-50','المراجعة: الأطراف ذوو العلاقة','Auditing: related parties'),
-     ('es1-51','المراجعة: واجبات مراقب الحسابات ومسؤولياته','Auditing: the auditor duties and responsibilities')
+     ('es1-51','المراجعة: واجبات مراقب الحسابات ومسؤولياته','Auditing: the auditor duties and responsibilities'),
+     ('es1-52','المراجعة: الميثاق العام لآداب المهنة','Auditing: the general code of professional ethics')
    ]},
    {'k':'C','ar':'محاسبة التكاليف والمحاسبة الإدارية','en':'Cost and management accounting','pct':'—','topics':[
      ('es1-03','محاسبة التكاليف والمحاسبة الإدارية: الأنظمة والقرار','Cost and management accounting: systems and decisions'),
