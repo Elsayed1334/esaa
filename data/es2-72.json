@@ -1,0 +1,537 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة المؤجلة تُنشأ من فرق بين القيمة الدفترية والأساس الضريبي للبند. الفرق نوعان: خاضع للضريبة (ينشئ التزامًا) وقابل للخصم (ينشئ أصلًا). المفتاح أن تفهم الاتجاه قبل الحساب."
+    },
+    {
+     "type": "table",
+     "title": "اتجاه الفرق",
+     "head": [
+      "الحالة",
+      "الناتج"
+     ],
+     "rows": [
+      [
+       "قيمة دفترية أكبر من الأساس",
+       "التزام مؤجل"
+      ],
+      [
+       "قيمة دفترية أقل من الأساس",
+       "أصل مؤجل"
+      ],
+      [
+       "فرق دائم (غير مؤقت)",
+       "لا ضريبة مؤجلة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الفرق الدائم لا يؤجل، والفرق المؤقت يؤجل. من يعامل كل فرق كأنه مؤقت ينشئ ضريبة مؤجلة من لا شيء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Deferred tax arises from a difference between the carrying amount of an item and its tax base. There are two directions: taxable (creating a liability) and deductible (creating an asset). The key is to know the direction before the arithmetic."
+    },
+    {
+     "type": "table",
+     "title": "The direction of the difference",
+     "head": [
+      "Case",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Carrying amount above the base",
+       "A deferred liability"
+      ],
+      [
+       "Carrying amount below the base",
+       "A deferred asset"
+      ],
+      [
+       "A permanent difference",
+       "No deferred tax"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a permanent difference is not deferred; a temporary one is. Treating every difference as temporary creates deferred tax out of nothing."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأساس الضريبي للأصل هو ما يُخصم مستقبلًا منه، وللالتزام ما يُخصم مستقبلًا منه. والقياس بسعر الضريبة المتوقع عند انعكاس الفرق، لا بأي سعر آخر."
+    },
+    {
+     "type": "table",
+     "title": "خطوات القياس",
+     "head": [
+      "الخطوة",
+      "ما يُفعل"
+     ],
+     "rows": [
+      [
+       "١",
+       "حدد القيمة الدفترية"
+      ],
+      [
+       "٢",
+       "حدد الأساس الضريبي"
+      ],
+      [
+       "٣",
+       "حدد الفرق واتجاهه"
+      ],
+      [
+       "٤",
+       "اضربه في السعر المتوقع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وبعض البنود لا يُعترف بها كأصل مؤجل (مثل جزء من خسائر ضريبية) إلا عند توقع أرباح كافية. والاعتراف قرار مُقيَّم، وليس تطبيقًا آليًا للسعر على الفرق."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل كل التزام مؤجل يُعترف به؟ في الأصل نعم، لكن هناك استثناءات في البنود التي لا تؤثر في الربح المحاسبي ولا في الربح الضريبي عند نشوئها — وتُقرأ من المعيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The tax base of an asset is what will be deducted from it in future; for a liability, what will be deducted from it. Measurement uses the tax rate expected when the difference reverses, not any other rate."
+    },
+    {
+     "type": "table",
+     "title": "The steps of measurement",
+     "head": [
+      "Step",
+      "What is done"
+     ],
+     "rows": [
+      [
+       "1",
+       "Establish the carrying amount"
+      ],
+      [
+       "2",
+       "Establish the tax base"
+      ],
+      [
+       "3",
+       "Establish the difference and its direction"
+      ],
+      [
+       "4",
+       "Multiply by the expected rate"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Some items are not recognised as a deferred asset (part of a tax loss, for example) unless sufficient future profits are expected. Recognition is a judged decision, not the automatic application of a rate to a difference."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is every deferred liability recognised? In principle yes, but there are exceptions for items that affect neither accounting nor taxable profit on inception - and they are read from the standard."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: أصل تكلفته ١٬٠٠٠٬٠٠٠، الإهلاك المحاسبي ٢٠٠٬٠٠٠، والإهلاك الضريبي المسموح ٢٥٠٬٠٠٠. السعر المتوقع ٢٢٫٥٪ للتوضيح."
+    },
+    {
+     "type": "calc",
+     "title": "الفرق المؤقت",
+     "lines": [
+      [
+       "التكلفة",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الإهلاك المحاسبي",
+       "(٢٠٠٬٠٠٠)"
+      ],
+      [
+       "القيمة الدفترية",
+       "٨٠٠٬٠٠٠"
+      ],
+      [
+       "الأساس الضريبي (١٬٠٠٠٬٠٠٠ − ٢٥٠٬٠٠٠)",
+       "٧٥٠٬٠٠٠"
+      ],
+      [
+       "الفرق الخاضع",
+       "٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الالتزام المؤجل",
+     "lines": [
+      [
+       "الفرق الخاضع",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "السعر المتوقع ٢٢٫٥٪",
+       "١١٬٢٥٠"
+      ],
+      [
+       "الالتزام المؤجل",
+       "١١٬٢٥٠"
+      ],
+      [
+       "القيد",
+       "مدين مصروف ضريبة مؤجلة / دائن التزام"
+      ],
+      [
+       "ملاحظة",
+       "الفرق سيُعكس عند البيع أو الاستخدام"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ١١٬٢٥٠ التزام مؤجل ناتج عن ٥٠٬٠٠٠ فرق. ولو كان الإهلاك الضريبي أقل من المحاسبي (٢٠٠٬٠٠٠ مقابل ١٥٠٬٠٠٠) لكان الفرق في الاتجاه الآخر وأنشأ أصلًا مؤجلًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: an asset costing 1,000,000, accounting depreciation of 200,000 and tax depreciation allowed of 250,000. The expected rate of 22.5% is illustrative."
+    },
+    {
+     "type": "calc",
+     "title": "The temporary difference",
+     "lines": [
+      [
+       "Cost",
+       "1,000,000"
+      ],
+      [
+       "Accounting depreciation",
+       "(200,000)"
+      ],
+      [
+       "Carrying amount",
+       "800,000"
+      ],
+      [
+       "Tax base (1,000,000 - 250,000)",
+       "750,000"
+      ],
+      [
+       "The taxable difference",
+       "50,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The deferred liability",
+     "lines": [
+      [
+       "The taxable difference",
+       "50,000"
+      ],
+      [
+       "At the expected 22.5%",
+       "11,250"
+      ],
+      [
+       "The deferred liability",
+       "11,250"
+      ],
+      [
+       "The entry",
+       "Dr deferred tax expense / Cr liability"
+      ],
+      [
+       "Note",
+       "The difference reverses on sale or use"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 11,250 is a deferred liability arising from a 50,000 difference. Had tax depreciation been lower than accounting (150,000 against 200,000), the difference would run the other way and create a deferred asset."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الضريبة المؤجلة ومعيار المحاسبة ٢٤",
+  "sub": "الأساس الضريبي، والاتجاه، والقياس بالسعر المتوقع",
+  "tree": [
+   {
+    "t": "الأساس",
+    "kids": [
+     "دفترية",
+     "ضريبية"
+    ]
+   },
+   {
+    "t": "الاتجاه",
+    "kids": [
+     "خاضع",
+     "قابل للخصم"
+    ]
+   },
+   {
+    "t": "القياس",
+    "kids": [
+     "سعر متوقع",
+     "اعتراف"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "قيمة دفترية أكبر من الأساس تعني:",
+    "opts": [
+     "التزامًا مؤجلًا",
+     "أصلًا مؤجلًا",
+     "لا فرقًا",
+     "إعفاءً"
+    ],
+    "a": 0,
+    "why": "فرق خاضع."
+   },
+   {
+    "q": "١٬٠٠٠٬٠٠٠ − ٢٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٨٠٠٬٠٠٠",
+     "٧٥٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "القيمة الدفترية."
+   },
+   {
+    "q": "١٬٠٠٠٬٠٠٠ − ٢٥٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٧٥٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "٦٥٠٬٠٠٠",
+     "٩٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الأساس الضريبي."
+   },
+   {
+    "q": "٨٠٠٬٠٠٠ − ٧٥٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٢٥٬٠٠٠",
+     "١٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الفرق."
+   },
+   {
+    "q": "٥٠٬٠٠٠ × ٢٢٫٥٪ يساوي:",
+    "opts": [
+     "١١٬٢٥٠",
+     "٥٬٠٠٠",
+     "٢٢٬٥٠٠",
+     "١٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الالتزام المؤجل."
+   },
+   {
+    "q": "الفرق الدائم:",
+    "opts": [
+     "لا يؤجل",
+     "يؤجل دائمًا",
+     "يُضاعف",
+     "يُخصم"
+    ],
+    "a": 0,
+    "why": "ليس مؤقتًا."
+   },
+   {
+    "q": "القياس بسعر:",
+    "opts": [
+     "متوقع عند الانعكاس",
+     "تاريخ النشوء",
+     "السوق",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "سعر الانعكاس."
+   },
+   {
+    "q": "أصل مؤجل جزئي:",
+    "opts": [
+     "عند توقع أرباح كافية",
+     "دائمًا كاملًا",
+     "أبدًا",
+     "بحسب السعر"
+    ],
+    "a": 0,
+    "why": "تقييم مستقبلي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Deferred tax and accounting standard 24",
+  "sub": "The tax base, the direction, and measurement at the expected rate",
+  "tree": [
+   {
+    "t": "The base",
+    "kids": [
+     "Carrying",
+     "Tax"
+    ]
+   },
+   {
+    "t": "Direction",
+    "kids": [
+     "Taxable",
+     "Deductible"
+    ]
+   },
+   {
+    "t": "Measurement",
+    "kids": [
+     "Expected rate",
+     "Recognition"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A carrying amount above the base means:",
+    "opts": [
+     "A deferred liability",
+     "A deferred asset",
+     "No difference",
+     "An exemption"
+    ],
+    "a": 0,
+    "why": "A taxable difference."
+   },
+   {
+    "q": "1,000,000 - 200,000 equals:",
+    "opts": [
+     "800,000",
+     "750,000",
+     "1,200,000",
+     "900,000"
+    ],
+    "a": 0,
+    "why": "Carrying amount."
+   },
+   {
+    "q": "1,000,000 - 250,000 equals:",
+    "opts": [
+     "750,000",
+     "800,000",
+     "650,000",
+     "950,000"
+    ],
+    "a": 0,
+    "why": "Tax base."
+   },
+   {
+    "q": "800,000 - 750,000 equals:",
+    "opts": [
+     "50,000",
+     "100,000",
+     "25,000",
+     "150,000"
+    ],
+    "a": 0,
+    "why": "The difference."
+   },
+   {
+    "q": "50,000 x 22.5% equals:",
+    "opts": [
+     "11,250",
+     "5,000",
+     "22,500",
+     "10,000"
+    ],
+    "a": 0,
+    "why": "The deferred liability."
+   },
+   {
+    "q": "A permanent difference:",
+    "opts": [
+     "Is not deferred",
+     "Is always deferred",
+     "Is doubled",
+     "Is deducted"
+    ],
+    "a": 0,
+    "why": "It is not temporary."
+   },
+   {
+    "q": "Measurement uses the rate:",
+    "opts": [
+     "Expected on reversal",
+     "At inception",
+     "Market",
+     "Zero"
+    ],
+    "a": 0,
+    "why": "The reversal rate."
+   },
+   {
+    "q": "A deferred asset is recognised:",
+    "opts": [
+     "Where sufficient profits are expected",
+     "Always in full",
+     "Never",
+     "By the rate"
+    ],
+    "a": 0,
+    "why": "A forward assessment."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الثالث، البند ١: «الضريبة المؤجلة ومعيار المحاسبة المصري رقم ٢٤». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part three, item 1: deferred tax and Egyptian accounting standard 24. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-72"
+}

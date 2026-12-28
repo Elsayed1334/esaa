@@ -146,7 +146,9 @@ PARTS = [
      ('es2-68','إيرادات الاستثمارات والأدوات المالية','Income from investments and financial instruments'),
      ('es2-69','الأرباح الرأسمالية وتداول الأوراق المالية','Capital gains and securities trading'),
      ('es2-70','إعفاء التوزيعات بين شركات المجموعة','Relief on distributions within a group'),
-     ('es2-71','المبالغ المسددة لغير المقيمين','Amounts paid to non-residents')
+     ('es2-71','المبالغ المسددة لغير المقيمين','Amounts paid to non-residents'),
+     ('es2-72','الضريبة المؤجلة ومعيار المحاسبة ٢٤','Deferred tax and accounting standard 24'),
+     ('es2-73','عرض الضريبة المؤجلة في الإقرار والقوائم','Presenting deferred tax')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),

@@ -1,0 +1,545 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة المؤجلة رقم محاسبي، فمكانها القوائم لا الإقرار. لكن الإقرار قد يحتاج بيانها، وقد يؤثر عرضها على قراءة المركز المالي. البند ده عن العرض: التزام أم أصل، ومتى تُقاص."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث قواعد عرض",
+     "head": [
+      "القاعدة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "التصنيف",
+       "التزام أو أصل لا صافيًا في الوعاء"
+      ],
+      [
+       "المقاصة",
+       "بشروط لا تلقائيًا"
+      ],
+      [
+       "الإفصاح",
+       "مكونات وأسباب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الضريبة المؤجلة لا تُخصم من الوعاء الضريبي ولا تُضاف إليه. من يخصمها من الضريبة المستحقة يخلط بين المحاسبة والالتزام القانوني."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Deferred tax is an accounting number, so it belongs in the statements, not the return. The return may need it disclosed, and its presentation affects how the financial position reads. This item is about presentation: liability or asset, and when to offset."
+    },
+    {
+     "type": "table",
+     "title": "Three presentation rules",
+     "head": [
+      "Rule",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Classification",
+       "Liability or asset, not netted into the base"
+      ],
+      [
+       "Offset",
+       "Conditional, not automatic"
+      ],
+      [
+       "Disclosure",
+       "Components and causes"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: deferred tax is neither deducted from nor added to the tax base. Deducting it from the tax due confuses accounting with the legal liability."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "العرض يبدأ بتصنيف البنود: التزامات مؤجلة وأصول مؤجلة، ويُقاس كل منها على حدة. والمقاصة مسموحة بشروط (نفس الجهة الضريبية ونفس الأصل الخاضع)، ولا تُفترض."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص",
+     "head": [
+      "العنصر",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "تصنيف البند",
+       "التزام/أصل"
+      ],
+      [
+       "المقاصة",
+       "شروط متحققة"
+      ],
+      [
+       "الحركة خلال السنة",
+       "إفصاح"
+      ],
+      [
+       "الأثر على الوعاء",
+       "صفر"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والخطأ الشائع أن تُستخدم الضريبة المؤجلة لتخفيض الضريبة المستحقة في الإقرار. والصحيح أنها بند محاسبي يُعرض في القوائم، والالتزام القانوني يُحسب من الوعاء والقانون."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُقاص الضريبة المؤجلة مع الضريبة الجارية؟ بشروط، لا بشكل مطلق — وتُقرأ من المعيار."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Presentation starts with classifying the items: deferred liabilities and deferred assets, each measured separately. Offsetting is permitted on conditions (the same tax authority and the same taxable entity) and is not assumed."
+    },
+    {
+     "type": "table",
+     "title": "What is checked",
+     "head": [
+      "Element",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "The classification",
+       "Liability or asset"
+      ],
+      [
+       "Offsetting",
+       "Conditions met"
+      ],
+      [
+       "Movement in the year",
+       "Disclosure"
+      ],
+      [
+       "Effect on the tax base",
+       "Nil"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The common error is using deferred tax to reduce the tax due in the return. It is an accounting item presented in the statements, while the legal liability is computed from the base and the law."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: may deferred tax be offset against current tax? On conditions, not absolutely - and that is read from the standard."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: التزام مؤجل افتتاحي ٢٠٠٬٠٠٠، وأصل مؤجل ٨٠٬٠٠٠، وحركة السنة زيادة في الالتزام ١٠٠٬٠٠٠. والضريبة الجارية ٥٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "العرض في القوائم",
+     "lines": [
+      [
+       "التزام مؤجل افتتاحي",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "+ حركة السنة",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "الالتزام الختامي",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "الأصل المؤجل",
+       "٨٠٬٠٠٠ (بند منفصل)"
+      ],
+      [
+       "الضريبة الجارية",
+       "٥٠٠٬٠٠٠ (بند منفصل)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو خُصم الالتزام ٣٠٠٬٠٠٠ من الضريبة الجارية في الإقرار، لصار المستحق ٢٠٠٬٠٠٠ — أي تخفيض ٣٠٠٬٠٠٠ بلا سند قانوني."
+    },
+    {
+     "type": "calc",
+     "title": "أثر الخلط",
+     "lines": [
+      [
+       "الضريبة الجارية الصحيحة",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "لو خُصم الالتزام المؤجل",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "الصواب",
+       "عرض منفصل"
+      ],
+      [
+       "القاعدة",
+       "المؤجلة لا تخفض الوعاء"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٥٠٠٬٠٠٠ مستحقة قانونًا، والـ٣٠٠٬٠٠٠ التزام محاسبي يُعرض في القوائم. والخلط بينهما هو أخطر خطأ في هذا البند."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: an opening deferred liability of 200,000, a deferred asset of 80,000, and a movement in the year adding 100,000 to the liability. Current tax is 500,000."
+    },
+    {
+     "type": "calc",
+     "title": "Presentation in the statements",
+     "lines": [
+      [
+       "Opening deferred liability",
+       "200,000"
+      ],
+      [
+       "+ Movement in the year",
+       "100,000"
+      ],
+      [
+       "Closing liability",
+       "300,000"
+      ],
+      [
+       "The deferred asset",
+       "80,000 (a separate caption)"
+      ],
+      [
+       "Current tax",
+       "500,000 (a separate caption)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Deducting the 300,000 liability from current tax in the return would leave 200,000 due - a 300,000 reduction with no legal basis."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of mixing",
+     "lines": [
+      [
+       "The correct current tax",
+       "500,000"
+      ],
+      [
+       "If the deferred liability is deducted",
+       "200,000"
+      ],
+      [
+       "The difference",
+       "300,000"
+      ],
+      [
+       "The right approach",
+       "Separate presentation"
+      ],
+      [
+       "The rule",
+       "Deferred tax does not reduce the base"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 500,000 is legally due and the 300,000 is an accounting liability presented in the statements. Confusing them is the most serious error in this item."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "عرض الضريبة المؤجلة في الإقرار والقوائم",
+  "sub": "التصنيف، وشروط المقاصة، والإفصاح",
+  "tree": [
+   {
+    "t": "التصنيف",
+    "kids": [
+     "التزام",
+     "أصل"
+    ]
+   },
+   {
+    "t": "المقاصة",
+    "kids": [
+     "شروط",
+     "لا تلقائي"
+    ]
+   },
+   {
+    "t": "الإفصاح",
+    "kids": [
+     "حركة",
+     "سبب"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الضريبة المؤجلة مكانها:",
+    "opts": [
+     "القوائم",
+     "الوعاء الضريبي",
+     "الخصم من المستحق",
+     "لا مكان"
+    ],
+    "a": 0,
+    "why": "بند محاسبي."
+   },
+   {
+    "q": "٢٠٠٬٠٠٠ + ١٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الالتزام الختامي."
+   },
+   {
+    "q": "٥٠٠٬٠٠٠ − ٣٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٨٠٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "لو خُصم خطأً."
+   },
+   {
+    "q": "الفرق الناتج عن الخلط:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٨٠٬٠٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "قيمة الالتزام."
+   },
+   {
+    "q": "المقاصة:",
+    "opts": [
+     "بشروط",
+     "دائمًا",
+     "أبدًا",
+     "بالتقدير"
+    ],
+    "a": 0,
+    "why": "شروط المعيار."
+   },
+   {
+    "q": "الأصل المؤجل يُعرض:",
+    "opts": [
+     "منفصلًا",
+     "مخصومًا من الالتزام دائمًا",
+     "داخل الوعاء",
+     "لا يُعرض"
+    ],
+    "a": 0,
+    "why": "تصنيف منفصل."
+   },
+   {
+    "q": "الضريبة المؤجلة تخفض الوعاء:",
+    "opts": [
+     "لا",
+     "نعم",
+     "أحيانًا",
+     "بضعفها"
+    ],
+    "a": 0,
+    "why": "ليست بندًا ضريبيًا حاكمًا."
+   },
+   {
+    "q": "الإفصاح يشمل:",
+    "opts": [
+     "حركة السنة وأسبابها",
+     "الرقم فقط",
+     "لا شيء",
+     "السعر فقط"
+    ],
+    "a": 0,
+    "why": "قابلية الفهم."
+   }
+  ]
+ },
+ "en": {
+  "title": "Presenting deferred tax in the return and the statements",
+  "sub": "Classification, the conditions for offsetting, and disclosure",
+  "tree": [
+   {
+    "t": "Classification",
+    "kids": [
+     "Liability",
+     "Asset"
+    ]
+   },
+   {
+    "t": "Offset",
+    "kids": [
+     "Conditions",
+     "Not automatic"
+    ]
+   },
+   {
+    "t": "Disclosure",
+    "kids": [
+     "Movement",
+     "Cause"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Deferred tax belongs in:",
+    "opts": [
+     "The statements",
+     "The tax base",
+     "A deduction from the amount due",
+     "Nowhere"
+    ],
+    "a": 0,
+    "why": "An accounting item."
+   },
+   {
+    "q": "200,000 + 100,000 equals:",
+    "opts": [
+     "300,000",
+     "250,000",
+     "100,000",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "The closing liability."
+   },
+   {
+    "q": "500,000 - 300,000 equals:",
+    "opts": [
+     "200,000",
+     "300,000",
+     "800,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "If wrongly deducted."
+   },
+   {
+    "q": "The difference from mixing is:",
+    "opts": [
+     "300,000",
+     "200,000",
+     "80,000",
+     "Nil"
+    ],
+    "a": 0,
+    "why": "The liability amount."
+   },
+   {
+    "q": "Offsetting is:",
+    "opts": [
+     "Conditional",
+     "Always",
+     "Never",
+     "A judgement"
+    ],
+    "a": 0,
+    "why": "The standard's conditions."
+   },
+   {
+    "q": "A deferred asset is presented:",
+    "opts": [
+     "Separately",
+     "Always netted against the liability",
+     "Inside the base",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "Separate classification."
+   },
+   {
+    "q": "Deferred tax reduces the base:",
+    "opts": [
+     "No",
+     "Yes",
+     "Sometimes",
+     "At double"
+    ],
+    "a": 0,
+    "why": "It does not govern the base."
+   },
+   {
+    "q": "Disclosure includes:",
+    "opts": [
+     "The movement and its causes",
+     "The number only",
+     "Nothing",
+     "The rate only"
+    ],
+    "a": 0,
+    "why": "Understandability."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الثالث، البند ٣: «عرض الضريبة المؤجلة في الإقرار الضريبي والقوائم». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part three, item 3: presenting deferred tax in the tax return and the statements. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-73"
+}
