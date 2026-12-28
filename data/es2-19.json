@@ -1,31 +1,22 @@
 {
- "slug": "es2-19",
- "crumb_ar": "المستوى النهائي · المحاسبة المالية",
- "crumb_en": "Final level · Financial accounting",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
  "chips": [
   [
    "الفكرة ببساطة",
    "The idea"
   ],
   [
-   "هدف التقارير وخصائص المعلومات",
-   "Objective and qualitative characteristics"
+   "الإهمال والفشل",
+   "Negligence"
   ],
   [
-   "العناصر وأساس القياس",
-   "Elements and measurement"
+   "مثال رقمي",
+   "Worked example"
   ],
   [
-   "تطبيقات الإطار ونقده",
-   "Application and critique"
-  ],
-  [
-   "المعادلات والقوانين",
-   "Rules"
-  ],
-  [
-   "أسئلة",
-   "Questions"
+   "نقاط للحفظ",
+   "Memory points"
   ]
  ],
  "sections": [
@@ -35,713 +26,759 @@
    "ar": [
     {
      "type": "p",
-     "t": "الإطار العام ليس معيارًا لحالة بعينها، بل دستور التقارير: لماذا نُعد القوائم، وما خصائص المعلومات التي تجعلها نافعة، وما عناصرها، وكيف تُقاس."
+     "t": "فجوة التوقعات هي المسافة بين ما يعتقد الجمهور أن المراجع يفعله وما يفعله فعلًا. والجمهور يظن أن المراجع يضمن عدم الغش وعدم الفشل، والمراجع يعطي تأكيدًا معقولًا لا ضمانًا مطلقًا، ويبحث عن تحريف جوهري لا عن كل خطأ."
     },
     {
      "type": "p",
-     "t": "والمستوى النهائي لا يسأل عن التعريفات بل عن التطبيق والنقد: أين ينجح الإطار، وأين يتعارض مع واقع المنشآت، وما ثمن كل اختيار."
+     "t": "والفجوة ليست خطأً في المعيار ولا في الجمهور وحده: جزء منها «فجوة معقولة» لأن التوقعات غير واقعية، وجزء منها «فجوة أداء» لأن الممارسة أحيانًا تقصّر عن المعيار. والفرق بين الجزأين هو ما يحدد العلاج."
+    },
+    {
+     "type": "table",
+     "title": "مكونات الفجوة",
+     "head": [
+      "المكوّن",
+      "المعنى",
+      "العلاج"
+     ],
+     "rows": [
+      [
+       "فجوة التوقعات المعقولة",
+       "الجمهور يطلب ما لا يستطيع التدقيق تقديمه",
+       "تعليم وإفصاح عن حدود التأكيد"
+      ],
+      [
+       "فجوة الأداء",
+       "الممارسة أقل من المعيار",
+       "رقابة جودة وتدريب"
+      ],
+      [
+       "فجوة المعلومات",
+       "التقرير غير مفهوم",
+       "تقارير أوضح بلغة مفهومة"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "ثلاثة أسئلة تحكم الباب: لمن نُعد؟ ما الذي يجعل المعلومة نافعة؟ ما الذي نقيسه وبأي أساس؟"
+     "t": "قاعدة: الفشل في اكتشاف غش ليس بالضرورة إهمالًا. المعيار يطلب العناية المهنية في التخطيط والتنفيذ، لا ضمان الاكتشاف. ومن يساوي بينهما يخلط بين نتيجة العمل وجودته."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "The framework is the constitution of reporting rather than a standard for one case: why statements exist, what makes information useful, what the elements are and how they are measured."
+     "t": "The expectation gap is the distance between what the public believes an auditor does and what the auditor actually does. The public assumes the auditor guarantees against fraud and failure, while the auditor gives reasonable assurance rather than absolute assurance and looks for material misstatement rather than every error."
     },
     {
      "type": "p",
-     "t": "At final level the questions are application and critique, not definitions."
+     "t": "The gap is neither a fault in the standard nor the public's alone: part is a reasonable gap because expectations are unrealistic, and part is a performance gap because practice sometimes falls short of the standard. Separating the two decides the remedy."
     },
     {
+     "type": "table",
+     "title": "The components",
+     "head": [
+      "Component",
+      "Meaning",
+      "Remedy"
+     ],
+     "rows": [
+      [
+       "A reasonable expectation gap",
+       "The public asks what an audit cannot deliver",
+       "Education and disclosure of the limits of assurance"
+      ],
+      [
+       "A performance gap",
+       "Practice below the standard",
+       "Quality control and training"
+      ],
+      [
+       "An information gap",
+       "The report is not understood",
+       "Clearer reports in plain language"
+      ]
+     ]
+    },
+    {
+     "note": "",
      "type": "note",
-     "t": "For whom, what makes it useful, what is measured and on what basis."
+     "t": "The rule: a failure to detect fraud is not automatically negligence. The standard requires professional care in planning and performance, not a guarantee of detection. Equating the two confuses the outcome with the quality of the work."
     }
    ]
   },
   {
-   "h_ar": "هدف التقارير وخصائص المعلومات",
-   "h_en": "Objective and qualitative characteristics",
+   "h_ar": "الفرق بين الإهمال والفشل",
+   "h_en": "Negligence and failure",
    "ar": [
     {
-     "type": "p",
-     "t": "الهدف تقديم معلومات مالية عن المنشأة تنفع المستخدمين الحاليين والمرتقبين في قرارات توفير الموارد وتقييم الإدارة. والخصائص تنقسم إلى أساسية ومعززة."
-    },
-    {
      "type": "table",
-     "title": "الخصائص",
-     "head": "",
+     "title": "ما يُعدّ إهمالًا",
+     "head": [
+      "الموقف",
+      "الحكم"
+     ],
      "rows": [
       [
-       "الخاصية",
-       "المعنى",
-       "أثر غيابها"
+       "تجاهل مؤشرات خطر واضحة",
+       "إهمال"
       ],
       [
-       "الملاءمة",
-       "قدرة المعلومة على تغيير القرار",
-       "لا نفع"
+       "عدم تنفيذ إجراء مطلوب بالمعيار",
+       "إهمال"
       ],
       [
-       "التمثيل الصادق",
-       "اكتمال وحياد وخلو من الخطأ",
-       "تضليل"
+       "إغفال إجراء لضيق الوقت",
+       "إهمال"
       ],
       [
-       "القابلية للمقارنة",
-       "عبر الزمن وبين المنشآت",
-       "لا معيار"
+       "اكتشاف تحريف مستتر بعناية معقولة",
+       "ليس إهمالًا"
       ],
       [
-       "التوقيت",
-       "في وقته",
-       "فقدان الملاءمة"
+       "غش مُحكم بلا مؤشرات",
+       "ليس إهمالًا بالضرورة"
       ],
       [
-       "القابلية للتحقق",
-       "يمكن تأكيدها",
-       "ضعف الثقة"
-      ],
-      [
-       "القابلية للفهم",
-       "عرض واضح",
-       "سوء استخدام"
+       "إخفاء المراجع لضعف في عمله",
+       "مخالفة أخلاقية أيضًا"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "والقيدان الحاكمان: التكلفة (يجب ألا تتجاوز منفعة المعلومة تكلفتها) والموازنة بين الخصائص (الملاءمة قد تُقدَّم على التحقق في بعض التقديرات)."
+     "t": "والمعيار يطلب «العناية المهنية» وهي مفهوم مرن يُقاس بما يفعله مراجع كفء في الظروف نفسها. ولهذا يكون الدفاع الحقيقي هو التوثيق: من يستطيع أن يُظهر ما فعله ولماذا يكون في موقف أقوى ممن يعتمد على حسن النية."
     },
-    {
-     "type": "note",
-     "t": "الملاءمة والتمثيل الصادق أساسيتان؛ الباقي معزز. والموازنة بينها قرار مهني لا قاعدة جامدة."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The objective is information useful to present and potential users in decisions about providing resources and assessing management; characteristics split into fundamental and enhancing."
-    },
-    {
-     "type": "table",
-     "title": "Characteristics",
-     "head": "",
-     "rows": [
-      [
-       "Characteristic",
-       "Meaning",
-       "Cost of absence"
-      ],
-      [
-       "Relevance",
-       "Can change a decision",
-       "Useless"
-      ],
-      [
-       "Faithful representation",
-       "Complete, neutral, free from error",
-       "Misleading"
-      ],
-      [
-       "Comparability",
-       "Over time and across entities",
-       "No benchmark"
-      ],
-      [
-       "Timeliness",
-       "Available when needed",
-       "Lost relevance"
-      ],
-      [
-       "Verifiability",
-       "Can be confirmed",
-       "Weak trust"
-      ],
-      [
-       "Understandability",
-       "Clear presentation",
-       "Misuse"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "Two constraints govern: cost, and the balance between characteristics."
-    },
-    {
-     "type": "note",
-     "t": "Relevance and faithful representation are fundamental; the rest enhance."
-    }
-   ]
-  },
-  {
-   "h_ar": "العناصر وأساس القياس",
-   "h_en": "Elements and measurement",
-   "ar": [
-    {
-     "type": "p",
-     "t": "العناصر: الأصول (موارد يسيطر عليها المنشأة)، الالتزامات (التزامات حالية)، حقوق الملكية (المتبقي)، الدخل (زيادة في حقوق الملكية بغير مساهمات المالكين)، المصروفات (نقص بغير توزيعات)."
-    },
-    {
-     "type": "table",
-     "title": "أساس القياس",
-     "head": "",
-     "rows": [
-      [
-       "الأساس",
-       "المعنى",
-       "الاستخدام"
-      ],
-      [
-       "التكلفة التاريخية",
-       "ما سُدد عند الاقتناء",
-       "الأكثر شيوعًا"
-      ],
-      [
-       "التكلفة الحالية",
-       "تكلفة الاستبدال الآن",
-       "أصول معينة"
-      ],
-      [
-       "القيمة القابلة للتحقق",
-       "صافي البيع",
-       "المخزون والتالف"
-      ],
-      [
-       "القيمة الحالية",
-       "خصم التدفقات",
-       "الالتزامات والتقييم"
-      ],
-      [
-       "القيمة العادلة",
-       "سعر السوق بين طرفين",
-       "الأدوات المالية"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "وأساس الاستحقاق هو الذي يحقق ربط الإيراد بالمصروف، والاستمرارية هي الفرض الذي يسمح بتوزيع التكلفة على الفترات."
-    },
-    {
-     "type": "note",
-     "t": "الاستحقاق والاستمرارية ليسا «تفصيلًا محاسبيًا»: بغيرهما لا معنى للمطابقة ولا للإهلاك."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Elements: assets, liabilities, equity, income and expenses. Measurement bases range from historical cost to fair value."
-    },
-    {
-     "type": "table",
-     "title": "Bases",
-     "head": "",
-     "rows": [
-      [
-       "Basis",
-       "Meaning",
-       "Use"
-      ],
-      [
-       "Historical cost",
-       "What was paid",
-       "Most common"
-      ],
-      [
-       "Current cost",
-       "Replacement now",
-       "Selected assets"
-      ],
-      [
-       "Realisable value",
-       "Net selling price",
-       "Inventory and impairment"
-      ],
-      [
-       "Present value",
-       "Discounted flows",
-       "Liabilities and valuation"
-      ],
-      [
-       "Fair value",
-       "A market price between parties",
-       "Financial instruments"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "Accrual matches expense with revenue; going concern allows cost allocation over periods."
-    },
-    {
-     "type": "note",
-     "t": "Without accrual and going concern, matching and depreciation mean nothing."
-    }
-   ]
-  },
-  {
-   "h_ar": "تطبيقات الإطار ونقده",
-   "h_en": "Application and critique",
-   "ar": [
-    {
-     "type": "p",
-     "t": "الإطار ينجح في الهيكلة، ويُنتقد في ثلاثة مواضع: تعدُّد أسس القياس (تكلفة وقيمة عادلة) يجعل القوائم مزيجًا، والاعتماد على التقدير يفتح باب إدارة الأرباح، وطول المعايير وتفصيلها يقلل قابلية الفهم."
-    },
-    {
-     "type": "table",
-     "title": "التطبيق",
-     "head": "",
-     "rows": [
-      [
-       "الموضع",
-       "القوة",
-       "الضعف"
-      ],
-      [
-       "تعدد الأسس",
-       "مرونة",
-       "قابلية مقارنة أقل"
-      ],
-      [
-       "التقدير",
-       "ملاءمة",
-       "تحيز محتمل"
-      ],
-      [
-       "الإفصاح",
-       "شفافية",
-       "إغراق معلوماتي"
-      ],
-      [
-       "الأحكام",
-       "حكم مهني",
-       "تفاوت تطبيق"
-      ],
-      [
-       "النطاق",
-       "يشمل الجميع",
-       "يعقد المنشآت الصغيرة"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "والنقد الجوهري: الإطار يصف معلومات للمستثمر أساسًا، فقد تُهمل مصالح أطراف أخرى (موظفين، دائنين، مجتمع) وهو ما دفع لتقارير الاستدامة."
-    },
-    {
-     "type": "note",
-     "t": "أقوى إجابة نقدية تربط الخلل بأثره على المستخدم، لا بوصفه لفظيًا."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The framework succeeds in structure and is criticised for mixed measurement bases, estimation and complexity."
-    },
-    {
-     "type": "table",
-     "title": "Application",
-     "head": "",
-     "rows": [
-      [
-       "Point",
-       "Strength",
-       "Weakness"
-      ],
-      [
-       "Mixed bases",
-       "Flexibility",
-       "Less comparability"
-      ],
-      [
-       "Estimation",
-       "Relevance",
-       "Possible bias"
-      ],
-      [
-       "Disclosure",
-       "Transparency",
-       "Information overload"
-      ],
-      [
-       "Judgment",
-       "Professional skill",
-       "Inconsistent practice"
-      ],
-      [
-       "Scope",
-       "Universal",
-       "Burden on small entities"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "The core critique: the framework addresses investor information primarily, which pushed sustainability reporting."
-    },
-    {
-     "type": "note",
-     "t": "Link each critique to its effect on users."
-    }
-   ]
-  },
-  {
-   "h_ar": "المعادلات والقوانين",
-   "h_en": "Rules",
-   "ar": [
     {
      "type": "calc",
-     "title": "قواعد",
+     "title": "اختبار الجودة",
      "lines": [
       [
-       "الأساسيان: الملاءمة + التمثيل الصادق",
-       "خصائص"
+       "هل خطط العمل بحسب المخاطر؟",
+       "—"
       ],
       [
-       "المعززة: مقارنة، توقيت، تحقق، فهم",
-       "خصائص"
+       "هل نفّذ إجراءات كافية على البنود الجوهرية؟",
+       "—"
       ],
       [
-       "حقوق الملكية = الأصول − الالتزامات",
-       "معادلة"
+       "هل قيّم الأدلة بموضوعية؟",
+       "—"
       ],
       [
-       "الدخل والمصروفات يغيران حقوق الملكية",
-       "عناصر"
-      ],
-      [
-       "الاستحقاق + الاستمرارية أساس التطبيق",
-       "فرض"
-      ],
-      [
-       "التكلفة قيد على الإفصاح",
-       "قيد"
+       "هل وثّق القرارات؟",
+       "—"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "ست قواعد. معادلة الميزانية تبقى حجر الأساس، وتعدد أسس القياس هو مادة النقد."
+     "t": "قاعدة: القاضي لا يسأل «هل اكتُشف الغش؟» بل «هل فعل المراجع ما يفعله مراجع كفء؟». والتوثيق هو ما يجيب على السؤال الثاني."
     }
    ],
    "en": [
     {
+     "type": "table",
+     "title": "What counts as negligence",
+     "head": [
+      "Situation",
+      "The finding"
+     ],
+     "rows": [
+      [
+       "Ignoring clear risk indicators",
+       "Negligence"
+      ],
+      [
+       "Not performing a procedure the standard requires",
+       "Negligence"
+      ],
+      [
+       "Skipping work for time pressure",
+       "Negligence"
+      ],
+      [
+       "Missing a concealed misstatement with reasonable care",
+       "Not negligence"
+      ],
+      [
+       "A sophisticated fraud with no indicators",
+       "Not necessarily negligence"
+      ],
+      [
+       "Concealing a weakness in the work",
+       "Also an ethical violation"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The standard requires professional care, a flexible concept measured by what a competent auditor does in the same circumstances. The real defence is therefore documentation: whoever can show what they did and why stands stronger than one relying on good faith."
+    },
+    {
      "type": "calc",
-     "title": "Rules",
+     "title": "A quality test",
      "lines": [
       [
-       "Fundamental: relevance and faithful representation",
-       "Characteristics"
+       "Was the work planned by risk?",
+       "-"
       ],
       [
-       "Enhancing: comparability, timeliness, verifiability, understandability",
-       "Characteristics"
+       "Were sufficient procedures performed on material items?",
+       "-"
       ],
       [
-       "Equity = assets - liabilities",
-       "Equation"
+       "Was the evidence evaluated objectively?",
+       "-"
       ],
       [
-       "Income and expenses move equity",
-       "Elements"
-      ],
-      [
-       "Accrual and going concern underpin application",
-       "Assumption"
-      ],
-      [
-       "Cost constrains disclosure",
-       "Constraint"
+       "Were the decisions documented?",
+       "-"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "Six rules."
+     "t": "The rule: the court does not ask whether the fraud was found but whether the auditor did what a competent auditor does. Documentation answers the second question."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة بها تحريف ٤ ملايين في المخزون من إجمالي ٢٠٠ مليون أصول، والأهمية النسبية المخططة ٣ ملايين. التحريف جوهري، لكنه مستتر بمستندات مزوّرة."
+    },
+    {
+     "type": "calc",
+     "title": "الحساب",
+     "lines": [
+      [
+       "نسبة التحريف إلى الأصول = ٤ ÷ ٢٠٠",
+       "٢٪"
+      ],
+      [
+       "الأهمية النسبية ٣ ملايين",
+       "التحريف يتجاوزها"
+      ],
+      [
+       "العينة المطلوبة على المخزون",
+       "بحسب المخاطرة المقيَّمة"
+      ],
+      [
+       "تزوير المستندات",
+       "يقلل احتمال الاكتشاف حتى مع عناية سليمة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "تقييم المسؤولية",
+     "lines": [
+      [
+       "هل وُجدت مؤشرات خطر قبل الاكتشاف؟",
+       "إن نعم فالإهمال محتمل"
+      ],
+      [
+       "هل نُفِّذت الإجراءات المطلوبة؟",
+       "إن نعم فالفشل ليس إهمالًا"
+      ],
+      [
+       "هل وُثِّق العمل؟",
+       "دليل الدفاع"
+      ],
+      [
+       "النتيجة",
+       "الحكم على الجودة لا على النتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: رقم ٤ ملايين يتجاوز الأهمية النسبية، لكنه لا يثبت إهمالًا. المسألة كلها في المؤشرات والإجراءات والتوثيق — وهذه هي فجوة التوقعات في صورتها العملية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company with a 4 million misstatement in inventory out of 200 million of assets, and planned materiality of 3 million. The misstatement is material, but concealed by forged documents."
+    },
+    {
+     "type": "calc",
+     "title": "The arithmetic",
+     "lines": [
+      [
+       "The misstatement as a share of assets, 4 / 200",
+       "2%"
+      ],
+      [
+       "Materiality of 3 million",
+       "the misstatement exceeds it"
+      ],
+      [
+       "The sample required on inventory",
+       "by the assessed risk"
+      ],
+      [
+       "Forged documents",
+       "reduce the chance of detection even with sound care"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Assessing responsibility",
+     "lines": [
+      [
+       "Were there risk indicators before detection?",
+       "if so, negligence is possible"
+      ],
+      [
+       "Were the required procedures performed?",
+       "if so, the failure is not negligence"
+      ],
+      [
+       "Was the work documented?",
+       "the evidence of defence"
+      ],
+      [
+       "The result",
+       "judging quality, not outcome"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 4 million exceeds materiality but does not prove negligence. Everything turns on indicators, procedures and documentation, which is the expectation gap in its practical form."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفجوة بين توقع الجمهور وعمل المراجع.",
+      "ثلاثة مكونات: توقعات معقولة، أداء، معلومات.",
+      "التأكيد معقول لا مطلق.",
+      "المراجع يبحث عن تحريف جوهري لا عن كل خطأ.",
+      "فشل الاكتشاف ليس إهمالًا بالضرورة.",
+      "العناية المهنية تُقاس بمعيار المراجع الكفء.",
+      "التوثيق هو دليل الجودة.",
+      "تجاهل مؤشر خطر إهمال.",
+      "إغفال إجراء لضيق الوقت إهمال.",
+      "تقارير أوضح تعالج فجوة المعلومات."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "التحريف",
+       "٤ ملايين"
+      ],
+      [
+       "الأصول",
+       "٢٠٠ مليون"
+      ],
+      [
+       "النسبة",
+       "٢٪"
+      ],
+      [
+       "الأهمية النسبية",
+       "٣ ملايين"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The gap between public expectation and the auditor's work.",
+      "Three components: reasonable expectations, performance, information.",
+      "Assurance is reasonable, not absolute.",
+      "The auditor looks for material misstatement, not every error.",
+      "A failure to detect is not automatically negligence.",
+      "Professional care is measured against a competent auditor.",
+      "Documentation is the evidence of quality.",
+      "Ignoring a risk indicator is negligence.",
+      "Skipping a procedure for time pressure is negligence.",
+      "Clearer reports close the information gap."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "The misstatement",
+       "4 million"
+      ],
+      [
+       "Assets",
+       "200 million"
+      ],
+      [
+       "The share",
+       "2%"
+      ],
+      [
+       "Materiality",
+       "3 million"
+      ]
+     ]
     }
    ]
   }
  ],
  "ar": {
-  "title": "الإطار العام للتقارير المالية: الهدف والخصائص والنقد",
-  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الأول: مساهمة التقارير المالية في تلبية احتياجات المستخدمين، وتقييم الثبات والوضوح وتحليل المخاطر، وتطبيقات الإطار العام ونقاط القوة والضعف، ونقد المبادئ وتطبيقات الإطار.",
+  "title": "فجوة التوقعات ومسؤولية المراجع",
+  "sub": "المستوى النهائي · المراجعة — البند ١١ من منهج الجمعية: مكونات الفجوة، والفرق بين الإهمال وفشل الاكتشاف، والتوثيق كدليل جودة، بمثال رقمي.",
   "tree": [
    {
-    "t": "الهدف",
+    "t": "الفجوة",
     "kids": [
-     "المستخدمون",
-     "القرار",
-     "الموارد"
+     "توقعات معقولة",
+     "أداء",
+     "معلومات",
+     "العلاج"
     ]
    },
    {
-    "t": "الخصائص",
+    "t": "المسؤولية",
     "kids": [
-     "ملاءمة",
-     "تمثيل صادق",
-     "معززة"
+     "العناية المهنية",
+     "الإهمال",
+     "الغش",
+     "التوثيق"
     ]
    },
    {
-    "t": "العناصر",
+    "t": "التقييم",
     "kids": [
-     "أصول",
-     "التزامات",
-     "حقوق",
-     "دخل",
-     "مصروف"
-    ]
-   },
-   {
-    "t": "القياس",
-    "kids": [
-     "تاريخي",
-     "حالي",
-     "قيمة عادلة"
-    ]
-   },
-   {
-    "t": "النقد",
-    "kids": [
-     "تعدد الأسس",
-     "التقدير",
-     "التعقيد"
+     "المؤشرات",
+     "الإجراءات",
+     "الأدلة",
+     "الحكم"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "الخصائص الأساسية للمعلومة المالية:",
+    "q": "فجوة التوقعات:",
     "opts": [
-     "الملاءمة والتمثيل الصادق",
-     "المقارنة والفهم",
-     "التوقيت والتحقق",
-     "التكلفة والمنفعة"
+     "بين توقع الجمهور وعمل المراجع",
+     "بين الأرباح والقوائم",
+     "بين المدير والمراجع",
+     "بين قانونين"
     ],
     "a": 0,
-    "why": "أساسيتان."
+    "why": "تعريفها."
    },
    {
-    "q": "حقوق الملكية تساوي:",
+    "q": "التأكيد الذي يعطيه المراجع:",
     "opts": [
-     "الأصول − الالتزامات",
-     "الأصول + الالتزامات",
-     "الدخل − المصروفات",
-     "رأس المال المدفوع"
+     "معقول لا مطلق",
+     "مطلق",
+     "صفر",
+     "محدود دائمًا"
     ],
     "a": 0,
-    "why": "معادلة الميزانية."
+    "why": "طبيعة المراجعة."
    },
    {
-    "q": "أساس الاستحقاق يهدف إلى:",
+    "q": "المراجع يبحث عن:",
     "opts": [
-     "ربط الإيراد بالمصروف",
-     "تأخير الاعتراف",
-     "إلغاء التقدير",
-     "تسريع التحصيل"
+     "تحريف جوهري",
+     "كل خطأ",
+     "كل غش",
+     "كل مخالفة"
     ],
     "a": 0,
-    "why": "مطابقة."
+    "why": "حدود العمل."
    },
    {
-    "q": "القيمة العادلة تعني:",
+    "q": "فشل الاكتشاف:",
     "opts": [
-     "سعر بين طرفين في سوق",
-     "التكلفة التاريخية",
-     "صافي البيع الإجباري",
-     "القيمة الاسمية"
+     "ليس إهمالًا بالضرورة",
+     "إهمال دائمًا",
+     "مخالفة أخلاقية",
+     "جريمة"
     ],
     "a": 0,
-    "why": "سعر سوقي."
+    "why": "الجودة لا النتيجة."
    },
    {
-    "q": "تعدد أسس القياس يُنتقد لأنه:",
+    "q": "تجاهل مؤشر خطر:",
     "opts": [
-     "يقلل قابلية المقارنة",
-     "يزيد الدقة",
-     "يلغي التقدير",
-     "يمنع الإفصاح"
+     "إهمال",
+     "لا أثر",
+     "مقبول",
+     "مطلوب"
     ],
     "a": 0,
-    "why": "مزيج."
+    "why": "إخلال بالعناية."
    },
    {
-    "q": "فرض الاستمرارية يسمح بـ:",
+    "q": "فجوة الأداء تعني:",
     "opts": [
-     "توزيع التكلفة على فترات",
-     "إلغاء الالتزامات",
-     "تقييم بالسوق",
-     "تجاهل الإهلاك"
+     "الممارسة أقل من المعيار",
+     "الجمهور مخطئ",
+     "المعيار ناقص",
+     "لا وجود لها"
     ],
     "a": 0,
-    "why": "إهلاك."
+    "why": "مكون من مكوناتها."
    },
    {
-    "q": "قيد التكلفة معناه:",
+    "q": "فجوة المعلومات تعالج بـ:",
     "opts": [
-     "ألا تتجاوز تكلفة المعلومة منفعتها",
-     "إلغاء الإفصاح",
-     "تقليل المعايير",
-     "منع التقدير"
+     "تقارير أوضح",
+     "زيادة الرسوم",
+     "تقليل العمل",
+     "تغيير المعيار"
     ],
     "a": 0,
-    "why": "قيد."
+    "why": "الوضوح."
    },
    {
-    "q": "نقد الإطار الأساسي:",
+    "q": "٤ ملايين من ٢٠٠ مليون:",
     "opts": [
-     "يركز على المستثمر وقد يهمل أطرافًا أخرى",
-     "لا يصلح للمنشآت",
-     "يمنع القياس",
-     "يلغي الإفصاح"
+     "٢٪",
+     "٤٪",
+     "٠٫٤٪",
+     "٢٠٪"
     ],
     "a": 0,
-    "why": "توجه المستخدم."
+    "why": "النسبة."
+   },
+   {
+    "q": "تحريف يتجاوز الأهمية النسبية:",
+    "opts": [
+     "جوهري",
+     "غير جوهري",
+     "لا معنى له",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "تعريف الجوهرية."
+   },
+   {
+    "q": "دليل جودة العمل:",
+    "opts": [
+     "التوثيق",
+     "السمعة",
+     "عدد العملاء",
+     "الربح"
+    ],
+    "a": 0,
+    "why": "ما يمكن إثباته."
+   },
+   {
+    "q": "إغفال إجراء لضيق الوقت:",
+    "opts": [
+     "إهمال",
+     "مبرر",
+     "لا أثر",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "لا يبرر الإخلال."
+   },
+   {
+    "q": "تزوير المستندات:",
+    "opts": [
+     "يقلل احتمال الاكتشاف حتى مع عناية سليمة",
+     "يزيد الاكتشاف",
+     "لا أثر",
+     "يلغي المراجعة"
+    ],
+    "a": 0,
+    "why": "طبيعة الغش."
    }
   ]
  },
  "en": {
-  "title": "The general framework of financial reporting: objective, characteristics and critique",
-  "sub": "Final level, financial accounting - item one: how reporting meets user needs, consistency and clarity, risk analysis, application of the framework with its strengths and weaknesses, and the critique of the principles and the framework.",
+  "title": "The expectation gap and the auditor's responsibility",
+  "sub": "Final level · Auditing — syllabus item 11: the components of the gap, the difference between negligence and a failure to detect, and documentation as evidence of quality, with a worked example.",
   "tree": [
    {
-    "t": "Objective",
+    "t": "The gap",
     "kids": [
-     "Users",
-     "Decisions",
-     "Resources"
+     "Reasonable expectations",
+     "Performance",
+     "Information",
+     "Remedies"
     ]
    },
    {
-    "t": "Characteristics",
+    "t": "Responsibility",
     "kids": [
-     "Relevance",
-     "Faithful",
-     "Enhancing"
+     "Professional care",
+     "Negligence",
+     "Fraud",
+     "Documentation"
     ]
    },
    {
-    "t": "Elements",
+    "t": "Assessment",
     "kids": [
-     "Assets",
-     "Liabilities",
-     "Equity",
-     "Income",
-     "Expense"
-    ]
-   },
-   {
-    "t": "Measurement",
-    "kids": [
-     "Historical",
-     "Current",
-     "Fair value"
-    ]
-   },
-   {
-    "t": "Critique",
-    "kids": [
-     "Mixed bases",
-     "Estimation",
-     "Complexity"
+     "Indicators",
+     "Procedures",
+     "Evidence",
+     "Judgment"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "The fundamental characteristics are:",
+    "q": "The expectation gap is between:",
     "opts": [
-     "relevance and faithful representation",
-     "comparability and understandability",
-     "timeliness and verifiability",
-     "cost and benefit"
+     "Public expectation and the auditor's work",
+     "Profit and the statements",
+     "The director and the auditor",
+     "Two laws"
     ],
     "a": 0,
-    "why": "Two fundamentals."
+    "why": "Its definition."
    },
    {
-    "q": "Equity equals:",
+    "q": "The assurance an auditor gives is:",
     "opts": [
-     "assets minus liabilities",
-     "assets plus liabilities",
-     "income minus expenses",
-     "paid-in capital"
+     "Reasonable, not absolute",
+     "Absolute",
+     "None",
+     "Always limited"
     ],
     "a": 0,
-    "why": "The equation."
+    "why": "The nature of an audit."
    },
    {
-    "q": "Accrual aims at:",
+    "q": "The auditor looks for:",
     "opts": [
-     "matching expense with revenue",
-     "deferring recognition",
-     "removing estimates",
-     "faster collection"
+     "Material misstatement",
+     "Every error",
+     "Every fraud",
+     "Every breach"
     ],
     "a": 0,
-    "why": "Matching."
+    "why": "The limits of the work."
    },
    {
-    "q": "Fair value is:",
+    "q": "A failure to detect is:",
     "opts": [
-     "a price between parties in a market",
-     "historical cost",
-     "forced sale value",
-     "nominal value"
+     "Not necessarily negligence",
+     "Always negligence",
+     "An ethical breach",
+     "A crime"
     ],
     "a": 0,
-    "why": "A market price."
+    "why": "Quality, not outcome."
    },
    {
-    "q": "Mixed measurement bases are criticised for:",
+    "q": "Ignoring a risk indicator is:",
     "opts": [
-     "reducing comparability",
-     "raising accuracy",
-     "removing estimation",
-     "blocking disclosure"
+     "Negligence",
+     "Harmless",
+     "Acceptable",
+     "Required"
     ],
     "a": 0,
-    "why": "A mixture."
+    "why": "A breach of care."
    },
    {
-    "q": "Going concern allows:",
+    "q": "A performance gap means:",
     "opts": [
-     "allocating cost over periods",
-     "voiding liabilities",
-     "market valuation",
-     "ignoring depreciation"
+     "Practice below the standard",
+     "The public is wrong",
+     "The standard is weak",
+     "It does not exist"
     ],
     "a": 0,
-    "why": "Depreciation."
+    "why": "One component."
    },
    {
-    "q": "The cost constraint means:",
+    "q": "The information gap is closed by:",
     "opts": [
-     "the cost of information should not exceed its benefit",
-     "no disclosure",
-     "fewer standards",
-     "no estimation"
+     "Clearer reports",
+     "Higher fees",
+     "Less work",
+     "A new standard"
     ],
     "a": 0,
-    "why": "A constraint."
+    "why": "Clarity."
    },
    {
-    "q": "The core critique of the framework:",
+    "q": "4 million out of 200 million is:",
     "opts": [
-     "it centres on investors and may neglect others",
-     "it cannot apply",
-     "it blocks measurement",
-     "it ends disclosure"
+     "2%",
+     "4%",
+     "0.4%",
+     "20%"
     ],
     "a": 0,
-    "why": "User focus."
+    "why": "The share."
+   },
+   {
+    "q": "A misstatement above materiality is:",
+    "opts": [
+     "Material",
+     "Immaterial",
+     "Meaningless",
+     "Ignored"
+    ],
+    "a": 0,
+    "why": "The definition."
+   },
+   {
+    "q": "The evidence of quality is:",
+    "opts": [
+     "Documentation",
+     "Reputation",
+     "Client count",
+     "Profit"
+    ],
+    "a": 0,
+    "why": "What can be shown."
+   },
+   {
+    "q": "Skipping a procedure for time pressure is:",
+    "opts": [
+     "Negligence",
+     "Justified",
+     "Harmless",
+     "Required"
+    ],
+    "a": 0,
+    "why": "Pressure does not justify it."
+   },
+   {
+    "q": "Forged documents:",
+    "opts": [
+     "Reduce the chance of detection even with sound care",
+     "Increase detection",
+     "Have no effect",
+     "Cancel the audit"
+    ],
+    "a": 0,
+    "why": "The nature of fraud."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البند ١ «الإطار العام للتقارير المالية» (مساهمة التقارير المالية في تلبية احتياجات مستخدميها وأسواق المال والقيود الطبيعية عليها؛ تقييم الثبات والوضوح في التقارير المالية؛ تحليل المخاطر المالية والتشغيلية؛ تقييم مدى مساعدة التقارير في اتخاذ القرارات الاستثمارية؛ تطبيقات الإطار العام ونقاط القوة والضعف فيه؛ نقد المبادئ وتطبيقات الإطار العام). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة والأسئلة من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, financial accounting: item 1, the general framework of financial reporting (its contribution to user needs and capital markets and its natural limits; consistency and clarity; financial and operating risk analysis; the framework application, strengths and weaknesses; the critique of the principles and the framework). Official syllabus file: https://esaa.org.eg/trainees/ - explanation and questions are our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ١١: «فجوة التوقعات». الشرح والأمثلة والأسئلة من تأليفنا، ومعايير المراجعة المتعلقة بمسؤولية المراجع تُقرأ من نصها الرسمي.",
+ "source_en": "Official ESAA syllabus, final level, auditing, item 11: the expectation gap. Explanations, examples and questions are ours; the auditing standards on the auditor's responsibility are read from their official texts.",
+ "slug": "es2-19"
 }

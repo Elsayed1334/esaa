@@ -79,7 +79,9 @@ PARTS = [
      ('es2-15','اختبار المعلومات المالية المستقبلية','Examining prospective financial information'),
      ('es2-16','مهام التأكد الأخرى: الإطار والمستويات','Other assurance engagements: framework and levels'),
      ('es2-17','مهام الإجراءات المتفق عليها','Agreed-upon procedures engagements'),
-     ('es2-18','مهام إعداد القوائم المالية','Compilation engagements')
+     ('es2-18','مهام إعداد القوائم المالية','Compilation engagements'),
+     ('es2-19','فجوة التوقعات ومسؤولية المراجع','The expectation gap and the auditor responsibility'),
+     ('es2-20','المراجعة في ظل نظم التشغيل الإلكتروني','Auditing in an IT environment')
    ]},
    {'k':'C','ar':'التمويل والإدارة المالية','en':'Finance and financial management','pct':'—','topics':[
      ('es2-03','التمويل والإدارة المالية: القرار والتمويل','Finance and financial management: decisions and funding'),
