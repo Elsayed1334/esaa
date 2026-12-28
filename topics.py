@@ -12,7 +12,8 @@ PARTS = [
      ('es1-33','المخصصات والأصول والالتزامات المحتملة','Provisions, contingent assets and contingent liabilities'),
      ('es1-34','الأدوات المالية: العرض والاعتراف والقياس','Financial instruments: presentation, recognition and measurement'),
      ('es1-35','الإيراد','Revenue'),
-     ('es1-36','التأجير التمويلي','Finance leasing')
+     ('es1-36','التأجير التمويلي','Finance leasing'),
+     ('es1-37','المحاسبة عن الضرائب','Accounting for taxes')
    ]},
    {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
      ('es1-02','المراجعة: الإطار والأدلة والتقرير','Auditing: framework, evidence and the report'),
