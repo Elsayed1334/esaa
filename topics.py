@@ -130,7 +130,10 @@ PARTS = [
      ('es2-50','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities'),
      ('es2-53','إعادة التقييم عند تغيير الشكل القانوني','Revaluation on a change of legal form'),
      ('es2-54','ترحيل الخسائر عند التغيير في ملكية رأس المال','Carrying losses forward when ownership of capital changes'),
-     ('es2-55','التحاسب الضريبي للأوعية المستقلة','The tax treatment of separate tax bases')
+     ('es2-55','التحاسب الضريبي للأوعية المستقلة','The tax treatment of separate tax bases'),
+     ('es2-56','الفرق بين القيمة المضافة وضريبة الجدول والإعفاءات','VAT, schedule tax and exemptions'),
+     ('es2-57','المقاولات والتشييد والتقييم الذاتي','Construction, contracting and self-assessment'),
+     ('es2-58','الإعلانات وصناع المحتوى والخدمات الإلكترونية','Advertising, content creators and electronic services')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),

@@ -1,0 +1,535 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في مصر ضريبتان مختلفتان تُخلطان كثيرًا: الضريبة على القيمة المضافة بسعرها العام، وضريبة الجدول التي تُفرض على سلع وخدمات بعينها بسعر خاص. والثالثة هي الإعفاء: بند لا تُفرض عليه الضريبة أصلًا. الفرق بين الثلاثة هو أول سؤال في كل مسألة."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث حالات",
+     "head": [
+      "الحالة",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "خاضع للسعر العام",
+       "ضريبة على القيمة المضافة"
+      ],
+      [
+       "خاضع لضريبة الجدول",
+       "سعر خاص بالبند"
+      ],
+      [
+       "معفى",
+       "لا ضريبة، ولا خصم عنها"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الإعفاء ليس «سعرًا صفريًا»؛ الفرق أن الخصم على المدخلات المرتبطة بالسلعة المعفاة لا يُسترد. ومن هنا تنشأ معظم أخطاء التطبيق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Egypt has two different taxes that are often confused: value added tax at its general rate, and schedule tax charged on specific goods and services at its own rate. The third case is exemption: an item on which no tax is charged at all. Telling the three apart is the first question in any problem."
+    },
+    {
+     "type": "table",
+     "title": "Three cases",
+     "head": [
+      "Case",
+      "The effect"
+     ],
+     "rows": [
+      [
+       "Subject to the general rate",
+       "Value added tax"
+      ],
+      [
+       "Subject to schedule tax",
+       "A rate specific to that item"
+      ],
+      [
+       "Exempt",
+       "No tax, and no credit for input tax"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: an exemption is not a zero rate; the difference is that input tax on goods and services used for the exempt supply is not recovered. That is where most application errors begin."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة على القيمة المضافة تُفرض على الفرق الذي تضيفه كل مرحلة، فيُخصم ما سُدد على المدخلات من الضريبة على المخرجات. وضريبة الجدول تُفرض على السلعة أو الخدمة بسعرها الخاص في الجدول، وقد تجتمع مع السعر العام في بعض الحالات بحسب نص الجدول."
+    },
+    {
+     "type": "table",
+     "title": "ما يجب أن يُقرأ قبل الحساب",
+     "head": [
+      "البند",
+      "المصدر"
+     ],
+     "rows": [
+      [
+       "هل البند في الجدول؟",
+       "جدول الضريبة"
+      ],
+      [
+       "ما سعره؟",
+       "نص القانون"
+      ],
+      [
+       "هل هو معفى؟",
+       "قائمة الإعفاءات"
+      ],
+      [
+       "هل يُخصم مدخلاته؟",
+       "قاعدة الخصم"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والفرق بين الإعفاء والسعر الصفري عملي: في الإعفاء لا تُفرض ضريبة على المخرجات ولا يُسمح بخصم ضريبة المدخلات، فتصبح الضريبة تكلفة. أما في الخاضع بسعر صفري فتُفرض بسعر صفر ويُسمح بالخصم، وهو ما ينطبق عادة على التصدير."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُخصم ضريبة المدخلات المرتبطة بسلعة معفاة؟ لا. والاختبار يميل لسؤال الخصم لا لسؤال السعر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Value added tax is charged on the value each stage adds, so tax paid on inputs is credited against tax on outputs. Schedule tax is charged on the good or service at the rate in the schedule, and may in some cases sit alongside the general rate depending on the schedule's wording."
+    },
+    {
+     "type": "table",
+     "title": "What to read before computing",
+     "head": [
+      "Item",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Is the item in the schedule?",
+       "The tax schedule"
+      ],
+      [
+       "At what rate?",
+       "The legal text"
+      ],
+      [
+       "Is it exempt?",
+       "The exemption list"
+      ],
+      [
+       "Is input tax creditable?",
+       "The deduction rule"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The difference between an exemption and a zero rate is practical: under an exemption no output tax is charged and no input tax is credited, so the tax becomes a cost. Under a zero rate the supply is taxed at zero and input tax is credited, which is normally how exports are treated."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is input tax on goods used for an exempt supply creditable? No. Exams tend to test the credit, not the rate."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي (السعر العام يُقرأ من القانون، ونستخدم ١٤٪ للتوضيح فقط): مبيعات خاضعة ١٬٠٠٠٬٠٠٠، ومشتريات عليها ضريبة مدخلات ٨٤٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "الخاضع للسعر العام",
+     "lines": [
+      [
+       "المبيعات",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ضريبة المخرجات ١٤٪",
+       "١٤٠٬٠٠٠"
+      ],
+      [
+       "ضريبة المدخلات المسددة",
+       "٨٤٬٠٠٠"
+      ],
+      [
+       "الصافي المستحق",
+       "٥٦٬٠٠٠"
+      ],
+      [
+       "التوريد للمصلحة",
+       "٥٦٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو كان نصف المبيعات معفى، فإن المدخلات المرتبطة به لا تُخصم. وبفرض أن ٤٢٬٠٠٠ من ضريبة المدخلات تخص النشاط المعفى:"
+    },
+    {
+     "type": "calc",
+     "title": "أثر الإعفاء على الخصم",
+     "lines": [
+      [
+       "ضريبة مدخلات إجمالية",
+       "٨٤٬٠٠٠"
+      ],
+      [
+       "منها للمعفى",
+       "٤٢٬٠٠٠ (لا تُخصم)"
+      ],
+      [
+       "القابل للخصم",
+       "٤٢٬٠٠٠"
+      ],
+      [
+       "المخرجات الخاضعة (٥٠٠٬٠٠٠ × ١٤٪)",
+       "٧٠٬٠٠٠"
+      ],
+      [
+       "الصافي المستحق",
+       "٧٠٬٠٠٠ − ٤٢٬٠٠٠ = ٢٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: نفس النشاط ونفس المدخلات، لكن الإعفاء منع خصم ٤٢٬٠٠٠ فصارت تكلفة. الإعفاء أرخص للمستهلك وأغلى للمنشأة، وهذا جوهر الفرق بينه وبين السعر الصفري."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example (the general rate is read from the law; 14% is used for illustration only): taxable sales of 1,000,000 and purchases carrying input tax of 84,000."
+    },
+    {
+     "type": "calc",
+     "title": "Subject to the general rate",
+     "lines": [
+      [
+       "Sales",
+       "1,000,000"
+      ],
+      [
+       "Output tax at 14%",
+       "140,000"
+      ],
+      [
+       "Input tax paid",
+       "84,000"
+      ],
+      [
+       "Net due",
+       "56,000"
+      ],
+      [
+       "Paid to the authority",
+       "56,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If half the sales were exempt, input tax relating to them is not creditable. Assuming 42,000 of the input tax belongs to the exempt activity:"
+    },
+    {
+     "type": "calc",
+     "title": "The effect of exemption on the credit",
+     "lines": [
+      [
+       "Total input tax",
+       "84,000"
+      ],
+      [
+       "Of which exempt",
+       "42,000 (not creditable)"
+      ],
+      [
+       "Creditable",
+       "42,000"
+      ],
+      [
+       "Output tax on taxable sales (500,000 x 14%)",
+       "70,000"
+      ],
+      [
+       "Net due",
+       "70,000 - 42,000 = 28,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: same activity, same inputs, but the exemption blocked 42,000 of credit so it became a cost. An exemption is cheaper for the consumer and dearer for the business, which is the essence of its difference from a zero rate."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الفرق بين القيمة المضافة وضريبة الجدول والإعفاءات",
+  "sub": "ثلاث حالات وسعران وأثر الخصم",
+  "tree": [
+   {
+    "t": "الحالات",
+    "kids": [
+     "سعر عام",
+     "جدول",
+     "إعفاء"
+    ]
+   },
+   {
+    "t": "الخصم",
+    "kids": [
+     "مدخلات",
+     "معفى",
+     "صفري"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "ضريبة الجدول تُفرض:",
+    "opts": [
+     "بسعر خاص للبند",
+     "بالسعر العام",
+     "بلا سعر",
+     "على الربح"
+    ],
+    "a": 0,
+    "why": "سعر في الجدول."
+   },
+   {
+    "q": "١٬٠٠٠٬٠٠٠ × ١٤٪ يساوي:",
+    "opts": [
+     "١٤٠٬٠٠٠",
+     "٨٤٬٠٠٠",
+     "١٬١٤٠٬٠٠٠",
+     "٥٦٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "ضريبة المخرجات."
+   },
+   {
+    "q": "١٤٠٬٠٠٠ − ٨٤٬٠٠٠ يساوي:",
+    "opts": [
+     "٥٦٬٠٠٠",
+     "٤٢٬٠٠٠",
+     "٢٢٤٬٠٠٠",
+     "٢٨٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الصافي."
+   },
+   {
+    "q": "ضريبة مدخلات سلعة معفاة:",
+    "opts": [
+     "لا تُخصم",
+     "تُخصم كاملة",
+     "تُخصم نصفها",
+     "تُرحّل"
+    ],
+    "a": 0,
+    "why": "تكلفة."
+   },
+   {
+    "q": "السعر الصفري:",
+    "opts": [
+     "يسمح بالخصم",
+     "يمنع الخصم",
+     "مثل الإعفاء",
+     "غير موجود"
+    ],
+    "a": 0,
+    "why": "فرق جوهري."
+   },
+   {
+    "q": "٥٠٠٬٠٠٠ × ١٤٪ يساوي:",
+    "opts": [
+     "٧٠٬٠٠٠",
+     "٤٢٬٠٠٠",
+     "٥٦٬٠٠٠",
+     "١٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "مخرجات الخاضع."
+   },
+   {
+    "q": "٧٠٬٠٠٠ − ٤٢٬٠٠٠ يساوي:",
+    "opts": [
+     "٢٨٬٠٠٠",
+     "٣٨٬٠٠٠",
+     "٥٦٬٠٠٠",
+     "١٢٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الصافي بعد الإعفاء."
+   },
+   {
+    "q": "الإعفاء يعني:",
+    "opts": [
+     "لا ضريبة ولا خصم",
+     "ضريبة صفرية مع خصم",
+     "خصمًا مضاعفًا",
+     "إلغاء التسجيل"
+    ],
+    "a": 0,
+    "why": "ليس سعرًا صفريًا."
+   }
+  ]
+ },
+ "en": {
+  "title": "Value added tax, schedule tax and exemptions",
+  "sub": "Three cases, two rates, and the effect on the credit",
+  "tree": [
+   {
+    "t": "The cases",
+    "kids": [
+     "General rate",
+     "Schedule",
+     "Exempt"
+    ]
+   },
+   {
+    "t": "The credit",
+    "kids": [
+     "Inputs",
+     "Exempt",
+     "Zero"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Schedule tax is charged:",
+    "opts": [
+     "At a rate specific to the item",
+     "At the general rate",
+     "At no rate",
+     "On profit"
+    ],
+    "a": 0,
+    "why": "A rate in the schedule."
+   },
+   {
+    "q": "1,000,000 x 14% equals:",
+    "opts": [
+     "140,000",
+     "84,000",
+     "1,140,000",
+     "56,000"
+    ],
+    "a": 0,
+    "why": "Output tax."
+   },
+   {
+    "q": "140,000 - 84,000 equals:",
+    "opts": [
+     "56,000",
+     "42,000",
+     "224,000",
+     "28,000"
+    ],
+    "a": 0,
+    "why": "The net."
+   },
+   {
+    "q": "Input tax on an exempt good is:",
+    "opts": [
+     "Not creditable",
+     "Fully creditable",
+     "Half creditable",
+     "Carried forward"
+    ],
+    "a": 0,
+    "why": "A cost."
+   },
+   {
+    "q": "A zero rate:",
+    "opts": [
+     "Allows the credit",
+     "Blocks the credit",
+     "Is the same as exemption",
+     "Does not exist"
+    ],
+    "a": 0,
+    "why": "A material difference."
+   },
+   {
+    "q": "500,000 x 14% equals:",
+    "opts": [
+     "70,000",
+     "42,000",
+     "56,000",
+     "140,000"
+    ],
+    "a": 0,
+    "why": "Output on the taxable part."
+   },
+   {
+    "q": "70,000 - 42,000 equals:",
+    "opts": [
+     "28,000",
+     "38,000",
+     "56,000",
+     "12,000"
+    ],
+    "a": 0,
+    "why": "The net after exemption."
+   },
+   {
+    "q": "Exemption means:",
+    "opts": [
+     "No tax and no credit",
+     "Zero tax with a credit",
+     "A double credit",
+     "Deregistration"
+    ],
+    "a": 0,
+    "why": "Not a zero rate."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الرابع (القيمة المضافة)، البند ٢: «الفرق بين الضريبة على القيمة المضافة والضريبة على الجدول واستعراض قواعد الإعفاءات». الشرح والأمثلة والأسئلة من تأليفنا. القانون ٦٧ لسنة ٢٠١٦ وتعديلاته والسعر المقرر وجدول الإعفاءات تُقرأ من مصدرها الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part four (VAT), item 2: the difference between VAT and schedule tax, and the exemption rules. Explanations, examples and questions are ours. Law 67 of 2016 and its amendments, the applicable rate and the exemption schedule are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-56"
+}

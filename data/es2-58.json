@@ -1,0 +1,547 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإعلان خدمة خاضعة، وصانع المحتوى اللي بياخد مقابل إعلان بيقدم خدمة إعلانية. والخدمات الإلكترونية اللي يقدمها غير مقيم لمستهلك مصري لها معالجة خاصة: التسجيل والتحصيل. البند ده عن تكييف النشاط الرقمي على قانون مكتوب للسلع."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث صور",
+     "head": [
+      "الصورة",
+      "التكييف"
+     ],
+     "rows": [
+      [
+       "إعلان مدفوع",
+       "خدمة إعلانية خاضعة"
+      ],
+      [
+       "محتوى ممول",
+       "مقابل خدمة إعلانية"
+      ],
+      [
+       "خدمة إلكترونية من غير مقيم",
+       "تسجيل وتحصيل خاص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: العبرة بطبيعة الخدمة لا باسم المنصة. من يأخذ مقابلًا مقابل عرض إعلان يقدم خدمة، ولو كان يسميها «محتوى»."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Advertising is a taxable service, and a content creator paid for an advertisement is supplying an advertising service. Electronic services supplied by a non-resident to an Egyptian consumer have their own treatment: registration and collection. This item is about fitting digital activity into a law written for goods."
+    },
+    {
+     "type": "table",
+     "title": "Three forms",
+     "head": [
+      "Form",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Paid advertising",
+       "A taxable advertising service"
+      ],
+      [
+       "Sponsored content",
+       "Consideration for an advertising service"
+      ],
+      [
+       "An electronic service from a non-resident",
+       "Special registration and collection"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: the nature of the service governs, not the platform's name. Taking consideration for displaying an advertisement is a supply, even if it is called content."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التكييف يحتاج ثلاثة أسئلة: ما الخدمة المقدمة فعلًا؟ من المستفيد ومن يدفع؟ وأين يقع التوريد؟ والإجابة تحدد هل تُفرض الضريبة في مصر، ومن المسؤول عن توريدها."
+    },
+    {
+     "type": "table",
+     "title": "ما يحدد المعالجة",
+     "head": [
+      "العنصر",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "طبيعة الخدمة",
+       "إعلانية أو إلكترونية"
+      ],
+      [
+       "جهة الدفع",
+       "مقيم أو غير مقيم"
+      ],
+      [
+       "مكان الاستفادة",
+       "داخل مصر"
+      ],
+      [
+       "التسجيل",
+       "إلزامي عند الانطباق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والعملية تُوثّق بعقد يوضح الخدمة وقيمتها وجهة الدفع، لأن المصلحة تنظر إلى الجوهر. وفي حالات غير المقيمين، قد يُلزم المستهلك أو الوسيط بالتقييم الذاتي عندما لا يكون المورد مسجلًا."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل الهدية أو المنتج المجاني مقابل محتوى توريد؟ العبرة بالمقابل: لو كان هناك مقابل (نقدًا أو عينًا) فهناك توريد بخدمة، وقيمته تُقدّر."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The classification needs three questions: what service is actually supplied? Who benefits and who pays? And where does the supply occur? The answers decide whether tax is due in Egypt and who must remit it."
+    },
+    {
+     "type": "table",
+     "title": "What determines the treatment",
+     "head": [
+      "Element",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "The nature of the service",
+       "Advertising or electronic"
+      ],
+      [
+       "Who pays",
+       "Resident or non-resident"
+      ],
+      [
+       "Where it is consumed",
+       "Inside Egypt"
+      ],
+      [
+       "Registration",
+       "Mandatory where it applies"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The transaction is documented by a contract stating the service, its value and who pays, because the authority looks at substance. With non-residents, the consumer or an intermediary may be required to self-assess where the supplier is not registered."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is a free product given in exchange for content a supply? Consideration is the test: where there is consideration, in cash or in kind, there is a supply of a service, and its value is estimated."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: صانع محتوى حصل على ٣٠٠٬٠٠٠ مقابل إعلان، وعلى منتجات بقيمة سوقية ٥٠٬٠٠٠ مقابل مراجعة. السعر العام ١٤٪ للتوضيح."
+    },
+    {
+     "type": "calc",
+     "title": "المقابل النقدي والعيني",
+     "lines": [
+      [
+       "مقابل الإعلان",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "قيمة المنتجات العينية",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "إجمالي قيمة التوريد",
+       "٣٥٠٬٠٠٠"
+      ],
+      [
+       "ضريبة المخرجات ١٤٪",
+       "٤٩٬٠٠٠"
+      ],
+      [
+       "لو أُغفل العيني",
+       "ضريبة ٤٢٬٠٠٠ فقط — نقص ٧٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الفرق ٧٬٠٠٠ هو ما يخسره الإقرار لو حُسب المقابل النقدي فقط. والعبرة أن المقابل العيني جزء من قيمة التوريد ويجب تقديره بسعره السوقي وتوثيقه."
+    },
+    {
+     "type": "calc",
+     "title": "أثر التقدير",
+     "lines": [
+      [
+       "القيمة الصحيحة",
+       "٣٥٠٬٠٠٠"
+      ],
+      [
+       "القيمة الناقصة",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "فرق الوعاء",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "فرق الضريبة",
+       "٧٬٠٠٠"
+      ],
+      [
+       "الأثر",
+       "فرق مستحق + غرامة محتملة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٤٩٬٠٠٠ هي الضريبة الصحيحة، والاعتماد على النقدي وحده ينقص ٧٬٠٠٠. وقيمة العيني تُقدّر ولا تُترك للاتفاق غير الموثق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a content creator received 300,000 for an advertisement and products worth 50,000 at market value for a review. The general rate of 14% is used for illustration."
+    },
+    {
+     "type": "calc",
+     "title": "Cash and in-kind consideration",
+     "lines": [
+      [
+       "Consideration for the advertisement",
+       "300,000"
+      ],
+      [
+       "Value of the products in kind",
+       "50,000"
+      ],
+      [
+       "Total value of the supply",
+       "350,000"
+      ],
+      [
+       "Output tax at 14%",
+       "49,000"
+      ],
+      [
+       "If the in-kind part is ignored",
+       "Only 42,000 - short by 7,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The 7,000 is what the return loses if only cash is counted. The point is that in-kind consideration forms part of the value of the supply, valued at market price and documented."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of valuation",
+     "lines": [
+      [
+       "The correct value",
+       "350,000"
+      ],
+      [
+       "The understated value",
+       "300,000"
+      ],
+      [
+       "Difference in the base",
+       "50,000"
+      ],
+      [
+       "Difference in tax",
+       "7,000"
+      ],
+      [
+       "The effect",
+       "Tax due plus a possible penalty"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 49,000 is the correct tax, and counting cash alone falls 7,000 short. The in-kind value is estimated, not left to an undocumented agreement."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الإعلانات وصناع المحتوى والخدمات الإلكترونية",
+  "sub": "تكييف النشاط الرقمي، والمقابل العيني، وغير المقيم",
+  "tree": [
+   {
+    "t": "الخدمة",
+    "kids": [
+     "إعلان",
+     "محتوى",
+     "إلكترونية"
+    ]
+   },
+   {
+    "t": "المقابل",
+    "kids": [
+     "نقدي",
+     "عيني"
+    ]
+   },
+   {
+    "t": "المكان",
+    "kids": [
+     "مقيم",
+     "غير مقيم"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الإعلان خدمة:",
+    "opts": [
+     "خاضعة",
+     "معفاة",
+     "غير خاضعة",
+     "خارج النطاق"
+    ],
+    "a": 0,
+    "why": "خدمة إعلانية."
+   },
+   {
+    "q": "٣٠٠٬٠٠٠ + ٥٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٣٥٠٬٠٠٠",
+     "٢٥٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "إجمالي التوريد."
+   },
+   {
+    "q": "٣٥٠٬٠٠٠ × ١٤٪ يساوي:",
+    "opts": [
+     "٤٩٬٠٠٠",
+     "٤٢٬٠٠٠",
+     "٥٦٬٠٠٠",
+     "٣٥٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "المخرجات."
+   },
+   {
+    "q": "إغفال العيني ينقص الضريبة:",
+    "opts": [
+     "٧٬٠٠٠",
+     "٥٬٠٠٠",
+     "١٤٬٠٠٠",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "٤٩ − ٤٢."
+   },
+   {
+    "q": "العبرة في التكييف:",
+    "opts": [
+     "طبيعة الخدمة",
+     "اسم المنصة",
+     "حجم المتابعين",
+     "بلد المنصة"
+    ],
+    "a": 0,
+    "why": "الجوهر لا الاسم."
+   },
+   {
+    "q": "غير المقيم غير المسجل:",
+    "opts": [
+     "قد يُلزم المستهلك بالتقييم الذاتي",
+     "لا ضريبة أبدًا",
+     "يُعفى دائمًا",
+     "يُلغى التوريد"
+    ],
+    "a": 0,
+    "why": "معالجة خاصة."
+   },
+   {
+    "q": "المقابل العيني:",
+    "opts": [
+     "جزء من قيمة التوريد",
+     "لا يُحسب",
+     "يُحسب بالنصف",
+     "اختياري"
+    ],
+    "a": 0,
+    "why": "له قيمة سوقية."
+   },
+   {
+    "q": "توثيق التوريد:",
+    "opts": [
+     "عقد يوضح الخدمة والقيمة",
+     "لا شيء",
+     "صورة الإعلان فقط",
+     "شهادة بنكية فقط"
+    ],
+    "a": 0,
+    "why": "قابلية التحقق."
+   }
+  ]
+ },
+ "en": {
+  "title": "Advertising, content creators and electronic services",
+  "sub": "Classifying digital activity, in-kind consideration and non-residents",
+  "tree": [
+   {
+    "t": "The service",
+    "kids": [
+     "Advertising",
+     "Content",
+     "Electronic"
+    ]
+   },
+   {
+    "t": "Consideration",
+    "kids": [
+     "Cash",
+     "In kind"
+    ]
+   },
+   {
+    "t": "Place",
+    "kids": [
+     "Resident",
+     "Non-resident"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Advertising is a service that is:",
+    "opts": [
+     "Taxable",
+     "Exempt",
+     "Not taxable",
+     "Out of scope"
+    ],
+    "a": 0,
+    "why": "An advertising service."
+   },
+   {
+    "q": "300,000 + 50,000 equals:",
+    "opts": [
+     "350,000",
+     "250,000",
+     "300,000",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "The total supply value."
+   },
+   {
+    "q": "350,000 x 14% equals:",
+    "opts": [
+     "49,000",
+     "42,000",
+     "56,000",
+     "35,000"
+    ],
+    "a": 0,
+    "why": "Output tax."
+   },
+   {
+    "q": "Ignoring the in-kind part understates the tax by:",
+    "opts": [
+     "7,000",
+     "5,000",
+     "14,000",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "49 - 42."
+   },
+   {
+    "q": "Classification turns on:",
+    "opts": [
+     "The nature of the service",
+     "The platform's name",
+     "The audience size",
+     "The platform's country"
+    ],
+    "a": 0,
+    "why": "Substance over label."
+   },
+   {
+    "q": "An unregistered non-resident:",
+    "opts": [
+     "May leave the consumer to self-assess",
+     "Never bears tax",
+     "Is always exempt",
+     "Cancels the supply"
+    ],
+    "a": 0,
+    "why": "A special treatment."
+   },
+   {
+    "q": "In-kind consideration:",
+    "opts": [
+     "Forms part of the supply value",
+     "Is ignored",
+     "Counts at half",
+     "Is optional"
+    ],
+    "a": 0,
+    "why": "It has a market value."
+   },
+   {
+    "q": "Documenting the supply needs:",
+    "opts": [
+     "A contract stating the service and value",
+     "Nothing",
+     "A screenshot only",
+     "A bank letter only"
+    ],
+    "a": 0,
+    "why": "Verifiability."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الرابع (القيمة المضافة)، البند ٤: «الإعلانات وصناع المحتوى والخدمات الإلكترونية». الشرح والأمثلة والأسئلة من تأليفنا. القانون ٦٧ لسنة ٢٠١٦ وتعديلاته والسعر المقرر وجدول الإعفاءات تُقرأ من مصدرها الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part four (VAT), item 4: advertising, content creators and electronic services. Explanations, examples and questions are ours. Law 67 of 2016 and its amendments, the applicable rate and the exemption schedule are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-58"
+}

@@ -1,0 +1,555 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المقاولات والتشييد لها معالجة خاصة في القيمة المضافة: التوريد قد يكون على مراحل، والتقييم الذاتي يجعل المنشأة تحسب الضريبة على نفسها وتوردها بدل أن يوردها المورد. الفهم يبدأ من تحديد مين الممول ومن بيورد الضريبة."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث كلمات مفتاحية",
+     "head": [
+      "الكلمة",
+      "المعنى"
+     ],
+     "rows": [
+      [
+       "التوريد",
+       "ما يُقدم مقابل مقابل"
+      ],
+      [
+       "التقييم الذاتي",
+       "المنشأة تحسب وتورد عن نفسها"
+      ],
+      [
+       "التوريد المرحلي",
+       "ضريبة على كل مرحلة إنجاز"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: في التقييم الذاتي المنشأة هي الممول والمسؤول في نفس الوقت؛ والخطأ في تحديد ذلك ينتج عدم توريد أو توريدًا مزدوجًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Construction and contracting have their own treatment under VAT: a supply may run in stages, and self-assessment makes the business compute and pay tax on itself instead of the supplier paying it. Understanding starts from identifying who the taxpayer is and who remits."
+    },
+    {
+     "type": "table",
+     "title": "Three key words",
+     "head": [
+      "Word",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Supply",
+       "What is provided for consideration"
+      ],
+      [
+       "Self-assessment",
+       "The business computes and remits on itself"
+      ],
+      [
+       "Staged supply",
+       "Tax on each stage of completion"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: under self-assessment the business is both the taxpayer and the party liable; getting that wrong produces either no remittance or a double one."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "في عقود التشييد، التوقيت هو المشكلة: هل تُفرض الضريبة عند التوقيع، أم عند الفواتير المرحلية، أم عند التسليم؟ والقاعدة أن التوريد يُفرض عند حدوثه، والعقود طويلة الأجل تُقسّم بمراحل، فتُفرض على كل مرحلة عند إنجازها."
+    },
+    {
+     "type": "table",
+     "title": "قرارات متتابعة",
+     "head": [
+      "السؤال",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "هل النشاط خاضع؟",
+       "نعم في الأصل"
+      ],
+      [
+       "من الممول؟",
+       "المقاول أو من يُقيّم نفسه"
+      ],
+      [
+       "متى تُفرض؟",
+       "عند التوريد/المرحلة"
+      ],
+      [
+       "ما الوعاء؟",
+       "قيمة المقابل"
+      ],
+      [
+       "هل تُخصم المدخلات؟",
+       "بحسب ارتباطها"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي التقييم الذاتي تُحسب الضريبة على قيمة التوريد وتُورد في الإقرار، ويُحتفظ بالمستندات التي تُثبت القيمة والمرحلة. وبلا مستندات، يتحول التقييم الذاتي إلى تقدير من المصلحة."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُفرض الضريبة على الدفعة المقدمة؟ التوقيت يتبع نص القانون وطبيعة العقد، ولا يُفترض أنه واحد في كل العقود."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "In construction contracts timing is the problem: is tax charged on signature, on stage invoices, or on handover? The rule is that tax is charged when the supply occurs, and long-term contracts are split into stages, each taxed when completed."
+    },
+    {
+     "type": "table",
+     "title": "Successive decisions",
+     "head": [
+      "Question",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Is the activity taxable?",
+       "Yes in principle"
+      ],
+      [
+       "Who is the taxpayer?",
+       "The contractor, or the party self-assessing"
+      ],
+      [
+       "When is it charged?",
+       "On supply or on the stage"
+      ],
+      [
+       "What is the base?",
+       "The value of the consideration"
+      ],
+      [
+       "Is input tax credited?",
+       "Per how it relates"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Under self-assessment the tax is computed on the value of the supply and remitted in the return, with documents evidencing the value and the stage retained. Without documents, self-assessment turns into an assessment by the authority."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is tax charged on an advance payment? Timing follows the legal text and the nature of the contract; it is not assumed to be the same in every contract."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: عقد تشييد ٤٬٨٠٠٬٠٠٠ على ثلاث مراحل متساوية، والسعر العام ١٤٪ للتوضيح فقط."
+    },
+    {
+     "type": "calc",
+     "title": "المراحل",
+     "lines": [
+      [
+       "قيمة العقد",
+       "٤٬٨٠٠٬٠٠٠"
+      ],
+      [
+       "قيمة المرحلة",
+       "١٬٦٠٠٬٠٠٠"
+      ],
+      [
+       "ضريبة كل مرحلة ١٤٪",
+       "٢٢٤٬٠٠٠"
+      ],
+      [
+       "إجمالي الضريبة على ثلاث مراحل",
+       "٦٧٢٬٠٠٠"
+      ],
+      [
+       "مقارنة: ضريبة على العقد كاملًا",
+       "٤٬٨٠٠٬٠٠٠ × ١٤٪ = ٦٧٢٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "النتيجة واحدة في الإجمالي، لكن التوقيت مختلف: من يورد على المراحل يدفع ٢٢٤٬٠٠٠ كل مرحلة، ومن يؤجل يدفع ٦٧٢٬٠٠٠ مرة واحدة — والتأجيل قد يُعد مخالفة في التوقيت."
+    },
+    {
+     "type": "calc",
+     "title": "أثر التوقيت",
+     "lines": [
+      [
+       "دفع على المراحل",
+       "٢٢٤٬٠٠٠ × ٣"
+      ],
+      [
+       "دفع مؤجل",
+       "٦٧٢٬٠٠٠ في النهاية"
+      ],
+      [
+       "الفرق في الإجمالي",
+       "صفر"
+      ],
+      [
+       "الفرق في التوقيت",
+       "قد يوجب فرقًا أو غرامة"
+      ],
+      [
+       "القاعدة",
+       "الضريبة تُفرض عند التوريد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: العدد نفسه لا يكفي؛ الاختبار يسأل عن التوقيت. ومن يورد على المراحل يكون مطابقًا، ومن يجمع كل شيء في النهاية قد يكون متأخرًا ولو دفع المبلغ كاملًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a construction contract of 4,800,000 in three equal stages, with the general rate of 14% used for illustration only."
+    },
+    {
+     "type": "calc",
+     "title": "The stages",
+     "lines": [
+      [
+       "Contract value",
+       "4,800,000"
+      ],
+      [
+       "Value of one stage",
+       "1,600,000"
+      ],
+      [
+       "Tax on each stage at 14%",
+       "224,000"
+      ],
+      [
+       "Total tax over three stages",
+       "672,000"
+      ],
+      [
+       "For comparison, tax on the whole contract",
+       "4,800,000 x 14% = 672,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The total is the same, the timing is not: remitting by stage pays 224,000 each time, while deferring pays 672,000 at once - and deferral may itself breach the timing rule."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of timing",
+     "lines": [
+      [
+       "Paid by stage",
+       "224,000 x 3"
+      ],
+      [
+       "Paid on deferral",
+       "672,000 at the end"
+      ],
+      [
+       "Difference in total",
+       "Nil"
+      ],
+      [
+       "Difference in timing",
+       "May attract a difference or a penalty"
+      ],
+      [
+       "The rule",
+       "Tax is charged when the supply occurs"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the same total is not enough; the exam asks about timing. Remitting by stage complies, while lumping everything at the end may be late even if the full amount is paid."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المقاولات والتشييد والتقييم الذاتي في القيمة المضافة",
+  "sub": "توقيت التوريد، ومن يورد، والمراحل",
+  "tree": [
+   {
+    "t": "التوريد",
+    "kids": [
+     "توقيت",
+     "مرحلة",
+     "قيمة"
+    ]
+   },
+   {
+    "t": "الممول",
+    "kids": [
+     "مقاول",
+     "تقييم ذاتي"
+    ]
+   },
+   {
+    "t": "الخصم",
+    "kids": [
+     "مدخلات",
+     "ارتباط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الضريبة تُفرض عند:",
+    "opts": [
+     "حدوث التوريد",
+     "توقيع العقد",
+     "نهاية المشروع",
+     "التحصيل فقط"
+    ],
+    "a": 0,
+    "why": "قاعدة التوقيت."
+   },
+   {
+    "q": "٤٬٨٠٠٬٠٠٠ ÷ ٣ يساوي:",
+    "opts": [
+     "١٬٦٠٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "٤٨٠٬٠٠٠",
+     "٢٬٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "قيمة المرحلة."
+   },
+   {
+    "q": "١٬٦٠٠٬٠٠٠ × ١٤٪ يساوي:",
+    "opts": [
+     "٢٢٤٬٠٠٠",
+     "١٦٠٬٠٠٠",
+     "٦٧٢٬٠٠٠",
+     "٢٨٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "ضريبة المرحلة."
+   },
+   {
+    "q": "٢٢٤٬٠٠٠ × ٣ يساوي:",
+    "opts": [
+     "٦٧٢٬٠٠٠",
+     "٤٤٨٬٠٠٠",
+     "٢٢٤٬٠٠٠",
+     "٧٩٢٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "إجمالي المراحل."
+   },
+   {
+    "q": "التقييم الذاتي يعني:",
+    "opts": [
+     "المنشأة تحسب وتورد عن نفسها",
+     "المصلحة تحسب",
+     "المورد يورد",
+     "لا توريد"
+    ],
+    "a": 0,
+    "why": "الممول والمسؤول واحد."
+   },
+   {
+    "q": "التأجيل للمراحل كلها:",
+    "opts": [
+     "قد يخالف التوقيت",
+     "ممنوع دائمًا",
+     "مسموح دائمًا",
+     "يلغي الضريبة"
+    ],
+    "a": 0,
+    "why": "التوقيت حاكم."
+   },
+   {
+    "q": "الوعاء في المقاولات:",
+    "opts": [
+     "قيمة المقابل",
+     "الربح",
+     "التكلفة",
+     "رأس المال"
+    ],
+    "a": 0,
+    "why": "قيمة التوريد."
+   },
+   {
+    "q": "بلا مستندات:",
+    "opts": [
+     "تقييم من المصلحة",
+     "إلغاء الضريبة",
+     "خصم تلقائي",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "التوثيق شرط."
+   }
+  ]
+ },
+ "en": {
+  "title": "Construction, contracting and self-assessment under VAT",
+  "sub": "Timing of the supply, who remits, and the stages",
+  "tree": [
+   {
+    "t": "The supply",
+    "kids": [
+     "Timing",
+     "Stage",
+     "Value"
+    ]
+   },
+   {
+    "t": "The taxpayer",
+    "kids": [
+     "Contractor",
+     "Self-assessment"
+    ]
+   },
+   {
+    "t": "The credit",
+    "kids": [
+     "Inputs",
+     "Link"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Tax is charged:",
+    "opts": [
+     "When the supply occurs",
+     "On signing the contract",
+     "At project end",
+     "On collection only"
+    ],
+    "a": 0,
+    "why": "The timing rule."
+   },
+   {
+    "q": "4,800,000 / 3 equals:",
+    "opts": [
+     "1,600,000",
+     "1,200,000",
+     "480,000",
+     "2,400,000"
+    ],
+    "a": 0,
+    "why": "The stage value."
+   },
+   {
+    "q": "1,600,000 x 14% equals:",
+    "opts": [
+     "224,000",
+     "160,000",
+     "672,000",
+     "280,000"
+    ],
+    "a": 0,
+    "why": "Tax on one stage."
+   },
+   {
+    "q": "224,000 x 3 equals:",
+    "opts": [
+     "672,000",
+     "448,000",
+     "224,000",
+     "792,000"
+    ],
+    "a": 0,
+    "why": "The three stages."
+   },
+   {
+    "q": "Self-assessment means:",
+    "opts": [
+     "The business computes and remits on itself",
+     "The authority computes",
+     "The supplier remits",
+     "No remittance"
+    ],
+    "a": 0,
+    "why": "Taxpayer and liable party are the same."
+   },
+   {
+    "q": "Deferring all stages:",
+    "opts": [
+     "May breach the timing rule",
+     "Is always prohibited",
+     "Is always allowed",
+     "Cancels the tax"
+    ],
+    "a": 0,
+    "why": "Timing governs."
+   },
+   {
+    "q": "The base in construction is:",
+    "opts": [
+     "The consideration",
+     "Profit",
+     "Cost",
+     "Capital"
+    ],
+    "a": 0,
+    "why": "The value of the supply."
+   },
+   {
+    "q": "Without documents:",
+    "opts": [
+     "An assessment by the authority",
+     "The tax is cancelled",
+     "An automatic credit",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "Documentation is a condition."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الرابع (القيمة المضافة)، البند ٣: «ضريبة الجدول: المقاولات والتشييد والتقييم الذاتي». الشرح والأمثلة والأسئلة من تأليفنا. القانون ٦٧ لسنة ٢٠١٦ وتعديلاته والسعر المقرر وجدول الإعفاءات تُقرأ من مصدرها الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part four (VAT), item 3: schedule tax: construction, contracting and self-assessment. Explanations, examples and questions are ours. Law 67 of 2016 and its amendments, the applicable rate and the exemption schedule are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-57"
+}
