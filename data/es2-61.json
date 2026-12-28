@@ -1,0 +1,535 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عائد أذون وسندات الخزانة لا يُحاسب كربح نشاط عادي: القانون يعطيه وعاءً مستقلًا وسعرًا خاصًا وتحصيلًا في تاريخ الاستحقاق. الفهم يبدأ من أنه وعاء منفصل، لا بند داخل الوعاء العام."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث خصائص",
+     "head": [
+      "الخاصية",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "وعاء مستقل",
+       "لا يُجمع مع ربح النشاط"
+      ],
+      [
+       "سعر خاص",
+       "يُقرأ من القانون"
+      ],
+      [
+       "تحصيل في الاستحقاق",
+       "توقيت مختلف عن العام"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: العائد على الأذون والسندات لا يتحول إلى ربح نشاط لأنه ظهر في قائمة الدخل. المحاسبة تعرضه، والقانون يفرض عليه وعاءه الخاص."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The return on treasury bills and bonds is not taxed as ordinary business profit: the law gives it a separate base, its own rate and collection at maturity. Understanding starts from its being a separate base, not a line inside the general one."
+    },
+    {
+     "type": "table",
+     "title": "Three features",
+     "head": [
+      "Feature",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "A separate base",
+       "Not combined with the activity's profit"
+      ],
+      [
+       "Its own rate",
+       "Read from the law"
+      ],
+      [
+       "Collected at maturity",
+       "A timing different from the general"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a return on bills and bonds does not become business profit because it appears in the income statement. Accounting presents it; the law charges it on its own base."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التطبيق يحتاج تحديد الوعاء (العائد أو فرق الشراء والاسترداد)، والسعر المقرر، وتوقيت التوريد. والقانون ١٨ لسنة ٢٠١٩ نظّم التحاسب على هذا العائد، وتفاصيله تُقرأ من نصه."
+    },
+    {
+     "type": "table",
+     "title": "ما يُحدد قبل الحساب",
+     "head": [
+      "العنصر",
+      "المصدر"
+     ],
+     "rows": [
+      [
+       "ما هو الوعاء؟",
+       "نص القانون"
+      ],
+      [
+       "السعر",
+       "نص القانون"
+      ],
+      [
+       "التوقيت",
+       "تاريخ الاستحقاق"
+      ],
+      [
+       "الإعفاءات",
+       "نص القانون"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي العمل، تُفصل هذه العوائد في الإقرار عن ربح النشاط، ويُحتفظ بكشوف الإصدار والاسترداد. والخلط بينهما يُنتج ضريبة على النشاط بمبلغ ليس منه، أو إغفال الوعاء المستقل كليًا."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يُخصم مصروف مرتبط بالوعاء المستقل من الوعاء العام؟ لا؛ الفصل يمنع الخلط في الاتجاهين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Application needs the base (the return or the difference between purchase and redemption), the set rate and the timing of remittance. Law 18 of 2019 governs the treatment of this return, and its detail is read from its text."
+    },
+    {
+     "type": "table",
+     "title": "What is settled before computing",
+     "head": [
+      "Element",
+      "Source"
+     ],
+     "rows": [
+      [
+       "What is the base?",
+       "The legal text"
+      ],
+      [
+       "The rate",
+       "The legal text"
+      ],
+      [
+       "Timing",
+       "The maturity date"
+      ],
+      [
+       "Exemptions",
+       "The legal text"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In practice these returns are shown separately in the return from the activity's profit, with issue and redemption statements retained. Mixing them produces tax on the activity for an amount that is not its own, or omits the separate base entirely."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is an expense relating to the separate base deducted from the general base? No; separation blocks mixing in both directions."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: أذون خزانة اشتُريت بـ ٩٥٠٬٠٠٠ واستُردت بـ ١٬٠٠٠٬٠٠٠، وربح النشاط ٢٠٬٠٠٠٬٠٠٠. النسبة ٢٠٪ للتوضيح فقط."
+    },
+    {
+     "type": "calc",
+     "title": "الوعاء المستقل",
+     "lines": [
+      [
+       "قيمة الاسترداد",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "سعر الشراء",
+       "(٩٥٠٬٠٠٠)"
+      ],
+      [
+       "العائد (الوعاء المستقل)",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "الضريبة عليه ٢٠٪",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "ربح النشاط",
+       "٢٠٬٠٠٠٬٠٠٠ × السعر العام"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو أُضيف العائد ٥٠٬٠٠٠ إلى ربح النشاط، لخضع للسعر العام بدلًا من سعر الوعاء المستقل — وهو خطأ في التكييف لا في الجمع."
+    },
+    {
+     "type": "calc",
+     "title": "أثر الخلط",
+     "lines": [
+      [
+       "الصحيح",
+       "٥٠٬٠٠٠ × ٢٠٪ = ١٠٬٠٠٠"
+      ],
+      [
+       "لو خُلط مع النشاط",
+       "٥٠٬٠٠٠ × السعر العام"
+      ],
+      [
+       "الفرق",
+       "بحسب فرق السعرين"
+      ],
+      [
+       "الوعاء العام",
+       "يجب أن يبقى ٢٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "القاعدة",
+       "فصل الوعاءين"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الـ٥٠٬٠٠٠ عائد مستقل بضريبة ١٠٬٠٠٠ في المثال، ولا يدخل في وعاء النشاط. والسعر الحقيقي يُقرأ من القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a treasury bill bought for 950,000 and redeemed at 1,000,000, with activity profit of 20,000,000. The 20% rate is illustrative only."
+    },
+    {
+     "type": "calc",
+     "title": "The separate base",
+     "lines": [
+      [
+       "Redemption value",
+       "1,000,000"
+      ],
+      [
+       "Purchase price",
+       "(950,000)"
+      ],
+      [
+       "The return (the separate base)",
+       "50,000"
+      ],
+      [
+       "Tax on it at 20%",
+       "10,000"
+      ],
+      [
+       "Activity profit",
+       "20,000,000 x the general rate"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Adding the 50,000 to activity profit would tax it at the general rate instead of the separate base's rate - an error of classification, not of addition."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of mixing",
+     "lines": [
+      [
+       "Correct",
+       "50,000 x 20% = 10,000"
+      ],
+      [
+       "If mixed with the activity",
+       "50,000 x the general rate"
+      ],
+      [
+       "The difference",
+       "The gap between the two rates"
+      ],
+      [
+       "The general base",
+       "Must stay at 20,000,000"
+      ],
+      [
+       "The rule",
+       "Keep the two bases apart"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the 50,000 is a separate return taxed at 10,000 in the example and does not enter the activity's base. The real rate is read from the law."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "عائد أذون وسندات الخزانة كوعاء مستقل",
+  "sub": "الفرق بين الشراء والاسترداد، والسعر، والتوقيت",
+  "tree": [
+   {
+    "t": "الوعاء",
+    "kids": [
+     "عائد",
+     "فرق",
+     "استرداد"
+    ]
+   },
+   {
+    "t": "الخصائص",
+    "kids": [
+     "سعر خاص",
+     "توقيت",
+     "فصل"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "عائد الأذون يُحاسب:",
+    "opts": [
+     "بوعاء مستقل",
+     "كربح نشاط",
+     "بلا ضريبة",
+     "كخسارة"
+    ],
+    "a": 0,
+    "why": "وعاء منفصل."
+   },
+   {
+    "q": "١٬٠٠٠٬٠٠٠ − ٩٥٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "٩٥٠٬٠٠٠",
+     "١٬٩٥٠٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "العائد."
+   },
+   {
+    "q": "٥٠٬٠٠٠ × ٢٠٪ يساوي:",
+    "opts": [
+     "١٠٬٠٠٠",
+     "٥٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "١٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الضريبة."
+   },
+   {
+    "q": "إضافة العائد لربح النشاط:",
+    "opts": [
+     "خطأ تكييف",
+     "صحيح",
+     "مطلوب",
+     "محايد"
+    ],
+    "a": 0,
+    "why": "وعاء مختلف."
+   },
+   {
+    "q": "التوقيت:",
+    "opts": [
+     "عند الاستحقاق",
+     "عند الشراء",
+     "شهريًا",
+     "سنويًا"
+    ],
+    "a": 0,
+    "why": "تاريخ الاستحقاق."
+   },
+   {
+    "q": "السعر:",
+    "opts": [
+     "يُقرأ من القانون",
+     "السعر العام",
+     "صفر",
+     "سعر السوق"
+    ],
+    "a": 0,
+    "why": "سعر خاص."
+   },
+   {
+    "q": "مصروف مرتبط بالوعاء المستقل يُخصم من العام:",
+    "opts": [
+     "لا",
+     "نعم",
+     "بالنصف",
+     "أحيانًا"
+    ],
+    "a": 0,
+    "why": "فصل في الاتجاهين."
+   },
+   {
+    "q": "الإقرار يعرض العائد:",
+    "opts": [
+     "منفصلًا",
+     "مدمجًا",
+     "لا يعرضه",
+     "في المرفقات فقط"
+    ],
+    "a": 0,
+    "why": "عرض منفصل."
+   }
+  ]
+ },
+ "en": {
+  "title": "The return on treasury bills and bonds as a separate base",
+  "sub": "The difference between purchase and redemption, the rate, and the timing",
+  "tree": [
+   {
+    "t": "The base",
+    "kids": [
+     "Return",
+     "Difference",
+     "Redemption"
+    ]
+   },
+   {
+    "t": "Features",
+    "kids": [
+     "Own rate",
+     "Timing",
+     "Separation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The return on bills is taxed:",
+    "opts": [
+     "On a separate base",
+     "As business profit",
+     "Not at all",
+     "As a loss"
+    ],
+    "a": 0,
+    "why": "A separate base."
+   },
+   {
+    "q": "1,000,000 - 950,000 equals:",
+    "opts": [
+     "50,000",
+     "950,000",
+     "1,950,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "The return."
+   },
+   {
+    "q": "50,000 x 20% equals:",
+    "opts": [
+     "10,000",
+     "5,000",
+     "20,000",
+     "1,000"
+    ],
+    "a": 0,
+    "why": "The tax."
+   },
+   {
+    "q": "Adding the return to activity profit is:",
+    "opts": [
+     "A classification error",
+     "Correct",
+     "Required",
+     "Neutral"
+    ],
+    "a": 0,
+    "why": "A different base."
+   },
+   {
+    "q": "The timing is:",
+    "opts": [
+     "At maturity",
+     "On purchase",
+     "Monthly",
+     "Annually"
+    ],
+    "a": 0,
+    "why": "The maturity date."
+   },
+   {
+    "q": "The rate is:",
+    "opts": [
+     "Read from the law",
+     "The general rate",
+     "Zero",
+     "The market rate"
+    ],
+    "a": 0,
+    "why": "Its own rate."
+   },
+   {
+    "q": "An expense of the separate base is deducted from the general:",
+    "opts": [
+     "No",
+     "Yes",
+     "At half",
+     "Sometimes"
+    ],
+    "a": 0,
+    "why": "Separated both ways."
+   },
+   {
+    "q": "The return is shown in the return:",
+    "opts": [
+     "Separately",
+     "Combined",
+     "Not at all",
+     "In an appendix only"
+    ],
+    "a": 0,
+    "why": "Separate presentation."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الثاني (الضريبة المستقطعة من المنبع)، البند ٤: «التحاسب الضريبي لوعاء عائد أذون وسندات الخزانة كوعاء مستقل وأحكام قانون ١٨ لسنة ٢٠١٩». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part two (withholding tax), item 4: the tax treatment of the return on treasury bills and bonds as a separate base, and Law 18 of 2019. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-61"
+}

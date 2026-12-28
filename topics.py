@@ -135,7 +135,9 @@ PARTS = [
      ('es2-57','المقاولات والتشييد والتقييم الذاتي','Construction, contracting and self-assessment'),
      ('es2-58','الإعلانات وصناع المحتوى والخدمات الإلكترونية','Advertising, content creators and electronic services'),
      ('es2-59','ما لا يُعد مقابل خدمات في الضريبة المستقطعة','What is not consideration for services'),
-     ('es2-60','مصروفات الفرع والمقر الرئيسي في الضريبة','Branch and head office costs for tax')
+     ('es2-60','مصروفات الفرع والمقر الرئيسي في الضريبة','Branch and head office costs for tax'),
+     ('es2-61','عائد أذون وسندات الخزانة كوعاء مستقل','The return on treasury bills and bonds as a separate base'),
+     ('es2-62','المراجعة الضريبية لقياس الضريبة المؤجلة','Reviewing the measurement of deferred tax')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),

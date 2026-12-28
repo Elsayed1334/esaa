@@ -1,0 +1,553 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة المؤجلة رقم محاسبي مبني على فرق بين القيمة الدفترية والأساس الضريبي، فإذا كان الأساس الضريبي نفسه غير مؤكد (بسبب فحص أو نزاع)، فالرقم المؤجل غير مؤكد أيضًا. البند ده عن مراجعة القياس لا عن حسابه الأول."
+    },
+    {
+     "type": "table",
+     "title": "سلسلة الاحتياط",
+     "head": [
+      "الحلقة",
+      "ما يُراجع"
+     ],
+     "rows": [
+      [
+       "الأساس الضريبي",
+       "مطابقته للإقرار"
+      ],
+      [
+       "الفرق المؤقت",
+       "حسابه واتجاهه"
+      ],
+      [
+       "السعر",
+       "المتوقع تطبيقه"
+      ],
+      [
+       "الإفصاح",
+       "بيان عدم اليقين"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: لا تُبنى ضريبة مؤجلة على أساس ضريبي متوقع لم يُعتمد بعد، إلا مع إفصاح واضح عن عدم اليقين."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Deferred tax is an accounting number built on the difference between carrying amount and tax base, so where the tax base itself is uncertain (because of an examination or a dispute) the deferred number is uncertain too. This item is about reviewing the measurement, not making it the first time."
+    },
+    {
+     "type": "table",
+     "title": "The chain of assurance",
+     "head": [
+      "Link",
+      "What is reviewed"
+     ],
+     "rows": [
+      [
+       "The tax base",
+       "Agreement with the return"
+      ],
+      [
+       "The temporary difference",
+       "Its computation and direction"
+      ],
+      [
+       "The rate",
+       "The one expected to apply"
+      ],
+      [
+       "Disclosure",
+       "A statement of the uncertainty"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: deferred tax is not built on an unapproved expected tax base without clear disclosure of the uncertainty."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المراجعة تبدأ من الإقرار: هل الأساس المستخدم مطابق لما قُدم فعلًا؟ ثم تُراجع الفروق المؤقتة بندًا بندًا، ثم يُراجع السعر المستخدم (الساري أم المتوقع)، ثم يُفحص الإفصاح."
+    },
+    {
+     "type": "table",
+     "title": "نقاط الفحص",
+     "head": [
+      "النقطة",
+      "الخطر"
+     ],
+     "rows": [
+      [
+       "أساس غير مطابق",
+       "رقم مؤجل خاطئ"
+      ],
+      [
+       "فرق في الاتجاه الخطأ",
+       "أصل بدل التزام"
+      ],
+      [
+       "سعر غير ساري",
+       "مبالغة أو نقص"
+      ],
+      [
+       "إفصاح ناقص",
+       "عدم قابلية التحقق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي حالة نزاع ضريبي، تُقيّم احتمالية النتيجة ويُفصح عن الأثر المحتمل. والاعتراف بأصل ضريبي مؤجل مشروط بتوقع أرباح مستقبلية كافية، وهذا تقييم لا حساب."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يُعاد قياس الضريبة المؤجلة عند تغيير السعر؟ نعم من تاريخ سريانه، والفرق يُحمّل للدخل (أو لحقوق الملكية إن كان البند الأصلي فيها)."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The review starts from the return: is the basis used the one actually filed? Then the temporary differences are reviewed item by item, then the rate used (current or expected), then the disclosure."
+    },
+    {
+     "type": "table",
+     "title": "Points of review",
+     "head": [
+      "Point",
+      "Risk"
+     ],
+     "rows": [
+      [
+       "A basis that does not match",
+       "A wrong deferred number"
+      ],
+      [
+       "A difference in the wrong direction",
+       "An asset instead of a liability"
+      ],
+      [
+       "A rate not in force",
+       "Overstatement or understatement"
+      ],
+      [
+       "Incomplete disclosure",
+       "Unverifiability"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In a tax dispute the likely outcome is assessed and the possible effect disclosed. Recognising a deferred tax asset depends on expecting sufficient future profits, which is judgement, not arithmetic."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is deferred tax remeasured when the rate changes? Yes, from its effective date, and the difference goes to income (or to equity where the original item was in equity)."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: فرق مؤقت ٣٬٠٠٠٬٠٠٠، والسعر الساري ٢٢٫٥٪، وسعر متوقع ٢٠٪ من السنة القادمة، والنزاع على ١٬٠٠٠٬٠٠٠ من الفرق."
+    },
+    {
+     "type": "calc",
+     "title": "القياس ثم المراجعة",
+     "lines": [
+      [
+       "الفرق المؤقت",
+       "٣٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الالتزام بالسعر الساري ٢٢٫٥٪",
+       "٦٧٥٬٠٠٠"
+      ],
+      [
+       "لو طُبق السعر المتوقع ٢٠٪",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٧٥٬٠٠٠"
+      ],
+      [
+       "الجزء محل النزاع ١٬٠٠٠٬٠٠٠",
+       "يُفصح عنه كعدم يقين"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والقاعدة أن السعر المستخدم هو الساري أو المتوقع تطبيقه عند انعكاس الفرق، لا السعر الذي نتمناه. والجزء محل النزاع لا يُحذف بلا سند، لكن يُفصح عن أثره المحتمل."
+    },
+    {
+     "type": "calc",
+     "title": "أثر النزاع",
+     "lines": [
+      [
+       "الالتزام كما هو",
+       "٦٧٥٬٠٠٠"
+      ],
+      [
+       "لو خُفض الفرق إلى ٢٬٠٠٠٬٠٠٠",
+       "٤٥٠٬٠٠٠"
+      ],
+      [
+       "أثر محتمل",
+       "٢٢٥٬٠٠٠"
+      ],
+      [
+       "المعالجة",
+       "إفصاح لا شطب"
+      ],
+      [
+       "السبب",
+       "عدم يقين لا حكم نهائي"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٦٧٥٬٠٠٠ هو الالتزام في المثال، والفرق ٧٥٬٠٠٠ يوضح أثر اختيار السعر، و٢٢٥٬٠٠٠ هو الأثر المحتمل للنزاع الذي يُفصح عنه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a temporary difference of 3,000,000, a rate in force of 22.5%, an expected rate of 20% from next year, and a dispute over 1,000,000 of the difference."
+    },
+    {
+     "type": "calc",
+     "title": "Measure, then review",
+     "lines": [
+      [
+       "The temporary difference",
+       "3,000,000"
+      ],
+      [
+       "The liability at 22.5% in force",
+       "675,000"
+      ],
+      [
+       "At an expected 20%",
+       "600,000"
+      ],
+      [
+       "The difference",
+       "75,000"
+      ],
+      [
+       "The disputed 1,000,000",
+       "Disclosed as an uncertainty"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The rule is that the rate used is the one in force or expected when the difference reverses, not the one we would prefer. The disputed part is not removed without basis, but its possible effect is disclosed."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of the dispute",
+     "lines": [
+      [
+       "The liability as recorded",
+       "675,000"
+      ],
+      [
+       "If the difference fell to 2,000,000",
+       "450,000"
+      ],
+      [
+       "The possible effect",
+       "225,000"
+      ],
+      [
+       "Treatment",
+       "Disclosure, not write-off"
+      ],
+      [
+       "The reason",
+       "Uncertainty, not a final ruling"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 675,000 is the liability in the example, the 75,000 shows the effect of the rate choice, and 225,000 is the possible effect of the dispute that is disclosed."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المراجعة الضريبية لقياس الضريبة المؤجلة",
+  "sub": "الأساس الضريبي، والفرق، والسعر، والإفصاح",
+  "tree": [
+   {
+    "t": "الأساس",
+    "kids": [
+     "إقرار",
+     "نزاع"
+    ]
+   },
+   {
+    "t": "القياس",
+    "kids": [
+     "فرق",
+     "سعر"
+    ]
+   },
+   {
+    "t": "الإفصاح",
+    "kids": [
+     "عدم يقين",
+     "أثر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الضريبة المؤجلة تُبنى على:",
+    "opts": [
+     "فرق بين الدفترية والأساس الضريبي",
+     "الربح فقط",
+     "الإيراد",
+     "رأس المال"
+    ],
+    "a": 0,
+    "why": "الفرق المؤقت."
+   },
+   {
+    "q": "٣٬٠٠٠٬٠٠٠ × ٢٢٫٥٪ يساوي:",
+    "opts": [
+     "٦٧٥٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٧٥٬٠٠٠",
+     "٤٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الالتزام."
+   },
+   {
+    "q": "٣٬٠٠٠٬٠٠٠ × ٢٠٪ يساوي:",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٦٧٥٬٠٠٠",
+     "٧٥٬٠٠٠",
+     "٤٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "سعر آخر."
+   },
+   {
+    "q": "٢٬٠٠٠٬٠٠٠ × ٢٢٫٥٪ يساوي:",
+    "opts": [
+     "٤٥٠٬٠٠٠",
+     "٦٧٥٬٠٠٠",
+     "٢٢٥٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "بعد خفض الفرق."
+   },
+   {
+    "q": "٦٧٥٬٠٠٠ − ٤٥٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٢٢٥٬٠٠٠",
+     "٧٥٬٠٠٠",
+     "١٢٥٬٠٠٠",
+     "٣٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "أثر النزاع."
+   },
+   {
+    "q": "النزاع يُعالج:",
+    "opts": [
+     "بالإفصاح",
+     "بالشطب",
+     "بالتجاهل",
+     "بالتأجيل"
+    ],
+    "a": 0,
+    "why": "عدم يقين."
+   },
+   {
+    "q": "تغيير السعر يُعيد القياس:",
+    "opts": [
+     "من تاريخ سريانه",
+     "رجعيًا",
+     "لا يُعيده",
+     "في البيع"
+    ],
+    "a": 0,
+    "why": "تاريخ السريان."
+   },
+   {
+    "q": "أصل ضريبي مؤجل يُعترف به:",
+    "opts": [
+     "بتوقع أرباح كافية",
+     "دائمًا",
+     "أبدًا",
+     "بحسب السعر"
+    ],
+    "a": 0,
+    "why": "تقييم مستقبلي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Reviewing the measurement of deferred tax",
+  "sub": "The tax base, the difference, the rate and the disclosure",
+  "tree": [
+   {
+    "t": "The base",
+    "kids": [
+     "Return",
+     "Dispute"
+    ]
+   },
+   {
+    "t": "Measurement",
+    "kids": [
+     "Difference",
+     "Rate"
+    ]
+   },
+   {
+    "t": "Disclosure",
+    "kids": [
+     "Uncertainty",
+     "Effect"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Deferred tax is built on:",
+    "opts": [
+     "The difference between carrying amount and tax base",
+     "Profit only",
+     "Revenue",
+     "Capital"
+    ],
+    "a": 0,
+    "why": "The temporary difference."
+   },
+   {
+    "q": "3,000,000 x 22.5% equals:",
+    "opts": [
+     "675,000",
+     "600,000",
+     "75,000",
+     "450,000"
+    ],
+    "a": 0,
+    "why": "The liability."
+   },
+   {
+    "q": "3,000,000 x 20% equals:",
+    "opts": [
+     "600,000",
+     "675,000",
+     "75,000",
+     "450,000"
+    ],
+    "a": 0,
+    "why": "A different rate."
+   },
+   {
+    "q": "2,000,000 x 22.5% equals:",
+    "opts": [
+     "450,000",
+     "675,000",
+     "225,000",
+     "500,000"
+    ],
+    "a": 0,
+    "why": "After reducing the difference."
+   },
+   {
+    "q": "675,000 - 450,000 equals:",
+    "opts": [
+     "225,000",
+     "75,000",
+     "125,000",
+     "350,000"
+    ],
+    "a": 0,
+    "why": "The dispute effect."
+   },
+   {
+    "q": "A dispute is handled by:",
+    "opts": [
+     "Disclosure",
+     "Write-off",
+     "Ignoring it",
+     "Deferral"
+    ],
+    "a": 0,
+    "why": "Uncertainty."
+   },
+   {
+    "q": "A rate change remeasures:",
+    "opts": [
+     "From its effective date",
+     "Retrospectively",
+     "Not at all",
+     "On sale"
+    ],
+    "a": 0,
+    "why": "The effective date."
+   },
+   {
+    "q": "A deferred tax asset is recognised:",
+    "opts": [
+     "Expecting sufficient future profits",
+     "Always",
+     "Never",
+     "By the rate"
+    ],
+    "a": 0,
+    "why": "A forward assessment."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الثالث (الضريبة المؤجلة)، البند ٢: «المعالجة الضريبية لقياس وتحديد قيمة الالتزامات والأصول الضريبية لحساب الضريبة المؤجلة والإفصاح عنها». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part three (deferred tax), item 2: the tax treatment of measuring and determining tax liabilities and assets for deferred tax, and the disclosure. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-62"
+}
