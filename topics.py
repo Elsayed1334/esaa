@@ -12,6 +12,8 @@ PARTS = [
      ('es1-54','المحاسبة المالية: الأصول غير الملموسة والأبحاث والتطوير والشهرة','Financial accounting: intangibles, R&D and goodwill'),
      ('es1-55','المحاسبة المالية: الاضمحلال ووحدات توليد النقد','Financial accounting: impairment and cash generating units'),
      ('es1-56','المحاسبة المالية: الميزانية المجمعة','Financial accounting: the consolidated statement of financial position'),
+     ('es1-57','المحاسبة المالية: قائمة الدخل المجمعة','Financial accounting: the consolidated income statement'),
+     ('es1-58','المحاسبة المالية: الاستثمارات في شركات شقيقة','Financial accounting: investments in associates'),
      ('es1-32','المخزون وعقود الإنشاء','Inventory and construction contracts'),
      ('es1-33','المخصصات والأصول والالتزامات المحتملة','Provisions, contingent assets and contingent liabilities'),
      ('es1-34','الأدوات المالية: العرض والاعتراف والقياس','Financial instruments: presentation, recognition and measurement'),

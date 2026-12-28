@@ -1,0 +1,731 @@
+{
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Memory points"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قائمة الدخل المجمعة تجمع إيراد ومصروف الأم والتابعة كأنهما منشأة واحدة، بعد استبعاد ما حدث بينهما. والنتيجة تُقسم بين حصة الأم وحصة غير المسيطرة."
+    },
+    {
+     "type": "table",
+     "title": "ما يتغير عند التجميع",
+     "head": [
+      "البند",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "المبيعات الداخلية",
+       "تُلغى بالكامل"
+      ],
+      [
+       "الربح غير المحقق",
+       "يُستبعد من المخزون والربح"
+      ],
+      [
+       "فروق القيمة العادلة",
+       "تُستهلك كمصروف إضافي"
+      ],
+      [
+       "الشهرة",
+       "لا تُطفأ"
+      ],
+      [
+       "حصة غير المسيطرة",
+       "توزيع للربح لا مصروف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: حصة غير المسيطرة تُعرض توزيعًا للربح المجمع بعد الوصول إليه، لا مصروفًا في حساب الربح. من يضعها في المصروفات يخفض الربح المجمع خطأً."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The consolidated income statement adds the parent's and subsidiary's revenue and expense as one entity, after eliminating what happened between them. The result is split between the parent's share and the non-controlling interest."
+    },
+    {
+     "type": "table",
+     "title": "What changes on consolidation",
+     "head": [
+      "Item",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Intra-group sales",
+       "Eliminated in full"
+      ],
+      [
+       "Unrealised profit",
+       "Removed from inventory and from profit"
+      ],
+      [
+       "Fair value differences",
+       "Consumed as an additional expense"
+      ],
+      [
+       "Goodwill",
+       "Not amortised"
+      ],
+      [
+       "The non-controlling interest",
+       "An allocation of profit, not an expense"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: the non-controlling interest is presented as an allocation of consolidated profit once reached, not as an expense in arriving at profit. Putting it among expenses understates consolidated profit."
+    }
+   ]
+  },
+  {
+   "h_ar": "الخطوات",
+   "h_en": "The steps",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ابدأ بجمع الإيراد والمصروف، ثم استبعد المبيعات والأرصدة الداخلية، ثم استبعد الربح غير المحقق في المخزون، ثم أضف استهلاك فروق القيمة العادلة، وأخيرًا وزّع النتيجة."
+    },
+    {
+     "type": "table",
+     "title": "ترتيب لا يُخلط",
+     "head": [
+      "الخطوة",
+      "أثر الخطأ فيها"
+     ],
+     "rows": [
+      [
+       "الجمع",
+       "تضخيم الإيراد والمصروف معًا"
+      ],
+      [
+       "استبعاد الداخلي",
+       "تضخيم الإيراد والربح"
+      ],
+      [
+       "الربح غير المحقق",
+       "تضخيم المخزون والربح"
+      ],
+      [
+       "استهلاك الفروق",
+       "تضخيم الربح"
+      ],
+      [
+       "التوزيع",
+       "خطأ في نصيب كل طرف"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا بيعت التابعة خلال السنة، تُجمع نتائجها حتى تاريخ البيع، ويُعترف بالربح أو الخسارة من التخلص. أما الاستحواذ خلال السنة فتُجمع نتائج التابعة من تاريخ الاستحواذ فقط."
+    },
+    {
+     "type": "note",
+     "t": "سؤال شائع: هل يُجمع إيراد التابعة كاملًا عند ملكية ٨٠٪؟ نعم، التجميع يجمع ١٠٠٪ من الإيراد والمصروف ثم يوزع الربح، لأن السيطرة على النشاط كله لا على ٨٠٪ منه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Start by adding revenue and expense, then eliminate intra-group sales and balances, then remove unrealised profit in inventory, then add the consumption of fair value differences, and finally allocate the result."
+    },
+    {
+     "type": "table",
+     "title": "An order not to be mixed",
+     "head": [
+      "Step",
+      "Effect of an error there"
+     ],
+     "rows": [
+      [
+       "Adding",
+       "Overstates revenue and expense together"
+      ],
+      [
+       "Eliminating the intra-group",
+       "Overstates revenue and profit"
+      ],
+      [
+       "Unrealised profit",
+       "Overstates inventory and profit"
+      ],
+      [
+       "Consuming the differences",
+       "Overstates profit"
+      ],
+      [
+       "Allocating",
+       "A wrong share for each party"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Where a subsidiary is sold during the year, its results are consolidated to the date of disposal and the gain or loss on disposal is recognised. Where a subsidiary is acquired during the year, its results are consolidated from the acquisition date only."
+    },
+    {
+     "type": "note",
+     "t": "A frequent question: is a subsidiary's revenue consolidated in full at 80% ownership? Yes, consolidation adds 100% of revenue and expense and then allocates profit, because control is over the whole activity and not over 80% of it."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "A worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ربح الأم ١٠٬٠٠٠٬٠٠٠، وربح التابعة ٣٬٠٠٠٬٠٠٠، وملكية الأم ٨٠٪. يوجد بيع داخلي بربح غير محقق ٢٠٠٬٠٠٠، واستهلاك فروق قيمة عادلة ٤٠٠٬٠٠٠ سنويًا."
+    },
+    {
+     "type": "calc",
+     "title": "الربح المجمع",
+     "lines": [
+      [
+       "ربح الأم",
+       "١٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ربح التابعة",
+       "٣٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "استبعاد الربح غير المحقق",
+       "(٢٠٠٬٠٠٠)"
+      ],
+      [
+       "استهلاك فروق القيمة العادلة",
+       "(٤٠٠٬٠٠٠)"
+      ],
+      [
+       "الربح المجمع",
+       "١٢٬٤٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "التوزيع",
+     "lines": [
+      [
+       "ربح التابعة المعدل = ٣٬٠٠٠٬٠٠٠ − ٤٠٠٬٠٠٠",
+       "٢٬٦٠٠٬٠٠٠"
+      ],
+      [
+       "حصة غير المسيطرة ٢٠٪",
+       "٥٢٠٬٠٠٠"
+      ],
+      [
+       "حصة الأم = ١٢٬٤٠٠٬٠٠٠ − ٥٢٠٬٠٠٠",
+       "١١٬٨٨٠٬٠٠٠"
+      ],
+      [
+       "مجموع التوزيع",
+       "١٢٬٤٠٠٬٠٠٠"
+      ],
+      [
+       "تحقق",
+       "حصة الأم + حصة غير المسيطرة = الربح المجمع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الربح غير المحقق استُبعد كاملًا من الربح المجمع، لكنه لم يُحمّل على غير المسيطر في التوزيع لأنه خُصم قبل التوزيع. والحساب يتوازن: ١١٬٨٨٠٬٠٠٠ + ٥٢٠٬٠٠٠ = ١٢٬٤٠٠٬٠٠٠."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The parent's profit is 10,000,000 and the subsidiary's 3,000,000, with 80% ownership. There is an intra-group sale with an unrealised profit of 200,000 and annual consumption of fair value differences of 400,000."
+    },
+    {
+     "type": "calc",
+     "title": "Consolidated profit",
+     "lines": [
+      [
+       "Parent profit",
+       "10,000,000"
+      ],
+      [
+       "Subsidiary profit",
+       "3,000,000"
+      ],
+      [
+       "Eliminate unrealised profit",
+       "(200,000)"
+      ],
+      [
+       "Consume fair value differences",
+       "(400,000)"
+      ],
+      [
+       "Consolidated profit",
+       "12,400,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The allocation",
+     "lines": [
+      [
+       "Adjusted subsidiary profit = 3,000,000 - 400,000",
+       "2,600,000"
+      ],
+      [
+       "NCI at 20%",
+       "520,000"
+      ],
+      [
+       "Parent share = 12,400,000 - 520,000",
+       "11,880,000"
+      ],
+      [
+       "Total allocated",
+       "12,400,000"
+      ],
+      [
+       "Check",
+       "Parent share plus NCI equals consolidated profit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the unrealised profit was removed from consolidated profit in full but not charged to the NCI in the allocation, because it was deducted before the split. The arithmetic balances: 11,880,000 plus 520,000 equals 12,400,000."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خلطات",
+     "head": [
+      "الخلط",
+      "التصحيح"
+     ],
+     "rows": [
+      [
+       "حصة غير المسيطرة مصروف",
+       "توزيع للربح"
+      ],
+      [
+       "إيراد التابعة يُجمع بنسبة الملكية",
+       "يُجمع كاملًا"
+      ],
+      [
+       "الشهرة تُطفأ",
+       "لا تُطفأ"
+      ],
+      [
+       "الربح غير المحقق يُستبعد بنسبة الملكية",
+       "يُستبعد كاملًا"
+      ],
+      [
+       "الاستحواذ يُجمع لسنة كاملة",
+       "من تاريخ الاستحواذ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ التوازن: الربح المجمع = حصة الأم + حصة غير المسيطرة. أي إجابة لا تتوازن بهذه المعادلة فيها خطأ في خطوة سابقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Confusions",
+     "head": [
+      "Confusion",
+      "Correction"
+     ],
+     "rows": [
+      [
+       "The NCI is an expense",
+       "It is an allocation of profit"
+      ],
+      [
+       "Subsidiary revenue is added at the ownership percentage",
+       "Added in full"
+      ],
+      [
+       "Goodwill is amortised",
+       "It is not amortised"
+      ],
+      [
+       "Unrealised profit is eliminated pro rata",
+       "Eliminated in full"
+      ],
+      [
+       "An acquisition is consolidated for a full year",
+       "From the acquisition date"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember the balance: consolidated profit equals the parent's share plus the non-controlling interest. Any answer that does not balance has an error in an earlier step."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قائمة الدخل المجمعة",
+  "sub": "الاستبعادات، وفروق القيمة العادلة، وتوزيع الربح",
+  "tree": [
+   {
+    "t": "الجمع",
+    "kids": [
+     "إيراد",
+     "مصروف",
+     "نتيجة"
+    ]
+   },
+   {
+    "t": "الاستبعاد",
+    "kids": [
+     "مبيعات داخلية",
+     "ربح غير محقق"
+    ]
+   },
+   {
+    "t": "التوزيع",
+    "kids": [
+     "حصة الأم",
+     "حصة غير المسيطرة"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المبيعات الداخلية في الدخل المجمع:",
+    "opts": [
+     "تُلغى بالكامل",
+     "تُجمع",
+     "تُفصح فقط",
+     "تُؤجل"
+    ],
+    "a": 0,
+    "why": "استبعاد كامل."
+   },
+   {
+    "q": "حصة غير المسيطرة تُعرض:",
+    "opts": [
+     "توزيعًا للربح",
+     "مصروفًا",
+     "ضمن الالتزامات",
+     "خارج القوائم"
+    ],
+    "a": 0,
+    "why": "توزيع لا مصروف."
+   },
+   {
+    "q": "ربح الأم ١٠٬٠٠٠٬٠٠٠ والتابعة ٣٬٠٠٠٬٠٠٠ مع استبعاد ٢٠٠٬٠٠٠ واستهلاك ٤٠٠٬٠٠٠ يعني ربحًا مجمعًا:",
+    "opts": [
+     "١٢٬٤٠٠٬٠٠٠",
+     "١٣٬٠٠٠٬٠٠٠",
+     "١٢٬٢٠٠٬٠٠٠",
+     "١٣٬٦٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠+٣−٠٫٢−٠٫٤."
+   },
+   {
+    "q": "حصة غير المسيطرة ٢٠٪ من ٢٬٦٠٠٬٠٠٠ تساوي:",
+    "opts": [
+     "٥٢٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٢٦٠٬٠٠٠",
+     "٤٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٠٪ من ٢٫٦ مليون."
+   },
+   {
+    "q": "حصة الأم في المثال:",
+    "opts": [
+     "١١٬٨٨٠٬٠٠٠",
+     "١٢٬٤٠٠٬٠٠٠",
+     "١٠٬٨٨٠٬٠٠٠",
+     "١١٬٢٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٢٫٤ − ٠٫٥٢."
+   },
+   {
+    "q": "إيراد التابعة عند ملكية ٨٠٪ يُجمع:",
+    "opts": [
+     "كاملًا",
+     "بنسبة ٨٠٪",
+     "بنسبة ٢٠٪",
+     "لا يُجمع"
+    ],
+    "a": 0,
+    "why": "السيطرة على النشاط كله."
+   },
+   {
+    "q": "استهلاك فروق القيمة العادلة:",
+    "opts": [
+     "مصروف إضافي",
+     "إيراد",
+     "لا أثر",
+     "إفصاح فقط"
+    ],
+    "a": 0,
+    "why": "يخفض الربح."
+   },
+   {
+    "q": "الاستحواذ خلال السنة يُجمع:",
+    "opts": [
+     "من تاريخ الاستحواذ",
+     "لسنة كاملة",
+     "من بداية السنة",
+     "لا يُجمع"
+    ],
+    "a": 0,
+    "why": "تاريخ الاستحواذ."
+   },
+   {
+    "q": "بيع التابعة خلال السنة:",
+    "opts": [
+     "تُجمع حتى تاريخ البيع",
+     "لسنة كاملة",
+     "لا تُجمع",
+     "تُؤجل"
+    ],
+    "a": 0,
+    "why": "حتى التخلص."
+   },
+   {
+    "q": "الربح غير المحقق يُستبعد:",
+    "opts": [
+     "كاملًا",
+     "بنسبة ٨٠٪",
+     "بنسبة ٢٠٪",
+     "لا يُستبعد"
+    ],
+    "a": 0,
+    "why": "لم يخرج من المجموعة."
+   },
+   {
+    "q": "الشهرة في الدخل المجمع:",
+    "opts": [
+     "لا تُطفأ",
+     "تُطفأ سنويًا",
+     "مصروف",
+     "إيراد"
+    ],
+    "a": 0,
+    "why": "لا إطفاء."
+   },
+   {
+    "q": "التحقق الصحيح بعد التوزيع:",
+    "opts": [
+     "حصة الأم + حصة غير المسيطرة = الربح المجمع",
+     "حصة الأم = الربح المجمع",
+     "حصة غير المسيطرة = المصروف",
+     "لا تحقق"
+    ],
+    "a": 0,
+    "why": "توازن إلزامي."
+   }
+  ]
+ },
+ "en": {
+  "title": "The consolidated income statement",
+  "sub": "Eliminations, fair value differences, and the allocation of profit",
+  "tree": [
+   {
+    "t": "Adding",
+    "kids": [
+     "Revenue",
+     "Expense",
+     "Result"
+    ]
+   },
+   {
+    "t": "Elimination",
+    "kids": [
+     "Intra-group sales",
+     "Unrealised profit"
+    ]
+   },
+   {
+    "t": "Allocation",
+    "kids": [
+     "Parent share",
+     "NCI"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Intra-group sales in the consolidated income statement are:",
+    "opts": [
+     "Eliminated in full",
+     "Added",
+     "Disclosed only",
+     "Deferred"
+    ],
+    "a": 0,
+    "why": "Full elimination."
+   },
+   {
+    "q": "The non-controlling interest is presented:",
+    "opts": [
+     "As an allocation of profit",
+     "As an expense",
+     "Within liabilities",
+     "Off the statements"
+    ],
+    "a": 0,
+    "why": "An allocation, not an expense."
+   },
+   {
+    "q": "Parent profit 10,000,000, subsidiary 3,000,000, with 200,000 eliminated and 400,000 consumed, gives consolidated profit of:",
+    "opts": [
+     "12,400,000",
+     "13,000,000",
+     "12,200,000",
+     "13,600,000"
+    ],
+    "a": 0,
+    "why": "10+3-0.2-0.4."
+   },
+   {
+    "q": "An NCI at 20% of 2,600,000 is:",
+    "opts": [
+     "520,000",
+     "600,000",
+     "260,000",
+     "400,000"
+    ],
+    "a": 0,
+    "why": "20% of 2.6 million."
+   },
+   {
+    "q": "The parent's share in the example is:",
+    "opts": [
+     "11,880,000",
+     "12,400,000",
+     "10,880,000",
+     "11,200,000"
+    ],
+    "a": 0,
+    "why": "12.4 - 0.52."
+   },
+   {
+    "q": "At 80% ownership, subsidiary revenue is added:",
+    "opts": [
+     "In full",
+     "At 80%",
+     "At 20%",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "Control over the whole activity."
+   },
+   {
+    "q": "Consumption of fair value differences is:",
+    "opts": [
+     "An additional expense",
+     "Revenue",
+     "No effect",
+     "Disclosure only"
+    ],
+    "a": 0,
+    "why": "It reduces profit."
+   },
+   {
+    "q": "An acquisition during the year is consolidated:",
+    "opts": [
+     "From the acquisition date",
+     "For a full year",
+     "From the year start",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "The acquisition date."
+   },
+   {
+    "q": "A subsidiary sold during the year:",
+    "opts": [
+     "Is consolidated to the disposal date",
+     "For a full year",
+     "Is not consolidated",
+     "Is deferred"
+    ],
+    "a": 0,
+    "why": "Up to disposal."
+   },
+   {
+    "q": "Unrealised profit is eliminated:",
+    "opts": [
+     "In full",
+     "At 80%",
+     "At 20%",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "It never left the group."
+   },
+   {
+    "q": "Goodwill in the consolidated income statement:",
+    "opts": [
+     "Is not amortised",
+     "Is amortised annually",
+     "Is an expense",
+     "Is revenue"
+    ],
+    "a": 0,
+    "why": "No amortisation."
+   },
+   {
+    "q": "The correct check after allocation is:",
+    "opts": [
+     "Parent share plus NCI equals consolidated profit",
+     "Parent share equals consolidated profit",
+     "NCI equals the expense",
+     "No check"
+    ],
+    "a": 0,
+    "why": "A required balance."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة، البند ٩: «قائمة الدخل المجمعة». الشرح والأمثلة والأسئلة من تأليفنا. نصوص معايير المراجعة تُقرأ من مصدرها الرسمي: https://www.iaasb.org/",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing, item 9: the consolidated income statement. Explanations, examples and questions are ours. Auditing standard texts are read from their official source: https://www.iaasb.org/",
+ "slug": "es1-57"
+}

@@ -1,0 +1,729 @@
+{
+ "crumb_ar": "المستوى المتوسط · المراجعة",
+ "crumb_en": "Intermediate level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Memory points"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الشركة الشقيقة شركة يملك المستثمر فيها تأثيرًا كبيرًا بلا سيطرة، وعادة بين ٢٠٪ و٥٠٪ من حقوق التصويت. تُعرض بطريقة حقوق الملكية لا بالتجميع، لأن المستخدم يرى حصته من صافي أصولها وأرباحها لا نشاطها الكامل."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث حالات مختلفة",
+     "head": [
+      "الحالة",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "سيطرة",
+       "تجميع كامل"
+      ],
+      [
+       "تأثير كبير",
+       "طريقة حقوق الملكية"
+      ],
+      [
+       "استثمار صغير",
+       "القيمة العادلة أو التكلفة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتأثير الكبير لا يُقاس بالنسبة وحدها: تمثيل في مجلس الإدارة، أو مشاركة في القرارات المالية والتشغيلية، أو معاملات جوهرية، كلها مؤشرات قد ترفع الحكم فوق النسبة أو تخفضه."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: طريقة حقوق الملكية تعني أن القيمة الدفترية تتحرك مع حصة المنشأة من ربح الشقيقة، لا مع القيمة السوقية للاستثمار. ومن يقيّمها بسعر السوق كل سنة يطبق طريقة أخرى."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An associate is an entity in which the investor has significant influence without control, usually between 20% and 50% of voting rights. It is presented under the equity method rather than consolidated, because the user sees the share of net assets and profit rather than the full activity."
+    },
+    {
+     "type": "table",
+     "title": "Three different situations",
+     "head": [
+      "Situation",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Control",
+       "Full consolidation"
+      ],
+      [
+       "Significant influence",
+       "The equity method"
+      ],
+      [
+       "A small investment",
+       "Fair value or cost"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Significant influence is not measured by the percentage alone: board representation, participation in financial and operating decisions, or material transactions are all indicators that may raise the judgement above the percentage or lower it."
+    },
+    {
+     "type": "note",
+     "t": "The rule: under the equity method the carrying amount moves with the share of the associate's profit, not with the investment's market price. Valuing it at market each year applies a different method."
+    }
+   ]
+  },
+  {
+   "h_ar": "التطبيق",
+   "h_en": "Applying the method",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الحركة في القيمة الدفترية أربع: التكلفة عند الشراء، ثم حصة الربح أو الخسارة، ثم حصة التوزيعات تُخصم، ثم الاضمحلال عند وجود مؤشر."
+    },
+    {
+     "type": "table",
+     "title": "الحركة",
+     "head": [
+      "الحدث",
+      "الأثر على القيمة الدفترية"
+     ],
+     "rows": [
+      [
+       "الشراء",
+       "التكلفة"
+      ],
+      [
+       "ربح الشقيقة",
+       "تزيد بحصة المنشأة"
+      ],
+      [
+       "خسارة الشقيقة",
+       "تنقص بحصة المنشأة"
+      ],
+      [
+       "توزيعات مستلمة",
+       "تنقص بالحصة"
+      ],
+      [
+       "اضمحلال",
+       "تنقص بالفرق"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والشهرة الناتجة عن الشراء لا تُعرض منفصلة، بل تُضمَّن في القيمة الدفترية للاستثمار وتُختبر ضمنه. ولهذا لا تظهر الشهرة كأصل مستقل في هذه الحالة."
+    },
+    {
+     "type": "note",
+     "t": "وإن أصبحت الشقيقة تابعة بعد زيادة الملكية، تتحول المعالجة إلى تجميع من تاريخ السيطرة. التحول في المعالجة يتبع التحول في الحقيقة لا العكس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The carrying amount moves in four ways: cost on acquisition, then the share of profit or loss, then the share of distributions deducted, then impairment where an indicator exists."
+    },
+    {
+     "type": "table",
+     "title": "The movement",
+     "head": [
+      "Event",
+      "Effect on carrying amount"
+     ],
+     "rows": [
+      [
+       "Acquisition",
+       "Cost"
+      ],
+      [
+       "Associate profit",
+       "Increases by the investor's share"
+      ],
+      [
+       "Associate loss",
+       "Decreases by the investor's share"
+      ],
+      [
+       "Distributions received",
+       "Decreases by the share"
+      ],
+      [
+       "Impairment",
+       "Decreases by the difference"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Goodwill arising on acquisition is not shown separately but included in the carrying amount of the investment and tested within it. That is why goodwill does not appear as a separate asset in this case."
+    },
+    {
+     "type": "note",
+     "t": "Where increased ownership turns an associate into a subsidiary, the treatment changes to consolidation from the date of control. A change in accounting follows a change in substance, not the reverse."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "A worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اشترت المنشأة ٣٠٪ من شركة بـ ٦٬٠٠٠٬٠٠٠، وصافي أصولها بالقيمة العادلة ١٨٬٠٠٠٬٠٠٠. وحققت الشقيقة ربحًا ٢٬٠٠٠٬٠٠٠ ووزعت ٤٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "عند الشراء",
+     "lines": [
+      [
+       "التكلفة",
+       "٦٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "حصة ٣٠٪ من ١٨٬٠٠٠٬٠٠٠",
+       "٥٬٤٠٠٬٠٠٠"
+      ],
+      [
+       "الشهرة المضمنة = ٦٬٠٠٠٬٠٠٠ − ٥٬٤٠٠٬٠٠٠",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "العرض",
+       "قيمة دفترية واحدة لا أصل شهرة منفصل"
+      ],
+      [
+       "الاختبار",
+       "اضمحلال داخل القيمة الدفترية"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الحركة خلال السنة",
+     "lines": [
+      [
+       "القيمة الدفترية الافتتاحية",
+       "٦٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "حصة الربح = ٣٠٪ × ٢٬٠٠٠٬٠٠٠",
+       "+٦٠٠٬٠٠٠"
+      ],
+      [
+       "حصة التوزيعات = ٣٠٪ × ٤٠٠٬٠٠٠",
+       "−١٢٠٬٠٠٠"
+      ],
+      [
+       "القيمة الدفترية الختامية",
+       "٦٬٤٨٠٬٠٠٠"
+      ],
+      [
+       "ما يظهر في الدخل",
+       "٦٠٠٬٠٠٠ ربح من استثمار"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: التوزيعات ٤٠٠٬٠٠٠ لم تُعد إيرادًا، بل خفضت القيمة الدفترية بحصة ١٢٠٬٠٠٠. من يعتبر التوزيعات إيرادًا يحسب الربح مرتين: مرة كحصة ربح ومرة كتوزيع."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The entity bought 30% of a company for 6,000,000, with net assets at fair value of 18,000,000. The associate earned 2,000,000 and distributed 400,000."
+    },
+    {
+     "type": "calc",
+     "title": "On acquisition",
+     "lines": [
+      [
+       "Cost",
+       "6,000,000"
+      ],
+      [
+       "30% of 18,000,000",
+       "5,400,000"
+      ],
+      [
+       "Embedded goodwill = 6,000,000 - 5,400,000",
+       "600,000"
+      ],
+      [
+       "Presentation",
+       "One carrying amount, not a separate goodwill asset"
+      ],
+      [
+       "Testing",
+       "Impairment within the carrying amount"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The movement in the year",
+     "lines": [
+      [
+       "Opening carrying amount",
+       "6,000,000"
+      ],
+      [
+       "Share of profit = 30% x 2,000,000",
+       "+600,000"
+      ],
+      [
+       "Share of distributions = 30% x 400,000",
+       "-120,000"
+      ],
+      [
+       "Closing carrying amount",
+       "6,480,000"
+      ],
+      [
+       "What appears in income",
+       "600,000 as income from an investment"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the 400,000 distribution was not income but reduced the carrying amount by a share of 120,000. Treating distributions as income counts the profit twice, once as the share of profit and once as a distribution."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "table",
+     "title": "خلطات",
+     "head": [
+      "الخلط",
+      "التصحيح"
+     ],
+     "rows": [
+      [
+       "الشقيقة تُجمع",
+       "تُعرض بطريقة حقوق الملكية"
+      ],
+      [
+       "النسبة وحدها تحدد التأثير الكبير",
+       "النسبة مؤشر مع قرائن أخرى"
+      ],
+      [
+       "التوزيعات إيراد",
+       "تُخفض القيمة الدفترية"
+      ],
+      [
+       "الشهرة تظهر كأصل منفصل",
+       "مضمنة في القيمة الدفترية"
+      ],
+      [
+       "القيمة الدفترية تتبع سعر السوق",
+       "تتبع حصة الربح"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "واحفظ الحدود: أقل من ٢٠٪ قد تكون تأثيرًا كبيرًا بقرائن، وأكثر من ٥٠٪ قد لا تكون سيطرة بوجود حقوق أخرى. النسبة بداية التحليل لا نهايته."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Confusions",
+     "head": [
+      "Confusion",
+      "Correction"
+     ],
+     "rows": [
+      [
+       "An associate is consolidated",
+       "Presented under the equity method"
+      ],
+      [
+       "The percentage alone defines significant influence",
+       "It is an indicator read with other evidence"
+      ],
+      [
+       "Distributions are income",
+       "They reduce the carrying amount"
+      ],
+      [
+       "Goodwill appears as a separate asset",
+       "Included in the carrying amount"
+      ],
+      [
+       "The carrying amount follows market price",
+       "It follows the share of profit"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Remember the boundaries: below 20% may still be significant influence through evidence, and above 50% may not be control where other rights exist. The percentage starts the analysis rather than ending it."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الاستثمارات في شركات شقيقة",
+  "sub": "التأثير الكبير، وطريقة حقوق الملكية، والشهرة المضمنة",
+  "tree": [
+   {
+    "t": "الحالات",
+    "kids": [
+     "سيطرة",
+     "تأثير كبير",
+     "استثمار صغير"
+    ]
+   },
+   {
+    "t": "الحركة",
+    "kids": [
+     "تكلفة",
+     "حصة ربح",
+     "توزيعات",
+     "اضمحلال"
+    ]
+   },
+   {
+    "t": "القرائن",
+    "kids": [
+     "مجلس إدارة",
+     "قرارات",
+     "معاملات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الشقيقة تُعرض بـ:",
+    "opts": [
+     "طريقة حقوق الملكية",
+     "التجميع",
+     "التكلفة دائمًا",
+     "القيمة السوقية دائمًا"
+    ],
+    "a": 0,
+    "why": "حقوق الملكية."
+   },
+   {
+    "q": "التأثير الكبير عادة بين:",
+    "opts": [
+     "٢٠٪ و٥٠٪",
+     "٥٪ و١٥٪",
+     "٥٠٪ و١٠٠٪",
+     "لا نسبة"
+    ],
+    "a": 0,
+    "why": "النطاق المعتاد."
+   },
+   {
+    "q": "تكلفة ٦٬٠٠٠٬٠٠٠ وحصة ٣٠٪ من ١٨٬٠٠٠٬٠٠٠ تعني شهرة مضمنة:",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٥٬٤٠٠٬٠٠٠",
+     "١٬٢٠٠٬٠٠٠",
+     "لا شهرة"
+    ],
+    "a": 0,
+    "why": "الفرق."
+   },
+   {
+    "q": "حصة الربح ٣٠٪ من ٢٬٠٠٠٬٠٠٠:",
+    "opts": [
+     "٦٠٠٬٠٠٠ تزيد القيمة الدفترية",
+     "٦٠٠٬٠٠٠ مصروف",
+     "٢٠٠٬٠٠٠",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "تزيد الدفترية."
+   },
+   {
+    "q": "توزيعات ٤٠٠٬٠٠٠ وحصة ٣٠٪:",
+    "opts": [
+     "تخفض القيمة الدفترية ١٢٠٬٠٠٠",
+     "إيراد ٤٠٠٬٠٠٠",
+     "لا أثر",
+     "تزيد ١٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "خفض لا إيراد."
+   },
+   {
+    "q": "القيمة الدفترية الختامية في المثال:",
+    "opts": [
+     "٦٬٤٨٠٬٠٠٠",
+     "٦٬٦٠٠٬٠٠٠",
+     "٦٬٠٠٠٬٠٠٠",
+     "٥٬٨٨٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٦ + ٠٫٦ − ٠٫١٢."
+   },
+   {
+    "q": "الشهرة في استثمار الشقيقة:",
+    "opts": [
+     "مضمنة في القيمة الدفترية",
+     "أصل منفصل",
+     "مصروف",
+     "لا تُعترف"
+    ],
+    "a": 0,
+    "why": "مضمنة."
+   },
+   {
+    "q": "تحول الشقيقة إلى تابعة:",
+    "opts": [
+     "تجميع من تاريخ السيطرة",
+     "لا تغيير",
+     "حقوق ملكية دائمًا",
+     "إلغاء الاستثمار"
+    ],
+    "a": 0,
+    "why": "تغير المعالجة بتغير الحقيقة."
+   },
+   {
+    "q": "النسبة وحدها:",
+    "opts": [
+     "مؤشر لا حكم نهائي",
+     "حكم نهائي",
+     "لا قيمة لها",
+     "تكفي للسيطرة"
+    ],
+    "a": 0,
+    "why": "مع قرائن."
+   },
+   {
+    "q": "الاستثمار الصغير يُعرض:",
+    "opts": [
+     "بالقيمة العادلة أو التكلفة",
+     "بالتجميع",
+     "بحقوق الملكية",
+     "لا يُعرض"
+    ],
+    "a": 0,
+    "why": "معالجة مختلفة."
+   },
+   {
+    "q": "اضمحلال استثمار الشقيقة:",
+    "opts": [
+     "يخفض القيمة الدفترية",
+     "لا يُعترف",
+     "يُعكس دائمًا",
+     "يُؤجل"
+    ],
+    "a": 0,
+    "why": "عند مؤشر."
+   },
+   {
+    "q": "قرينة على تأثير كبير:",
+    "opts": [
+     "تمثيل في مجلس الإدارة",
+     "الملكية ١٠٠٪",
+     "السيطرة الكاملة",
+     "لا شيء"
+    ],
+    "a": 0,
+    "why": "من القرائن."
+   }
+  ]
+ },
+ "en": {
+  "title": "Investments in associates",
+  "sub": "Significant influence, the equity method, and embedded goodwill",
+  "tree": [
+   {
+    "t": "Situations",
+    "kids": [
+     "Control",
+     "Significant influence",
+     "Small investment"
+    ]
+   },
+   {
+    "t": "Movement",
+    "kids": [
+     "Cost",
+     "Share of profit",
+     "Distributions",
+     "Impairment"
+    ]
+   },
+   {
+    "t": "Indicators",
+    "kids": [
+     "Board seat",
+     "Decisions",
+     "Transactions"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "An associate is presented:",
+    "opts": [
+     "Under the equity method",
+     "By consolidation",
+     "Always at cost",
+     "Always at market value"
+    ],
+    "a": 0,
+    "why": "The equity method."
+   },
+   {
+    "q": "Significant influence is usually between:",
+    "opts": [
+     "20% and 50%",
+     "5% and 15%",
+     "50% and 100%",
+     "No percentage"
+    ],
+    "a": 0,
+    "why": "The usual range."
+   },
+   {
+    "q": "Cost of 6,000,000 with a 30% share of 18,000,000 gives embedded goodwill of:",
+    "opts": [
+     "600,000",
+     "5,400,000",
+     "1,200,000",
+     "None"
+    ],
+    "a": 0,
+    "why": "The difference."
+   },
+   {
+    "q": "A 30% share of profit of 2,000,000:",
+    "opts": [
+     "600,000 increasing the carrying amount",
+     "600,000 as an expense",
+     "200,000",
+     "No effect"
+    ],
+    "a": 0,
+    "why": "It increases the amount."
+   },
+   {
+    "q": "Distributions of 400,000 at a 30% share:",
+    "opts": [
+     "Reduce the carrying amount by 120,000",
+     "Are income of 400,000",
+     "Have no effect",
+     "Increase it by 120,000"
+    ],
+    "a": 0,
+    "why": "A reduction, not income."
+   },
+   {
+    "q": "The closing carrying amount in the example is:",
+    "opts": [
+     "6,480,000",
+     "6,600,000",
+     "6,000,000",
+     "5,880,000"
+    ],
+    "a": 0,
+    "why": "6 plus 0.6 minus 0.12."
+   },
+   {
+    "q": "Goodwill in an associate investment is:",
+    "opts": [
+     "Included in the carrying amount",
+     "A separate asset",
+     "An expense",
+     "Not recognised"
+    ],
+    "a": 0,
+    "why": "Included."
+   },
+   {
+    "q": "An associate becoming a subsidiary:",
+    "opts": [
+     "Consolidate from the date of control",
+     "No change",
+     "Always the equity method",
+     "Cancel the investment"
+    ],
+    "a": 0,
+    "why": "Treatment follows substance."
+   },
+   {
+    "q": "The percentage alone is:",
+    "opts": [
+     "An indicator, not a final judgement",
+     "A final judgement",
+     "Worthless",
+     "Enough for control"
+    ],
+    "a": 0,
+    "why": "Read with other evidence."
+   },
+   {
+    "q": "A small investment is presented:",
+    "opts": [
+     "At fair value or cost",
+     "By consolidation",
+     "Under the equity method",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "A different treatment."
+   },
+   {
+    "q": "Impairment of an associate investment:",
+    "opts": [
+     "Reduces the carrying amount",
+     "Is not recognised",
+     "Is always reversed",
+     "Is deferred"
+    ],
+    "a": 0,
+    "why": "Where an indicator exists."
+   },
+   {
+    "q": "Evidence of significant influence:",
+    "opts": [
+     "Board representation",
+     "100% ownership",
+     "Full control",
+     "Nothing"
+    ],
+    "a": 0,
+    "why": "One of the indicators."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المراجعة، البند ١٠: «الاستثمارات في شركات شقيقة». الشرح والأمثلة والأسئلة من تأليفنا. نصوص معايير المراجعة تُقرأ من مصدرها الرسمي: https://www.iaasb.org/",
+ "source_en": "Official ESAA syllabus, intermediate level, auditing, item 10: investments in associates. Explanations, examples and questions are ours. Auditing standard texts are read from their official source: https://www.iaasb.org/",
+ "slug": "es1-58"
+}
