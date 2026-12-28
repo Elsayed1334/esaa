@@ -51,6 +51,7 @@ PARTS = [
      ('es1-16','التكاليف: التكاليف المعيارية والانحرافات والموازنات','Standard costing, variances and budgets'),
      ('es1-17','التكاليف: تحليل التعادل ومفاهيم التكلفة للقرارات','Break-even analysis and cost concepts for decisions'),
      ('es1-18','التكاليف: محاسبة المسؤولية وأسعار التحويل','Responsibility accounting and transfer pricing'),
+     ('es1-59','التكاليف: أسعار التحويل','Costing: transfer pricing'),
      ('es1-19','التكاليف: التنبؤ بالفشل المالي والاقتصادي','Predicting financial failure')
    ]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
