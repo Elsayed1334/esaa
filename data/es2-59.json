@@ -1,0 +1,541 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة المستقطعة من المنبع تُفرض على مبالغ تُدفع، لكن ليس كل مبلغ مدفوع مقابل خدمة. البند ده عن الحد الفاصل: إيه اللي يُعد مقابل خدمة فيُستقطع منه، وإيه اللي مش مقابل خدمة فلا يُستقطع منه."
+    },
+    {
+     "type": "table",
+     "title": "الفرق الجوهري",
+     "head": [
+      "المبلغ",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "مقابل خدمة",
+       "يُستقطع منه"
+      ],
+      [
+       "ثمن سلعة",
+       "ليس مقابل خدمة"
+      ],
+      [
+       "سداد تكلفة فعلية",
+       "بحسب تكييفه"
+      ],
+      [
+       "مبلغ لا مقابل له",
+       "لا استقطاع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التكييف يسبق الحساب. من يبدأ بضرب المبلغ في النسبة قبل أن يقرر إن كان مقابل خدمة أو لا، ينتج رقمًا لا يمكن الدفاع عنه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Withholding tax is charged on amounts paid, but not every amount paid is consideration for a service. This item is about the dividing line: what counts as consideration for a service and is therefore withheld from, and what is not and therefore is not."
+    },
+    {
+     "type": "table",
+     "title": "The essential difference",
+     "head": [
+      "The amount",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "Consideration for a service",
+       "Withheld from"
+      ],
+      [
+       "The price of goods",
+       "Not consideration for a service"
+      ],
+      [
+       "Reimbursement of an actual cost",
+       "Per how it is classified"
+      ],
+      [
+       "An amount with no consideration",
+       "No withholding"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: classification comes before arithmetic. Multiplying an amount by a rate before deciding whether it is consideration for a service produces a number no one can defend."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القانون يضع حالات لا تُعد مقابل خدمات، وعددها محدد. والمنطق الجامع لها: أن المبلغ يقابل شيئًا آخر غير خدمة (سلعة، أو سداد تكلفة، أو مبلغ لا علاقة له بخدمة)، أو أن الاستقطاع عنه يقع على جهة أخرى."
+    },
+    {
+     "type": "table",
+     "title": "أسئلة التكييف",
+     "head": [
+      "السؤال",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "ما الذي دُفع مقابله؟",
+       "خدمة أو غيرها"
+      ],
+      [
+       "من يتحمل العبء؟",
+       "الممول"
+      ],
+      [
+       "هل الدفع لغير مقيم؟",
+       "قد يختلف"
+      ],
+      [
+       "هل هناك نص خاص؟",
+       "يُقدّم على العام"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي التطبيق، يُوثّق كل دفع بمرجعه التعاقدي ونوعه، ويُفصل في الإقرار بين ما استُقطع منه وما لم يُستقطع. والخلط بين البنود هو أكثر ما ينتج فروقًا عند الفحص."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل المصروف المُعاد سداده (Reimbursement) مقابل خدمة؟ ليس تلقائيًا؛ العبرة بما يقابله، وطريقة إثباته. وهذا هو موضع الالتباس الأول في هذا البند."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The law lists cases that are not consideration for services, and the number is fixed. The logic running through them: the amount corresponds to something other than a service (goods, a cost reimbursement, or an amount unrelated to a service), or the withholding falls on another party."
+    },
+    {
+     "type": "table",
+     "title": "Classification questions",
+     "head": [
+      "Question",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "What was paid for?",
+       "A service or something else"
+      ],
+      [
+       "Who bears the charge?",
+       "The taxpayer"
+      ],
+      [
+       "Is the payment to a non-resident?",
+       "May differ"
+      ],
+      [
+       "Is there a special rule?",
+       "It prevails over the general one"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In practice every payment is documented by its contractual reference and its nature, and the return separates what was withheld from and what was not. Mixing the categories is the usual source of differences on examination."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is a reimbursed expense consideration for a service? Not automatically; what matters is what it corresponds to and how it is evidenced. That is the first point of confusion in this item."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: دفعت منشأة ١٬٠٠٠٬٠٠٠ مقابل خدمة استشارية، و٤٠٠٬٠٠٠ ثمن سلعة، و١٠٠٬٠٠٠ سداد تكلفة سفر موثقة. والنسبة في المثال ٥٪ للتوضيح فقط."
+    },
+    {
+     "type": "calc",
+     "title": "الفصل قبل الحساب",
+     "lines": [
+      [
+       "مقابل خدمة استشارية",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ثمن سلعة",
+       "٤٠٠٬٠٠٠ — ليس مقابل خدمة"
+      ],
+      [
+       "سداد تكلفة موثقة",
+       "١٠٠٬٠٠٠ — يُكيَّف أولًا"
+      ],
+      [
+       "المبلغ الخاضع في المثال",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الاستقطاع ٥٪",
+       "٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو ضُرب الإجمالي ١٬٥٠٠٬٠٠٠ في النسبة، لكان الاستقطاع ٧٥٬٠٠٠ — أي ٢٥٬٠٠٠ زيادة بلا سند، لأن ثمن السلعة ليس مقابل خدمة."
+    },
+    {
+     "type": "calc",
+     "title": "أثر الخطأ",
+     "lines": [
+      [
+       "الصحيح",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "الخطأ (على الإجمالي)",
+       "٧٥٬٠٠٠"
+      ],
+      [
+       "الفرق",
+       "٢٥٬٠٠٠"
+      ],
+      [
+       "السبب",
+       "تطبيق النسبة على غير مقابل خدمة"
+      ],
+      [
+       "القاعدة",
+       "كيِّف ثم احسب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٥٠٬٠٠٠ هي المستقطعة الصحيحة في المثال، والزيادة ٢٥٬٠٠٠ ناتجة عن حساب قبل التكييف. والنسبة الحقيقية تُقرأ من القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a business paid 1,000,000 for a consultancy service, 400,000 for goods, and 100,000 as a documented travel cost reimbursement. The 5% rate is illustrative only."
+    },
+    {
+     "type": "calc",
+     "title": "Separate before computing",
+     "lines": [
+      [
+       "Consideration for a consultancy service",
+       "1,000,000"
+      ],
+      [
+       "Price of goods",
+       "400,000 - not a service"
+      ],
+      [
+       "A documented cost reimbursement",
+       "100,000 - classify first"
+      ],
+      [
+       "The amount subject in the example",
+       "1,000,000"
+      ],
+      [
+       "Withholding at 5%",
+       "50,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Applying the rate to the 1,500,000 total would give 75,000 - 25,000 too much with no basis, because the price of goods is not consideration for a service."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of the error",
+     "lines": [
+      [
+       "Correct",
+       "50,000"
+      ],
+      [
+       "Wrong (on the total)",
+       "75,000"
+      ],
+      [
+       "The difference",
+       "25,000"
+      ],
+      [
+       "The cause",
+       "A rate applied to what is not a service"
+      ],
+      [
+       "The rule",
+       "Classify, then compute"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 50,000 is the correct withholding in the example, and the extra 25,000 comes from computing before classifying. The real rate is read from the law."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "ما لا يُعد مقابل خدمات في الضريبة المستقطعة",
+  "sub": "الحد الفاصل بين الخدمة وغيرها",
+  "tree": [
+   {
+    "t": "الدفع",
+    "kids": [
+     "خدمة",
+     "سلعة",
+     "سداد"
+    ]
+   },
+   {
+    "t": "القرار",
+    "kids": [
+     "تكييف",
+     "استقطاع"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "ثمن سلعة:",
+    "opts": [
+     "ليس مقابل خدمة",
+     "مقابل خدمة",
+     "خدمة معفاة",
+     "وعاء مستقل"
+    ],
+    "a": 0,
+    "why": "تكييف مختلف."
+   },
+   {
+    "q": "١٬٠٠٠٬٠٠٠ × ٥٪ يساوي:",
+    "opts": [
+     "٥٠٬٠٠٠",
+     "٢٥٬٠٠٠",
+     "٧٥٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الاستقطاع الصحيح."
+   },
+   {
+    "q": "١٬٥٠٠٬٠٠٠ × ٥٪ يساوي:",
+    "opts": [
+     "٧٥٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "٢٥٬٠٠٠",
+     "١٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "حساب على الإجمالي."
+   },
+   {
+    "q": "الفرق بينهما:",
+    "opts": [
+     "٢٥٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "١٠٬٠٠٠",
+     "لا فرق"
+    ],
+    "a": 0,
+    "why": "نتيجة الخطأ."
+   },
+   {
+    "q": "الترتيب الصحيح:",
+    "opts": [
+     "تكييف ثم حساب",
+     "حساب ثم تكييف",
+     "حساب فقط",
+     "تكييف فقط"
+    ],
+    "a": 0,
+    "why": "التكييف أولًا."
+   },
+   {
+    "q": "عدد الحالات التي ليست مقابل خدمة:",
+    "opts": [
+     "محدد في القانون",
+     "غير محدد",
+     "متروك للعرف",
+     "لا يوجد"
+    ],
+    "a": 0,
+    "why": "قائمة محددة."
+   },
+   {
+    "q": "المصروف المُعاد سداده:",
+    "opts": [
+     "يُكيَّف بحسب ما يقابله",
+     "مقابل خدمة دائمًا",
+     "غير خاضع دائمًا",
+     "وعاء مستقل"
+    ],
+    "a": 0,
+    "why": "ليس تلقائيًا."
+   },
+   {
+    "q": "النص الخاص:",
+    "opts": [
+     "يُقدّم على العام",
+     "يُلغى",
+     "لا وجود له",
+     "يُطبّق لاحقًا"
+    ],
+    "a": 0,
+    "why": "قاعدة التفسير."
+   }
+  ]
+ },
+ "en": {
+  "title": "What is not consideration for services",
+  "sub": "The dividing line between a service and everything else",
+  "tree": [
+   {
+    "t": "The payment",
+    "kids": [
+     "Service",
+     "Goods",
+     "Reimbursement"
+    ]
+   },
+   {
+    "t": "The decision",
+    "kids": [
+     "Classify",
+     "Withhold"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The price of goods:",
+    "opts": [
+     "Is not consideration for a service",
+     "Is consideration for a service",
+     "Is an exempt service",
+     "Is a separate base"
+    ],
+    "a": 0,
+    "why": "A different classification."
+   },
+   {
+    "q": "1,000,000 x 5% equals:",
+    "opts": [
+     "50,000",
+     "25,000",
+     "75,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "The correct withholding."
+   },
+   {
+    "q": "1,500,000 x 5% equals:",
+    "opts": [
+     "75,000",
+     "50,000",
+     "25,000",
+     "100,000"
+    ],
+    "a": 0,
+    "why": "Computed on the total."
+   },
+   {
+    "q": "The difference is:",
+    "opts": [
+     "25,000",
+     "50,000",
+     "10,000",
+     "None"
+    ],
+    "a": 0,
+    "why": "The result of the error."
+   },
+   {
+    "q": "The correct order is:",
+    "opts": [
+     "Classify, then compute",
+     "Compute, then classify",
+     "Compute only",
+     "Classify only"
+    ],
+    "a": 0,
+    "why": "Classification first."
+   },
+   {
+    "q": "The cases that are not consideration for a service are:",
+    "opts": [
+     "Fixed in the law",
+     "Undefined",
+     "Left to custom",
+     "Nonexistent"
+    ],
+    "a": 0,
+    "why": "A defined list."
+   },
+   {
+    "q": "A reimbursed expense:",
+    "opts": [
+     "Is classified by what it corresponds to",
+     "Is always a service",
+     "Is always out of scope",
+     "Is a separate base"
+    ],
+    "a": 0,
+    "why": "Not automatic."
+   },
+   {
+    "q": "A special rule:",
+    "opts": [
+     "Prevails over the general one",
+     "Is void",
+     "Does not exist",
+     "Applies later"
+    ],
+    "a": 0,
+    "why": "An interpretive rule."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الثاني (الضريبة المستقطعة من المنبع)، البند ٢: «ما هي المبالغ التي لا تُعد مقابل خدمات (١٠ أنواع)». الشرح والأمثلة والأسئلة من تأليفنا. قانون الضريبة على الدخل وقانون ١٨ لسنة ٢٠١٩ تُقرأ من مصدرها الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part two (withholding tax), item 2: the amounts that are not consideration for services. Explanations, examples and questions are ours. Law 67 of 2016 and its amendments, the applicable rate and the exemption schedule are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-59"
+}

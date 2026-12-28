@@ -133,7 +133,9 @@ PARTS = [
      ('es2-55','التحاسب الضريبي للأوعية المستقلة','The tax treatment of separate tax bases'),
      ('es2-56','الفرق بين القيمة المضافة وضريبة الجدول والإعفاءات','VAT, schedule tax and exemptions'),
      ('es2-57','المقاولات والتشييد والتقييم الذاتي','Construction, contracting and self-assessment'),
-     ('es2-58','الإعلانات وصناع المحتوى والخدمات الإلكترونية','Advertising, content creators and electronic services')
+     ('es2-58','الإعلانات وصناع المحتوى والخدمات الإلكترونية','Advertising, content creators and electronic services'),
+     ('es2-59','ما لا يُعد مقابل خدمات في الضريبة المستقطعة','What is not consideration for services'),
+     ('es2-60','مصروفات الفرع والمقر الرئيسي في الضريبة','Branch and head office costs for tax')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),
