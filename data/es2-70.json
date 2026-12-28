@@ -1,0 +1,547 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لما شركة قابضة تستلم توزيعات من شركة تابعة، فرض الضريبة على التوزيعات يعني فرضها مرتين على نفس الربح: مرة عند التابعة ومرة عند القابضة. الإعفاء داخل المجموعة موجود لمنع هذا الازدواج."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث حالات",
+     "head": [
+      "الحالة",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "توزيع داخل المجموعة",
+       "إعفاء وفق شروط"
+      ],
+      [
+       "توزيع من شركة خارج المجموعة",
+       "معالجة عادية"
+      ],
+      [
+       "إعادة توزيع",
+       "بحسب النص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الإعفاء مشروط. نسبة الملكية، وطبيعة الشركتين، ومدة الاحتفاظ — كلها شروط تُقرأ من النص. ومن يتجاهلها يطبق إعفاءً بلا سند."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "When a holding company receives dividends from a subsidiary, taxing the dividend means taxing the same profit twice: once at the subsidiary and once at the holding company. An exemption within the group exists to prevent that double taxation."
+    },
+    {
+     "type": "table",
+     "title": "Three cases",
+     "head": [
+      "Case",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "A distribution inside the group",
+       "Exempt subject to conditions"
+      ],
+      [
+       "A distribution from outside the group",
+       "Ordinary treatment"
+      ],
+      [
+       "A redistribution",
+       "Per the text"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: the exemption is conditional. The ownership percentage, the nature of the two companies and the holding period are all conditions read from the text. Ignoring them applies an exemption with no basis."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قانون ٣٠ لسنة ٢٠٢٣ نظّم إعفاء التوزيعات بين شركات المجموعة (القابضة، الأم، التابعة) ومعالجة الازدواج. والتطبيق يبدأ بإثبات العلاقة (ملكية ونسبة)، ثم إثبات أن التوزيع من ربح خضع للضريبة، ثم تطبيق الإعفاء."
+    },
+    {
+     "type": "table",
+     "title": "شروط يجب إثباتها",
+     "head": [
+      "الشرط",
+      "الإثبات"
+     ],
+     "rows": [
+      [
+       "العلاقة بين الشركتين",
+       "هيكل الملكية"
+      ],
+      [
+       "نسبة الملكية",
+       "سجل المساهمين"
+      ],
+      [
+       "مصدر التوزيع",
+       "قرار التوزيع والقوائم"
+      ],
+      [
+       "الاحتفاظ",
+       "تواريخ الملكية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي حال عدم تحقق الشرط، يُعامل التوزيع معاملة عادية. والخطأ الشائع تطبيق الإعفاء على أي توزيع بين شركتين تربطهما مصلحة، دون فحص النسبة أو طبيعة العلاقة."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل الإعفاء يشمل التوزيع من شركة زميلة؟ النص يحدد الشركات المشمولة، ولا يُوسّع الإعفاء بالقياس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Law 30 of 2023 set the exemption for distributions within a group (holding, parent, subsidiary) and the treatment of the double taxation. Application starts by evidencing the relationship (ownership and percentage), then that the distribution came from taxed profit, then applying the exemption."
+    },
+    {
+     "type": "table",
+     "title": "Conditions to evidence",
+     "head": [
+      "Condition",
+      "Evidence"
+     ],
+     "rows": [
+      [
+       "The relationship",
+       "The ownership structure"
+      ],
+      [
+       "The ownership percentage",
+       "The shareholders' register"
+      ],
+      [
+       "The source of the distribution",
+       "The distribution resolution and statements"
+      ],
+      [
+       "The holding",
+       "Ownership dates"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Where a condition fails, the distribution takes the ordinary treatment. The common error is applying the exemption to any distribution between two connected companies without testing the percentage or the nature of the relationship."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: does the exemption cover a distribution from an associate? The text names the companies covered, and an exemption is not widened by analogy."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: تابعة حققت ربحًا ١٠٬٠٠٠٬٠٠٠ وخضعت للضريبة، ووزّعت ٦٬٠٠٠٬٠٠٠ على الأم التي تملك ١٠٠٪. النسب ٢٢٫٥٪ و١٠٪ للتوضيح."
+    },
+    {
+     "type": "calc",
+     "title": "دون إعفاء (ازدواج)",
+     "lines": [
+      [
+       "ربح التابعة",
+       "١٠٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ضريبتها ٢٢٫٥٪",
+       "٢٬٢٥٠٬٠٠٠"
+      ],
+      [
+       "التوزيع",
+       "٦٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "ضريبة على التوزيع ١٠٪",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "إجمالي الضريبة",
+       "٢٬٨٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ومع الإعفاء داخل المجموعة، تُلغى الـ٦٠٠٬٠٠٠ ويبقى العبء ٢٬٢٥٠٬٠٠٠ فقط — أي أن الربح خُضع مرة واحدة لا مرتين."
+    },
+    {
+     "type": "calc",
+     "title": "مع الإعفاء",
+     "lines": [
+      [
+       "ضريبة التابعة",
+       "٢٬٢٥٠٬٠٠٠"
+      ],
+      [
+       "ضريبة التوزيع",
+       "صفر (إعفاء مشروط)"
+      ],
+      [
+       "الإجمالي",
+       "٢٬٢٥٠٬٠٠٠"
+      ],
+      [
+       "الوفر",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "الشرط",
+       "تحقق شروط النص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الإعفاء وفّر ٦٠٠٬٠٠٠ في المثال، لكنه مشروط بالملكية ومصدر الربح. وبلا إثبات الشروط، تعود الـ٦٠٠٬٠٠٠ مستحقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a subsidiary made a taxed profit of 10,000,000 and distributed 6,000,000 to its wholly owned parent. The 22.5% and 10% rates are illustrative."
+    },
+    {
+     "type": "calc",
+     "title": "Without relief (double taxation)",
+     "lines": [
+      [
+       "The subsidiary's profit",
+       "10,000,000"
+      ],
+      [
+       "Its tax at 22.5%",
+       "2,250,000"
+      ],
+      [
+       "The distribution",
+       "6,000,000"
+      ],
+      [
+       "Tax on the distribution at 10%",
+       "600,000"
+      ],
+      [
+       "Total tax",
+       "2,850,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "With relief inside the group the 600,000 falls away and the burden is 2,250,000 - the profit is taxed once, not twice."
+    },
+    {
+     "type": "calc",
+     "title": "With relief",
+     "lines": [
+      [
+       "The subsidiary's tax",
+       "2,250,000"
+      ],
+      [
+       "Tax on the distribution",
+       "Nil (conditional relief)"
+      ],
+      [
+       "Total",
+       "2,250,000"
+      ],
+      [
+       "The saving",
+       "600,000"
+      ],
+      [
+       "The condition",
+       "The text's conditions met"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: relief saved 600,000 in the example, but it is conditional on ownership and the source of the profit. Without evidencing the conditions, the 600,000 becomes due again."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "إعفاء التوزيعات بين شركات المجموعة",
+  "sub": "الشروط، ومصدر الربح، ومنع الازدواج",
+  "tree": [
+   {
+    "t": "العلاقة",
+    "kids": [
+     "قابضة",
+     "أم",
+     "تابعة"
+    ]
+   },
+   {
+    "t": "الشروط",
+    "kids": [
+     "ملكية",
+     "ربح خاضع"
+    ]
+   },
+   {
+    "t": "الأثر",
+    "kids": [
+     "إعفاء",
+     "وفر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الإعفاء يمنع:",
+    "opts": [
+     "الازدواج",
+     "الخسارة",
+     "الإفصاح",
+     "التسجيل"
+    ],
+    "a": 0,
+    "why": "ضريبة مرتين."
+   },
+   {
+    "q": "١٠٬٠٠٠٬٠٠٠ × ٢٢٫٥٪ يساوي:",
+    "opts": [
+     "٢٬٢٥٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٢٬٨٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "ضريبة التابعة."
+   },
+   {
+    "q": "٦٬٠٠٠٬٠٠٠ × ١٠٪ يساوي:",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٢٢٥٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "٢٬٢٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "ضريبة التوزيع."
+   },
+   {
+    "q": "الإجمالي دون إعفاء:",
+    "opts": [
+     "٢٬٨٥٠٬٠٠٠",
+     "٢٬٢٥٠٬٠٠٠",
+     "٦٠٠٬٠٠٠",
+     "٣٬٠٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢٫٢٥ + ٠٫٦."
+   },
+   {
+    "q": "الوفر بالإعفاء:",
+    "opts": [
+     "٦٠٠٬٠٠٠",
+     "٢٬٢٥٠٬٠٠٠",
+     "٢٬٨٥٠٬٠٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "ضريبة التوزيع."
+   },
+   {
+    "q": "الإعفاء:",
+    "opts": [
+     "مشروط",
+     "مطلق",
+     "تلقائي",
+     "اختياري دائمًا"
+    ],
+    "a": 0,
+    "why": "شروط النص."
+   },
+   {
+    "q": "من شركة زميلة:",
+    "opts": [
+     "بحسب النص لا القياس",
+     "معفى دائمًا",
+     "خاضع دائمًا",
+     "لا حكم"
+    ],
+    "a": 0,
+    "why": "لا توسيع بالقياس."
+   },
+   {
+    "q": "مصدر التوزيع يجب أن يكون:",
+    "opts": [
+     "ربحًا خضع للضريبة",
+     "أي مبلغ",
+     "رأس مال",
+     "قرضًا"
+    ],
+    "a": 0,
+    "why": "منع الازدواج."
+   }
+  ]
+ },
+ "en": {
+  "title": "Relief on distributions within a group",
+  "sub": "The conditions, the source of the profit, and preventing double taxation",
+  "tree": [
+   {
+    "t": "The relationship",
+    "kids": [
+     "Holding",
+     "Parent",
+     "Subsidiary"
+    ]
+   },
+   {
+    "t": "Conditions",
+    "kids": [
+     "Ownership",
+     "Taxed profit"
+    ]
+   },
+   {
+    "t": "Effect",
+    "kids": [
+     "Relief",
+     "Saving"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The relief prevents:",
+    "opts": [
+     "Double taxation",
+     "A loss",
+     "Disclosure",
+     "Registration"
+    ],
+    "a": 0,
+    "why": "Taxing twice."
+   },
+   {
+    "q": "10,000,000 x 22.5% equals:",
+    "opts": [
+     "2,250,000",
+     "2,000,000",
+     "600,000",
+     "2,850,000"
+    ],
+    "a": 0,
+    "why": "The subsidiary's tax."
+   },
+   {
+    "q": "6,000,000 x 10% equals:",
+    "opts": [
+     "600,000",
+     "225,000",
+     "60,000",
+     "2,250,000"
+    ],
+    "a": 0,
+    "why": "Tax on the distribution."
+   },
+   {
+    "q": "The total without relief is:",
+    "opts": [
+     "2,850,000",
+     "2,250,000",
+     "600,000",
+     "3,000,000"
+    ],
+    "a": 0,
+    "why": "2.25 plus 0.6."
+   },
+   {
+    "q": "The saving from relief is:",
+    "opts": [
+     "600,000",
+     "2,250,000",
+     "2,850,000",
+     "Nil"
+    ],
+    "a": 0,
+    "why": "The distribution tax."
+   },
+   {
+    "q": "The relief is:",
+    "opts": [
+     "Conditional",
+     "Absolute",
+     "Automatic",
+     "Always optional"
+    ],
+    "a": 0,
+    "why": "The text's conditions."
+   },
+   {
+    "q": "From an associate:",
+    "opts": [
+     "Per the text, not by analogy",
+     "Always exempt",
+     "Always taxable",
+     "No rule"
+    ],
+    "a": 0,
+    "why": "No widening by analogy."
+   },
+   {
+    "q": "The source of the distribution must be:",
+    "opts": [
+     "Profit that was taxed",
+     "Any amount",
+     "Capital",
+     "A loan"
+    ],
+    "a": 0,
+    "why": "To prevent double taxation."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الأول، البند ١٠: «إعفاء التوزيعات بين شركات المجموعة والمعالجة الضريبية للازدواج وفق قانون ٣٠ لسنة ٢٠٢٣». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part one, item 10: relief on distributions within a group and the double taxation treatment under Law 30 of 2023. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-70"
+}

@@ -1,0 +1,545 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لما تدفع منشأة مبلغًا لغير مقيم مقابل خدمة، تُستقطع منه ضريبة وتُورد نيابة عنه. البند ده أول بنود الجزء الثاني: من يُستقطع منه، وما الإعفاءات، وكيف يُكيَّف «مقابل الخدمات»."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث خطوات",
+     "head": [
+      "الخطوة",
+      "السؤال"
+     ],
+     "rows": [
+      [
+       "١",
+       "هل المدفوع لغير مقيم؟"
+      ],
+      [
+       "٢",
+       "هل هو مقابل خدمة؟"
+      ],
+      [
+       "٣",
+       "هل ينطبق إعفاء؟"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الاستقطاع التزام على الدافع. من يدفع بلا استقطاع يتحمل الفرق والغرامة، ولو كان المستفيد أجنبيًا لا يمكن ملاحقته محليًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "When a business pays a non-resident for a service, tax is withheld from the payment and remitted on their behalf. This is the first item of part two: who bears the withholding, what exemptions apply, and how consideration for services is classified."
+    },
+    {
+     "type": "table",
+     "title": "Three steps",
+     "head": [
+      "Step",
+      "The question"
+     ],
+     "rows": [
+      [
+       "1",
+       "Is the payment to a non-resident?"
+      ],
+      [
+       "2",
+       "Is it consideration for a service?"
+      ],
+      [
+       "3",
+       "Does an exemption apply?"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: withholding is the payer's duty. Paying without withholding leaves the payer bearing the difference and a penalty, even where the foreign recipient cannot be pursued locally."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الاستقطاع يقع على المبلغ المسدد للخارج مقابل خدمة، ويُورد في المواعيد المقررة. وهناك إعفاءات بنص (بعض المبالغ أو الجهات)، وتُقرأ من القانون لا من العرف."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص قبل الدفع",
+     "head": [
+      "العنصر",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "صفة المستفيد",
+       "مقيم أم غير مقيم"
+      ],
+      [
+       "طبيعة المبلغ",
+       "خدمة أم غيرها"
+      ],
+      [
+       "الإعفاء",
+       "بحسب النص"
+      ],
+      [
+       "التوريد",
+       "في الموعد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتوثيق: عقد يوضح الخدمة، وفاتورة، وإثبات الاستقطاع والتوريد. وبلا توثيق، يُعامَل المبلغ كأنه لم يُستقطع منه، وتظهر المسؤولية على الدافع."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يتحمل المستفيد الأجنبي الضريبة أم الدافع؟ الضريبة على المستفيد، لكن الالتزام بالتوريد على الدافع — والفرق بين الاثنين هو مصدر معظم الأخطاء."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Withholding falls on amounts paid abroad for a service and is remitted within the set deadlines. Exemptions exist by text (for certain amounts or bodies) and are read from the law, not from custom."
+    },
+    {
+     "type": "table",
+     "title": "What is checked before paying",
+     "head": [
+      "Element",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "The recipient's status",
+       "Resident or non-resident"
+      ],
+      [
+       "The nature of the amount",
+       "Service or otherwise"
+      ],
+      [
+       "The exemption",
+       "Per the text"
+      ],
+      [
+       "Remittance",
+       "On time"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Documentation: a contract stating the service, an invoice, and evidence of withholding and remittance. Without it, the amount is treated as if nothing was withheld, and the liability surfaces on the payer."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: does the foreign recipient bear the tax or the payer? The tax is the recipient's, but the duty to remit is the payer's - and that gap is the source of most errors."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: دفعت منشأة ٢٬٠٠٠٬٠٠٠ لغير مقيم مقابل خدمة استشارية. النسبة ٢٠٪ للتوضيح."
+    },
+    {
+     "type": "calc",
+     "title": "الاستقطاع والتوريد",
+     "lines": [
+      [
+       "قيمة الخدمة",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الاستقطاع ٢٠٪",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "الصافي المسدد للمستفيد",
+       "١٬٦٠٠٬٠٠٠"
+      ],
+      [
+       "المورد للمصلحة",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "لو لم يُستقطع",
+       "المسؤولية على الدافع"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو دُفع المبلغ كاملًا ٢٬٠٠٠٬٠٠٠ بلا استقطاع، فالمنشأة مدينة بـ٤٠٠٬٠٠٠ من مالها، وقد تتحمل غرامة — ولا تستطيع استردادها من مستفيد أجنبي بسهولة."
+    },
+    {
+     "type": "calc",
+     "title": "أثر عدم الاستقطاع",
+     "lines": [
+      [
+       "المدفوع",
+       "٢٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "المستقطع الصحيح",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "المستقطع الفعلي",
+       "صفر"
+      ],
+      [
+       "العبء على الدافع",
+       "٤٠٠٬٠٠٠ + غرامة محتملة"
+      ],
+      [
+       "السبب",
+       "إخلال بالتزام التوريد"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٤٠٠٬٠٠٠ تُستقطع وتُورد في المثال، والخطأ يجعلها عبئًا على الدافع. والنسبة الحقيقية تُقرأ من القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: a business paid 2,000,000 to a non-resident for a consultancy service. The 20% rate is illustrative."
+    },
+    {
+     "type": "calc",
+     "title": "Withholding and remittance",
+     "lines": [
+      [
+       "The value of the service",
+       "2,000,000"
+      ],
+      [
+       "Withholding at 20%",
+       "400,000"
+      ],
+      [
+       "Net paid to the recipient",
+       "1,600,000"
+      ],
+      [
+       "Remitted to the authority",
+       "400,000"
+      ],
+      [
+       "If nothing was withheld",
+       "The liability falls on the payer"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Paying the full 2,000,000 without withholding leaves the business owing 400,000 of its own money, possibly with a penalty - and recovery from a foreign recipient is not easy."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of not withholding",
+     "lines": [
+      [
+       "Amount paid",
+       "2,000,000"
+      ],
+      [
+       "The correct withholding",
+       "400,000"
+      ],
+      [
+       "Actually withheld",
+       "Nil"
+      ],
+      [
+       "The burden on the payer",
+       "400,000 plus a possible penalty"
+      ],
+      [
+       "The cause",
+       "Breach of the remittance duty"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 400,000 is withheld and remitted in the example, and the error turns it into the payer's burden. The real rate is read from the law."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المبالغ المسددة لغير المقيمين",
+  "sub": "من يتحمل، ومن يورد، والإعفاءات",
+  "tree": [
+   {
+    "t": "الدفع",
+    "kids": [
+     "غير مقيم",
+     "خدمة"
+    ]
+   },
+   {
+    "t": "الالتزام",
+    "kids": [
+     "استقطاع",
+     "توريد"
+    ]
+   },
+   {
+    "t": "الإعفاء",
+    "kids": [
+     "نص",
+     "شرط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الاستقطاع التزام على:",
+    "opts": [
+     "الدافع",
+     "المستفيد فقط",
+     "المصلحة",
+     "المراجع"
+    ],
+    "a": 0,
+    "why": "التوريد على الدافع."
+   },
+   {
+    "q": "٢٬٠٠٠٬٠٠٠ × ٢٠٪ يساوي:",
+    "opts": [
+     "٤٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "١٬٦٠٠٬٠٠٠",
+     "٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الاستقطاع."
+   },
+   {
+    "q": "الصافي المسدد:",
+    "opts": [
+     "١٬٦٠٠٬٠٠٠",
+     "٢٬٠٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "١٬٨٠٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٢ − ٠٫٤."
+   },
+   {
+    "q": "بلا استقطاع:",
+    "opts": [
+     "العبء على الدافع",
+     "لا شيء",
+     "إعفاء تلقائي",
+     "العبء على المصلحة"
+    ],
+    "a": 0,
+    "why": "إخلال بالتزام."
+   },
+   {
+    "q": "الإعفاءات:",
+    "opts": [
+     "بنص",
+     "بالعرف",
+     "بالتقدير",
+     "بالاتفاق"
+    ],
+    "a": 0,
+    "why": "النص الحاكم."
+   },
+   {
+    "q": "الضريبة على:",
+    "opts": [
+     "المستفيد",
+     "الدافع",
+     "الاثنين",
+     "لا أحد"
+    ],
+    "a": 0,
+    "why": "الالتزام بالتوريد مختلف."
+   },
+   {
+    "q": "التوثيق يشمل:",
+    "opts": [
+     "عقد وفاتورة وإثبات توريد",
+     "لا شيء",
+     "العقد فقط",
+     "الفاتورة فقط"
+    ],
+    "a": 0,
+    "why": "قابلية التحقق."
+   },
+   {
+    "q": "المقابل غير الخدمي:",
+    "opts": [
+     "يُكيَّف أولًا",
+     "يُستقطع منه دائمًا",
+     "معفى دائمًا",
+     "لا حكم"
+    ],
+    "a": 0,
+    "why": "التكييف قبل الحساب."
+   }
+  ]
+ },
+ "en": {
+  "title": "Amounts paid to non-residents",
+  "sub": "Who bears the tax, who remits, and the exemptions",
+  "tree": [
+   {
+    "t": "The payment",
+    "kids": [
+     "Non-resident",
+     "Service"
+    ]
+   },
+   {
+    "t": "The duty",
+    "kids": [
+     "Withhold",
+     "Remit"
+    ]
+   },
+   {
+    "t": "Exemption",
+    "kids": [
+     "Text",
+     "Condition"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Withholding is the duty of:",
+    "opts": [
+     "The payer",
+     "The recipient only",
+     "The authority",
+     "The auditor"
+    ],
+    "a": 0,
+    "why": "Remittance sits with the payer."
+   },
+   {
+    "q": "2,000,000 x 20% equals:",
+    "opts": [
+     "400,000",
+     "200,000",
+     "1,600,000",
+     "40,000"
+    ],
+    "a": 0,
+    "why": "The withholding."
+   },
+   {
+    "q": "The net paid is:",
+    "opts": [
+     "1,600,000",
+     "2,000,000",
+     "400,000",
+     "1,800,000"
+    ],
+    "a": 0,
+    "why": "2 minus 0.4."
+   },
+   {
+    "q": "Without withholding:",
+    "opts": [
+     "The burden falls on the payer",
+     "Nothing happens",
+     "Automatic exemption",
+     "The authority bears it"
+    ],
+    "a": 0,
+    "why": "A breach of the duty."
+   },
+   {
+    "q": "Exemptions are:",
+    "opts": [
+     "By text",
+     "By custom",
+     "By estimate",
+     "By agreement"
+    ],
+    "a": 0,
+    "why": "The text governs."
+   },
+   {
+    "q": "The tax is on:",
+    "opts": [
+     "The recipient",
+     "The payer",
+     "Both",
+     "Neither"
+    ],
+    "a": 0,
+    "why": "The remittance duty is different."
+   },
+   {
+    "q": "Documentation includes:",
+    "opts": [
+     "A contract, an invoice and remittance evidence",
+     "Nothing",
+     "The contract only",
+     "The invoice only"
+    ],
+    "a": 0,
+    "why": "Verifiability."
+   },
+   {
+    "q": "Non-service consideration:",
+    "opts": [
+     "Is classified first",
+     "Is always withheld from",
+     "Is always exempt",
+     "Has no rule"
+    ],
+    "a": 0,
+    "why": "Classify before computing."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الثاني، البند ١: «المبالغ المسددة للخارج أو للداخل لغير المقيمين عن الضريبة والخاضعة للإعفاءات ومقابل الخدمات». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part two, item 1: amounts paid to non-residents, the exemptions, and consideration for services. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-71"
+}

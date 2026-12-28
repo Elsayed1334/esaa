@@ -144,7 +144,9 @@ PARTS = [
      ('es2-66','الازدواج الضريبي والخسائر بالخارج','Double taxation and losses abroad'),
      ('es2-67','المبالغ المعالجة خارج قائمة الدخل','Amounts dealt with outside the income statement'),
      ('es2-68','إيرادات الاستثمارات والأدوات المالية','Income from investments and financial instruments'),
-     ('es2-69','الأرباح الرأسمالية وتداول الأوراق المالية','Capital gains and securities trading')
+     ('es2-69','الأرباح الرأسمالية وتداول الأوراق المالية','Capital gains and securities trading'),
+     ('es2-70','إعفاء التوزيعات بين شركات المجموعة','Relief on distributions within a group'),
+     ('es2-71','المبالغ المسددة لغير المقيمين','Amounts paid to non-residents')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),
