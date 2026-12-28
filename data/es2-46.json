@@ -1,0 +1,753 @@
+{
+ "slug": "es2-46",
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المبالغ المعالجة خارج قائمة الدخل",
+   "Amounts outside profit or loss"
+  ],
+  [
+   "إيرادات الاستثمارات والأدوات المالية",
+   "Investment and financial instrument income"
+  ],
+  [
+   "إعفاء التوزيعات بين شركات المجموعة",
+   "Intra-group distributions"
+  ],
+  [
+   "الأوعية المستقلة",
+   "Separate bases"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ثلاثة بنود تخص ما لا يظهر في قائمة الدخل أو يظهر في صورة خاصة: المبالغ المعالجة مباشرة في حقوق الملكية أو الدخل الشامل، وإيرادات الاستثمارات والأدوات المالية، وإعفاء التوزيعات بين شركات المجموعة."
+    },
+    {
+     "type": "p",
+     "t": "والقاسم المشترك: الربح المحاسبي لا يحكي كل شيء، والنص الضريبي يقرر أي بند «يُنزل» إلى الوعاء وأي بند يبقى خارجه."
+    },
+    {
+     "type": "note",
+     "t": "ابحث عن البند في مكانه: قائمة الدخل، الدخل الشامل، حقوق الملكية. ثم اسأل عن نصه الضريبي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Three items cover what does not appear in profit or loss or appears in a special form: amounts taken directly to equity or other comprehensive income, income from investments and financial instruments, and the exemption for intra-group distributions."
+    },
+    {
+     "type": "p",
+     "t": "The common thread: accounting profit does not tell everything, and the text decides what enters the base."
+    },
+    {
+     "type": "note",
+     "t": "Locate the item first, then find its tax rule."
+    }
+   ]
+  },
+  {
+   "h_ar": "المبالغ المعالجة خارج قائمة الدخل",
+   "h_en": "Amounts outside profit or loss",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بعض المبالغ تُعالج محاسبيًا في الدخل الشامل أو حقوق الملكية (فروق ترجمة، إعادة تقييم، أرباح فروق تسوية). وقرار وزير المالية ١٧٢ لسنة ٢٠١٥ يعالج المعاملة الضريبية لهذه المبالغ."
+    },
+    {
+     "type": "table",
+     "title": "البند",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "المعالجة المحاسبية",
+       "السؤال الضريبي"
+      ],
+      [
+       "فرق ترجمة",
+       "دخل شامل",
+       "هل يدخل الوعاء؟"
+      ],
+      [
+       "إعادة تقييم",
+       "حقوق ملكية",
+       "فورًا أم مؤجلًا؟"
+      ],
+      [
+       "تسويات سنوات سابقة",
+       "حقوق ملكية",
+       "هل تُعدل؟"
+      ],
+      [
+       "أرباح غير محققة",
+       "دخل شامل",
+       "تُفرض عند التحقق؟"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة عملية: ما لم يمر بقائمة الدخل لا يدخل الوعاء تلقائيًا، ولا يخرج منه تلقائيًا أيضًا. القرار هو الفيصل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Some amounts are taken to other comprehensive income or equity: translation differences, revaluation, prior year adjustments. Minister of Finance decision 172 of 2015 addresses their tax treatment."
+    },
+    {
+     "type": "table",
+     "title": "Item",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Accounting",
+       "The tax question"
+      ],
+      [
+       "Translation",
+       "OCI",
+       "In the base?"
+      ],
+      [
+       "Revaluation",
+       "Equity",
+       "Now or deferred?"
+      ],
+      [
+       "Prior year adjustments",
+       "Equity",
+       "Adjusted?"
+      ],
+      [
+       "Unrealised gains",
+       "OCI",
+       "Taxed when realised?"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "An item outside profit or loss is neither automatically in nor out of the base."
+    }
+   ]
+  },
+  {
+   "h_ar": "إيرادات الاستثمارات والأدوات المالية",
+   "h_en": "Investment and financial instrument income",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المعالجة تختلف بحسب نوع الورقة: أرباح توزيعات، وأرباح رأسمالية من بيع أوراق مالية، وعوائد أذون وسندات. وقانون سوق رأس المال ٩٥ لسنة ١٩٩٢ وتعديلاته بالقانون ٣٠ لسنة ٢٠٢٣ نظّمت هذه المعاملات."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "الطبيعة",
+       "ملاحظة"
+      ],
+      [
+       "توزيعات أرباح",
+       "دخل دوري",
+       "قد تُعفى بشرط"
+      ],
+      [
+       "أرباح رأسمالية من البيع",
+       "فرق سعر",
+       "معالجة خاصة"
+      ],
+      [
+       "عوائد أذون وسندات",
+       "عائد استثمار",
+       "وعاء مستقل أحيانًا"
+      ],
+      [
+       "أدوات مشتقة",
+       "فرق تسوية",
+       "يُقرأ النص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لا تُعمم معالجة نوع على نوع آخر: التوزيعات ليست كأرباح البيع، والعائد ليس كالفرق الرأسمالي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Treatment differs by instrument: dividends, capital gains on sale, and treasury bill or bond yields, with capital market law 95 of 1992 as amended by law 30 of 2023."
+    },
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Nature",
+       "Note"
+      ],
+      [
+       "Dividends",
+       "Periodic income",
+       "May be exempt on conditions"
+      ],
+      [
+       "Capital gains on sale",
+       "A price difference",
+       "Special treatment"
+      ],
+      [
+       "Bill and bond yields",
+       "Investment return",
+       "Sometimes a separate base"
+      ],
+      [
+       "Derivatives",
+       "Settlement difference",
+       "Read the text"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Do not generalise one instrument treatment to another."
+    }
+   ]
+  },
+  {
+   "h_ar": "إعفاء التوزيعات بين شركات المجموعة",
+   "h_en": "Intra-group distributions",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القانون ٣٠ لسنة ٢٠٢٣ عالج إعفاء التوزيعات بين شركات المجموعة (القابضة والأم والتابعة) لتفادي الازدواج الاقتصادي داخل المجموعة."
+    },
+    {
+     "type": "table",
+     "title": "الشروط",
+     "head": "",
+     "rows": [
+      [
+       "العنصر",
+       "السؤال",
+       "ملاحظة"
+      ],
+      [
+       "نسبة الملكية",
+       "هل تتحقق شروط التبعية؟",
+       "من النص"
+      ],
+      [
+       "مدة الاحتفاظ",
+       "هل تُشترط؟",
+       "من النص"
+      ],
+      [
+       "نوع الشركة",
+       "قابضة/أم/تابعة",
+       "تعريف قانوني"
+      ],
+      [
+       "الإفصاح",
+       "توثيق العلاقة",
+       "ملف الشركة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإعفاء مشروط لا مطلق: يُفحص نوع الشركة ونسبة الملكية والمدة قبل تطبيقه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Law 30 of 2023 addressed exempting intra-group distributions (holding, parent, subsidiary) to avoid economic double taxation inside a group."
+    },
+    {
+     "type": "table",
+     "title": "Conditions",
+     "head": "",
+     "rows": [
+      [
+       "Element",
+       "Question",
+       "Note"
+      ],
+      [
+       "Ownership",
+       "Is control established?",
+       "From the text"
+      ],
+      [
+       "Holding period",
+       "Required?",
+       "From the text"
+      ],
+      [
+       "Company type",
+       "Holding/parent/subsidiary",
+       "Legal definition"
+      ],
+      [
+       "Documentation",
+       "Evidence of the relation",
+       "The company file"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The exemption is conditional."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأوعية المستقلة",
+   "h_en": "Separate bases",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بعض الإيرادات تُحاسب في وعاء مستقل بذاته (مثل عوائد أذون وسندات الخزانة)، فلا تُجمع مع وعاء النشاط، ولا تُخفف خسائره."
+    },
+    {
+     "type": "table",
+     "title": "التمييز",
+     "head": "",
+     "rows": [
+      [
+       "الوجه",
+       "وعاء النشاط",
+       "وعاء مستقل"
+      ],
+      [
+       "المصدر",
+       "نشاط المنشأة",
+       "دخل محدد بنص"
+      ],
+      [
+       "الخسائر",
+       "تُخصم من الوعاء",
+       "لا تُخفف بغيره"
+      ],
+      [
+       "الإقرار",
+       "ضمن الإقرار",
+       "بحسب النص"
+      ],
+      [
+       "السعر",
+       "سعر الوعاء",
+       "سعر خاص"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الوعاء المستقل يعني استقلال الحساب لا استقلال الإقرار بالضرورة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Some income is computed on a separate base, such as treasury bill and bond yields, and cannot absorb activity losses."
+    },
+    {
+     "type": "table",
+     "title": "Distinction",
+     "head": "",
+     "rows": [
+      [
+       "Aspect",
+       "Activity base",
+       "Separate base"
+      ],
+      [
+       "Source",
+       "The business",
+       "A specified income"
+      ],
+      [
+       "Losses",
+       "Deducted within",
+       "No offset"
+      ],
+      [
+       "Return",
+       "In the return",
+       "Per the text"
+      ],
+      [
+       "Rate",
+       "The base rate",
+       "A specific rate"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A separate base means separate computation."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "خارج قائمة الدخل ← قرار ١٧٢/٢٠١٥",
+       "معالجة"
+      ],
+      [
+       "التوزيعات ≠ أرباح البيع ≠ العائد",
+       "تمييز"
+      ],
+      [
+       "إعفاء التوزيعات بين شركات المجموعة بشروط (قانون ٣٠/٢٠٢٣)",
+       "إعفاء"
+      ],
+      [
+       "الوعاء المستقل لا يُخفف بخسائر النشاط",
+       "استقلال"
+      ],
+      [
+       "نوع الورقة يحدد المعالجة",
+       "تصنيف"
+      ],
+      [
+       "الشروط تُقرأ من النص",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: الإعفاء المشروط، واستقلال الوعاء."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "Outside P&L means decision 172 of 2015",
+       "Treatment"
+      ],
+      [
+       "Dividends differ from sale gains and yields",
+       "Distinction"
+      ],
+      [
+       "Intra-group exemption is conditional (law 30 of 2023)",
+       "Exemption"
+      ],
+      [
+       "A separate base absorbs no activity losses",
+       "Separation"
+      ],
+      [
+       "The instrument type drives the treatment",
+       "Classification"
+      ],
+      [
+       "Conditions come from the text",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المبالغ خارج قائمة الدخل والأدوات المالية وإعفاء توزيعات المجموعة",
+  "sub": "المستوى النهائي · مادة الضرائب — الجزء الأول (٧-١١): المبالغ التي تعالج خارج قائمة الدخل وفق قرار وزير المالية ١٧٢ لسنة ٢٠١٥، والمعاملة الضريبية لإيرادات الاستثمارات والأدوات المالية وفق قانون ٩٥ لسنة ١٩٩٢ وتعديلاته بالقانون ٣٠ لسنة ٢٠٢٣، وإعفاء التوزيعات بين شركات المجموعة، والتحاسب في الأوعية المستقلة.",
+  "tree": [
+   {
+    "t": "خارج الدخل",
+    "kids": [
+     "دخل شامل",
+     "حقوق ملكية",
+     "قرار ١٧٢"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "توزيعات",
+     "أرباح بيع",
+     "عائد أذون"
+    ]
+   },
+   {
+    "t": "المجموعة",
+    "kids": [
+     "قابضة",
+     "أم",
+     "تابعة"
+    ]
+   },
+   {
+    "t": "أوعية",
+    "kids": [
+     "مستقل",
+     "نشاط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "المبالغ المعالجة في الدخل الشامل:",
+    "opts": [
+     "تُعالج ضريبيًا بقرار ١٧٢ لسنة ٢٠١٥",
+     "تُهمل دائمًا",
+     "تُفرض فورًا دائمًا",
+     "لا نص لها"
+    ],
+    "a": 0,
+    "why": "قرار ١٧٢."
+   },
+   {
+    "q": "إعفاء التوزيعات بين شركات المجموعة (قانون ٣٠/٢٠٢٣):",
+    "opts": [
+     "مشروط بنوع الشركة والملكية",
+     "مطلق",
+     "خاص بالأفراد",
+     "غير موجود"
+    ],
+    "a": 0,
+    "why": "مشروط."
+   },
+   {
+    "q": "الوعاء المستقل:",
+    "opts": [
+     "لا يُخفف بخسائر وعاء النشاط",
+     "يُجمع دائمًا",
+     "يُلغى",
+     "يُضاف للربح"
+    ],
+    "a": 0,
+    "why": "استقلال الحساب."
+   },
+   {
+    "q": "أرباح بيع الأوراق المالية تُعالج:",
+    "opts": [
+     "معالجة خاصة تختلف عن التوزيعات",
+     "كتوزيعات",
+     "كعائد أذون",
+     "بلا نص"
+    ],
+    "a": 0,
+    "why": "تمييز."
+   },
+   {
+    "q": "عوائد أذون الخزانة قد تُحاسب:",
+    "opts": [
+     "في وعاء مستقل",
+     "ضمن النشاط دائمًا",
+     "معفاة دائمًا",
+     "لا تُحاسب"
+    ],
+    "a": 0,
+    "why": "وعاء مستقل."
+   },
+   {
+    "q": "القاعدة العامة لبنود خارج قائمة الدخل:",
+    "opts": [
+     "لا تدخل الوعاء ولا تخرج تلقائيًا",
+     "تدخل دائمًا",
+     "تخرج دائمًا",
+     "تُلغى"
+    ],
+    "a": 0,
+    "why": "القرار هو الفيصل."
+   },
+   {
+    "q": "شرط تطبيق الإعفاء يُقرأ من:",
+    "opts": [
+     "النص",
+     "القوائم",
+     "السوق",
+     "المحاسب"
+    ],
+    "a": 0,
+    "why": "النص."
+   },
+   {
+    "q": "فرق ترجمة العملات الأجنبية:",
+    "opts": [
+     "بند دخل شامل له معالجة نصية",
+     "دخل تشغيلي",
+     "لا معالجة",
+     "إيراد معفى دائمًا"
+    ],
+    "a": 0,
+    "why": "دخل شامل."
+   }
+  ]
+ },
+ "en": {
+  "title": "Amounts outside profit or loss, financial instruments and intra-group distributions",
+  "sub": "Final level, taxation - part one, items 7 to 11: amounts taken outside profit or loss under Minister of Finance decision 172 of 2015, the tax treatment of investment and financial instrument income under law 95 of 1992 as amended by law 30 of 2023, the intra-group distribution exemption, and separate bases.",
+  "tree": [
+   {
+    "t": "Outside P&L",
+    "kids": [
+     "OCI",
+     "Equity",
+     "Decision 172"
+    ]
+   },
+   {
+    "t": "Instruments",
+    "kids": [
+     "Dividends",
+     "Sale gains",
+     "Bill yields"
+    ]
+   },
+   {
+    "t": "Group",
+    "kids": [
+     "Holding",
+     "Parent",
+     "Subsidiary"
+    ]
+   },
+   {
+    "t": "Bases",
+    "kids": [
+     "Separate",
+     "Activity"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Amounts in other comprehensive income:",
+    "opts": [
+     "are treated by decision 172 of 2015",
+     "are always ignored",
+     "are always taxed now",
+     "have no rule"
+    ],
+    "a": 0,
+    "why": "Decision 172."
+   },
+   {
+    "q": "The intra-group exemption (law 30 of 2023) is:",
+    "opts": [
+     "conditional on company type and ownership",
+     "absolute",
+     "for individuals",
+     "non-existent"
+    ],
+    "a": 0,
+    "why": "Conditional."
+   },
+   {
+    "q": "A separate base:",
+    "opts": [
+     "absorbs no activity losses",
+     "is always combined",
+     "is void",
+     "is added to profit"
+    ],
+    "a": 0,
+    "why": "Separate computation."
+   },
+   {
+    "q": "Capital gains on securities:",
+    "opts": [
+     "have a special treatment unlike dividends",
+     "follow dividends",
+     "follow bill yields",
+     "have no rule"
+    ],
+    "a": 0,
+    "why": "Distinction."
+   },
+   {
+    "q": "Treasury bill yields may be:",
+    "opts": [
+     "computed on a separate base",
+     "always within the activity",
+     "always exempt",
+     "not taxed"
+    ],
+    "a": 0,
+    "why": "A separate base."
+   },
+   {
+    "q": "The general rule for items outside profit or loss:",
+    "opts": [
+     "neither in nor out automatically",
+     "always in",
+     "always out",
+     "void"
+    ],
+    "a": 0,
+    "why": "The decision governs."
+   },
+   {
+    "q": "The exemption condition is read from:",
+    "opts": [
+     "the text",
+     "the statements",
+     "the market",
+     "the accountant"
+    ],
+    "a": 0,
+    "why": "The text."
+   },
+   {
+    "q": "A foreign exchange translation difference is:",
+    "opts": [
+     "an OCI item with a textual treatment",
+     "operating income",
+     "untreated",
+     "always exempt"
+    ],
+    "a": 0,
+    "why": "OCI."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الأول، البنود ٧-١١ (المعاملة الضريبية للمبالغ التي تعالج خارج قائمة الدخل وفق قرار وزير المالية ١٧٢ لسنة ٢٠١٥؛ إيرادات الاستثمارات والأدوات المالية وفق قانون سوق رأس المال ٩٥ لسنة ١٩٩٢ وتعديلات القانون ٣٠ لسنة ٢٠٢٣؛ إعفاء التوزيعات بين شركات المجموعة؛ التحاسب الضريبي للأوعية المستقلة). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والنسب والشروط تُقرأ من النص، والشرح من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation: part one, items 7 to 11 (amounts outside profit or loss under decision 172 of 2015; investment and financial instrument income under capital market law 95 of 1992 and law 30 of 2023; the intra-group distribution exemption; separate bases). Official syllabus file: https://esaa.org.eg/trainees/ - rates and conditions are read from the text; explanation is our own."
+}

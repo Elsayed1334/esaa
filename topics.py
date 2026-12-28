@@ -118,13 +118,13 @@ PARTS = [
    ]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
      ('es2-04','الضرائب (نهائي): الكيانات والتخطيط','Taxation (final): entities and planning'),
-     ('es2-12','الضريبة على أرباح الأشخاص الاعتبارية: النطاق وقياس الوعاء','Tax on corporate profits: scope and measuring the base'),
-     ('es2-13','تسعير المعاملات بين الأطراف المرتبطة والازدواج الدولي وترحيل الخسائر','Transfer pricing, international double taxation and loss carry-forward'),
-     ('es2-14','المبالغ خارج قائمة الدخل والأدوات المالية وإعفاء توزيعات المجموعة','Amounts outside profit or loss, financial instruments and intra-group distributions'),
-     ('es2-15','الضريبة المستقطعة من المنبع','Withholding tax'),
-     ('es2-16','الضريبة المؤجلة: القياس والمراجعة والإفصاح','Deferred tax: measurement, audit and disclosure'),
-     ('es2-17','الضريبة على القيمة المضافة: النطاق والخصم وحالات التطبيق','Value added tax: scope, credit and application cases'),
-     ('es2-18','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities')
+     ('es2-44','الضريبة على أرباح الأشخاص الاعتبارية: النطاق وقياس الوعاء','Tax on corporate profits: scope and measuring the base'),
+     ('es2-45','تسعير المعاملات بين الأطراف المرتبطة والازدواج الدولي وترحيل الخسائر','Transfer pricing, international double taxation and loss carry-forward'),
+     ('es2-46','المبالغ خارج قائمة الدخل والأدوات المالية وإعفاء توزيعات المجموعة','Amounts outside profit or loss, financial instruments and intra-group distributions'),
+     ('es2-47','الضريبة المستقطعة من المنبع','Withholding tax'),
+     ('es2-48','الضريبة المؤجلة: القياس والمراجعة والإفصاح','Deferred tax: measurement, audit and disclosure'),
+     ('es2-49','الضريبة على القيمة المضافة: النطاق والخصم وحالات التطبيق','Value added tax: scope, credit and application cases'),
+     ('es2-50','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),

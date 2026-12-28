@@ -1,0 +1,679 @@
+{
+ "slug": "es2-48",
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الأساس وفق معيار ٢٤",
+   "The basis under standard 24"
+  ],
+  [
+   "المراجعة الضريبية للقياس",
+   "Auditing the measurement"
+  ],
+  [
+   "العرض والإفصاح",
+   "Presentation and disclosure"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة المؤجلة تنشأ من اختلاف توقيت الاعتراف بين القوائم والوعاء الضريبي: بند يُعترف به محاسبيًا الآن وضريبيًا لاحقًا، أو العكس. الفرق ليس دائمًا، بل «مؤقت» ينعكس مع الزمن."
+    },
+    {
+     "type": "p",
+     "t": "والفرق الدائم لا يُنشئ ضريبة مؤجلة أبدًا، لأنه لا ينعكس. وهذا أول ما يجب أن تفرقه."
+    },
+    {
+     "type": "note",
+     "t": "مؤقت ← مؤجلة. دائم ← لا مؤجلة. سؤال واحد يحل نصف الباب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Deferred tax arises from timing differences between accounting and tax recognition: an item recognised now for accounting and later for tax, or the reverse."
+    },
+    {
+     "type": "p",
+     "t": "A permanent difference never creates deferred tax."
+    },
+    {
+     "type": "note",
+     "t": "Temporary means deferred; permanent does not."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأساس وفق معيار ٢٤",
+   "h_en": "The basis under standard 24",
+   "ar": [
+    {
+     "type": "p",
+     "t": "يُقاس الفرق المؤقت بمقارنة القيمة الدفترية للأصل أو الالتزام بأساسه الضريبي. فإذا زادت القيمة الدفترية عن الأساس الضريبي نشأ التزام ضريبي مؤجل، وإذا قلّت نشأ أصل ضريبي مؤجل."
+    },
+    {
+     "type": "table",
+     "title": "الحالات",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "المقارنة",
+       "النتيجة"
+      ],
+      [
+       "قيمة دفترية > أساس ضريبي",
+       "أصل مُعجل الإهلاك",
+       "التزام مؤجل"
+      ],
+      [
+       "قيمة دفترية < أساس ضريبي",
+       "مخصص أو خسارة مرحّلة",
+       "أصل مؤجل"
+      ],
+      [
+       "فرق دائم",
+       "لا ينعكس",
+       "لا مؤجلة"
+      ],
+      [
+       "خسائر ضريبية",
+       "قابلة للترحيل",
+       "أصل مؤجل بشروط"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولا يُعترف بالأصل المؤجل إلا باحتمال كافٍ لتحقق ربح ضريبي مستقبلي يمكن استخدام الفرق ضده."
+    },
+    {
+     "type": "note",
+     "t": "الأصل المؤجل مشروط بالربح المستقبلي: بلا احتمال كافٍ لا يُعترف به ولو كان الفرق مؤكدًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A temporary difference is measured by comparing the carrying amount with the tax base: higher carrying amount gives a deferred tax liability, lower gives a deferred tax asset."
+    },
+    {
+     "type": "table",
+     "title": "Cases",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Comparison",
+       "Result"
+      ],
+      [
+       "Carrying > tax base",
+       "Accelerated depreciation",
+       "Deferred liability"
+      ],
+      [
+       "Carrying < tax base",
+       "A provision or loss carried forward",
+       "Deferred asset"
+      ],
+      [
+       "Permanent",
+       "Never reverses",
+       "No deferred tax"
+      ],
+      [
+       "Tax losses",
+       "Carryable",
+       "A deferred asset on conditions"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A deferred tax asset is recognised only where sufficient future taxable profit is probable."
+    },
+    {
+     "type": "note",
+     "t": "The asset is conditional on future profit."
+    }
+   ]
+  },
+  {
+   "h_ar": "المراجعة الضريبية للقياس",
+   "h_en": "Auditing the measurement",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المراجع يفحص: صحة تحديد الفروق المؤقتة، وحساب الأساس الضريبي، وافتراضات الربح المستقبلي، وسعر الضريبة المستخدم، وعدم وجود استثناءات غير مطبقة."
+    },
+    {
+     "type": "table",
+     "title": "الاختبار",
+     "head": "",
+     "rows": [
+      [
+       "الخطوة",
+       "ما يُفحص",
+       "ملاحظة"
+      ],
+      [
+       "حصر الفروق",
+       "اكتمال الحصر",
+       "قائمة تفصيلية"
+      ],
+      [
+       "الأساس الضريبي",
+       "إقرارات ومطابقات",
+       "دليل خارجي"
+      ],
+      [
+       "الربح المستقبلي",
+       "موازنات معتمدة",
+       "افتراضات"
+      ],
+      [
+       "السعر",
+       "السعر الساري",
+       "لا سعر تاريخي"
+      ],
+      [
+       "الاستثناءات",
+       "مطبقة أم لا",
+       "معيار ٢٤"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "أشهر خطأ في المراجعة: استخدام سعر ضريبي قديم. السعر الساري وقت القياس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The auditor tests the completeness of temporary differences, the tax base, the future profit assumptions, the rate used and the application of exceptions."
+    },
+    {
+     "type": "table",
+     "title": "Testing",
+     "head": "",
+     "rows": [
+      [
+       "Step",
+       "Examined",
+       "Note"
+      ],
+      [
+       "Differences",
+       "Completeness",
+       "A detailed list"
+      ],
+      [
+       "Tax base",
+       "Returns and reconciliations",
+       "External evidence"
+      ],
+      [
+       "Future profit",
+       "Approved budgets",
+       "Assumptions"
+      ],
+      [
+       "Rate",
+       "The rate in force",
+       "Not a historic rate"
+      ],
+      [
+       "Exceptions",
+       "Applied",
+       "Standard 24"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The classic error is using an old tax rate."
+    }
+   ]
+  },
+  {
+   "h_ar": "العرض والإفصاح",
+   "h_en": "Presentation and disclosure",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تُعرض الضريبة المؤجلة في القوائم كأصل أو التزام غير متداول عادة، وتُفصح عن مكونات مصروف الضريبة (جاري ومؤجل) وعن الفروق المؤقتة غير المعترف بها وأسبابها."
+    },
+    {
+     "type": "table",
+     "title": "الإفصاح",
+     "head": "",
+     "rows": [
+      [
+       "البند",
+       "ما يُفصح عنه",
+       "ملاحظة"
+      ],
+      [
+       "مصروف الضريبة",
+       "جاري + مؤجل",
+       "تفصيل"
+      ],
+      [
+       "الأصل/الالتزام",
+       "صافي أو مفصل",
+       "بحسب المعيار"
+      ],
+      [
+       "فروق غير معترف بها",
+       "القيمة والسبب",
+       "شفافية"
+      ],
+      [
+       "تسويات",
+       "من المصروف إلى السعر",
+       "شرح الفرق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "الإفصاح الجيد يفسر الفرق بين السعر القانوني والسعر الفعلي، لا يعرض رقمًا وحده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Deferred tax is presented as a non-current asset or liability, with disclosure of current and deferred components, unrecognised differences and their reasons."
+    },
+    {
+     "type": "table",
+     "title": "Disclosure",
+     "head": "",
+     "rows": [
+      [
+       "Item",
+       "Disclosed",
+       "Note"
+      ],
+      [
+       "Tax expense",
+       "Current plus deferred",
+       "Detailed"
+      ],
+      [
+       "Asset/liability",
+       "Net or split",
+       "Per the standard"
+      ],
+      [
+       "Unrecognised",
+       "Amount and reason",
+       "Transparency"
+      ],
+      [
+       "Reconciliation",
+       "Expense to the rate",
+       "Explain the gap"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Good disclosure explains the effective rate gap."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "فرق مؤقت = القيمة الدفترية − الأساس الضريبي",
+       "القياس"
+      ],
+      [
+       "التزام مؤجل = فرق مؤقت خاضع × السعر الساري",
+       "القياس"
+      ],
+      [
+       "أصل مؤجل = فرق مؤقت قابل للخصم × السعر الساري (بشرط الربح)",
+       "القياس"
+      ],
+      [
+       "مصروف الضريبة = الجاري + المؤجل",
+       "العرض"
+      ],
+      [
+       "فرق دائم لا يُنشئ مؤجلة",
+       "قاعدة"
+      ],
+      [
+       "السعر الساري لا التاريخي",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلتان الثانية والثالثة هما مفتاح الحساب. وتذكّر شرط الربح في الأصل المؤجل."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Temporary difference = carrying amount - tax base",
+       "Measurement"
+      ],
+      [
+       "Deferred liability = taxable temporary difference x the rate in force",
+       "Measurement"
+      ],
+      [
+       "Deferred asset = deductible difference x the rate, subject to profit",
+       "Measurement"
+      ],
+      [
+       "Tax expense = current + deferred",
+       "Presentation"
+      ],
+      [
+       "A permanent difference creates none",
+       "Rule"
+      ],
+      [
+       "The rate in force, not a historic one",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The two measurement formulas are the key."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الضريبة المؤجلة: القياس والمراجعة والإفصاح",
+  "sub": "المستوى النهائي · مادة الضرائب — الجزء الثالث: الضريبة المؤجلة وفق معيار المحاسبة المصري ٢٤، والمراجعة الضريبية لقياس وتحديد قيمة الالتزامات والأصول الضريبية، وعرض الضريبة المؤجلة والإفصاح عنها في القوائم المالية.",
+  "tree": [
+   {
+    "t": "النشأة",
+    "kids": [
+     "فرق مؤقت",
+     "فرق دائم"
+    ]
+   },
+   {
+    "t": "القياس",
+    "kids": [
+     "الأساس الضريبي",
+     "السعر",
+     "شرط الربح"
+    ]
+   },
+   {
+    "t": "المراجعة",
+    "kids": [
+     "الحصر",
+     "الافتراضات",
+     "الاستثناءات"
+    ]
+   },
+   {
+    "t": "العرض",
+    "kids": [
+     "جاري ومؤجل",
+     "الإفصاح",
+     "التسوية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الفرق الدائم يُنشئ:",
+    "opts": [
+     "لا شيء من الضريبة المؤجلة",
+     "التزامًا مؤجلًا",
+     "أصلًا مؤجلًا",
+     "تعديلًا في السعر"
+    ],
+    "a": 0,
+    "why": "لا ينعكس."
+   },
+   {
+    "q": "إذا زادت القيمة الدفترية على الأساس الضريبي:",
+    "opts": [
+     "التزام ضريبي مؤجل",
+     "أصل ضريبي مؤجل",
+     "لا فرق",
+     "إلغاء الضريبة"
+    ],
+    "a": 0,
+    "why": "فرق خاضع."
+   },
+   {
+    "q": "الأصل المؤجل يُعترف به بشرط:",
+    "opts": [
+     "احتمال ربح ضريبي مستقبلي",
+     "موافقة الإدارة",
+     "طلب المصلحة",
+     "وجود خسارة"
+    ],
+    "a": 0,
+    "why": "شرط الربح."
+   },
+   {
+    "q": "السعر المستخدم في القياس:",
+    "opts": [
+     "السعر الساري وقت القياس",
+     "سعر تاريخي",
+     "سعر السوق",
+     "سعر التعاقد"
+    ],
+    "a": 0,
+    "why": "الساري."
+   },
+   {
+    "q": "مصروف الضريبة يساوي:",
+    "opts": [
+     "الجاري + المؤجل",
+     "الجاري فقط",
+     "المؤجل فقط",
+     "الوعاء × السعر"
+    ],
+    "a": 0,
+    "why": "مجموع."
+   },
+   {
+    "q": "خسائر ضريبية قابلة للترحيل:",
+    "opts": [
+     "قد تُنشئ أصلًا مؤجلًا",
+     "لا تُنشئ شيئًا",
+     "تُنشئ التزامًا",
+     "تُلغى"
+    ],
+    "a": 0,
+    "why": "أصل بشروط."
+   },
+   {
+    "q": "الإفصاح الجيد يشمل:",
+    "opts": [
+     "تسوية بين السعر القانوني والفعلي",
+     "الرقم وحده",
+     "لا شيء",
+     "أراء الإدارة"
+    ],
+    "a": 0,
+    "why": "تسوية."
+   },
+   {
+    "q": "أشهر خطأ في المراجعة:",
+    "opts": [
+     "استخدام سعر ضريبي قديم",
+     "زيادة الاختبارات",
+     "الإفصاح الزائد",
+     "حصر الفروق"
+    ],
+    "a": 0,
+    "why": "سعر قديم."
+   }
+  ]
+ },
+ "en": {
+  "title": "Deferred tax: measurement, audit and disclosure",
+  "sub": "Final level, taxation - part three: deferred tax under Egyptian accounting standard 24, the tax review of measuring tax liabilities and assets, and the presentation and disclosure of deferred tax in the statements.",
+  "tree": [
+   {
+    "t": "Origin",
+    "kids": [
+     "Temporary",
+     "Permanent"
+    ]
+   },
+   {
+    "t": "Measurement",
+    "kids": [
+     "Tax base",
+     "Rate",
+     "Profit condition"
+    ]
+   },
+   {
+    "t": "Audit",
+    "kids": [
+     "Completeness",
+     "Assumptions",
+     "Exceptions"
+    ]
+   },
+   {
+    "t": "Presentation",
+    "kids": [
+     "Current and deferred",
+     "Disclosure",
+     "Reconciliation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "A permanent difference creates:",
+    "opts": [
+     "no deferred tax",
+     "a deferred liability",
+     "a deferred asset",
+     "a rate adjustment"
+    ],
+    "a": 0,
+    "why": "Never reverses."
+   },
+   {
+    "q": "If the carrying amount exceeds the tax base:",
+    "opts": [
+     "a deferred tax liability",
+     "a deferred tax asset",
+     "no difference",
+     "tax is void"
+    ],
+    "a": 0,
+    "why": "A taxable difference."
+   },
+   {
+    "q": "A deferred asset needs:",
+    "opts": [
+     "probable future taxable profit",
+     "management approval",
+     "a regulator request",
+     "an existing loss"
+    ],
+    "a": 0,
+    "why": "The profit condition."
+   },
+   {
+    "q": "The measurement rate is:",
+    "opts": [
+     "the rate in force at measurement",
+     "a historic rate",
+     "the market rate",
+     "a contract rate"
+    ],
+    "a": 0,
+    "why": "In force."
+   },
+   {
+    "q": "Tax expense equals:",
+    "opts": [
+     "current plus deferred",
+     "current only",
+     "deferred only",
+     "base x rate"
+    ],
+    "a": 0,
+    "why": "The sum."
+   },
+   {
+    "q": "Carryable tax losses:",
+    "opts": [
+     "may create a deferred asset",
+     "create nothing",
+     "create a liability",
+     "are void"
+    ],
+    "a": 0,
+    "why": "An asset on conditions."
+   },
+   {
+    "q": "Good disclosure includes:",
+    "opts": [
+     "a reconciliation to the effective rate",
+     "the number alone",
+     "nothing",
+     "management views"
+    ],
+    "a": 0,
+    "why": "Reconciliation."
+   },
+   {
+    "q": "The classic audit error is:",
+    "opts": [
+     "using an old tax rate",
+     "over-testing",
+     "over-disclosure",
+     "listing differences"
+    ],
+    "a": 0,
+    "why": "An old rate."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الثالث «الضريبة المؤجلة» (الضريبة المؤجلة وفق معيار المحاسبة المصري رقم ٢٤؛ المراجعة الضريبية لقياس وتحديد قيمة الالتزامات والأصول الضريبية؛ عرض الضريبة المؤجلة والإفصاح عنها بالقوائم المالية). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والسعر يُقرأ من النص الساري، والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation: part three, deferred tax (deferred tax under Egyptian standard 24; the tax review of measuring tax liabilities and assets; presentation and disclosure). Official syllabus file: https://esaa.org.eg/trainees/ - the rate is read from the text in force; explanation is our own."
+}

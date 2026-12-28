@@ -1,0 +1,699 @@
+{
+ "slug": "es2-49",
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "النطاق والفرق عن الجدول",
+   "Scope and the schedule tax"
+  ],
+  [
+   "حالات خاصة في التطبيق",
+   "Special application cases"
+  ],
+  [
+   "الخصم ورد الضريبة",
+   "Credit and refunds"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ضريبة القيمة المضافة ضريبة على الاستهلاك تُفرض على التوريد وتُخصم مدخلاتها: المكلف يجمع الضريبة من العميل ويورد الفرق بعد خصم ما سدده على مدخلاته."
+    },
+    {
+     "type": "p",
+     "t": "والفرق الجوهري عن ضريبة الجدول أن الأخيرة تُفرض بسعر خاص على سلع وخدمات محددة بنص، وقد تجتمع مع القيمة المضافة على نفس السلعة."
+    },
+    {
+     "type": "note",
+     "t": "القيمة المضافة ضريبة على القيمة المضافة فعليًا (مخرجات − مدخلات)، وضريبة الجدول ضريبة على نوع بعينه."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "VAT is a consumption tax on supply with input credit: the taxpayer collects from the customer and remits the difference after deducting input tax."
+    },
+    {
+     "type": "p",
+     "t": "Schedule tax differs: a specific rate on listed goods and services, and it can apply alongside VAT."
+    },
+    {
+     "type": "note",
+     "t": "VAT is on value added; schedule tax is on a listed type."
+    }
+   ]
+  },
+  {
+   "h_ar": "النطاق والفرق عن الجدول",
+   "h_en": "Scope and the schedule tax",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الضريبة تُفرض على توريد السلع والخدمات داخل مصر وعلى الاستيراد، بنسب يحددها القانون ٦٧ لسنة ٢٠١٦ ولائحته، مع قائمة إعفاءات تُقرأ من النص لا من الذاكرة."
+    },
+    {
+     "type": "table",
+     "title": "التمييز",
+     "head": "",
+     "rows": [
+      [
+       "الوجه",
+       "القيمة المضافة",
+       "ضريبة الجدول"
+      ],
+      [
+       "الأساس",
+       "القيمة المضافة",
+       "نوع محدد"
+      ],
+      [
+       "السعر",
+       "عام أو خاص بحسب النص",
+       "سعر جدولي"
+      ],
+      [
+       "الخصم",
+       "يُخصم المدخل",
+       "لا خصم بنفس المنطق"
+      ],
+      [
+       "الإعفاء",
+       "قائمة إعفاءات",
+       "بحسب الجدول"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وقراءة قائمة الإعفاءات مهارة امتحانية: الإعفاء قد يكون للسلعة أو للمعاملة أو للمكلف، ولكل حالة أثر مختلف على حق الخصم."
+    },
+    {
+     "type": "note",
+     "t": "إعفاء المخرجات قد يقطع حق خصم المدخلات: راجع النص قبل أن تفترض الحياد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The tax applies to supplies of goods and services in Egypt and to imports at the rates in law 67 of 2016 and its regulations, with an exemption list read from the text."
+    },
+    {
+     "type": "table",
+     "title": "Distinction",
+     "head": "",
+     "rows": [
+      [
+       "Aspect",
+       "VAT",
+       "Schedule tax"
+      ],
+      [
+       "Base",
+       "Value added",
+       "A listed type"
+      ],
+      [
+       "Rate",
+       "General or specific per text",
+       "A schedule rate"
+      ],
+      [
+       "Credit",
+       "Input credited",
+       "No credit on that logic"
+      ],
+      [
+       "Exemption",
+       "A list",
+       "Per the schedule"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Reading the exemption list is an exam skill: the exemption may attach to the good, the transaction or the person."
+    },
+    {
+     "type": "note",
+     "t": "An output exemption can cut the input credit."
+    }
+   ]
+  },
+  {
+   "h_ar": "حالات خاصة في التطبيق",
+   "h_en": "Special application cases",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المنهج يذكر: المقاولات والتشييد والتقييم الذاتي، وخدمات الإعلانات وصناع المحتوى والخدمات الإلكترونية على وسائل التواصل، والخدمات المصدرة والمستوردة من غير المقيمين، والتسجيل للسلع والخدمات بالعملة الأجنبية."
+    },
+    {
+     "type": "table",
+     "title": "الحالة",
+     "head": "",
+     "rows": [
+      [
+       "الحالة",
+       "جوهر المعالجة",
+       "ملاحظة"
+      ],
+      [
+       "مقاولات وتشييد",
+       "ضريبة جدول وتقييم ذاتي",
+       "الالتزام على المكلف"
+      ],
+      [
+       "إعلانات ومحتوى",
+       "خدمات إلكترونية",
+       "مكان التوريد"
+      ],
+      [
+       "خدمات مصدرة",
+       "معاملة تصدير",
+       "بحسب النص"
+      ],
+      [
+       "مستورد من غير مقيم",
+       "استيراد خدمة",
+       "التسجيل والتحصيل"
+      ],
+      [
+       "تسجيل بالعملة الأجنبية",
+       "قواعد تسجيل",
+       "للمكلفين بعملات"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المحتوى الرقمي والإعلانات من أكثر ما تغيّر تنظيميًا: تُقرأ القواعد السارية لا القديمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The syllabus names construction and self-assessment, advertising and content creator and electronic services, exported services and services imported from non-residents, and foreign currency registration."
+    },
+    {
+     "type": "table",
+     "title": "Case",
+     "head": "",
+     "rows": [
+      [
+       "Case",
+       "Core treatment",
+       "Note"
+      ],
+      [
+       "Construction",
+       "Schedule tax and self assessment",
+       "Duty on the taxpayer"
+      ],
+      [
+       "Ads and content",
+       "Electronic services",
+       "Place of supply"
+      ],
+      [
+       "Exported services",
+       "Export treatment",
+       "Per the text"
+      ],
+      [
+       "Imported service",
+       "Service import",
+       "Registration and collection"
+      ],
+      [
+       "Foreign currency",
+       "Registration rules",
+       "For such taxpayers"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Digital content rules change often: read the rules in force."
+    }
+   ]
+  },
+  {
+   "h_ar": "الخصم ورد الضريبة",
+   "h_en": "Credit and refunds",
+   "ar": [
+    {
+     "type": "p",
+     "t": "حق الخصم مشروط بضريبة مسددة على مدخلات مرتبطة بتوريد خاضع، وبوجود فاتورة صحيحة. والرصيد الدائن يُرد أو يُرحّل بحسب الحالات التي يحددها النص."
+    },
+    {
+     "type": "table",
+     "title": "الشروط",
+     "head": "",
+     "rows": [
+      [
+       "الشرط",
+       "المضمون",
+       "ملاحظة"
+      ],
+      [
+       "ارتباط المدخل",
+       "بتوريد خاضع",
+       "شرط جوهري"
+      ],
+      [
+       "فاتورة صحيحة",
+       "بيانات كاملة",
+       "ضمانة"
+      ],
+      [
+       "التسجيل",
+       "مكلف مسجل",
+       "شرط"
+      ],
+      [
+       "المدة",
+       "حدود زمنية",
+       "من النص"
+      ],
+      [
+       "رد الرصيد",
+       "حالات محددة",
+       "بإجراءات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وضريبة الآلات والمعدات لها شروط تطبيق خاصة عند الاستيراد أو الشراء، وتُقرأ من النص واللائحة."
+    },
+    {
+     "type": "note",
+     "t": "بلا فاتورة صحيحة لا خصم: هذا أول ما يُسأل عنه في المراجعة الضريبية للقيمة المضافة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The credit requires input tax on inputs linked to a taxable supply and a valid invoice; a credit balance is refunded or carried forward in defined cases."
+    },
+    {
+     "type": "table",
+     "title": "Conditions",
+     "head": "",
+     "rows": [
+      [
+       "Condition",
+       "Content",
+       "Note"
+      ],
+      [
+       "Link",
+       "To a taxable supply",
+       "Essential"
+      ],
+      [
+       "Valid invoice",
+       "Complete data",
+       "A safeguard"
+      ],
+      [
+       "Registration",
+       "A registered taxpayer",
+       "A condition"
+      ],
+      [
+       "Period",
+       "Time limits",
+       "From the text"
+      ],
+      [
+       "Refund",
+       "Defined cases",
+       "By procedure"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Machinery and equipment have their own conditions on import or purchase."
+    },
+    {
+     "type": "note",
+     "t": "No valid invoice means no credit."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الضريبة المستحقة = ضريبة المخرجات − ضريبة المدخلات القابلة للخصم",
+       "الخصم"
+      ],
+      [
+       "الضريبة = القيمة الخاضعة × السعر المقرر",
+       "الحساب"
+      ],
+      [
+       "لا خصم بلا فاتورة صحيحة وارتباط بتوريد خاضع",
+       "شرط"
+      ],
+      [
+       "ضريبة الجدول تُفرض على نوع محدد وقد تجتمع مع القيمة المضافة",
+       "تمييز"
+      ],
+      [
+       "الإعفاء قد يقطع حق الخصم",
+       "أثر"
+      ],
+      [
+       "النسب والقوائم من النص الساري",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلة الأولى هي جوهر الباب: احفظ اتجاه الطرح، وتذكّر شرط الفاتورة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Tax due = output tax - deductible input tax",
+       "Credit"
+      ],
+      [
+       "Tax = taxable value x the set rate",
+       "Computation"
+      ],
+      [
+       "No credit without a valid invoice and a taxable link",
+       "Condition"
+      ],
+      [
+       "Schedule tax is on a listed type and may combine with VAT",
+       "Distinction"
+      ],
+      [
+       "An exemption may cut the credit",
+       "Effect"
+      ],
+      [
+       "Rates and lists from the text in force",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The first formula carries the subject."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الضريبة على القيمة المضافة: النطاق والخصم وحالات التطبيق",
+  "sub": "المستوى النهائي · مادة الضرائب — الجزء الرابع: مشكلات قياس ضريبة القيمة المضافة وفق القانون ٦٧ لسنة ٢٠١٦ ولائحته، والفرق بين الضريبة وضريبة الجدول وقائمة الإعفاءات، والمقاولات والتقييم الذاتي، والإعلانات وصناع المحتوى والخدمات الإلكترونية، والخدمات المصدرة والمستوردة، والتسجيل بالعملة الأجنبية، والخصم والفواتير ورد الضريبة.",
+  "tree": [
+   {
+    "t": "النطاق",
+    "kids": [
+     "توريد",
+     "استيراد",
+     "إعفاءات"
+    ]
+   },
+   {
+    "t": "الجدول",
+    "kids": [
+     "نوع محدد",
+     "سعر جدولي"
+    ]
+   },
+   {
+    "t": "حالات",
+    "kids": [
+     "مقاولات",
+     "محتوى",
+     "تصدير",
+     "استيراد خدمة"
+    ]
+   },
+   {
+    "t": "الخصم",
+    "kids": [
+     "فاتورة",
+     "ارتباط",
+     "رد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الضريبة المستحقة على القيمة المضافة:",
+    "opts": [
+     "ضريبة المخرجات − المدخلات القابلة للخصم",
+     "المخرجات فقط",
+     "المدخلات فقط",
+     "الوعاء × السعر دون خصم"
+    ],
+    "a": 0,
+    "why": "جوهر الخصم."
+   },
+   {
+    "q": "ضريبة الجدول:",
+    "opts": [
+     "تُفرض على نوع محدد بنص وقد تجتمع مع القيمة المضافة",
+     "بديل دائم للقيمة المضافة",
+     "لا وجود لها",
+     "تُفرض على كل السلع"
+    ],
+    "a": 0,
+    "why": "تمييز."
+   },
+   {
+    "q": "شرط الخصم الأساسي:",
+    "opts": [
+     "فاتورة صحيحة وارتباط بتوريد خاضع",
+     "موافقة المصلحة",
+     "سداد نقدي فقط",
+     "تسجيل العميل"
+    ],
+    "a": 0,
+    "why": "شرط جوهري."
+   },
+   {
+    "q": "إعفاء المخرجات قد:",
+    "opts": [
+     "يقطع حق خصم المدخلات",
+     "يزيد الخصم",
+     "لا أثر له",
+     "يُلغي التسجيل"
+    ],
+    "a": 0,
+    "why": "أثر الإعفاء."
+   },
+   {
+    "q": "الخدمات المستوردة من غير مقيم:",
+    "opts": [
+     "لها معالجة استيراد خدمة وتسجيل",
+     "معفاة دائمًا",
+     "لا تخضع",
+     "تُهمل"
+    ],
+    "a": 0,
+    "why": "استيراد خدمة."
+   },
+   {
+    "q": "خدمات الإعلانات والمحتوى الرقمي:",
+    "opts": [
+     "قواعدها تُقرأ من النص الساري",
+     "ثابتة منذ ٢٠١٦",
+     "معفاة",
+     "بلا تنظيم"
+    ],
+    "a": 0,
+    "why": "تحديث."
+   },
+   {
+    "q": "التقييم الذاتي في المقاولات:",
+    "opts": [
+     "التزام على المكلف بحسب النص",
+     "إلغاء للضريبة",
+     "خاص بالمصلحة",
+     "اختياري"
+    ],
+    "a": 0,
+    "why": "تقييم ذاتي."
+   },
+   {
+    "q": "رد الرصيد الدائن:",
+    "opts": [
+     "بحسب حالات يحددها النص",
+     "دائمًا بلا شرط",
+     "ممنوع",
+     "بموافقة العميل"
+    ],
+    "a": 0,
+    "why": "حالات محددة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Value added tax: scope, credit and application cases",
+  "sub": "Final level, taxation - part four: VAT measurement under law 67 of 2016 and its regulations, the difference from the schedule tax and the exemption list, construction and self assessment, advertising, content creators and electronic services, exported and imported services, foreign currency registration, credit, invoices and refunds.",
+  "tree": [
+   {
+    "t": "Scope",
+    "kids": [
+     "Supply",
+     "Import",
+     "Exemptions"
+    ]
+   },
+   {
+    "t": "Schedule",
+    "kids": [
+     "Listed type",
+     "Schedule rate"
+    ]
+   },
+   {
+    "t": "Cases",
+    "kids": [
+     "Construction",
+     "Content",
+     "Export",
+     "Service import"
+    ]
+   },
+   {
+    "t": "Credit",
+    "kids": [
+     "Invoice",
+     "Link",
+     "Refund"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "VAT due equals:",
+    "opts": [
+     "output tax minus deductible input tax",
+     "output only",
+     "input only",
+     "base x rate without credit"
+    ],
+    "a": 0,
+    "why": "The credit core."
+   },
+   {
+    "q": "Schedule tax:",
+    "opts": [
+     "applies to a listed type and may combine with VAT",
+     "always replaces VAT",
+     "does not exist",
+     "applies to all goods"
+    ],
+    "a": 0,
+    "why": "Distinction."
+   },
+   {
+    "q": "The core credit condition:",
+    "opts": [
+     "a valid invoice and a taxable link",
+     "authority approval",
+     "cash payment only",
+     "client registration"
+    ],
+    "a": 0,
+    "why": "Essential."
+   },
+   {
+    "q": "An output exemption may:",
+    "opts": [
+     "cut the input credit",
+     "raise the credit",
+     "have no effect",
+     "cancel registration"
+    ],
+    "a": 0,
+    "why": "The effect."
+   },
+   {
+    "q": "Services imported from a non-resident:",
+    "opts": [
+     "follow service import and registration rules",
+     "are always exempt",
+     "are not taxed",
+     "are ignored"
+    ],
+    "a": 0,
+    "why": "Service import."
+   },
+   {
+    "q": "Advertising and digital content:",
+    "opts": [
+     "follow the rules in force",
+     "fixed since 2016",
+     "exempt",
+     "unregulated"
+    ],
+    "a": 0,
+    "why": "Currency."
+   },
+   {
+    "q": "Self assessment in construction:",
+    "opts": [
+     "a duty on the taxpayer per the text",
+     "voids the tax",
+     "for the authority",
+     "optional"
+    ],
+    "a": 0,
+    "why": "Self assessment."
+   },
+   {
+    "q": "Refunding a credit balance:",
+    "opts": [
+     "in cases the text defines",
+     "always unconditional",
+     "prohibited",
+     "with client consent"
+    ],
+    "a": 0,
+    "why": "Defined cases."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الرابع «الضريبة على القيمة المضافة» (مشكلات قياس الضريبة وفق القانون ٦٧ لسنة ٢٠١٦ ولائحته التنفيذية؛ الفرق بين الضريبة وضريبة الجدول وقراءة قائمة الإعفاءات؛ مشكلات ضريبة الجدول لأنشطة المقاولات والتشييد والتقييم الذاتي؛ التحاسب لخدمات الإعلانات وصناع المحتوى والخدمات الإلكترونية؛ الخدمات المصدرة والمستوردة؛ التسجيل بالعملة الأجنبية؛ الخصم والفواتير؛ رد الضريبة والرصيد الدائن والآلات والمعدات). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والنسب والقوائم تُقرأ من النص، والشرح من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation: part four, value added tax (measurement under law 67 of 2016 and its regulations; the difference from the schedule tax and the exemption list; construction and self assessment; advertising, content creators and electronic services; exported and imported services; foreign currency registration; credit, invoices; refunds and machinery). Official syllabus file: https://esaa.org.eg/trainees/ - rates and lists are read from the text; explanation is our own."
+}

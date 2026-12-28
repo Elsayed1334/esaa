@@ -1,0 +1,671 @@
+{
+ "slug": "es2-50",
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "تذاكر السفر والتأمين",
+   "Travel tickets and insurance"
+  ],
+  [
+   "الأنشطة البنكية والتمويل",
+   "Banking and finance"
+  ],
+  [
+   "المحررات الحكومية",
+   "Government documents"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Formulas"
+  ],
+  [
+   "أسئلة",
+   "Questions"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الجزء الأخير من منهج الضرائب النهائي يخص التحاسب على ضريبة الدمغة ورسم التنمية في أنشطة بعينها: تذاكر السفر، والتأمين وإعادة التأمين، والأنشطة البنكية والتمويل، والمحررات الحكومية."
+    },
+    {
+     "type": "p",
+     "t": "وهذه الضرائب تُحسب على الواقعة لا على الربح: كل محرر أو خدمة لها وعاؤها وسعرها، والمكلف يختلف بحسب النشاط."
+    },
+    {
+     "type": "note",
+     "t": "اسأل: ما الواقعة؟ ثم من المكلف؟ ثم ما الوعاء؟ النسب من النص."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The last part of the final tax syllabus covers stamp tax and the development fee in specific activities: travel tickets, insurance and reinsurance, banking and finance, and government documents."
+    },
+    {
+     "type": "p",
+     "t": "These charges attach to the event, not to profit."
+    },
+    {
+     "type": "note",
+     "t": "Event, taxpayer, base, then the rate from the text."
+    }
+   ]
+  },
+  {
+   "h_ar": "تذاكر السفر والتأمين",
+   "h_en": "Travel tickets and insurance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تذاكر السفر تخضع لدمغة تُحسب على قيمة التذكرة أو على أساس يحدده النص، وتُحصل عند الإصدار عادة. وأقساط التأمين وإعادة التأمين تخضع لدمغة نسبية تُحصل مع القسط."
+    },
+    {
+     "type": "table",
+     "title": "النشاط",
+     "head": "",
+     "rows": [
+      [
+       "النشاط",
+       "الوعاء",
+       "ملاحظة"
+      ],
+      [
+       "تذاكر سفر",
+       "قيمة التذكرة أو أساس نصي",
+       "تُحصل عند الإصدار"
+      ],
+      [
+       "تأمين",
+       "القسط",
+       "تُحصل مع القسط"
+      ],
+      [
+       "إعادة تأمين",
+       "القسط",
+       "معالجة بحسب النص"
+      ],
+      [
+       "رسم التنمية",
+       "وعاء المعاملة",
+       "يُقرأ من النص"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا كانت الخدمة معفاة من ضريبة أخرى، فالدمغة قد تبقى قائمة: الإعفاء من ضريبة لا يُلغي ضريبة أخرى بلا نص."
+    },
+    {
+     "type": "note",
+     "t": "كل ضريبة مستقلة عن الأخرى: إعفاء من القيمة المضافة لا يعني إعفاءً من الدمغة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Travel tickets carry stamp computed on the ticket value or a textual basis, usually collected at issue; insurance and reinsurance premiums carry proportional stamp collected with the premium."
+    },
+    {
+     "type": "table",
+     "title": "Activity",
+     "head": "",
+     "rows": [
+      [
+       "Activity",
+       "Base",
+       "Note"
+      ],
+      [
+       "Travel tickets",
+       "Ticket value or a textual basis",
+       "At issue"
+      ],
+      [
+       "Insurance",
+       "The premium",
+       "With the premium"
+      ],
+      [
+       "Reinsurance",
+       "The premium",
+       "Per the text"
+      ],
+      [
+       "Development fee",
+       "The transaction base",
+       "Read the text"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "An exemption from one tax does not remove another without a text."
+    },
+    {
+     "type": "note",
+     "t": "Each tax stands on its own."
+    }
+   ]
+  },
+  {
+   "h_ar": "الأنشطة البنكية والتمويل",
+   "h_en": "Banking and finance",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأنشطة البنكية والتمويل لها معالجة في الدمغة ورسم التنمية، وتختلف بحسب نوع العملية: قرض، فتح اعتماد، ضمان، أو حساب."
+    },
+    {
+     "type": "table",
+     "title": "العملية",
+     "head": "",
+     "rows": [
+      [
+       "العملية",
+       "الأساس",
+       "ملاحظة"
+      ],
+      [
+       "قرض",
+       "قيمة التمويل أو العائد",
+       "بحسب النص"
+      ],
+      [
+       "اعتماد مستندي",
+       "قيمة الاعتماد",
+       "بحسب النص"
+      ],
+      [
+       "ضمان",
+       "قيمة الضمان",
+       "بحسب النص"
+      ],
+      [
+       "حساب بنكي",
+       "نوع الحساب",
+       "دمغة نوعية أو نسبية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "لا تُعمم معالجة عملية على أخرى: كل عملية لها نصها."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Banking and finance activities carry stamp and development fee treatment that differs by transaction type: loan, letter of credit, guarantee, or account."
+    },
+    {
+     "type": "table",
+     "title": "Transaction",
+     "head": "",
+     "rows": [
+      [
+       "Transaction",
+       "Base",
+       "Note"
+      ],
+      [
+       "Loan",
+       "Financing value or return",
+       "Per the text"
+      ],
+      [
+       "Letter of credit",
+       "Credit value",
+       "Per the text"
+      ],
+      [
+       "Guarantee",
+       "Guarantee value",
+       "Per the text"
+      ],
+      [
+       "Account",
+       "Account type",
+       "Specific or proportional"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Do not generalise one transaction to another."
+    }
+   ]
+  },
+  {
+   "h_ar": "المحررات الحكومية",
+   "h_en": "Government documents",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المحررات الحكومية والدفعات الرسمية تخضع لدمغة نوعية أو نسبية بحسب نوع المحرر، وتُحصل عند استخراج المحرر أو سداد الرسم."
+    },
+    {
+     "type": "table",
+     "title": "النوع",
+     "head": "",
+     "rows": [
+      [
+       "النوع",
+       "الأساس",
+       "ملاحظة"
+      ],
+      [
+       "محرر رسمي",
+       "مبلغ نوعي",
+       "عند الاستخراج"
+      ],
+      [
+       "عقد موثق",
+       "نسبة من القيمة",
+       "بحسب النص"
+      ],
+      [
+       "شهادة",
+       "مبلغ نوعي",
+       "ثابت بنص"
+      ],
+      [
+       "دفعة حكومية",
+       "على الإيصال",
+       "تُحصل معها"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "وجود رسم خدمة على المحرر لا يمنع الدمغة إن نص عليها القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Government documents and official payments carry specific or proportional stamp by document type, collected at issue."
+    },
+    {
+     "type": "table",
+     "title": "Type",
+     "head": "",
+     "rows": [
+      [
+       "Type",
+       "Base",
+       "Note"
+      ],
+      [
+       "Official document",
+       "A specific amount",
+       "At issue"
+      ],
+      [
+       "Notarised contract",
+       "A share of value",
+       "Per the text"
+      ],
+      [
+       "Certificate",
+       "A specific amount",
+       "Fixed by text"
+      ],
+      [
+       "Government payment",
+       "On the receipt",
+       "Collected with it"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "A service fee does not preclude stamp."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الدمغة النسبية = الوعاء × النسبة",
+       "حساب"
+      ],
+      [
+       "الدمغة النوعية = مبلغ ثابت لكل واقعة",
+       "حساب"
+      ],
+      [
+       "رسم التنمية = وعاء المعاملة × النسبة",
+       "حساب"
+      ],
+      [
+       "الضريبة تُحسب على الواقعة لا على الربح",
+       "طبيعة"
+      ],
+      [
+       "إعفاء ضريبة لا يُلغي أخرى بلا نص",
+       "استقلال"
+      ],
+      [
+       "النسب من النص الساري",
+       "قاعدة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ثلاث معادلات حساب وثلاث قواعد. الأكثر سؤالًا: تحديد الوعاء والمكلف لكل نشاط."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Proportional stamp = base x rate",
+       "Computation"
+      ],
+      [
+       "Specific stamp = a fixed amount per event",
+       "Computation"
+      ],
+      [
+       "Development fee = transaction base x rate",
+       "Computation"
+      ],
+      [
+       "The charge attaches to the event, not profit",
+       "Nature"
+      ],
+      [
+       "One exemption does not remove another",
+       "Independence"
+      ],
+      [
+       "Rates come from the text in force",
+       "Rule"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Three formulas and three rules."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الدمغة ورسم التنمية في أنشطة بعينها",
+  "sub": "المستوى النهائي · مادة الضرائب — الجزء الخامس: التحاسب على ضريبة الدمغة ورسم التنمية في أنشطة تذاكر السفر والتأمين وإعادة التأمين والأنشطة البنكية والتمويل والمحررات الحكومية.",
+  "tree": [
+   {
+    "t": "أنشطة",
+    "kids": [
+     "تذاكر سفر",
+     "تأمين",
+     "إعادة تأمين",
+     "بنوك"
+    ]
+   },
+   {
+    "t": "محررات",
+    "kids": [
+     "رسمي",
+     "موثق",
+     "شهادة"
+    ]
+   },
+   {
+    "t": "الوعاء",
+    "kids": [
+     "قيمة",
+     "قسط",
+     "مبلغ نوعي"
+    ]
+   },
+   {
+    "t": "حدود",
+    "kids": [
+     "استقلال الضرائب",
+     "النص"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "دمغة أقساط التأمين تُحصل:",
+    "opts": [
+     "مع القسط",
+     "سنويًا بمعرفة المصلحة",
+     "عند المطالبة",
+     "لا تُحصل"
+    ],
+    "a": 0,
+    "why": "مع القسط."
+   },
+   {
+    "q": "تذاكر السفر تخضع لدمغة:",
+    "opts": [
+     "عند الإصدار على أساس نصي",
+     "عند السفر",
+     "لا تخضع",
+     "عند الإلغاء"
+    ],
+    "a": 0,
+    "why": "عند الإصدار."
+   },
+   {
+    "q": "إعفاء من ضريبة القيمة المضافة:",
+    "opts": [
+     "لا يُلغي الدمغة بلا نص",
+     "يُلغي الدمغة",
+     "يُلغي رسم التنمية",
+     "يُلغي كل الضرائب"
+    ],
+    "a": 0,
+    "why": "استقلال الضرائب."
+   },
+   {
+    "q": "الدمغة النوعية:",
+    "opts": [
+     "مبلغ ثابت لكل واقعة",
+     "نسبة من القيمة",
+     "تُحسب على الربح",
+     "لا وجود لها"
+    ],
+    "a": 0,
+    "why": "مبلغ ثابت."
+   },
+   {
+    "q": "كل عملية بنكية:",
+    "opts": [
+     "لها نصها في الدمغة",
+     "كالأخرى دائمًا",
+     "معفاة",
+     "خارج القانون"
+    ],
+    "a": 0,
+    "why": "لا تعميم."
+   },
+   {
+    "q": "وعاء ضريبة الدمغة:",
+    "opts": [
+     "الواقعة أو المحرر لا الربح",
+     "الربح الصافي",
+     "رأس المال",
+     "الإيراد السنوي"
+    ],
+    "a": 0,
+    "why": "واقعة."
+   },
+   {
+    "q": "رسم الخدمة على محرر:",
+    "opts": [
+     "لا يمنع الدمغة إن نص عليها القانون",
+     "يمنع الدمغة",
+     "يُضاعفها",
+     "يُلغيها"
+    ],
+    "a": 0,
+    "why": "استقلال."
+   },
+   {
+    "q": "النسب في هذا الباب:",
+    "opts": [
+     "تُقرأ من النص الساري",
+     "ثابتة تاريخيًا",
+     "من القوائم",
+     "يحددها المكلف"
+    ],
+    "a": 0,
+    "why": "النص."
+   }
+  ]
+ },
+ "en": {
+  "title": "Stamp tax and the development fee in specific activities",
+  "sub": "Final level, taxation - part five: stamp tax and development fee computation for travel tickets, insurance and reinsurance, banking and finance, and government documents.",
+  "tree": [
+   {
+    "t": "Activities",
+    "kids": [
+     "Tickets",
+     "Insurance",
+     "Reinsurance",
+     "Banks"
+    ]
+   },
+   {
+    "t": "Documents",
+    "kids": [
+     "Official",
+     "Notarised",
+     "Certificate"
+    ]
+   },
+   {
+    "t": "Base",
+    "kids": [
+     "Value",
+     "Premium",
+     "Specific amount"
+    ]
+   },
+   {
+    "t": "Limits",
+    "kids": [
+     "Independence",
+     "Text"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Insurance premium stamp is collected:",
+    "opts": [
+     "with the premium",
+     "annually by the authority",
+     "on claim",
+     "not at all"
+    ],
+    "a": 0,
+    "why": "With the premium."
+   },
+   {
+    "q": "Travel tickets carry stamp:",
+    "opts": [
+     "at issue on a textual basis",
+     "on travel",
+     "not at all",
+     "on cancellation"
+    ],
+    "a": 0,
+    "why": "At issue."
+   },
+   {
+    "q": "A VAT exemption:",
+    "opts": [
+     "does not remove stamp without a text",
+     "removes stamp",
+     "removes the fee",
+     "removes all taxes"
+    ],
+    "a": 0,
+    "why": "Independence."
+   },
+   {
+    "q": "Specific stamp is:",
+    "opts": [
+     "a fixed amount per event",
+     "a share of value",
+     "computed on profit",
+     "non-existent"
+    ],
+    "a": 0,
+    "why": "Fixed amount."
+   },
+   {
+    "q": "Each banking transaction:",
+    "opts": [
+     "has its own textual treatment",
+     "always matches others",
+     "is exempt",
+     "is outside the law"
+    ],
+    "a": 0,
+    "why": "No generalisation."
+   },
+   {
+    "q": "The stamp base is:",
+    "opts": [
+     "the event or document, not profit",
+     "net profit",
+     "capital",
+     "annual revenue"
+    ],
+    "a": 0,
+    "why": "An event."
+   },
+   {
+    "q": "A service fee on a document:",
+    "opts": [
+     "does not preclude stamp where the law says so",
+     "precludes stamp",
+     "doubles it",
+     "voids it"
+    ],
+    "a": 0,
+    "why": "Independence."
+   },
+   {
+    "q": "Rates here:",
+    "opts": [
+     "come from the text in force",
+     "are fixed historically",
+     "come from the statements",
+     "are set by the taxpayer"
+    ],
+    "a": 0,
+    "why": "The text."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الخامس «الضريبة على الدمغة» (التحاسب لضريبة الدمغة ورسم التنمية وخاصة أنشطة تذاكر السفر والتأمين وإعادة التأمين والأنشطة البنكية والتمويل والمحررات الحكومية). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والنسب تُقرأ من نص القانون واللائحة، والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation: part five, stamp tax (stamp and development fee computation for travel tickets, insurance and reinsurance, banking and finance, and government documents). Official syllabus file: https://esaa.org.eg/trainees/ - rates are read from the law and regulations; explanation is our own."
+}
