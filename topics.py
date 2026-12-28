@@ -14,7 +14,8 @@ PARTS = [
      ('es1-35','الإيراد','Revenue'),
      ('es1-36','التأجير التمويلي','Finance leasing'),
      ('es1-37','المحاسبة عن الضرائب','Accounting for taxes'),
-     ('es1-38','نصيب السهم في الأرباح','Earnings per share')
+     ('es1-38','نصيب السهم في الأرباح','Earnings per share'),
+     ('es1-39','قائمة التدفقات النقدية','The statement of cash flows')
    ]},
    {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
      ('es1-02','المراجعة: الإطار والأدلة والتقرير','Auditing: framework, evidence and the report'),
