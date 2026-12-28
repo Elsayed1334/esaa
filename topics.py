@@ -140,7 +140,9 @@ PARTS = [
      ('es2-62','المراجعة الضريبية لقياس الضريبة المؤجلة','Reviewing the measurement of deferred tax'),
      ('es2-63','الأحكام العامة للضريبة على أرباح الأشخاص الاعتبارية','General rules of the tax on corporate profits'),
      ('es2-64','قواعد تحديد وقياس الوعاء والمشكلات الخاصة','Determining and measuring the tax base, and the special problems'),
-     ('es2-65','تسعير المعاملات بين الأطراف المرتبطة','Pricing transactions between related parties')
+     ('es2-65','تسعير المعاملات بين الأطراف المرتبطة','Pricing transactions between related parties'),
+     ('es2-66','الازدواج الضريبي والخسائر بالخارج','Double taxation and losses abroad'),
+     ('es2-67','المبالغ المعالجة خارج قائمة الدخل','Amounts dealt with outside the income statement')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),
