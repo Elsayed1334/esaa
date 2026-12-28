@@ -98,10 +98,10 @@ PARTS = [
      ('es2-16','مهام التأكد الأخرى: الإطار والمستويات','Other assurance engagements: framework and levels'),
      ('es2-17','مهام الإجراءات المتفق عليها','Agreed-upon procedures engagements'),
      ('es2-18','مهام إعداد القوائم المالية','Compilation engagements'),
-     ('es2-19','فجوة التوقعات ومسؤولية المراجع','The expectation gap and the auditor responsibility'),
-     ('es2-20','المراجعة في ظل نظم التشغيل الإلكتروني','Auditing in an IT environment'),
-     ('es2-21','مراجعة البيئة','Environmental auditing'),
-     ('es2-22','المشكلات المعاصرة في المراجعة','Contemporary issues in auditing')
+     ('es2-40','فجوة التوقعات ومسؤولية المراجع','The expectation gap and the auditor responsibility'),
+     ('es2-41','المراجعة في ظل نظم التشغيل الإلكتروني','Auditing in an IT environment'),
+     ('es2-42','مراجعة البيئة','Environmental auditing'),
+     ('es2-43','المشكلات المعاصرة في المراجعة','Contemporary issues in auditing')
    ]},
    {'k':'C','ar':'التمويل والإدارة المالية','en':'Finance and financial management','pct':'—','topics':[
      ('es2-03','التمويل والإدارة المالية: القرار والتمويل','Finance and financial management: decisions and funding'),

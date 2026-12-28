@@ -1,22 +1,31 @@
 {
- "crumb_ar": "المستوى النهائي · المراجعة",
- "crumb_en": "Final level · Auditing",
+ "slug": "es2-20",
+ "crumb_ar": "المستوى النهائي · المحاسبة المالية",
+ "crumb_en": "Final level · Financial accounting",
  "chips": [
   [
    "الفكرة ببساطة",
    "The idea"
   ],
   [
-   "الإجراءات",
-   "Procedures"
+   "الاعتراف بالإيراد",
+   "Revenue recognition"
   ],
   [
-   "مثال رقمي",
-   "Worked example"
+   "الأصول غير المتداولة والاضمحلال",
+   "Non-current assets and impairment"
   ],
   [
-   "نقاط للحفظ",
-   "Memory points"
+   "الأصول غير الملموسة",
+   "Intangible assets"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
   ]
  ],
  "sections": [
@@ -26,774 +35,663 @@
    "ar": [
     {
      "type": "p",
-     "t": "المراجعة في بيئة التشغيل الإلكتروني لا تغيّر هدف المراجعة، بل تغيّر وسائلها: البيانات في نظام، والرقابة على النظام جزء من المخاطرة، والأدلة قد تكون ملفات لا أوراقًا. والسؤال نفسه يبقى: هل القوائم صحيحة؟"
+     "t": "تقارير الأداء المالي تجيب على سؤال واحد: ما الذي تحقق فعلًا في الفترة؟ والإيراد هو أول ما يُختبر فيها، لأن توقيت الاعتراف به هو ما يحرك الربح."
     },
     {
      "type": "p",
-     "t": "والخطر الجديد أن الخطأ قد يكون منهجيًا لا فرديًا: إعداد خاطئ في النظام يكرر الخطأ في كل معاملة، فتصبح العينة أقل فائدة ويصبح فحص الإعدادات والرقابة العامة أهم من فحص البنود."
-    },
-    {
-     "type": "table",
-     "title": "ما يتغير",
-     "head": [
-      "الوجه",
-      "الأثر"
-     ],
-     "rows": [
-      [
-       "الأدلة",
-       "ملفات وسجلات إلكترونية تحتاج ضبطًا"
-      ],
-      [
-       "العينة",
-       "أقل فائدة مع خطأ منهجي"
-      ],
-      [
-       "الرقابة",
-       "رقابة عامة على النظام ورقابة تطبيقية"
-      ],
-      [
-       "الاختبار",
-       "اختبار الإعدادات والتقارير الآلية"
-      ]
-     ]
+     "t": "ثم الأصول غير المتداولة: هل قيمتها الدفترية قابلة للاسترداد؟ وهل هناك ما يستوجب إعادة تقييم أو تصنيفها كأصل محتفظ به للبيع؟"
     },
     {
      "type": "note",
-     "t": "قاعدة: في النظام الإلكتروني، الرقابة العامة تسبق اختبار التفاصيل. من يفحص ألف معاملة بنظام إعداده خاطئ يفحص ألف خطأ متكرر لا ألف حالة مستقلة."
+     "t": "الإيراد بالسؤال: هل انتقلت السيطرة؟ الأصل بالسؤال: هل القيمة الدفترية قابلة للاسترداد؟"
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "Auditing in an IT environment does not change the objective but the means: data sits in a system, controls over the system are part of the risk, and evidence may be files rather than paper. The question stays the same: are the statements right?"
-    },
-    {
-     "type": "p",
-     "t": "The new risk is that an error may be systematic rather than individual: a wrong configuration repeats the error in every transaction, which makes sampling less useful and the testing of settings and general controls more important than testing items."
-    },
-    {
-     "type": "table",
-     "title": "What changes",
-     "head": [
-      "Face",
-      "Effect"
-     ],
-     "rows": [
-      [
-       "Evidence",
-       "electronic files and logs needing integrity"
-      ],
-      [
-       "Sampling",
-       "less useful where an error is systematic"
-      ],
-      [
-       "Controls",
-       "general controls over the system and application controls"
-      ],
-      [
-       "Testing",
-       "testing settings and automated reports"
-      ]
-     ]
+     "t": "Performance reporting answers what was actually achieved, starting with revenue because its timing drives profit, then non-current assets and their recoverability."
     },
     {
      "type": "note",
-     "t": "The rule: in an IT system, general controls come before detail testing. Someone who tests a thousand transactions on a wrongly configured system tests a thousand repeats of one error, not a thousand independent cases."
+     "t": "Control for revenue, recoverability for assets."
     }
    ]
   },
   {
-   "h_ar": "الإجراءات",
-   "h_en": "The procedures",
+   "h_ar": "الاعتراف بالإيراد",
+   "h_en": "Revenue recognition",
    "ar": [
     {
-     "type": "calc",
-     "title": "التسلسل",
-     "lines": [
-      [
-       "١. فهم النظام وتدفق المعاملات",
-       "من الإدخال إلى التقرير"
-      ],
-      [
-       "٢. فحص الرقابة العامة",
-       "الوصول والتغيير والنسخ الاحتياطي"
-      ],
-      [
-       "٣. فحص الرقابة التطبيقية",
-       "التحقق من المدخلات والمطابقة"
-      ],
-      [
-       "٤. اختبار الإعدادات",
-       "قواعد الحساب والترحيل"
-      ],
-      [
-       "٥. اختبار التقارير الآلية",
-       "مطابقة التقرير مع البيانات"
-      ],
-      [
-       "٦. إجراءات بديلة عند ضعف الرقابة",
-       "فحص أوسع أو بيانات مستقلة"
-      ]
-     ]
+     "type": "p",
+     "t": "الاعتراف يمر بخمس خطوات: تحديد العقد، وتحديد التزامات الأداء، وتحديد سعر المعاملة، وتوزيع السعر على الالتزامات، والاعتراف عند إيفاء كل التزام."
     },
     {
      "type": "table",
-     "title": "مخاطر البيئة",
-     "head": [
-      "الخطر",
-      "المثال"
-     ],
+     "title": "الخطوات",
+     "head": "",
      "rows": [
       [
-       "وصول غير مصرح",
-       "تعديل بيانات بلا سجل"
+       "الخطوة",
+       "السؤال",
+       "ملاحظة"
       ],
       [
-       "تغيير غير مراقب",
-       "تعديل إعداد بلا اختبار"
+       "العقد",
+       "هل هو عقد ملزم؟",
+       "حقوق والتزامات"
       ],
       [
-       "فقدان بيانات",
-       "نسخ احتياطي غير مُختبر"
+       "التزامات الأداء",
+       "ما الذي وُعد به؟",
+       "سلعة أو خدمة قابلة للتمييز"
       ],
       [
-       "تداخل واجبات",
-       "من يُدخل هو من يوافق"
+       "سعر المعاملة",
+       "كم؟",
+       "متغير أو ثابت"
       ],
       [
-       "اعتماد على تقرير آلي",
-       "تقرير غير مطابق للبيانات"
+       "التوزيع",
+       "كيف يُقسم؟",
+       "على أساس أسعار مستقلة"
+      ],
+      [
+       "الاعتراف",
+       "متى؟",
+       "عند الإيفاء لا الفاتورة"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "والتدقيق بمساعدة الحاسب ليس رفاهية: استخراج كل المعاملات وفحصها بالكامل قد يكون أسهل من سحب عينة، ويحوّل السؤال من «هل العينة تمثل؟» إلى «هل القاعدة مطبقة على الكل؟»."
+     "t": "ومشكلات الاعتراف المعتادة: البيع مع حق الإرجاع، والدفعات المقدمة، والإيراد على مدى فترة، والتغيرات المتوقعة في المقابل المتغير."
     },
     {
      "type": "note",
-     "t": "قاعدة: إذا لم تكن الرقابة العامة موثوقة، فلا يمكن الاعتماد على التقارير الآلية كدليل. والاعتماد على تقرير بلا فحص مصدره أشهر خطأ في هذه البيئة."
+     "t": "الفاتورة ليست واقعة الاعتراف، والإيفاء هو الواقعة."
     }
    ],
    "en": [
     {
-     "type": "calc",
-     "title": "The sequence",
-     "lines": [
-      [
-       "1. Understand the system and the transaction flow",
-       "from input to report"
-      ],
-      [
-       "2. Test general controls",
-       "access, change management, backups"
-      ],
-      [
-       "3. Test application controls",
-       "input validation and reconciliation"
-      ],
-      [
-       "4. Test settings",
-       "calculation and posting rules"
-      ],
-      [
-       "5. Test automated reports",
-       "agreeing the report to the data"
-      ],
-      [
-       "6. Alternative procedures where controls are weak",
-       "wider testing or independent data"
-      ]
-     ]
+     "type": "p",
+     "t": "Recognition runs in five steps: identify the contract, the performance obligations, the transaction price, allocate it, and recognise on satisfaction."
     },
     {
      "type": "table",
-     "title": "The environment's risks",
-     "head": [
-      "Risk",
-      "Example"
-     ],
+     "title": "Steps",
+     "head": "",
      "rows": [
       [
-       "Unauthorized access",
-       "data changed with no log"
+       "Step",
+       "Question",
+       "Note"
       ],
       [
-       "Unmonitored change",
-       "a setting altered with no testing"
+       "Contract",
+       "Is it enforceable",
+       "Rights and duties"
       ],
       [
-       "Data loss",
-       "an untested backup"
+       "Obligations",
+       "What was promised",
+       "Distinct goods or services"
       ],
       [
-       "Segregation failure",
-       "the same person enters and approves"
+       "Price",
+       "How much",
+       "Fixed or variable"
       ],
       [
-       "Reliance on an automated report",
-       "a report that does not match the data"
+       "Allocation",
+       "How split",
+       "Standalone prices"
+      ],
+      [
+       "Recognition",
+       "When",
+       "On satisfaction, not invoice"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "Computer-assisted auditing is not a luxury: extracting and testing every transaction can be easier than drawing a sample, and it moves the question from whether the sample represents to whether the rule was applied to everything."
+     "t": "Typical problems: sale with a return right, advances, over-time revenue and variable consideration."
     },
     {
      "type": "note",
-     "t": "The rule: where general controls are unreliable, automated reports cannot be used as evidence. Relying on a report without testing its source is the commonest error in this environment."
+     "t": "The invoice is not the recognition event."
     }
    ]
   },
   {
-   "h_ar": "مثال رقمي كامل",
-   "h_en": "A full worked example",
+   "h_ar": "الأصول غير المتداولة والاضمحلال",
+   "h_en": "Non-current assets and impairment",
    "ar": [
     {
      "type": "p",
-     "t": "شركة تسجل ٤٠٠٬٠٠٠ معاملة بيع سنويًا. المراجع سحب عينة ٦٠ معاملة فوجد ٥ أخطاء سعر (٨٫٣٪). وبفحص إعداد جدول الأسعار وجد قاعدة قديمة مطبقة على مجموعة منتجات."
+     "t": "الأصل غير المتداول يُعترف به بتكلفة تُوزَّع على عمره، ويُختبر للاضمحلال عند وجود مؤشر: القيمة الدفترية تُخفَّض إلى القيمة القابلة للاسترداد (الأعلى بين القيمة العادلة ناقص تكاليف البيع والقيمة الاستخدامية)."
     },
     {
-     "type": "calc",
-     "title": "من العينة إلى السبب",
-     "lines": [
+     "type": "table",
+     "title": "الاختبار",
+     "head": "",
+     "rows": [
       [
-       "أخطاء العينة = ٥ من ٦٠",
-       "٨٫٣٪"
+       "الخطوة",
+       "المضمون",
+       "ملاحظة"
       ],
       [
-       "التقدير على المجتمع بلا فحص السبب",
-       "مضلل"
+       "مؤشر",
+       "هل يوجد دليل؟",
+       "سوق أو تشغيل"
       ],
       [
-       "فحص الإعداد كشف قاعدة سعرية قديمة",
-       "خطأ منهجي"
+       "قيمة استخدامية",
+       "تدفقات مخصومة",
+       "افتراضات"
       ],
       [
-       "عدد المعاملات المتأثرة بالقاعدة",
-       "٢٨٬٠٠٠"
+       "قيمة عادلة − تكاليف بيع",
+       "سعر السوق",
+       "صافي"
+      ],
+      [
+       "القابل للاسترداد",
+       "الأعلى منهما",
+       "مقارنة بالقيمة الدفترية"
+      ],
+      [
+       "الخسارة",
+       "الفرق",
+       "تُعترف فورًا"
       ]
      ]
     },
     {
-     "type": "calc",
-     "title": "الأثر",
-     "lines": [
-      [
-       "فرق السعر ٢٪ على ٢٨٬٠٠٠ معاملة بقيمة متوسطة ٥٠٠",
-       "٢٨٠٬٠٠٠ تحريف محتمل"
-      ],
-      [
-       "مقارنة بالأهمية النسبية",
-       "بحسب ما يحدده المراجع"
-      ],
-      [
-       "الإجراء الصحيح",
-       "توسيع الفحص على كل المعاملات المتأثرة"
-      ],
-      [
-       "الاعتماد على العينة وحدها",
-       "يقلل التقدير ولا يكشف السبب"
-      ]
-     ]
+     "type": "p",
+     "t": "والأصول المحتفظ بها للبيع تُصنَّف منفصلة وتُقاس بالأقل من القيمة الدفترية والقيمة العادلة ناقص تكاليف البيع، ولا تُهلك ما دامت في هذا التصنيف. والاستثمارات العقارية تُقاس بنموذج التكلفة أو القيمة العادلة بحسب السياسة."
     },
     {
      "type": "note",
-     "t": "القراءة: العينة قالت ٨٫٣٪، والإعداد قال السبب والحجم. الفرق بين ٥ أخطاء و٢٨٬٠٠٠ معاملة هو الفرق بين مراجعة تفحص البنود ومراجعة تفهم النظام."
+     "t": "الاستثمار العقاري ليس مخزونًا ولا أصلًا مستخدمًا: تصنيفه هو ما يحدد معالجته."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "A company records 400,000 sales transactions a year. The auditor drew a sample of 60 and found 5 pricing errors, 8.3%. Testing the price table settings revealed an old rule still applied to a product group."
+     "t": "A non-current asset is recognised at cost allocated over its life and tested for impairment when indicators exist, written down to the recoverable amount."
     },
     {
-     "type": "calc",
-     "title": "From the sample to the cause",
-     "lines": [
+     "type": "table",
+     "title": "Test",
+     "head": "",
+     "rows": [
       [
-       "Sample errors, 5 of 60",
-       "8.3%"
+       "Step",
+       "Content",
+       "Note"
       ],
       [
-       "Extrapolating with no look at the cause",
-       "misleading"
+       "Indicator",
+       "Any evidence",
+       "Market or operating"
       ],
       [
-       "The settings test found an outdated pricing rule",
-       "a systematic error"
+       "Value in use",
+       "Discounted flows",
+       "Assumptions"
       ],
       [
-       "Transactions affected by the rule",
-       "28,000"
+       "Fair value less costs",
+       "Market price",
+       "Net"
+      ],
+      [
+       "Recoverable",
+       "The higher of the two",
+       "Compared with carrying"
+      ],
+      [
+       "Loss",
+       "The difference",
+       "Recognised at once"
       ]
      ]
     },
     {
-     "type": "calc",
-     "title": "The effect",
-     "lines": [
-      [
-       "A 2% price gap on 28,000 transactions averaging 500",
-       "a likely misstatement of 280,000"
-      ],
-      [
-       "Against materiality",
-       "as the auditor sets it"
-      ],
-      [
-       "The right step",
-       "extend testing to every affected transaction"
-      ],
-      [
-       "Relying on the sample alone",
-       "understates it and misses the cause"
-      ]
-     ]
+     "type": "p",
+     "t": "Assets held for sale are shown separately at the lower of carrying and fair value less costs, and are not depreciated."
     },
     {
      "type": "note",
-     "t": "The reading: the sample said 8.3%, and the settings said the cause and the size. The distance between 5 errors and 28,000 transactions is the distance between auditing items and understanding the system."
+     "t": "An investment property is neither inventory nor owner-occupied."
     }
    ]
   },
   {
-   "h_ar": "نقاط للحفظ",
-   "h_en": "Memory points",
+   "h_ar": "الأصول غير الملموسة",
+   "h_en": "Intangible assets",
    "ar": [
     {
-     "type": "ul",
-     "items": [
-      "الهدف لا يتغير، الوسائل تتغير.",
-      "الخطأ المنهجي يكرر نفسه في كل معاملة.",
-      "الرقابة العامة تسبق اختبار التفاصيل.",
-      "الرقابة العامة: وصول، تغيير، نسخ احتياطي.",
-      "الرقابة التطبيقية: تحقق ومطابقة.",
-      "الاعتماد على تقرير آلي يحتاج فحص مصدره.",
-      "التدقيق بمساعدة الحاسب يفحص الكل لا العينة.",
-      "تداخل الواجبات خطر في كل نظام.",
-      "ضعف الرقابة العامة يعني إجراءات بديلة أوسع.",
-      "العينة بلا فحص السبب تعطي تقديرًا مضللًا."
-     ]
+     "type": "p",
+     "t": "الأصل غير الملموس يُعترف به إذا كان قابلًا للتحديد وخاضعًا للسيطرة ويُتوقع منه منفعة مستقبلية، وبشروط الاعتراف في المعيار. والشهرة المشتراة تُعترف فقط في تجميع الأعمال."
     },
     {
      "type": "table",
-     "title": "أرقام المثال",
-     "head": [
-      "البند",
-      "القيمة"
-     ],
+     "title": "التمييز",
+     "head": "",
      "rows": [
       [
-       "المعاملات",
-       "٤٠٠٬٠٠٠"
+       "النوع",
+       "الاعتراف",
+       "ملاحظة"
       ],
       [
-       "العينة",
-       "٦٠"
+       "مشترى",
+       "بالتكلفة",
+       "قابل للإهلاك"
       ],
       [
-       "أخطاء العينة",
-       "٥"
+       "مُنتج داخليًا (بحث)",
+       "مصروف",
+       "لا يُرسمل"
       ],
       [
-       "المعاملات المتأثرة",
-       "٢٨٬٠٠٠"
+       "مُنتج داخليًا (تطوير)",
+       "بشروط",
+       "تُختبر الشروط"
       ],
       [
-       "التحريف المحتمل",
-       "٢٨٠٬٠٠٠"
+       "شهرة مشتراة",
+       "في التجميع فقط",
+       "تُختبر سنويًا"
+      ],
+      [
+       "شهرة داخلية",
+       "لا تُعترف",
+       "ليست أصلًا"
       ]
      ]
+    },
+    {
+     "type": "note",
+     "t": "البحث مصروف دائمًا، والتطوير قد يُرسمل بشروط. والشهرة الداخلية لا وجود لها محاسبيًا."
     }
    ],
    "en": [
     {
-     "type": "ul",
-     "items": [
-      "The objective does not change, the means do.",
-      "A systematic error repeats in every transaction.",
-      "General controls come before detail testing.",
-      "General controls: access, change, backup.",
-      "Application controls: validation and reconciliation.",
-      "Reliance on an automated report requires testing its source.",
-      "Computer-assisted auditing tests everything rather than a sample.",
-      "Segregation failure is a risk in every system.",
-      "Weak general controls mean wider alternative procedures.",
-      "A sample with no look at the cause gives a misleading estimate."
-     ]
+     "type": "p",
+     "t": "An intangible is recognised when identifiable, controlled, expected to bring benefit and meeting the recognition criteria; purchased goodwill arises only in a business combination."
     },
     {
      "type": "table",
-     "title": "The example figures",
-     "head": [
-      "Item",
-      "Value"
-     ],
+     "title": "Distinction",
+     "head": "",
      "rows": [
       [
-       "Transactions",
-       "400,000"
+       "Type",
+       "Recognition",
+       "Note"
       ],
       [
-       "The sample",
-       "60"
+       "Purchased",
+       "At cost",
+       "Amortised"
       ],
       [
-       "Sample errors",
-       "5"
+       "Internal research",
+       "Expensed",
+       "Not capitalised"
       ],
       [
-       "Affected transactions",
-       "28,000"
+       "Internal development",
+       "On conditions",
+       "Test the conditions"
       ],
       [
-       "Likely misstatement",
-       "280,000"
+       "Purchased goodwill",
+       "In a combination only",
+       "Tested annually"
+      ],
+      [
+       "Internal goodwill",
+       "Not recognised",
+       "Not an asset"
       ]
      ]
+    },
+    {
+     "type": "note",
+     "t": "Research is always expensed; internal goodwill does not exist."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "القيمة القابلة للاسترداد = الأعلى (القيمة العادلة − تكاليف البيع، القيمة الاستخدامية)",
+       "اضمحلال"
+      ],
+      [
+       "خسارة الاضمحلال = القيمة الدفترية − القابلة للاسترداد",
+       "اضمحلال"
+      ],
+      [
+       "الأصل المحتفظ به للبيع = الأقل (القيمة الدفترية، العادلة − تكاليف البيع)",
+       "تصنيف"
+      ],
+      [
+       "الإيراد يُعترف عند الإيفاء لا عند الفاتورة",
+       "إيراد"
+      ],
+      [
+       "الشهرة الداخلية لا تُعترف",
+       "ملموس"
+      ],
+      [
+       "البحث مصروف والتطوير بشروط",
+       "ملموس"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلتان الأولى والثانية هما مفتاح أسئلة الاضمحلال الحسابية."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Formulas",
+     "lines": [
+      [
+       "Recoverable = higher of (fair value less costs, value in use)",
+       "Impairment"
+      ],
+      [
+       "Impairment loss = carrying - recoverable",
+       "Impairment"
+      ],
+      [
+       "Held for sale = lower of (carrying, fair value less costs)",
+       "Classification"
+      ],
+      [
+       "Revenue on satisfaction, not invoice",
+       "Revenue"
+      ],
+      [
+       "Internal goodwill is not recognised",
+       "Intangible"
+      ],
+      [
+       "Research expensed, development on conditions",
+       "Intangible"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The first two formulas carry impairment questions."
     }
    ]
   }
  ],
  "ar": {
-  "title": "المراجعة في ظل نظم التشغيل الإلكتروني",
-  "sub": "المستوى النهائي · المراجعة — البند ١٢ من منهج الجمعية: تغيّر الأدلة والعينة والرقابة، والرقابة العامة والتطبيقية، ومخاطر البيئة، بمثال رقمي.",
+  "title": "تقارير الأداء المالي (١): الإيراد والأصول غير المتداولة وغير الملموسة",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الثاني (الجزء الأول): مشاكل الاعتراف بالإيراد، والأصول غير المتداولة وتوقيت الاعتراف وقياس القيم الدفترية والاضمحلال وإعادة التقييم والأصول المحتفظ بها للبيع والاستثمارات العقارية، والأصول غير الملموسة وشروط الاعتراف والتبويب.",
   "tree": [
    {
-    "t": "المتغيرات",
+    "t": "الإيراد",
     "kids": [
-     "الأدلة",
-     "العينة",
-     "الرقابة",
-     "التقارير"
+     "العقد",
+     "الالتزامات",
+     "السعر",
+     "التوزيع",
+     "الاعتراف"
     ]
    },
    {
-    "t": "الإجراءات",
+    "t": "أصول غير متداولة",
     "kids": [
-     "فهم التدفق",
-     "رقابة عامة",
-     "رقابة تطبيقية",
-     "إعدادات"
+     "إهلاك",
+     "اضمحلال",
+     "للبيع",
+     "استثمار عقاري"
     ]
    },
    {
-    "t": "المخاطر",
+    "t": "غير ملموسة",
     "kids": [
-     "وصول",
-     "تغيير",
-     "فقدان",
-     "تداخل واجبات"
+     "مشترى",
+     "بحث",
+     "تطوير",
+     "شهرة"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "هدف المراجعة في بيئة إلكترونية:",
+    "q": "الإيراد يُعترف به:",
     "opts": [
-     "لا يتغير",
-     "يتغير كليًا",
+     "عند إيفاء التزام الأداء",
+     "عند إصدار الفاتورة",
+     "عند التحصيل النقدي",
+     "عند توقيع العقد"
+    ],
+    "a": 0,
+    "why": "الإيفاء."
+   },
+   {
+    "q": "القيمة القابلة للاسترداد:",
+    "opts": [
+     "الأعلى بين القيمة العادلة ناقص التكاليف والقيمة الاستخدامية",
+     "الأقل بينهما",
+     "القيمة الدفترية",
+     "القيمة الاسمية"
+    ],
+    "a": 0,
+    "why": "الأعلى."
+   },
+   {
+    "q": "الأصل المحتفظ به للبيع:",
+    "opts": [
+     "لا يُهلك ما دام في التصنيف",
+     "يُهلك كالمعتاد",
      "يُلغى",
-     "يصبح تأكيدًا مطلقًا"
+     "يُعاد تقييمه سنويًا"
     ],
     "a": 0,
-    "why": "الوسائل تتغير."
+    "why": "لا إهلاك."
    },
    {
-    "q": "الخطأ المنهجي:",
+    "q": "الشهرة الداخلية:",
     "opts": [
-     "يتكرر في كل معاملة",
-     "يحدث مرة",
-     "لا يُكتشف",
-     "لا يهم"
+     "لا تُعترف",
+     "تُعترف بالتكلفة",
+     "تُقاس بالقيمة العادلة",
+     "تُهلك سنويًا"
     ],
     "a": 0,
-    "why": "أثر الإعداد."
+    "why": "ليست أصلًا."
    },
    {
-    "q": "الرقابة العامة تسبق:",
+    "q": "مصروفات البحث:",
     "opts": [
-     "اختبار التفاصيل",
-     "التخطيط",
-     "التقرير",
-     "الاستقالة"
+     "تُصرف دائمًا",
+     "تُرسمل",
+     "تُؤجل",
+     "تُهمل"
     ],
     "a": 0,
-    "why": "الأساس."
+    "why": "مصروف."
    },
    {
-    "q": "من أمثلة الرقابة العامة:",
+    "q": "الاستثمار العقاري:",
     "opts": [
-     "إدارة التغيير والنسخ الاحتياطي",
-     "مطابقة الفواتير",
-     "تحقق المدخلات",
-     "تسعير البيع"
+     "تصنيفه يحدد معالجته",
+     "مخزون دائمًا",
+     "أصل مستخدم",
+     "غير ملموس"
     ],
     "a": 0,
-    "why": "على النظام كله."
+    "why": "تصنيف."
    },
    {
-    "q": "الاعتماد على تقرير آلي:",
+    "q": "خطوات الاعتراف بالإيراد:",
     "opts": [
-     "يحتاج فحص مصدره",
-     "بلا شرط",
-     "ممنوع",
-     "يساوي الفحص"
+     "خمس",
+     "ثلاث",
+     "سبع",
+     "اثنتان"
     ],
     "a": 0,
-    "why": "سلامة التقرير."
+    "why": "خمس خطوات."
    },
    {
-    "q": "العينة ٦٠ و٥ أخطاء:",
+    "q": "خسارة الاضمحلال:",
     "opts": [
-     "٨٫٣٪ من العينة",
-     "٨٫٣٪ من المجتمع",
-     "صفر",
-     "٥٪"
+     "القيمة الدفترية − القابلة للاسترداد",
+     "القابلة للاسترداد − الدفترية",
+     "القيمة السوقية",
+     "الإهلاك المتراكم"
     ],
     "a": 0,
-    "why": "لا تعميم بلا سبب."
-   },
-   {
-    "q": "٢٨٬٠٠٠ معاملة بفرق ٢٪ ومتوسط ٥٠٠:",
-    "opts": [
-     "٢٨٠٬٠٠٠",
-     "٢٨٬٠٠٠",
-     "٥٦٠٬٠٠٠",
-     "١٤٠٬٠٠٠"
-    ],
-    "a": 0,
-    "why": "الحساب."
-   },
-   {
-    "q": "تداخل الواجبات:",
-    "opts": [
-     "خطر في كل نظام",
-     "لا خطر",
-     "مطلوب",
-     "يُهمل"
-    ],
-    "a": 0,
-    "why": "فصل المهام."
-   },
-   {
-    "q": "التدقيق بمساعدة الحاسب:",
-    "opts": [
-     "يفحص الكل بدل العينة",
-     "ممنوع",
-     "يساوي العينة",
-     "أبطأ دائمًا"
-    ],
-    "a": 0,
-    "why": "ميزته."
-   },
-   {
-    "q": "ضعف الرقابة العامة:",
-    "opts": [
-     "إجراءات بديلة أوسع",
-     "لا أثر",
-     "اعتماد أكبر",
-     "تقرير فوري"
-    ],
-    "a": 0,
-    "why": "لا اعتماد."
-   },
-   {
-    "q": "العينة بلا فحص السبب:",
-    "opts": [
-     "تقدير مضلل",
-     "دقيق",
-     "مطلوب",
-     "كافٍ"
-    ],
-    "a": 0,
-    "why": "السبب يحدد الحجم."
-   },
-   {
-    "q": "الأدلة في هذه البيئة:",
-    "opts": [
-     "ملفات تحتاج ضبطًا",
-     "أوراق فقط",
-     "شفهية",
-     "غير موجودة"
-    ],
-    "a": 0,
-    "why": "طبيعة البيانات."
+    "why": "الفرق."
    }
   ]
  },
  "en": {
-  "title": "Auditing in an IT environment",
-  "sub": "Final level · Auditing — syllabus item 12: how evidence, sampling and controls change, general and application controls, and the environment's risks, with a worked example.",
+  "title": "Performance reporting (1): revenue, non-current and intangible assets",
+  "sub": "Final level, financial accounting - item two, part one: revenue recognition problems; non-current assets with timing of recognition, carrying amounts, impairment, revaluation, held for sale and investment property; and intangible assets with recognition conditions and classification.",
   "tree": [
    {
-    "t": "What changes",
+    "t": "Revenue",
     "kids": [
-     "Evidence",
-     "Sampling",
-     "Controls",
-     "Reports"
+     "Contract",
+     "Obligations",
+     "Price",
+     "Allocation",
+     "Recognition"
     ]
    },
    {
-    "t": "Procedures",
+    "t": "Non-current",
     "kids": [
-     "Understand the flow",
-     "General controls",
-     "Application controls",
-     "Settings"
+     "Depreciation",
+     "Impairment",
+     "Held for sale",
+     "Investment property"
     ]
    },
    {
-    "t": "Risks",
+    "t": "Intangible",
     "kids": [
-     "Access",
-     "Change",
-     "Loss",
-     "Segregation"
+     "Purchased",
+     "Research",
+     "Development",
+     "Goodwill"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "The audit objective in an IT environment:",
+    "q": "Revenue is recognised:",
     "opts": [
-     "Does not change",
-     "Changes entirely",
-     "Disappears",
-     "Becomes absolute"
+     "when a performance obligation is satisfied",
+     "when the invoice is issued",
+     "when cash is collected",
+     "when the contract is signed"
     ],
     "a": 0,
-    "why": "The means change."
+    "why": "Satisfaction."
    },
    {
-    "q": "A systematic error:",
+    "q": "The recoverable amount is:",
     "opts": [
-     "Repeats in every transaction",
-     "Happens once",
-     "Is never found",
-     "Does not matter"
+     "the higher of fair value less costs and value in use",
+     "the lower of them",
+     "the carrying amount",
+     "the nominal value"
     ],
     "a": 0,
-    "why": "The effect of a setting."
+    "why": "The higher."
    },
    {
-    "q": "General controls come before:",
+    "q": "An asset held for sale:",
     "opts": [
-     "Detail testing",
-     "Planning",
-     "Reporting",
-     "Resignation"
+     "is not depreciated while so classified",
+     "is depreciated normally",
+     "is void",
+     "is revalued annually"
     ],
     "a": 0,
-    "why": "The foundation."
+    "why": "No depreciation."
    },
    {
-    "q": "General controls include:",
+    "q": "Internal goodwill:",
     "opts": [
-     "Change management and backups",
-     "Invoice matching",
-     "Input validation",
-     "Sales pricing"
+     "is not recognised",
+     "is recognised at cost",
+     "is measured at fair value",
+     "is amortised"
     ],
     "a": 0,
-    "why": "Over the whole system."
+    "why": "Not an asset."
    },
    {
-    "q": "Reliance on an automated report:",
+    "q": "Research expenditure is:",
     "opts": [
-     "Needs its source tested",
-     "Needs no condition",
-     "Is banned",
-     "Equals testing"
+     "always expensed",
+     "capitalised",
+     "deferred",
+     "ignored"
     ],
     "a": 0,
-    "why": "Report integrity."
+    "why": "Expensed."
    },
    {
-    "q": "A sample of 60 with 5 errors is:",
+    "q": "Investment property:",
     "opts": [
-     "8.3% of the sample",
-     "8.3% of the population",
-     "Zero",
-     "5%"
+     "its classification drives treatment",
+     "always inventory",
+     "owner-occupied",
+     "intangible"
     ],
     "a": 0,
-    "why": "No extrapolation without cause."
+    "why": "Classification."
    },
    {
-    "q": "28,000 transactions at a 2% gap averaging 500:",
+    "q": "Revenue recognition steps:",
     "opts": [
-     "280,000",
-     "28,000",
-     "560,000",
-     "140,000"
+     "five",
+     "three",
+     "seven",
+     "two"
     ],
     "a": 0,
-    "why": "The arithmetic."
+    "why": "Five."
    },
    {
-    "q": "Segregation failure is:",
+    "q": "An impairment loss is:",
     "opts": [
-     "A risk in every system",
-     "No risk",
-     "Required",
-     "Ignored"
+     "carrying minus recoverable",
+     "recoverable minus carrying",
+     "the market value",
+     "accumulated depreciation"
     ],
     "a": 0,
-    "why": "Separation of duties."
-   },
-   {
-    "q": "Computer-assisted auditing:",
-    "opts": [
-     "Tests everything rather than a sample",
-     "Is banned",
-     "Equals sampling",
-     "Is always slower"
-    ],
-    "a": 0,
-    "why": "Its advantage."
-   },
-   {
-    "q": "Weak general controls mean:",
-    "opts": [
-     "Wider alternative procedures",
-     "No effect",
-     "More reliance",
-     "An immediate report"
-    ],
-    "a": 0,
-    "why": "No reliance."
-   },
-   {
-    "q": "A sample with no look at the cause:",
-    "opts": [
-     "Gives a misleading estimate",
-     "Is precise",
-     "Is required",
-     "Suffices"
-    ],
-    "a": 0,
-    "why": "The cause sets the size."
-   },
-   {
-    "q": "Evidence in this environment is:",
-    "opts": [
-     "Files needing integrity",
-     "Paper only",
-     "Verbal",
-     "Absent"
-    ],
-    "a": 0,
-    "why": "The nature of the data."
+    "why": "The difference."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ١٢: «المراجعة في ظل نظم التشغيل الإلكتروني». الشرح والأمثلة والأسئلة من تأليفنا، ومعايير المراجعة المتعلقة بالبيئة الإلكترونية تُقرأ من نصها الرسمي.",
- "source_en": "Official ESAA syllabus, final level, auditing, item 12: auditing in an IT environment. Explanations, examples and questions are ours; the related auditing standards are read from their official texts.",
- "slug": "es2-20"
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البند ٢ «تقارير الأداء المالي للمنشآت» — الجزء الأول (مشاكل الاعتراف بالإيراد والتغيرات المتوقعة؛ الأصول غير المتداولة: توقيت الاعتراف وقياس القيم الدفترية والاضمحلال وإعادة التقييم والأصول المحتفظ بها للبيع والاستثمارات العقارية؛ الأصول غير الملموسة: شروط الاعتراف وقواعد القياس والتبويب والاعتراف الأولي). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, financial accounting: item 2, performance reporting, part one (revenue recognition problems and expected changes; non-current assets: recognition timing, carrying amounts, impairment, revaluation, held for sale and investment property; intangible assets: recognition conditions, measurement and classification). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
 }

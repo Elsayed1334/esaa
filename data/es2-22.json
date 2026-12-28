@@ -1,833 +1,719 @@
 {
- "crumb_ar": "المستوى النهائي · المراجعة",
- "crumb_en": "Final level · Auditing",
+ "slug": "es2-22",
+ "crumb_ar": "المستوى النهائي · المحاسبة المالية",
+ "crumb_en": "Final level · Financial accounting",
  "chips": [
   [
-   "خريطة المشكلات",
-   "The map"
+   "الفكرة ببساطة",
+   "The idea"
   ],
   [
-   "الأثر على المراجعة",
-   "Effect on the audit"
+   "القطاعات ومزايا العاملين",
+   "Segments and employee benefits"
   ],
   [
-   "حالة عملية",
-   "A case"
+   "ضريبة الدخل والمخصصات",
+   "Income tax and provisions"
   ],
   [
-   "نقاط للحفظ",
-   "Memory points"
+   "الأطراف ذات العلاقة والمدفوعات المبنية على أسهم",
+   "Related parties and share-based payments"
+  ],
+  [
+   "المعادلات والقوانين",
+   "Rules"
+  ],
+  [
+   "أسئلة",
+   "Questions"
   ]
  ],
  "sections": [
   {
-   "h_ar": "خريطة المشكلات",
-   "h_en": "The map",
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
    "ar": [
     {
      "type": "p",
-     "t": "«المشكلات المعاصرة» ليست قائمة موضة، بل مجموعة ضغوط غيّرت ما يُطلب من المراجع: بيانات تُنتج آليًا، وهجوم إلكتروني قد يعطّل الدفاتر نفسها، وادعاءات استدامة تُنشر بلا معيار محاسبي، وسوق مراجعة يتركز في عدد قليل من المكاتب."
+     "t": "بقية بنود تقارير الأداء تجيب على أسئلة الإفصاح: كيف نعرض النشاط مقسمًا (قطاعات)، وما التزاماتنا تجاه العاملين، وما الضريبة، وما الالتزامات المحتملة، ومن الأطراف ذات العلاقة، وكيف نعامل من يعمل مقابل أسهم."
     },
     {
-     "type": "table",
-     "title": "خمسة ضغوط ومصدرها",
-     "head": [
-      "الضغط",
-      "ما تغيّر",
-      "أثره على المراجعة"
-     ],
-     "rows": [
-      [
-       "التحول الرقمي",
-       "الدفاتر والسجلات إلكترونية بالكامل",
-       "الأدلة تُفحص في النظام لا على ورق"
-      ],
-      [
-       "المخاطر السيبرانية",
-       "انقطاع أو تسريب أو تلاعب في البيانات",
-       "خطر أن الأدلة نفسها غير موثوقة"
-      ],
-      [
-       "الاستدامة والمناخ",
-       "تقارير بيئية واجتماعية منشورة",
-       "تأكيد على بيانات خارج القوائم"
-      ],
-      [
-       "التركيز في السوق",
-       "عدد مكاتب أقل للشركات الكبيرة",
-       "استقلال واستمرارية واختيار مجلس"
-      ],
-      [
-       "الذكاء الاصطناعي",
-       "تحليل شامل للبيانات آليًا",
-       "كفاءة أعلى وخطر ثقة بلا فهم"
-      ]
-     ]
+     "type": "p",
+     "t": "والقاسم المشترك: تقدير والتزام وإفصاح. وكل بند منها يُقاس بمنطق مختلف عن الآخر."
     },
     {
      "type": "note",
-     "t": "القاعدة الحاكمة: كل ضغط معاصر يعود في النهاية إلى سؤالين قديمين — هل الدليل موثوق؟ وهل المراجع محتفظ بحكمه المستقل؟ ما تغيّر هو شكل السؤال، لا جوهره."
+     "t": "لا تخلط بين مخصص (التزام حالي مرجح) والتزام محتمل (لا يُعترف). هذا أكثر خطأ متكرر."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "Contemporary issues are not a fashion list; they are pressures that changed what is asked of the auditor: data produced automatically, a cyber attack that can disable the books themselves, sustainability claims published without an accounting standard, and an audit market concentrated in a few firms."
-    },
-    {
-     "type": "table",
-     "title": "Five pressures and where they come from",
-     "head": [
-      "Pressure",
-      "What changed",
-      "Effect on the audit"
-     ],
-     "rows": [
-      [
-       "Digitalisation",
-       "Records are entirely electronic",
-       "Evidence is tested inside the system, not on paper"
-      ],
-      [
-       "Cyber risk",
-       "Outage, leak or manipulation of data",
-       "The risk that the evidence itself is unreliable"
-      ],
-      [
-       "Sustainability and climate",
-       "Published environmental and social reports",
-       "Assurance over data outside the statements"
-      ],
-      [
-       "Market concentration",
-       "Fewer firms for large companies",
-       "Independence, continuity and audit committee choice"
-      ],
-      [
-       "Artificial intelligence",
-       "Automated analysis across full populations",
-       "More efficiency, and the risk of trusting without understanding"
-      ]
-     ]
+     "t": "The remaining performance items are disclosure questions: segments, employee benefits, income tax, provisions, related parties and share-based payments."
     },
     {
      "type": "note",
-     "t": "The governing rule: every contemporary pressure reduces to two old questions - is the evidence reliable, and has the auditor kept an independent judgement? What changed is the shape of the question, not its substance."
+     "t": "Do not confuse a provision with a contingent liability."
     }
    ]
   },
   {
-   "h_ar": "الأثر على المراجعة",
-   "h_en": "The effect on the audit",
+   "h_ar": "القطاعات ومزايا العاملين",
+   "h_en": "Segments and employee benefits",
    "ar": [
     {
      "type": "p",
-     "t": "خذ كل ضغط إلى الإجراء. المخاطر السيبرانية لا تُعالج بسؤال الإدارة «هل أنتم آمنون؟»، بل بفحص إعدادات الوصول، وسجل التغييرات، وخطة الاستجابة، واختبار وجود نسخ احتياطية تعمل فعلًا."
+     "t": "التقارير القطاعية تعرض نشاط المنشأة بحسب قطاعات تشغيلية تُحدد على أساس التقارير الداخلية التي يراجعها صانع القرار، مع الإفصاح عن الأنشطة والأسواق والعملاء الكبار."
     },
     {
      "type": "table",
-     "title": "من الضغط إلى الإجراء",
-     "head": [
-      "الضغط",
-      "الإجراء المحدد",
-      "الدليل"
-     ],
+     "title": "البند",
+     "head": "",
      "rows": [
       [
-       "بيانات آلية",
-       "فحص منطق الحساب والرقابة على التغيير",
-       "اختبار إعداد ومقارنة الناتج بمصدر مستقل"
+       "البند",
+       "الطبيعة",
+       "ملاحظة"
       ],
       [
-       "هجوم سيبراني",
-       "تحديد الفترة المتأثرة والمعاملات المفقودة",
-       "سجلات النظام وتقرير الاستجابة"
+       "قطاع تشغيلي",
+       "مكوّن يُراجع داخليًا",
+       "أساس التحديد"
       ],
       [
-       "ادعاء استدامة",
-       "فحص طريقة القياس ومصدر البيانات",
-       "حساب مستقل من بيانات أولية"
+       "معلومات واجبة",
+       "إيراد وأصول ونتيجة",
+       "بحسب المعيار"
       ],
       [
-       "تحليل آلي شامل",
-       "فحص المدخلات والافتراضات والاستثناءات",
-       "توثيق الأداة ومراجعة العينة يدويًا"
+       "تركيز",
+       "عميل كبير",
+       "إفصاح"
       ],
       [
-       "تركيز السوق",
-       "تقييم الاستقلال والاستمرارية",
-       "إفصاح لجنة المراجعة عن أسباب الاختيار"
+       "مزايا العاملين",
+       "نظم اشتراكات أو منافع محددة",
+       "معالجة مختلفة"
+      ],
+      [
+       "خسائر التسويات",
+       "تعديلات النظم",
+       "تُعترف فورًا عادة"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "والجانب الأخلاقي حاضر في كل بند: قبول عمل بلا كفاية تقنية لفحصه، أو الاعتماد على مخرج أداة لا يفهم المراجع منطقها، يخالف العناية المهنية حتى لو كان المخرج صحيحًا في تلك المرة."
+     "t": "ومزايا العاملين نوعان: نظم اشتراكات يُسدد فيها اشتراك ثابت فتُقفل المسؤولية، ونظم منافع محددة يبقى الالتزام فيها على المنشأة ويُقاس اكتواريًا مع الاعتراف بالفائض أو العجز."
     },
     {
      "type": "note",
-     "t": "مبدأ عملي: الأتمتة تزيد كمية ما يُفحص وتقلل احتمال أن يقرأه إنسان. لهذا يزيد التوثيق، لا يقل: كل نتيجة آلية تحتاج سطرًا يقول كيف تحققت من صحتها."
+     "t": "في نظام المنافع المحددة، العجز التراكمي التزام لا ملاحظة اكتوارية."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "Take each pressure down to a procedure. Cyber risk is not addressed by asking management whether they are secure, but by inspecting access settings, the change log, the response plan, and by testing that backups actually restore."
+     "t": "Segment reporting presents the business by operating segments identified from internal reporting reviewed by the chief decision maker, with disclosure of products, markets and major customers."
     },
     {
      "type": "table",
-     "title": "From pressure to procedure",
-     "head": [
-      "Pressure",
-      "The specific procedure",
-      "Evidence"
-     ],
+     "title": "Item",
+     "head": "",
      "rows": [
       [
-       "Automated data",
-       "Test the calculation logic and change controls",
-       "Test a setting and reconcile the output to an independent source"
+       "Item",
+       "Nature",
+       "Note"
       ],
       [
-       "A cyber attack",
-       "Establish the affected period and the missing transactions",
-       "System logs and the incident response report"
+       "Operating segment",
+       "A component reviewed internally",
+       "The basis"
       ],
       [
-       "A sustainability claim",
-       "Test the measurement method and the data source",
-       "An independent recalculation from primary data"
+       "Required data",
+       "Revenue, assets, result",
+       "Per the standard"
       ],
       [
-       "Full-population analytics",
-       "Test the inputs, assumptions and exceptions",
-       "Document the tool and hand-review a sample"
+       "Concentration",
+       "A major customer",
+       "Disclosure"
       ],
       [
-       "Market concentration",
-       "Assess independence and continuity",
-       "Audit committee disclosure of the reasons for the choice"
+       "Employee benefits",
+       "Contribution or defined benefit",
+       "Different treatment"
+      ],
+      [
+       "Settlement losses",
+       "Plan amendments",
+       "Usually immediate"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "The ethical side is present in every line: accepting work without the technical competence to test it, or relying on a tool's output whose logic the auditor does not understand, breaches professional care even when that output happens to be right."
+     "t": "Employee benefits split into contribution plans and defined benefit plans measured actuarially."
     },
     {
      "type": "note",
-     "t": "A practical principle: automation increases the volume examined and reduces the chance a human reads it. Documentation therefore grows rather than shrinks: every automated result needs a line saying how its accuracy was checked."
+     "t": "A defined benefit deficit is a liability."
     }
    ]
   },
   {
-   "h_ar": "حالة عملية",
-   "h_en": "A case",
+   "h_ar": "ضريبة الدخل والمخصصات",
+   "h_en": "Income tax and provisions",
    "ar": [
     {
      "type": "p",
-     "t": "شركة تعرضت لهجوم فدية عطّل نظام الفواتير أحد عشر يومًا. أعلنت إيرادات ٩٦٬٠٠٠٬٠٠٠. وبفحص سجل النظام وجد المراجع أن ٤٨٠ فاتورة بقيمة ٦٬٢٤٠٬٠٠٠ لم تُسجل خلال فترة الانقطاع، وسُجلت في السنة التالية."
+     "t": "ضريبة الدخل تشمل الجارية والمؤجلة، وتُعرض في القوائم مع إفصاح عن مكوناتها والتسوية بين السعر القانوني والفعلي. والمخصصات تُعترف عندما يوجد التزام حالي ناتج عن حدث سابق ويُحتمل تدفق منافع ويمكن قياسه بدرجة موثوقة."
     },
     {
-     "type": "calc",
-     "title": "قياس التحريف",
-     "lines": [
+     "type": "table",
+     "title": "التمييز",
+     "head": "",
+     "rows": [
       [
-       "متوسط الفاتورة = ٦٬٢٤٠٬٠٠٠ ÷ ٤٨٠",
-       "١٣٬٠٠٠"
+       "الحالة",
+       "الاعتراف",
+       "ملاحظة"
       ],
       [
-       "الإيراد المعلن",
-       "٩٦٬٠٠٠٬٠٠٠"
+       "التزام حالي مرجح",
+       "مخصص",
+       "يُقاس بأفضل تقدير"
       ],
       [
-       "نسبة التحريف = ٦٬٢٤٠٬٠٠٠ ÷ ٩٦٬٠٠٠٬٠٠٠",
-       "٦٫٥٪"
+       "التزام محتمل",
+       "لا يُعترف",
+       "يُفصح عنه"
       ],
       [
-       "الأهمية النسبية",
-       "٣٬٠٠٠٬٠٠٠"
+       "التزام بعيد",
+       "لا اعتراف ولا إفصاح عادة",
+       "استثناء"
       ],
       [
-       "الحكم",
-       "تحريف جوهري في الإيراد"
+       "مخصص بيئي",
+       "يُعترف بشروط",
+       "تقدير طويل"
+      ],
+      [
+       "مخصص إعادة هيكلة",
+       "بعد التزام فعلي",
+       "لا نية وحدها"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "وفي الجانب البيئي أعلنت الشركة انبعاثات ١٢٬٠٠٠ طن، وأعاد المراجع الحساب من فواتير الوقود والعدادات فوجد ١٥٬٦٠٠ طن."
-    },
-    {
-     "type": "calc",
-     "title": "فرق الادعاء البيئي",
-     "lines": [
-      [
-       "المعلن",
-       "١٢٬٠٠٠ طن"
-      ],
-      [
-       "المحسوب من بيانات أولية",
-       "١٥٬٦٠٠ طن"
-      ],
-      [
-       "الفرق",
-       "٣٬٦٠٠ طن"
-      ],
-      [
-       "نسبة الفرق إلى المعلن = ٣٬٦٠٠ ÷ ١٢٬٠٠٠",
-       "٣٠٪"
-      ],
-      [
-       "الأثر",
-       "ادعاء غير مسند يستوجب تصحيحًا وإفصاحًا"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "ثم ظهرت خسارة ١٨٬٠٠٠٬٠٠٠ ورأس مال عامل سالب ٧٬٥٠٠٬٠٠٠، وخطاب دعم من المساهمين غير ملزم. هنا ينتقل السؤال من رقم إلى قدرة على الاستمرار."
-    },
-    {
-     "type": "calc",
-     "title": "مؤشرات الاستمرار",
-     "lines": [
-      [
-       "الخسارة",
-       "١٨٬٠٠٠٬٠٠٠"
-      ],
-      [
-       "رأس المال العامل",
-       "سالب ٧٬٥٠٠٬٠٠٠"
-      ],
-      [
-       "خطاب الدعم",
-       "غير ملزم ولا يغطي ١٢ شهرًا"
-      ],
-      [
-       "النتيجة",
-       "شك جوهري يستوجب إفصاحًا وتقريرًا مناسبًا"
-      ]
-     ]
+     "t": "والأحداث اللاحقة نوعان: معدِّلة تُعدل بها الأرقام، وغير معدلة يُفصح عنها فقط. والاستمرارية تُقيَّم عند كل تاريخ قوائم."
     },
     {
      "type": "note",
-     "t": "القراءة: ثلاث مشكلات معاصرة في شركة واحدة، وكل منها له أثر مختلف في التقرير. الأولى تحريف جوهري، والثانية ادعاء غير مسند خارج القوائم، والثالثة شك في الاستمرار. من يخلط بينها يخطئ في نوع الرأي."
+     "t": "النية وحدها لا تُنشئ مخصص إعادة هيكلة: لا بد من التزام فعلي نشأ."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "A company suffered a ransomware attack that disabled its billing system for eleven days. It reported revenue of 96,000,000. Testing the system log, the auditor found that 480 invoices worth 6,240,000 were not recorded during the outage and were recorded in the following year."
+     "t": "Income tax covers current and deferred amounts with disclosure and a rate reconciliation; provisions are recognised where a present obligation from a past event is probable and measurable."
     },
     {
-     "type": "calc",
-     "title": "Measuring the misstatement",
-     "lines": [
+     "type": "table",
+     "title": "Distinction",
+     "head": "",
+     "rows": [
       [
-       "Average invoice = 6,240,000 / 480",
-       "13,000"
+       "Case",
+       "Recognition",
+       "Note"
       ],
       [
-       "Reported revenue",
-       "96,000,000"
+       "Probable present obligation",
+       "A provision",
+       "Best estimate"
       ],
       [
-       "Misstatement ratio = 6,240,000 / 96,000,000",
-       "6.5%"
+       "Contingent liability",
+       "Not recognised",
+       "Disclosed"
       ],
       [
-       "Materiality",
-       "3,000,000"
+       "Remote",
+       "No recognition",
+       "Usually no disclosure"
       ],
       [
-       "Judgement",
-       "A material misstatement of revenue"
+       "Environmental",
+       "Recognised on conditions",
+       "Long estimate"
+      ],
+      [
+       "Restructuring",
+       "After an actual obligation",
+       "Intention alone is not enough"
       ]
      ]
     },
     {
      "type": "p",
-     "t": "On the environmental side the company reported emissions of 12,000 tonnes; the auditor recalculated from fuel invoices and meters and found 15,600 tonnes."
-    },
-    {
-     "type": "calc",
-     "title": "The gap in the claim",
-     "lines": [
-      [
-       "Reported",
-       "12,000 tonnes"
-      ],
-      [
-       "Recalculated from primary data",
-       "15,600 tonnes"
-      ],
-      [
-       "Difference",
-       "3,600 tonnes"
-      ],
-      [
-       "Ratio to the reported figure = 3,600 / 12,000",
-       "30%"
-      ],
-      [
-       "Effect",
-       "An unsupported claim requiring correction and disclosure"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "A loss of 18,000,000 then appeared, with negative working capital of 7,500,000 and a non-binding shareholder support letter. Here the question moves from a number to the ability to continue."
-    },
-    {
-     "type": "calc",
-     "title": "Going concern indicators",
-     "lines": [
-      [
-       "The loss",
-       "18,000,000"
-      ],
-      [
-       "Working capital",
-       "negative 7,500,000"
-      ],
-      [
-       "The support letter",
-       "Non-binding and does not cover 12 months"
-      ],
-      [
-       "Result",
-       "Material uncertainty requiring disclosure and a suitable report"
-      ]
-     ]
+     "t": "Subsequent events are adjusting or non-adjusting, and going concern is assessed at each reporting date."
     },
     {
      "type": "note",
-     "t": "The reading: three contemporary problems in one company, each with a different effect on the report. The first is a material misstatement, the second an unsupported claim outside the statements, the third a going concern uncertainty. Mixing them up produces the wrong type of opinion."
+     "t": "Intention alone creates no restructuring provision."
     }
    ]
   },
   {
-   "h_ar": "نقاط للحفظ",
-   "h_en": "Memory points",
+   "h_ar": "الأطراف ذات العلاقة والمدفوعات المبنية على أسهم",
+   "h_en": "Related parties and share-based payments",
    "ar": [
     {
+     "type": "p",
+     "t": "الإفصاح عن الأطراف ذات العلاقة يقوم على تحديد العلاقة (سيطرة أو تأثير جوهري أو إدارة رئيسية) ثم الإفصاح عن التعاملات وأرصدتها وشروطها. والمدفوعات المبنية على أسهم تُقاس بالقيمة العادلة عند منحها وتُعترف على فترة الاستحقاق."
+    },
+    {
      "type": "table",
-     "title": "ما يتغير وما لا يتغير",
-     "head": [
-      "البند",
-      "الحكم"
-     ],
+     "title": "البند",
+     "head": "",
      "rows": [
       [
-       "هدف المراجعة",
-       "لا يتغير"
+       "البند",
+       "الأساس",
+       "ملاحظة"
       ],
       [
-       "شكل الدليل",
-       "يتغير من ورقي إلى إلكتروني"
+       "تحديد الطرف",
+       "سيطرة أو تأثير أو إدارة",
+       "ليس مجرد تعامل"
       ],
       [
-       "الحكم المهني",
-       "لا يُفوَّض لأداة"
+       "الإفصاح",
+       "نوع التعامل وقيمته",
+       "شفافية"
       ],
       [
-       "التوثيق",
-       "يزيد مع الأتمتة"
+       "مدفوعات بأسهم",
+       "قيمة عادلة عند المنح",
+       "تُعترف على فترة الاستحقاق"
       ],
       [
-       "الكفاية التقنية",
-       "شرط قبول العمل"
+       "تعديل الشروط",
+       "معالجة خاصة",
+       "قد تزيد أو تقل"
       ],
       [
-       "الاستقلال",
-       "لا يتأثر بالتقنية لكنه يُختبر فيها"
+       "إلغاء المنحة",
+       "تسريع الاعتراف",
+       "بحسب الشروط"
       ]
      ]
     },
     {
-     "type": "p",
-     "t": "وسؤال جاهز لأي مشكلة معاصرة تُعرض عليك: ما الدليل الذي تغيّر شكله؟ وما الخطر الجديد على موثوقيته؟ وما الإجراء الذي يبقى صالحًا رغم التغيير؟ الإجابة على الثلاثة تكفي للتصنيف قبل الحفظ."
+     "type": "note",
+     "t": "الإفصاح عن الأطراف ذات العلاقة ليس تفصيلًا شكليًا: هو ما يكشف تعاملات غير تجارية."
     }
    ],
    "en": [
     {
+     "type": "p",
+     "t": "Related party disclosure starts with identifying the relationship, then the transactions, balances and terms; share-based payments are measured at grant date fair value over the vesting period."
+    },
+    {
      "type": "table",
-     "title": "What changes and what does not",
-     "head": [
-      "Item",
-      "Position"
-     ],
+     "title": "Item",
+     "head": "",
      "rows": [
       [
-       "The audit objective",
-       "Does not change"
+       "Item",
+       "Basis",
+       "Note"
       ],
       [
-       "The form of evidence",
-       "Moves from paper to electronic"
+       "Identification",
+       "Control, influence or key management",
+       "Not just a transaction"
       ],
       [
-       "Professional judgement",
-       "Is not delegated to a tool"
+       "Disclosure",
+       "Type and amount",
+       "Transparency"
       ],
       [
-       "Documentation",
-       "Grows with automation"
+       "Share-based",
+       "Grant date fair value",
+       "Over the vesting period"
       ],
       [
-       "Technical competence",
-       "A condition of accepting the work"
+       "Modification",
+       "Special treatment",
+       "May increase or reduce"
       ],
       [
-       "Independence",
-       "Unaffected by technology but tested through it"
+       "Cancellation",
+       "Accelerated recognition",
+       "On conditions"
       ]
      ]
     },
     {
-     "type": "p",
-     "t": "Keep one question ready for any contemporary issue put to you: what evidence changed its form? What new risk to its reliability followed? And which procedure still works despite the change? Answering those three classifies the issue before any memorising."
+     "type": "note",
+     "t": "Related party disclosure reveals non-commercial dealings."
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "قواعد",
+     "lines": [
+      [
+       "مخصص = التزام حالي مرجح وقابل للقياس",
+       "اعتراف"
+      ],
+      [
+       "التزام محتمل = إفصاح لا اعتراف",
+       "تمييز"
+      ],
+      [
+       "حدث لاحق معدِّل يعدل وغير معدل يُفصح",
+       "لاحق"
+      ],
+      [
+       "القطاع من التقارير الداخلية",
+       "قطاعات"
+      ],
+      [
+       "منافع محددة تُقاس اكتواريًا",
+       "عاملين"
+      ],
+      [
+       "المدفوعات بأسهم بالقيمة العادلة عند المنح",
+       "أسهم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ست قواعد. الأكثر سؤالًا: المخصص مقابل الالتزام المحتمل، والأحداث اللاحقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Rules",
+     "lines": [
+      [
+       "A provision is a probable measurable present obligation",
+       "Recognition"
+      ],
+      [
+       "A contingent liability is disclosed, not recognised",
+       "Distinction"
+      ],
+      [
+       "Adjusting events adjust, non-adjusting are disclosed",
+       "Subsequent"
+      ],
+      [
+       "Segments come from internal reporting",
+       "Segments"
+      ],
+      [
+       "Defined benefit is measured actuarially",
+       "Employees"
+      ],
+      [
+       "Share-based payments at grant date fair value",
+       "Shares"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Six rules."
     }
    ]
   }
  ],
  "ar": {
-  "title": "المشكلات المعاصرة في المراجعة",
-  "sub": "الرقمنة والمخاطر السيبرانية والاستدامة والتركيز في السوق، وأثرها على الدليل والتقرير",
+  "title": "تقارير الأداء المالي (٣): القطاعات ومزايا العاملين والمخصصات والأطراف ذات العلاقة",
+  "sub": "المستوى النهائي · مادة المحاسبة المالية — البند الثاني (الجزء الثالث): التقارير القطاعية، ومزايا العاملين، وضريبة الدخل، والمخصصات والالتزامات المحتملة والأحداث اللاحقة ومشاكل الاستمرارية، والأطراف ذات العلاقة، والمدفوعات المبنية على أسهم.",
   "tree": [
    {
-    "t": "الضغوط",
+    "t": "قطاعات",
     "kids": [
-     "رقمي",
-     "سيبراني",
-     "استدامة",
-     "تركيز سوق",
-     "ذكاء اصطناعي"
+     "تشغيلي",
+     "إفصاح",
+     "تركيز"
     ]
    },
    {
-    "t": "الأثر",
+    "t": "عاملون",
     "kids": [
-     "موثوقية الدليل",
-     "الحكم المهني",
-     "التوثيق",
-     "الكفاية"
+     "اشتراكات",
+     "منافع محددة"
     ]
    },
    {
-    "t": "التقرير",
+    "t": "مخصصات",
     "kids": [
-     "تحريف جوهري",
-     "ادعاء غير مسند",
-     "شك في الاستمرار"
+     "مرجح",
+     "محتمل",
+     "بيئي",
+     "هيكلة"
+    ]
+   },
+   {
+    "t": "أطراف",
+    "kids": [
+     "تحديد",
+     "إفصاح"
+    ]
+   },
+   {
+    "t": "أسهم",
+    "kids": [
+     "منح",
+     "استحقاق",
+     "إلغاء"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "هدف المراجعة في ظل المشكلات المعاصرة:",
+    "q": "الالتزام المحتمل:",
     "opts": [
-     "لم يتغير",
-     "تغيّر كليًا",
-     "أصبح ضمانًا مطلقًا",
-     "سقط"
+     "يُفصح عنه ولا يُعترف به",
+     "يُعترف به",
+     "يُهمل دائمًا",
+     "يُقاس اكتواريًا"
     ],
     "a": 0,
-    "why": "الوسائل تتغير والهدف يبقى."
+    "why": "إفصاح."
    },
    {
-    "q": "أخطر ما في المخاطر السيبرانية على المراجعة:",
+    "q": "المخصص يُعترف به عند:",
     "opts": [
-     "أن الأدلة نفسها قد تكون غير موثوقة",
-     "أنها تُطيل الوقت",
-     "أنها تُغيّر الأتعاب",
-     "أنها تُلغي العينة"
+     "التزام حالي مرجح قابل للقياس",
+     "النية فقط",
+     "خسارة محتملة",
+     "طلب الإدارة"
     ],
     "a": 0,
-    "why": "سلامة الدليل قبل كل شيء."
+    "why": "شروط ثلاثة."
    },
    {
-    "q": "فحص الاستجابة لهجوم فدية يبدأ بـ:",
+    "q": "الحدث اللاحق المعدِّل:",
     "opts": [
-     "تحديد الفترة المتأثرة والمعاملات المفقودة",
-     "سؤال الإدارة عن الأمان",
-     "قراءة بيان صحفي",
-     "إعادة بناء النظام"
-    ],
-    "a": 0,
-    "why": "النطاق أولًا."
-   },
-   {
-    "q": "في المثال: ٤٨٠ فاتورة بقيمة ٦٬٢٤٠٬٠٠٠ تعني متوسطًا قدره:",
-    "opts": [
-     "١٣٬٠٠٠",
-     "١٢٬٠٠٠",
-     "١٤٬٥٠٠",
-     "٦٬٥٠٠"
-    ],
-    "a": 0,
-    "why": "٦٬٢٤٠٬٠٠٠ ÷ ٤٨٠."
-   },
-   {
-    "q": "نسبة تحريف الإيراد ٦٬٢٤٠٬٠٠٠ إلى ٩٦٬٠٠٠٬٠٠٠ تساوي:",
-    "opts": [
-     "٦٫٥٪",
-     "٦٪",
-     "٥٫٥٪",
-     "١٥٪"
-    ],
-    "a": 0,
-    "why": "٦٫٢٤ ÷ ٩٦."
-   },
-   {
-    "q": "فرق الانبعاثات ٣٬٦٠٠ طن على معلن ١٢٬٠٠٠ طن يعني:",
-    "opts": [
-     "٣٠٪ زيادة غير معلنة",
-     "١٢٪",
-     "٢٥٪",
-     "لا فرق جوهري"
-    ],
-    "a": 0,
-    "why": "٣٬٦٠٠ ÷ ١٢٬٠٠٠."
-   },
-   {
-    "q": "خطاب دعم من المساهمين غير ملزم:",
-    "opts": [
-     "لا يزيل الشك في الاستمرار",
-     "يزيل الشك",
-     "يُعد ضمانًا",
-     "يُلغي الإفصاح"
-    ],
-    "a": 0,
-    "why": "الدعم يجب أن يكون ملزمًا وكافيًا."
-   },
-   {
-    "q": "الاعتماد على مخرج أداة تحليل لا يفهم المراجع منطقها:",
-    "opts": [
-     "مخالف للعناية المهنية",
-     "مقبول إن كان المخرج صحيحًا",
-     "مطلوب لتوفير الوقت",
-     "لا شأن له بالأخلاق"
-    ],
-    "a": 0,
-    "why": "الفهم شرط الاعتماد."
-   },
-   {
-    "q": "الأتمتة في المراجعة تؤدي إلى:",
-    "opts": [
-     "زيادة التوثيق",
-     "تقليل التوثيق",
-     "إلغاء الحكم المهني",
-     "إلغاء الأهمية النسبية"
-    ],
-    "a": 0,
-    "why": "كل نتيجة آلية تحتاج إثبات صحتها."
-   },
-   {
-    "q": "التركيز في سوق المراجعة يثير أساسًا:",
-    "opts": [
-     "الاستقلال والاستمرارية والاختيار",
-     "الأتعاب وحدها",
-     "عدد الموظفين",
-     "لغة التقرير"
-    ],
-    "a": 0,
-    "why": "قلة البدائل تضعف الاختيار."
-   },
-   {
-    "q": "الادعاء البيئي غير المسند في تقرير منشور:",
-    "opts": [
-     "يستوجب تصحيحًا وإفصاحًا",
-     "يُقبل لأنه غير مالي",
+     "يُعدل به أرقام القوائم",
+     "يُفصح عنه فقط",
      "يُهمل",
-     "يُعد رأيًا"
+     "يُرحّل"
     ],
     "a": 0,
-    "why": "المسؤولية عن الادعاء قائمة."
+    "why": "تعديل."
    },
    {
-    "q": "ثلاث مشكلات في شركة واحدة (تحريف، ادعاء، استمرار):",
+    "q": "تحديد القطاعات يعتمد على:",
     "opts": [
-     "لكل منها أثر مختلف في التقرير",
-     "أثر واحد",
-     "لا أثر",
-     "تُعالج برأي واحد"
+     "التقارير الداخلية",
+     "تقسيم جغرافي إلزامي",
+     "رأي المراجع",
+     "حجم الإيراد فقط"
     ],
     "a": 0,
-    "why": "التصنيف يحدد نوع الرأي."
+    "why": "داخلي."
+   },
+   {
+    "q": "نظام المنافع المحددة:",
+    "opts": [
+     "الالتزام يبقى على المنشأة ويُقاس اكتواريًا",
+     "يُقفل بالاشتراك",
+     "لا التزام",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "منافع محددة."
+   },
+   {
+    "q": "المدفوعات المبنية على أسهم تُقاس:",
+    "opts": [
+     "بالقيمة العادلة عند المنح",
+     "بالقيمة الاسمية",
+     "عند الاستحقاق فقط",
+     "بلا قياس"
+    ],
+    "a": 0,
+    "why": "قيمة المنح."
+   },
+   {
+    "q": "الإفصاح عن الأطراف ذات العلاقة يبدأ بـ:",
+    "opts": [
+     "تحديد العلاقة",
+     "حساب الضريبة",
+     "إعداد الموازنة",
+     "تقييم الأصول"
+    ],
+    "a": 0,
+    "why": "تحديد."
+   },
+   {
+    "q": "إعادة الهيكلة بلا التزام فعلي:",
+    "opts": [
+     "لا تُنشئ مخصصًا",
+     "تُنشئ مخصصًا",
+     "تُفصح فقط",
+     "تُلغي القوائم"
+    ],
+    "a": 0,
+    "why": "التزام فعلي."
    }
   ]
  },
  "en": {
-  "title": "Contemporary issues in auditing",
-  "sub": "Digitalisation, cyber risk, sustainability and market concentration, and their effect on evidence and reporting",
+  "title": "Performance reporting (3): segments, employee benefits, provisions and related parties",
+  "sub": "Final level, financial accounting - item two, part three: segment reporting, employee benefits, income tax, provisions and contingent liabilities with subsequent events and going concern, related parties, and share-based payments.",
   "tree": [
    {
-    "t": "Pressures",
+    "t": "Segments",
     "kids": [
-     "Digital",
-     "Cyber",
-     "Sustainability",
-     "Concentration",
-     "AI"
+     "Operating",
+     "Disclosure",
+     "Concentration"
     ]
    },
    {
-    "t": "Effects",
+    "t": "Employees",
     "kids": [
-     "Evidence reliability",
-     "Judgement",
-     "Documentation",
-     "Competence"
+     "Contribution",
+     "Defined benefit"
     ]
    },
    {
-    "t": "Reporting",
+    "t": "Provisions",
     "kids": [
-     "Material misstatement",
-     "Unsupported claim",
-     "Going concern doubt"
+     "Probable",
+     "Contingent",
+     "Environmental",
+     "Restructuring"
+    ]
+   },
+   {
+    "t": "Related",
+    "kids": [
+     "Identify",
+     "Disclose"
+    ]
+   },
+   {
+    "t": "Shares",
+    "kids": [
+     "Grant",
+     "Vesting",
+     "Cancellation"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "The audit objective under contemporary issues:",
+    "q": "A contingent liability:",
     "opts": [
-     "Has not changed",
-     "Changed entirely",
-     "Became absolute assurance",
-     "Disappeared"
+     "is disclosed, not recognised",
+     "is recognised",
+     "is always ignored",
+     "is measured actuarially"
     ],
     "a": 0,
-    "why": "Means change; the objective stays."
+    "why": "Disclosure."
    },
    {
-    "q": "The most serious effect of cyber risk on the audit is:",
+    "q": "A provision needs:",
     "opts": [
-     "That the evidence itself may be unreliable",
-     "That it takes longer",
-     "That fees change",
-     "That sampling is abolished"
+     "a probable measurable present obligation",
+     "intention alone",
+     "a possible loss",
+     "management request"
     ],
     "a": 0,
-    "why": "Evidence integrity comes first."
+    "why": "Three conditions."
    },
    {
-    "q": "Testing the response to a ransomware attack starts with:",
+    "q": "An adjusting subsequent event:",
     "opts": [
-     "Establishing the affected period and the missing transactions",
-     "Asking management about security",
-     "Reading a press release",
-     "Rebuilding the system"
+     "adjusts the amounts",
+     "is only disclosed",
+     "is ignored",
+     "is deferred"
     ],
     "a": 0,
-    "why": "Scope first."
+    "why": "Adjusts."
    },
    {
-    "q": "In the example, 480 invoices worth 6,240,000 give an average of:",
+    "q": "Segment identification follows:",
     "opts": [
-     "13,000",
-     "12,000",
-     "14,500",
-     "6,500"
+     "internal reporting",
+     "a mandatory geography",
+     "the auditor view",
+     "revenue size alone"
     ],
     "a": 0,
-    "why": "6,240,000 / 480."
+    "why": "Internal."
    },
    {
-    "q": "The revenue misstatement of 6,240,000 against 96,000,000 equals:",
+    "q": "A defined benefit plan:",
     "opts": [
-     "6.5%",
-     "6%",
-     "5.5%",
-     "15%"
+     "leaves the liability with the entity, measured actuarially",
+     "closes with the contribution",
+     "has no liability",
+     "is ignored"
     ],
     "a": 0,
-    "why": "6.24 / 96."
+    "why": "Defined benefit."
    },
    {
-    "q": "An emissions difference of 3,600 tonnes on a reported 12,000 tonnes means:",
+    "q": "Share-based payments are measured:",
     "opts": [
-     "A 30% undisclosed increase",
-     "12%",
-     "25%",
-     "No material difference"
+     "at grant date fair value",
+     "at nominal value",
+     "at vesting only",
+     "without measurement"
     ],
     "a": 0,
-    "why": "3,600 / 12,000."
+    "why": "Grant date."
    },
    {
-    "q": "A non-binding shareholder support letter:",
+    "q": "Related party disclosure starts with:",
     "opts": [
-     "Does not remove the going concern doubt",
-     "Removes the doubt",
-     "Is a guarantee",
-     "Cancels disclosure"
+     "identifying the relationship",
+     "computing tax",
+     "budgeting",
+     "valuing assets"
     ],
     "a": 0,
-    "why": "Support must be binding and sufficient."
+    "why": "Identification."
    },
    {
-    "q": "Relying on the output of an analytics tool whose logic the auditor does not understand:",
+    "q": "Restructuring without an actual obligation:",
     "opts": [
-     "Breaches professional care",
-     "Is acceptable if the output is right",
-     "Is required to save time",
-     "Has no ethical dimension"
+     "creates no provision",
+     "creates one",
+     "is disclosed only",
+     "voids the statements"
     ],
     "a": 0,
-    "why": "Understanding is a condition of reliance."
-   },
-   {
-    "q": "Automation in the audit leads to:",
-    "opts": [
-     "More documentation",
-     "Less documentation",
-     "No professional judgement",
-     "No materiality"
-    ],
-    "a": 0,
-    "why": "Every automated result needs proof of accuracy."
-   },
-   {
-    "q": "Concentration in the audit market mainly raises:",
-    "opts": [
-     "Independence, continuity and choice",
-     "Fees alone",
-     "Headcount",
-     "Report language"
-    ],
-    "a": 0,
-    "why": "Fewer alternatives weaken choice."
-   },
-   {
-    "q": "An unsupported environmental claim in a published report:",
-    "opts": [
-     "Requires correction and disclosure",
-     "Is accepted as non-financial",
-     "Is ignored",
-     "Is an opinion"
-    ],
-    "a": 0,
-    "why": "Responsibility for the claim stands."
-   },
-   {
-    "q": "Three problems in one company (misstatement, claim, going concern):",
-    "opts": [
-     "Each has a different effect on the report",
-     "One effect",
-     "No effect",
-     "One opinion covers all"
-    ],
-    "a": 0,
-    "why": "Classification drives the opinion type."
+    "why": "Actual obligation."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ١٤: «مشكلات معاصرة». الشرح والأمثلة والأسئلة من تأليفنا. معايير المراجعة الدولية المتعلقة بهذه الموضوعات تُقرأ من نصها الرسمي على موقع مجلس معايير المراجعة والتأكيد الدولي: https://www.iaasb.org/ — ولا ننقل رقم فقرة من الذاكرة.",
- "source_en": "Official ESAA syllabus, final level, auditing, item 14: contemporary issues. Explanations, examples and questions are ours. The international auditing standards relevant to these topics are read from their official texts on the International Auditing and Assurance Standards Board site: https://www.iaasb.org/ - no paragraph number is taken from memory.",
- "slug": "es2-22"
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المحاسبة المالية: البند ٢ — الجزء الثالث (التقارير القطاعية: طبيعتها ومداها والمعلومات الواجب الإفصاح عنها؛ مزايا العاملين وأنظمتها وخسائر التسويات والفائض والأرباح الاكتوارية؛ ضريبة الدخل؛ المخصصات والالتزامات المحتملة والأحداث اللاحقة ومشاكل الاستمرارية؛ الأطراف ذات العلاقة؛ المدفوعات المبنية على أسهم). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والشرح والأمثلة من تأليفنا.",
+ "source_en": "Official ESAA syllabus, final level, financial accounting: item 2, part three (segment reporting; employee benefits with plan settlements and actuarial gains; income tax; provisions, contingent liabilities, subsequent events and going concern; related parties; share-based payments). Official syllabus file: https://esaa.org.eg/trainees/ - explanation is our own."
 }

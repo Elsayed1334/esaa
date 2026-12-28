@@ -1,0 +1,799 @@
+{
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الإجراءات",
+   "Procedures"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ],
+  [
+   "نقاط للحفظ",
+   "Memory points"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المراجعة في بيئة التشغيل الإلكتروني لا تغيّر هدف المراجعة، بل تغيّر وسائلها: البيانات في نظام، والرقابة على النظام جزء من المخاطرة، والأدلة قد تكون ملفات لا أوراقًا. والسؤال نفسه يبقى: هل القوائم صحيحة؟"
+    },
+    {
+     "type": "p",
+     "t": "والخطر الجديد أن الخطأ قد يكون منهجيًا لا فرديًا: إعداد خاطئ في النظام يكرر الخطأ في كل معاملة، فتصبح العينة أقل فائدة ويصبح فحص الإعدادات والرقابة العامة أهم من فحص البنود."
+    },
+    {
+     "type": "table",
+     "title": "ما يتغير",
+     "head": [
+      "الوجه",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "الأدلة",
+       "ملفات وسجلات إلكترونية تحتاج ضبطًا"
+      ],
+      [
+       "العينة",
+       "أقل فائدة مع خطأ منهجي"
+      ],
+      [
+       "الرقابة",
+       "رقابة عامة على النظام ورقابة تطبيقية"
+      ],
+      [
+       "الاختبار",
+       "اختبار الإعدادات والتقارير الآلية"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: في النظام الإلكتروني، الرقابة العامة تسبق اختبار التفاصيل. من يفحص ألف معاملة بنظام إعداده خاطئ يفحص ألف خطأ متكرر لا ألف حالة مستقلة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Auditing in an IT environment does not change the objective but the means: data sits in a system, controls over the system are part of the risk, and evidence may be files rather than paper. The question stays the same: are the statements right?"
+    },
+    {
+     "type": "p",
+     "t": "The new risk is that an error may be systematic rather than individual: a wrong configuration repeats the error in every transaction, which makes sampling less useful and the testing of settings and general controls more important than testing items."
+    },
+    {
+     "type": "table",
+     "title": "What changes",
+     "head": [
+      "Face",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Evidence",
+       "electronic files and logs needing integrity"
+      ],
+      [
+       "Sampling",
+       "less useful where an error is systematic"
+      ],
+      [
+       "Controls",
+       "general controls over the system and application controls"
+      ],
+      [
+       "Testing",
+       "testing settings and automated reports"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: in an IT system, general controls come before detail testing. Someone who tests a thousand transactions on a wrongly configured system tests a thousand repeats of one error, not a thousand independent cases."
+    }
+   ]
+  },
+  {
+   "h_ar": "الإجراءات",
+   "h_en": "The procedures",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "التسلسل",
+     "lines": [
+      [
+       "١. فهم النظام وتدفق المعاملات",
+       "من الإدخال إلى التقرير"
+      ],
+      [
+       "٢. فحص الرقابة العامة",
+       "الوصول والتغيير والنسخ الاحتياطي"
+      ],
+      [
+       "٣. فحص الرقابة التطبيقية",
+       "التحقق من المدخلات والمطابقة"
+      ],
+      [
+       "٤. اختبار الإعدادات",
+       "قواعد الحساب والترحيل"
+      ],
+      [
+       "٥. اختبار التقارير الآلية",
+       "مطابقة التقرير مع البيانات"
+      ],
+      [
+       "٦. إجراءات بديلة عند ضعف الرقابة",
+       "فحص أوسع أو بيانات مستقلة"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "مخاطر البيئة",
+     "head": [
+      "الخطر",
+      "المثال"
+     ],
+     "rows": [
+      [
+       "وصول غير مصرح",
+       "تعديل بيانات بلا سجل"
+      ],
+      [
+       "تغيير غير مراقب",
+       "تعديل إعداد بلا اختبار"
+      ],
+      [
+       "فقدان بيانات",
+       "نسخ احتياطي غير مُختبر"
+      ],
+      [
+       "تداخل واجبات",
+       "من يُدخل هو من يوافق"
+      ],
+      [
+       "اعتماد على تقرير آلي",
+       "تقرير غير مطابق للبيانات"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والتدقيق بمساعدة الحاسب ليس رفاهية: استخراج كل المعاملات وفحصها بالكامل قد يكون أسهل من سحب عينة، ويحوّل السؤال من «هل العينة تمثل؟» إلى «هل القاعدة مطبقة على الكل؟»."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: إذا لم تكن الرقابة العامة موثوقة، فلا يمكن الاعتماد على التقارير الآلية كدليل. والاعتماد على تقرير بلا فحص مصدره أشهر خطأ في هذه البيئة."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The sequence",
+     "lines": [
+      [
+       "1. Understand the system and the transaction flow",
+       "from input to report"
+      ],
+      [
+       "2. Test general controls",
+       "access, change management, backups"
+      ],
+      [
+       "3. Test application controls",
+       "input validation and reconciliation"
+      ],
+      [
+       "4. Test settings",
+       "calculation and posting rules"
+      ],
+      [
+       "5. Test automated reports",
+       "agreeing the report to the data"
+      ],
+      [
+       "6. Alternative procedures where controls are weak",
+       "wider testing or independent data"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The environment's risks",
+     "head": [
+      "Risk",
+      "Example"
+     ],
+     "rows": [
+      [
+       "Unauthorized access",
+       "data changed with no log"
+      ],
+      [
+       "Unmonitored change",
+       "a setting altered with no testing"
+      ],
+      [
+       "Data loss",
+       "an untested backup"
+      ],
+      [
+       "Segregation failure",
+       "the same person enters and approves"
+      ],
+      [
+       "Reliance on an automated report",
+       "a report that does not match the data"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Computer-assisted auditing is not a luxury: extracting and testing every transaction can be easier than drawing a sample, and it moves the question from whether the sample represents to whether the rule was applied to everything."
+    },
+    {
+     "type": "note",
+     "t": "The rule: where general controls are unreliable, automated reports cannot be used as evidence. Relying on a report without testing its source is the commonest error in this environment."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شركة تسجل ٤٠٠٬٠٠٠ معاملة بيع سنويًا. المراجع سحب عينة ٦٠ معاملة فوجد ٥ أخطاء سعر (٨٫٣٪). وبفحص إعداد جدول الأسعار وجد قاعدة قديمة مطبقة على مجموعة منتجات."
+    },
+    {
+     "type": "calc",
+     "title": "من العينة إلى السبب",
+     "lines": [
+      [
+       "أخطاء العينة = ٥ من ٦٠",
+       "٨٫٣٪"
+      ],
+      [
+       "التقدير على المجتمع بلا فحص السبب",
+       "مضلل"
+      ],
+      [
+       "فحص الإعداد كشف قاعدة سعرية قديمة",
+       "خطأ منهجي"
+      ],
+      [
+       "عدد المعاملات المتأثرة بالقاعدة",
+       "٢٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الأثر",
+     "lines": [
+      [
+       "فرق السعر ٢٪ على ٢٨٬٠٠٠ معاملة بقيمة متوسطة ٥٠٠",
+       "٢٨٠٬٠٠٠ تحريف محتمل"
+      ],
+      [
+       "مقارنة بالأهمية النسبية",
+       "بحسب ما يحدده المراجع"
+      ],
+      [
+       "الإجراء الصحيح",
+       "توسيع الفحص على كل المعاملات المتأثرة"
+      ],
+      [
+       "الاعتماد على العينة وحدها",
+       "يقلل التقدير ولا يكشف السبب"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: العينة قالت ٨٫٣٪، والإعداد قال السبب والحجم. الفرق بين ٥ أخطاء و٢٨٬٠٠٠ معاملة هو الفرق بين مراجعة تفحص البنود ومراجعة تفهم النظام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A company records 400,000 sales transactions a year. The auditor drew a sample of 60 and found 5 pricing errors, 8.3%. Testing the price table settings revealed an old rule still applied to a product group."
+    },
+    {
+     "type": "calc",
+     "title": "From the sample to the cause",
+     "lines": [
+      [
+       "Sample errors, 5 of 60",
+       "8.3%"
+      ],
+      [
+       "Extrapolating with no look at the cause",
+       "misleading"
+      ],
+      [
+       "The settings test found an outdated pricing rule",
+       "a systematic error"
+      ],
+      [
+       "Transactions affected by the rule",
+       "28,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The effect",
+     "lines": [
+      [
+       "A 2% price gap on 28,000 transactions averaging 500",
+       "a likely misstatement of 280,000"
+      ],
+      [
+       "Against materiality",
+       "as the auditor sets it"
+      ],
+      [
+       "The right step",
+       "extend testing to every affected transaction"
+      ],
+      [
+       "Relying on the sample alone",
+       "understates it and misses the cause"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the sample said 8.3%, and the settings said the cause and the size. The distance between 5 errors and 28,000 transactions is the distance between auditing items and understanding the system."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الهدف لا يتغير، الوسائل تتغير.",
+      "الخطأ المنهجي يكرر نفسه في كل معاملة.",
+      "الرقابة العامة تسبق اختبار التفاصيل.",
+      "الرقابة العامة: وصول، تغيير، نسخ احتياطي.",
+      "الرقابة التطبيقية: تحقق ومطابقة.",
+      "الاعتماد على تقرير آلي يحتاج فحص مصدره.",
+      "التدقيق بمساعدة الحاسب يفحص الكل لا العينة.",
+      "تداخل الواجبات خطر في كل نظام.",
+      "ضعف الرقابة العامة يعني إجراءات بديلة أوسع.",
+      "العينة بلا فحص السبب تعطي تقديرًا مضللًا."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "المعاملات",
+       "٤٠٠٬٠٠٠"
+      ],
+      [
+       "العينة",
+       "٦٠"
+      ],
+      [
+       "أخطاء العينة",
+       "٥"
+      ],
+      [
+       "المعاملات المتأثرة",
+       "٢٨٬٠٠٠"
+      ],
+      [
+       "التحريف المحتمل",
+       "٢٨٠٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The objective does not change, the means do.",
+      "A systematic error repeats in every transaction.",
+      "General controls come before detail testing.",
+      "General controls: access, change, backup.",
+      "Application controls: validation and reconciliation.",
+      "Reliance on an automated report requires testing its source.",
+      "Computer-assisted auditing tests everything rather than a sample.",
+      "Segregation failure is a risk in every system.",
+      "Weak general controls mean wider alternative procedures.",
+      "A sample with no look at the cause gives a misleading estimate."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Transactions",
+       "400,000"
+      ],
+      [
+       "The sample",
+       "60"
+      ],
+      [
+       "Sample errors",
+       "5"
+      ],
+      [
+       "Affected transactions",
+       "28,000"
+      ],
+      [
+       "Likely misstatement",
+       "280,000"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المراجعة في ظل نظم التشغيل الإلكتروني",
+  "sub": "المستوى النهائي · المراجعة — البند ١٢ من منهج الجمعية: تغيّر الأدلة والعينة والرقابة، والرقابة العامة والتطبيقية، ومخاطر البيئة، بمثال رقمي.",
+  "tree": [
+   {
+    "t": "المتغيرات",
+    "kids": [
+     "الأدلة",
+     "العينة",
+     "الرقابة",
+     "التقارير"
+    ]
+   },
+   {
+    "t": "الإجراءات",
+    "kids": [
+     "فهم التدفق",
+     "رقابة عامة",
+     "رقابة تطبيقية",
+     "إعدادات"
+    ]
+   },
+   {
+    "t": "المخاطر",
+    "kids": [
+     "وصول",
+     "تغيير",
+     "فقدان",
+     "تداخل واجبات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "هدف المراجعة في بيئة إلكترونية:",
+    "opts": [
+     "لا يتغير",
+     "يتغير كليًا",
+     "يُلغى",
+     "يصبح تأكيدًا مطلقًا"
+    ],
+    "a": 0,
+    "why": "الوسائل تتغير."
+   },
+   {
+    "q": "الخطأ المنهجي:",
+    "opts": [
+     "يتكرر في كل معاملة",
+     "يحدث مرة",
+     "لا يُكتشف",
+     "لا يهم"
+    ],
+    "a": 0,
+    "why": "أثر الإعداد."
+   },
+   {
+    "q": "الرقابة العامة تسبق:",
+    "opts": [
+     "اختبار التفاصيل",
+     "التخطيط",
+     "التقرير",
+     "الاستقالة"
+    ],
+    "a": 0,
+    "why": "الأساس."
+   },
+   {
+    "q": "من أمثلة الرقابة العامة:",
+    "opts": [
+     "إدارة التغيير والنسخ الاحتياطي",
+     "مطابقة الفواتير",
+     "تحقق المدخلات",
+     "تسعير البيع"
+    ],
+    "a": 0,
+    "why": "على النظام كله."
+   },
+   {
+    "q": "الاعتماد على تقرير آلي:",
+    "opts": [
+     "يحتاج فحص مصدره",
+     "بلا شرط",
+     "ممنوع",
+     "يساوي الفحص"
+    ],
+    "a": 0,
+    "why": "سلامة التقرير."
+   },
+   {
+    "q": "العينة ٦٠ و٥ أخطاء:",
+    "opts": [
+     "٨٫٣٪ من العينة",
+     "٨٫٣٪ من المجتمع",
+     "صفر",
+     "٥٪"
+    ],
+    "a": 0,
+    "why": "لا تعميم بلا سبب."
+   },
+   {
+    "q": "٢٨٬٠٠٠ معاملة بفرق ٢٪ ومتوسط ٥٠٠:",
+    "opts": [
+     "٢٨٠٬٠٠٠",
+     "٢٨٬٠٠٠",
+     "٥٦٠٬٠٠٠",
+     "١٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الحساب."
+   },
+   {
+    "q": "تداخل الواجبات:",
+    "opts": [
+     "خطر في كل نظام",
+     "لا خطر",
+     "مطلوب",
+     "يُهمل"
+    ],
+    "a": 0,
+    "why": "فصل المهام."
+   },
+   {
+    "q": "التدقيق بمساعدة الحاسب:",
+    "opts": [
+     "يفحص الكل بدل العينة",
+     "ممنوع",
+     "يساوي العينة",
+     "أبطأ دائمًا"
+    ],
+    "a": 0,
+    "why": "ميزته."
+   },
+   {
+    "q": "ضعف الرقابة العامة:",
+    "opts": [
+     "إجراءات بديلة أوسع",
+     "لا أثر",
+     "اعتماد أكبر",
+     "تقرير فوري"
+    ],
+    "a": 0,
+    "why": "لا اعتماد."
+   },
+   {
+    "q": "العينة بلا فحص السبب:",
+    "opts": [
+     "تقدير مضلل",
+     "دقيق",
+     "مطلوب",
+     "كافٍ"
+    ],
+    "a": 0,
+    "why": "السبب يحدد الحجم."
+   },
+   {
+    "q": "الأدلة في هذه البيئة:",
+    "opts": [
+     "ملفات تحتاج ضبطًا",
+     "أوراق فقط",
+     "شفهية",
+     "غير موجودة"
+    ],
+    "a": 0,
+    "why": "طبيعة البيانات."
+   }
+  ]
+ },
+ "en": {
+  "title": "Auditing in an IT environment",
+  "sub": "Final level · Auditing — syllabus item 12: how evidence, sampling and controls change, general and application controls, and the environment's risks, with a worked example.",
+  "tree": [
+   {
+    "t": "What changes",
+    "kids": [
+     "Evidence",
+     "Sampling",
+     "Controls",
+     "Reports"
+    ]
+   },
+   {
+    "t": "Procedures",
+    "kids": [
+     "Understand the flow",
+     "General controls",
+     "Application controls",
+     "Settings"
+    ]
+   },
+   {
+    "t": "Risks",
+    "kids": [
+     "Access",
+     "Change",
+     "Loss",
+     "Segregation"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The audit objective in an IT environment:",
+    "opts": [
+     "Does not change",
+     "Changes entirely",
+     "Disappears",
+     "Becomes absolute"
+    ],
+    "a": 0,
+    "why": "The means change."
+   },
+   {
+    "q": "A systematic error:",
+    "opts": [
+     "Repeats in every transaction",
+     "Happens once",
+     "Is never found",
+     "Does not matter"
+    ],
+    "a": 0,
+    "why": "The effect of a setting."
+   },
+   {
+    "q": "General controls come before:",
+    "opts": [
+     "Detail testing",
+     "Planning",
+     "Reporting",
+     "Resignation"
+    ],
+    "a": 0,
+    "why": "The foundation."
+   },
+   {
+    "q": "General controls include:",
+    "opts": [
+     "Change management and backups",
+     "Invoice matching",
+     "Input validation",
+     "Sales pricing"
+    ],
+    "a": 0,
+    "why": "Over the whole system."
+   },
+   {
+    "q": "Reliance on an automated report:",
+    "opts": [
+     "Needs its source tested",
+     "Needs no condition",
+     "Is banned",
+     "Equals testing"
+    ],
+    "a": 0,
+    "why": "Report integrity."
+   },
+   {
+    "q": "A sample of 60 with 5 errors is:",
+    "opts": [
+     "8.3% of the sample",
+     "8.3% of the population",
+     "Zero",
+     "5%"
+    ],
+    "a": 0,
+    "why": "No extrapolation without cause."
+   },
+   {
+    "q": "28,000 transactions at a 2% gap averaging 500:",
+    "opts": [
+     "280,000",
+     "28,000",
+     "560,000",
+     "140,000"
+    ],
+    "a": 0,
+    "why": "The arithmetic."
+   },
+   {
+    "q": "Segregation failure is:",
+    "opts": [
+     "A risk in every system",
+     "No risk",
+     "Required",
+     "Ignored"
+    ],
+    "a": 0,
+    "why": "Separation of duties."
+   },
+   {
+    "q": "Computer-assisted auditing:",
+    "opts": [
+     "Tests everything rather than a sample",
+     "Is banned",
+     "Equals sampling",
+     "Is always slower"
+    ],
+    "a": 0,
+    "why": "Its advantage."
+   },
+   {
+    "q": "Weak general controls mean:",
+    "opts": [
+     "Wider alternative procedures",
+     "No effect",
+     "More reliance",
+     "An immediate report"
+    ],
+    "a": 0,
+    "why": "No reliance."
+   },
+   {
+    "q": "A sample with no look at the cause:",
+    "opts": [
+     "Gives a misleading estimate",
+     "Is precise",
+     "Is required",
+     "Suffices"
+    ],
+    "a": 0,
+    "why": "The cause sets the size."
+   },
+   {
+    "q": "Evidence in this environment is:",
+    "opts": [
+     "Files needing integrity",
+     "Paper only",
+     "Verbal",
+     "Absent"
+    ],
+    "a": 0,
+    "why": "The nature of the data."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ١٢: «المراجعة في ظل نظم التشغيل الإلكتروني». الشرح والأمثلة والأسئلة من تأليفنا، ومعايير المراجعة المتعلقة بالبيئة الإلكترونية تُقرأ من نصها الرسمي.",
+ "source_en": "Official ESAA syllabus, final level, auditing, item 12: auditing in an IT environment. Explanations, examples and questions are ours; the related auditing standards are read from their official texts.",
+ "slug": "es2-41"
+}
