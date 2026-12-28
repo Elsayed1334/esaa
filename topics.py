@@ -151,7 +151,10 @@ PARTS = [
      ('es2-73','عرض الضريبة المؤجلة في الإقرار والقوائم','Presenting deferred tax'),
      ('es2-74','مشكلات قياس القيمة في القيمة المضافة','Problems in measuring value for VAT'),
      ('es2-75','الخدمات المصدرة والمستوردة','Exported and imported services'),
-     ('es2-76','التسجيل والخدمات بالعملة الأجنبية','Registration and foreign-currency services')
+     ('es2-76','التسجيل والخدمات بالعملة الأجنبية','Registration and foreign-currency services'),
+     ('es2-77','الخصم على توريد السلع والتقييم','Input credit on supplies and apportionment'),
+     ('es2-78','رد الضريبة والرصيد الدائن','VAT refunds and credit balances'),
+     ('es2-79','الدمغة ورسم التنمية في أنشطة بعينها','Stamp tax and the development fee in specific activities')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),

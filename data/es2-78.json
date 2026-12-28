@@ -1,0 +1,547 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لما يزيد ما سددته على مدخلاتك عن ضريبة مخرجاتك، يصبح لك رصيد دائن. السؤال: هل يُرد نقدًا أم يُرحّل؟ والرد مشروط بمستندات وشروط تُقرأ من القانون."
+    },
+    {
+     "type": "table",
+     "title": "حالتان",
+     "head": [
+      "الحالة",
+      "المعالجة"
+     ],
+     "rows": [
+      [
+       "رصيد دائن مستمر",
+       "رد أو ترحيل بحسب الشروط"
+      ],
+      [
+       "رصيد لمرة واحدة",
+       "ترحيل للفترة التالية"
+      ],
+      [
+       "ضريبة على آلات ومعدات",
+       "شروط تعليق"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الرصيد الدائن ليس حقًا تلقائيًا في الاسترداد النقدي. الشروط والمستندات هي التي تحوله من رصيد إلى مبلغ في البنك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "When the tax you paid on inputs exceeds the tax on outputs, you have a credit balance. The question is whether it is refunded in cash or carried forward, and a refund is conditional on documents and conditions read from the law."
+    },
+    {
+     "type": "table",
+     "title": "Two cases",
+     "head": [
+      "Case",
+      "Treatment"
+     ],
+     "rows": [
+      [
+       "A continuing credit balance",
+       "Refund or carry per the conditions"
+      ],
+      [
+       "A one-off balance",
+       "Carried to the next period"
+      ],
+      [
+       "Tax on machinery",
+       "Conditions for suspension"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: a credit balance is not an automatic right to cash. The conditions and documents are what turn a balance into money in the bank."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الرد يحتاج طلبًا ومستندات (فواتير المدخلات، إقرارات الفترات، كشوف بنكية)، ويُفحص قبل الصرف. والترحيل أبسط إجراءً وأقل مخاطرة، ولهذا يُختار حين لا تتحقق شروط الرد."
+    },
+    {
+     "type": "table",
+     "title": "ما يُفحص",
+     "head": [
+      "العنصر",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "صحة الفواتير",
+       "شرط الرد"
+      ],
+      [
+       "استمرارية الرصيد",
+       "أحد الشروط"
+      ],
+      [
+       "المستندات البنكية",
+       "إثبات السداد"
+      ],
+      [
+       "الآلات والمعدات",
+       "شروط خاصة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي حالة الآلات والمعدات، قد يُعلَّق سداد الضريبة بشروط (استخدام في الإنتاج، مدة، مستندات)، والخطأ الشائع افتراض التعليق لكل شراء رأسمالي."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل يُرد الرصيد تلقائيًا كل شهر؟ لا؛ الرد يحتاج طلبًا وشروطًا، وإلا رُحّل."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A refund needs an application and documents (input invoices, period returns, bank statements) and is examined before payment. Carrying forward is simpler and lower risk, which is why it is chosen where the refund conditions are not met."
+    },
+    {
+     "type": "table",
+     "title": "What is checked",
+     "head": [
+      "Element",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "The validity of invoices",
+       "A condition of the refund"
+      ],
+      [
+       "The continuity of the balance",
+       "One of the conditions"
+      ],
+      [
+       "Bank documents",
+       "Proof of payment"
+      ],
+      [
+       "Machinery",
+       "Special conditions"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "For machinery, payment of the tax may be suspended on conditions (use in production, a period, documents), and the common error is assuming suspension for every capital purchase."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is the balance refunded automatically each month? No; a refund needs an application and conditions, otherwise it is carried forward."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: مخرجات ٥٠٬٠٠٠ ومدخلات ٨٠٬٠٠٠ في شهر، والمدخلات تخص نشاطًا خاضعًا بالكامل."
+    },
+    {
+     "type": "calc",
+     "title": "الرصيد الدائن",
+     "lines": [
+      [
+       "ضريبة المخرجات",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "ضريبة المدخلات",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "الرصيد الدائن",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "لو رُحّل",
+       "يُخصم في الشهر التالي"
+      ],
+      [
+       "لو رُد",
+       "بعد استيفاء الشروط"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ولو كان الشهر التالي مخرجات ١٠٠٬٠٠٠ ومدخلات ٤٠٬٠٠٠، فالرصيد المرحّل ٣٠٬٠٠٠ يُخصم فيصبح المستحق ٣٠٬٠٠٠ لا ٦٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "الترحيل",
+     "lines": [
+      [
+       "مخرجات الشهر التالي",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "مدخلات الشهر",
+       "(٤٠٬٠٠٠)"
+      ],
+      [
+       "الرصيد المرحّل",
+       "(٣٠٬٠٠٠)"
+      ],
+      [
+       "المستحق",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "لو أُهمل الترحيل",
+       "٦٠٬٠٠٠ — دفع مضاعف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٣٠٬٠٠٠ رصيد دائن في الشهر الأول، ويُخصم في الشهر التالي فيصير المستحق ٣٠٬٠٠٠. وإهمال الترحيل يجعل المنشأة تدفع ٦٠٬٠٠٠ أي ضعف المستحق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: output tax of 50,000 and input tax of 80,000 in one month, with the inputs used wholly in a taxable activity."
+    },
+    {
+     "type": "calc",
+     "title": "The credit balance",
+     "lines": [
+      [
+       "Output tax",
+       "50,000"
+      ],
+      [
+       "Input tax",
+       "80,000"
+      ],
+      [
+       "The credit balance",
+       "30,000"
+      ],
+      [
+       "If carried",
+       "Deducted in the next month"
+      ],
+      [
+       "If refunded",
+       "After the conditions are met"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If the next month has output tax of 100,000 and input tax of 40,000, the 30,000 carried reduces the amount due to 30,000 rather than 60,000."
+    },
+    {
+     "type": "calc",
+     "title": "Carrying forward",
+     "lines": [
+      [
+       "Next month's output tax",
+       "100,000"
+      ],
+      [
+       "The month's input tax",
+       "(40,000)"
+      ],
+      [
+       "The balance carried",
+       "(30,000)"
+      ],
+      [
+       "Amount due",
+       "30,000"
+      ],
+      [
+       "If the carry is ignored",
+       "60,000 - double paid"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 30,000 is a credit balance in the first month, deducted the next, leaving 30,000 due. Ignoring the carry makes the business pay 60,000, twice what is due."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "رد الضريبة والرصيد الدائن",
+  "sub": "الرد والترحيل، والمستندات، وتعليق الآلات",
+  "tree": [
+   {
+    "t": "الرصيد",
+    "kids": [
+     "دائن",
+     "ترحيل",
+     "رد"
+    ]
+   },
+   {
+    "t": "الشروط",
+    "kids": [
+     "مستند",
+     "استمرارية"
+    ]
+   },
+   {
+    "t": "الآلات",
+    "kids": [
+     "تعليق",
+     "شروط"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "٨٠٬٠٠٠ − ٥٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "١٣٠٬٠٠٠",
+     "٢٠٬٠٠٠",
+     "٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "رصيد دائن."
+   },
+   {
+    "q": "١٠٠٬٠٠٠ − ٤٠٬٠٠٠ − ٣٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "١٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "المستحق."
+   },
+   {
+    "q": "إهمال الترحيل يعني دفع:",
+    "opts": [
+     "٦٠٬٠٠٠",
+     "٣٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "ضعف المستحق."
+   },
+   {
+    "q": "الرد يحتاج:",
+    "opts": [
+     "طلبًا ومستندات",
+     "لا شيء",
+     "إقرارًا فقط",
+     "موافقة المورد"
+    ],
+    "a": 0,
+    "why": "شروط الرد."
+   },
+   {
+    "q": "الترحيل:",
+    "opts": [
+     "أبسط وأقل مخاطرة",
+     "ممنوع",
+     "أعقد",
+     "لا قيمة له"
+    ],
+    "a": 0,
+    "why": "حين لا تتحقق الشروط."
+   },
+   {
+    "q": "تعليق الآلات:",
+    "opts": [
+     "بشروط لا تلقائيًا",
+     "لكل شراء",
+     "ممنوع",
+     "بلا مستندات"
+    ],
+    "a": 0,
+    "why": "شروط خاصة."
+   },
+   {
+    "q": "الرصيد الدائن حق نقدي تلقائي:",
+    "opts": [
+     "لا",
+     "نعم",
+     "أحيانًا",
+     "دائمًا"
+    ],
+    "a": 0,
+    "why": "يحتاج شروطًا."
+   },
+   {
+    "q": "استمرارية الرصيد:",
+    "opts": [
+     "شرط للرد",
+     "غير مهمة",
+     "تكفي وحدها",
+     "تمنع الرد"
+    ],
+    "a": 0,
+    "why": "من الشروط."
+   }
+  ]
+ },
+ "en": {
+  "title": "VAT refunds and credit balances",
+  "sub": "Refund and carry-forward, the documents, and suspension for machinery",
+  "tree": [
+   {
+    "t": "The balance",
+    "kids": [
+     "Credit",
+     "Carry",
+     "Refund"
+    ]
+   },
+   {
+    "t": "Conditions",
+    "kids": [
+     "Documents",
+     "Continuity"
+    ]
+   },
+   {
+    "t": "Machinery",
+    "kids": [
+     "Suspension",
+     "Conditions"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "80,000 - 50,000 equals:",
+    "opts": [
+     "30,000",
+     "130,000",
+     "20,000",
+     "50,000"
+    ],
+    "a": 0,
+    "why": "A credit balance."
+   },
+   {
+    "q": "100,000 - 40,000 - 30,000 equals:",
+    "opts": [
+     "30,000",
+     "60,000",
+     "90,000",
+     "10,000"
+    ],
+    "a": 0,
+    "why": "Amount due."
+   },
+   {
+    "q": "Ignoring the carry means paying:",
+    "opts": [
+     "60,000",
+     "30,000",
+     "90,000",
+     "Nil"
+    ],
+    "a": 0,
+    "why": "Twice what is due."
+   },
+   {
+    "q": "A refund needs:",
+    "opts": [
+     "An application and documents",
+     "Nothing",
+     "A return only",
+     "The supplier's approval"
+    ],
+    "a": 0,
+    "why": "The refund conditions."
+   },
+   {
+    "q": "Carrying forward is:",
+    "opts": [
+     "Simpler and lower risk",
+     "Prohibited",
+     "More complex",
+     "Worthless"
+    ],
+    "a": 0,
+    "why": "Where the conditions fail."
+   },
+   {
+    "q": "Suspension for machinery is:",
+    "opts": [
+     "Conditional, not automatic",
+     "For every purchase",
+     "Prohibited",
+     "Without documents"
+    ],
+    "a": 0,
+    "why": "Special conditions."
+   },
+   {
+    "q": "A credit balance is an automatic cash right:",
+    "opts": [
+     "No",
+     "Yes",
+     "Sometimes",
+     "Always"
+    ],
+    "a": 0,
+    "why": "It needs conditions."
+   },
+   {
+    "q": "The continuity of the balance is:",
+    "opts": [
+     "A condition of the refund",
+     "Irrelevant",
+     "Sufficient alone",
+     "A bar to refund"
+    ],
+    "a": 0,
+    "why": "One of the conditions."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الرابع (القيمة المضافة)، البند ٨: «رد الضريبة والرصيد الدائن وشروط تعليق الضريبة على الآلات والمعدات». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part four (VAT), item 8: refunds, credit balances and suspension of tax on machinery. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-78"
+}

@@ -1,0 +1,545 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "ضريبة الدمغة ورسم التنمية ضرائب على التصرفات والمستندات لا على الربح. تُفرض على أنواع محددة (تذاكر سفر، تأمين، أنشطة بنكية، محررات حكومية) بنسب أو فئات تُقرأ من القانون."
+    },
+    {
+     "type": "table",
+     "title": "ثلاث خصائص",
+     "head": [
+      "الخاصية",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "وعاء التصرف",
+       "لا الربح"
+      ],
+      [
+       "نسب أو فئات",
+       "تُقرأ من القانون"
+      ],
+      [
+       "تحصيل عند التصرف",
+       "توقيت مختلف"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الدمغة ليست ضريبة دخل، فلا تُخصم من الوعاء كأنها ضريبة على الربح، ولا تُحسب على أساس سنوي كأنها التزام دوري واحد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Stamp tax and the development fee are taxes on transactions and documents, not on profit. They apply to defined activities (travel tickets, insurance, banking, government instruments) at rates or fixed amounts read from the law."
+    },
+    {
+     "type": "table",
+     "title": "Three features",
+     "head": [
+      "Feature",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "The base is the transaction",
+       "Not profit"
+      ],
+      [
+       "Rates or fixed amounts",
+       "Read from the law"
+      ],
+      [
+       "Collected at the transaction",
+       "A different timing"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: stamp tax is not an income tax, so it is not deducted from the base as if it were a tax on profit, nor computed annually as a single periodic liability."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التطبيق يبدأ من تصنيف النشاط: هل هو من الأنشطة الخاضعة للدمغة؟ ثم تحديد الفئة أو النسبة، ثم التحصيل والتوريد. والأنشطة المذكورة (السفر، التأمين وإعادة التأمين، البنوك، المحررات الحكومية) لها معالجات مختلفة."
+    },
+    {
+     "type": "table",
+     "title": "أسئلة التطبيق",
+     "head": [
+      "السؤال",
+      "المصدر"
+     ],
+     "rows": [
+      [
+       "هل النشاط خاضع؟",
+       "نص القانون"
+      ],
+      [
+       "الفئة أو النسبة",
+       "نص القانون"
+      ],
+      [
+       "من يحصل؟",
+       "طريقة التحصيل"
+      ],
+      [
+       "التوريد",
+       "المواعيد المقررة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وفي التأمين، تُفرض الدمغة على الوثيقة أو القسط بحسب النص، وفي الأنشطة البنكية على المعاملات المحددة. والخطأ الشائع تطبيق فئة نشاط على نشاط آخر."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُفرض الدمغة على كل عقد؟ لا؛ على ما يحدده القانون، والتوسع بالقياس مرفوض."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Application starts by classifying the activity: is it among those subject to stamp tax? Then the fixed amount or rate, then collection and remittance. The activities named (travel, insurance and reinsurance, banking, government instruments) have different treatments."
+    },
+    {
+     "type": "table",
+     "title": "Application questions",
+     "head": [
+      "Question",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Is the activity subject?",
+       "The legal text"
+      ],
+      [
+       "The amount or rate",
+       "The legal text"
+      ],
+      [
+       "Who collects?",
+       "The collection method"
+      ],
+      [
+       "Remittance",
+       "The set deadlines"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In insurance, stamp tax falls on the policy or the premium per the text; in banking, on defined transactions. The common error is applying one activity's rate to another."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is stamp tax charged on every contract? No; on what the law defines, and widening it by analogy is not accepted."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: وثيقة تأمين بقسط ١٠٠٬٠٠٠ ودمغة ١٪، وتذكرة سفر بـ ٢٠٬٠٠٠ بفئة ١٠٠ لكل تذكرة."
+    },
+    {
+     "type": "calc",
+     "title": "حساب الدمغة",
+     "lines": [
+      [
+       "قسط التأمين",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "الدمغة ١٪",
+       "١٬٠٠٠"
+      ],
+      [
+       "الإجمالي المحصل",
+       "١٠١٬٠٠٠"
+      ],
+      [
+       "تذكرة سفر",
+       "٢٠٬٠٠٠ + ١٠٠ = ٢٠٬١٠٠"
+      ],
+      [
+       "عدد ١٠ تذاكر",
+       "١٠٠٬٠٠٠ + ١٬٠٠٠ = ١٠١٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "لاحظ الفرق: الدمغة على التأمين نسبة على القسط، وعلى التذاكر فئة ثابتة لكل تذكرة. الخلط بينهما ينتج رقمًا مختلفًا تمامًا مع نفس الإجمالي."
+    },
+    {
+     "type": "calc",
+     "title": "أثر الخلط",
+     "lines": [
+      [
+       "١٠ تذاكر بفئة ١٠٠",
+       "١٬٠٠٠ دمغة"
+      ],
+      [
+       "لو طُبقت نسبة ١٪ على ١٠٠٬٠٠٠",
+       "١٬٠٠٠ — نفس الرقم"
+      ],
+      [
+       "لكن على ٢٠٠٬٠٠٠ إيراد",
+       "النسبة تعطي ٢٬٠٠٠ والفئة ١٬٠٠٠"
+      ],
+      [
+       "الصحيح",
+       "بحسب النص لكل نشاط"
+      ],
+      [
+       "القاعدة",
+       "لا قياس بين الأنشطة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: الفئة الثابتة والنسبة يتصادفان هنا فقط، ويفترقان عند تغير القيمة. والنسب والفئات الحقيقية تُقرأ من القانون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: an insurance policy with a premium of 100,000 and 1% stamp tax, and a travel ticket of 20,000 with a fixed 100 per ticket."
+    },
+    {
+     "type": "calc",
+     "title": "Computing the stamp tax",
+     "lines": [
+      [
+       "The insurance premium",
+       "100,000"
+      ],
+      [
+       "Stamp tax at 1%",
+       "1,000"
+      ],
+      [
+       "Total collected",
+       "101,000"
+      ],
+      [
+       "A travel ticket",
+       "20,000 + 100 = 20,100"
+      ],
+      [
+       "Ten tickets",
+       "100,000 + 1,000 = 101,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Note the difference: insurance bears a percentage of the premium, tickets a fixed amount each. Mixing them gives a different figure on the same total."
+    },
+    {
+     "type": "calc",
+     "title": "The effect of mixing",
+     "lines": [
+      [
+       "Ten tickets at 100",
+       "1,000 of stamp tax"
+      ],
+      [
+       "A 1% rate on 100,000",
+       "1,000 - the same figure"
+      ],
+      [
+       "But on revenue of 200,000",
+       "1% gives 2,000, the fixed amount 1,000"
+      ],
+      [
+       "The correct approach",
+       "Per the text for each activity"
+      ],
+      [
+       "The rule",
+       "No analogy between activities"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the fixed amount and the rate coincide here only, and part once the value changes. The real rates and amounts are read from the law."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الدمغة ورسم التنمية في أنشطة بعينها",
+  "sub": "السفر والتأمين والبنوك والمحررات",
+  "tree": [
+   {
+    "t": "التصنيف",
+    "kids": [
+     "نشاط",
+     "مستند"
+    ]
+   },
+   {
+    "t": "الحساب",
+    "kids": [
+     "نسبة",
+     "فئة"
+    ]
+   },
+   {
+    "t": "التحصيل",
+    "kids": [
+     "من يحصل",
+     "توريد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الدمغة تُفرض على:",
+    "opts": [
+     "التصرفات والمستندات",
+     "الربح",
+     "الدخل الشخصي",
+     "رأس المال"
+    ],
+    "a": 0,
+    "why": "ليست ضريبة دخل."
+   },
+   {
+    "q": "١٠٠٬٠٠٠ × ١٪ يساوي:",
+    "opts": [
+     "١٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "١٠٬٠٠٠",
+     "١٠٠"
+    ],
+    "a": 0,
+    "why": "الدمغة."
+   },
+   {
+    "q": "٢٠٬٠٠٠ + ١٠٠ يساوي:",
+    "opts": [
+     "٢٠٬١٠٠",
+     "٢٠٬٠٠٠",
+     "٢٠٬١٠٠٠",
+     "٢١٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "تذكرة بفئة."
+   },
+   {
+    "q": "١٠ تذاكر بفئة ١٠٠ تعني دمغة:",
+    "opts": [
+     "١٬٠٠٠",
+     "١٠٠",
+     "١٠٬٠٠٠",
+     "٢٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٠ × ١٠٠."
+   },
+   {
+    "q": "على ٢٠٠٬٠٠٠ إيراد بنسبة ١٪:",
+    "opts": [
+     "٢٬٠٠٠",
+     "١٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٢٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "نسبة لا فئة."
+   },
+   {
+    "q": "تطبيق فئة نشاط على نشاط آخر:",
+    "opts": [
+     "خطأ",
+     "صحيح",
+     "مقبول",
+     "مطلوب"
+    ],
+    "a": 0,
+    "why": "لا قياس."
+   },
+   {
+    "q": "الدمغة تُخصم من الوعاء كضريبة دخل:",
+    "opts": [
+     "لا",
+     "نعم",
+     "أحيانًا",
+     "بضعفها"
+    ],
+    "a": 0,
+    "why": "طبيعة مختلفة."
+   },
+   {
+    "q": "التحصيل:",
+    "opts": [
+     "بحسب طريقة النشاط",
+     "دائمًا من المصلحة",
+     "سنويًا",
+     "بلا توريد"
+    ],
+    "a": 0,
+    "why": "طرق مختلفة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Stamp tax and the development fee in specific activities",
+  "sub": "Travel, insurance, banking and government instruments",
+  "tree": [
+   {
+    "t": "Classification",
+    "kids": [
+     "Activity",
+     "Document"
+    ]
+   },
+   {
+    "t": "Computation",
+    "kids": [
+     "Rate",
+     "Fixed"
+    ]
+   },
+   {
+    "t": "Collection",
+    "kids": [
+     "Who collects",
+     "Remit"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Stamp tax is charged on:",
+    "opts": [
+     "Transactions and documents",
+     "Profit",
+     "Personal income",
+     "Capital"
+    ],
+    "a": 0,
+    "why": "Not an income tax."
+   },
+   {
+    "q": "100,000 x 1% equals:",
+    "opts": [
+     "1,000",
+     "100,000",
+     "10,000",
+     "100"
+    ],
+    "a": 0,
+    "why": "The stamp tax."
+   },
+   {
+    "q": "20,000 + 100 equals:",
+    "opts": [
+     "20,100",
+     "20,000",
+     "21,000",
+     "2,010"
+    ],
+    "a": 0,
+    "why": "A ticket at a fixed amount."
+   },
+   {
+    "q": "Ten tickets at 100 means stamp tax of:",
+    "opts": [
+     "1,000",
+     "100",
+     "10,000",
+     "2,000"
+    ],
+    "a": 0,
+    "why": "10 x 100."
+   },
+   {
+    "q": "On revenue of 200,000 at 1%:",
+    "opts": [
+     "2,000",
+     "1,000",
+     "200,000",
+     "20,000"
+    ],
+    "a": 0,
+    "why": "A rate, not a fixed amount."
+   },
+   {
+    "q": "Applying one activity's rate to another is:",
+    "opts": [
+     "An error",
+     "Correct",
+     "Acceptable",
+     "Required"
+    ],
+    "a": 0,
+    "why": "No analogy."
+   },
+   {
+    "q": "Stamp tax is deducted from the base as income tax:",
+    "opts": [
+     "No",
+     "Yes",
+     "Sometimes",
+     "At double"
+    ],
+    "a": 0,
+    "why": "A different nature."
+   },
+   {
+    "q": "Collection:",
+    "opts": [
+     "Per the activity's method",
+     "Always by the authority",
+     "Annually",
+     "Without remittance"
+    ],
+    "a": 0,
+    "why": "Different methods."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الخامس (الدمغة ورسم التنمية)، البند ١: «التحاسب الضريبي لضريبة الدمغة ورسم التنمية في أنشطة بعينها». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part five (stamp tax and the development fee), item 1: the tax treatment of stamp tax and the development fee in specific activities. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-79"
+}

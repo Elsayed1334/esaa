@@ -1,0 +1,517 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخصم هو ما يجعل الضريبة على «القيمة المضافة» لا على كل المبيعات: تخصم ما سددته على مدخلاتك من ضريبة مخرجاتك. والخصم مشروط بالاستخدام وبالمستند."
+    },
+    {
+     "type": "table",
+     "title": "شرطان",
+     "head": [
+      "الشرط",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "الاستخدام في النشاط",
+       "خصم كامل"
+      ],
+      [
+       "استخدام مختلط",
+       "خصم جزئي"
+      ],
+      [
+       "بلا فاتورة",
+       "لا خصم"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الفاتورة شرط خصم لا إثبات لاحق. من اشترى بلا فاتورة صحيحة خسر الخصم ولو كان الشراء حقيقيًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The credit is what makes the tax a tax on value added rather than on all sales: you deduct tax paid on inputs from tax on outputs. The credit is conditional on use and on documents."
+    },
+    {
+     "type": "table",
+     "title": "Two conditions",
+     "head": [
+      "Condition",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Use in the activity",
+       "A full credit"
+      ],
+      [
+       "Mixed use",
+       "A partial credit"
+      ],
+      [
+       "No invoice",
+       "No credit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: the invoice is a condition of the credit, not later evidence. Buying without a valid invoice loses the credit even where the purchase was real."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الخصم الجزئي يُحسب بأساس معقول (نسبة المبيعات الخاضعة إلى الإجمالي مثلًا). والأساس يُوثّق ويُطبق بثبات، ويُفصح عنه عند تغييره."
+    },
+    {
+     "type": "table",
+     "title": "حالات الخصم",
+     "head": [
+      "الحالة",
+      "الخصم"
+     ],
+     "rows": [
+      [
+       "مدخلات لنشاط خاضع",
+       "كامل"
+      ],
+      [
+       "مدخلات لنشاط معفى",
+       "لا خصم"
+      ],
+      [
+       "مختلط",
+       "بالنسبة"
+      ],
+      [
+       "مصروف عام",
+       "بحسب النشاط"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وهناك بنود لا يُسمح بخصمها أصلًا (مثل بعض المصروفات الشخصية أو غير المرتبطة بالنشاط)، وتُقرأ من النص. والخطأ الشائع خصم كل مدخلات الفواتير بلا فحص الاستخدام."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تُخصم ضريبة شراء سيارة أو أثاث للمكتب؟ بحسب الاستخدام والنص؛ لا يُفترض الخصم المطلق."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A partial credit is computed on a reasonable basis (the share of taxable sales in the total, for example). The basis is documented, applied consistently and disclosed when it changes."
+    },
+    {
+     "type": "table",
+     "title": "Credit cases",
+     "head": [
+      "Case",
+      "The credit"
+     ],
+     "rows": [
+      [
+       "Inputs for a taxable activity",
+       "Full"
+      ],
+      [
+       "Inputs for an exempt activity",
+       "None"
+      ],
+      [
+       "Mixed",
+       "By proportion"
+      ],
+      [
+       "A general expense",
+       "Per the activity"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Some items are not creditable at all (certain personal or unrelated expenses), and that is read from the text. The common error is crediting every invoice without testing the use."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is tax on buying a car or office furniture creditable? Per the use and the text; an absolute credit is not assumed."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: مبيعات خاضعة ٨٠٠٬٠٠٠ ومعفاة ٢٠٠٬٠٠٠، ومدخلات عليها ضريبة ٨٤٬٠٠٠. السعر ١٤٪ للتوضيح."
+    },
+    {
+     "type": "calc",
+     "title": "نسبة الخصم",
+     "lines": [
+      [
+       "إجمالي المبيعات",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الخاضع",
+       "٨٠٠٬٠٠٠ (٨٠٪)"
+      ],
+      [
+       "المعفى",
+       "٢٠٠٬٠٠٠ (٢٠٪)"
+      ],
+      [
+       "ضريبة المدخلات",
+       "٨٤٬٠٠٠"
+      ],
+      [
+       "القابل للخصم ٨٠٪",
+       "٦٧٬٢٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الصافي",
+     "lines": [
+      [
+       "ضريبة المخرجات على ٨٠٠٬٠٠٠ × ١٤٪",
+       "١١٢٬٠٠٠"
+      ],
+      [
+       "− المدخلات القابلة للخصم",
+       "(٦٧٬٢٠٠)"
+      ],
+      [
+       "الصافي المستحق",
+       "٤٤٬٨٠٠"
+      ],
+      [
+       "غير القابل للخصم",
+       "١٦٬٨٠٠ (تكلفة)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: ٤٤٬٨٠٠ مستحقة، والـ١٦٬٨٠٠ تكلفة لأنها تخص النشاط المعفى. ولو خُصمت المدخلات كاملة (٨٤٬٠٠٠) لصار المستحق ٢٨٬٠٠٠ — نقص ١٦٬٨٠٠ بلا سند."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: taxable sales of 800,000 and exempt sales of 200,000, with input tax of 84,000. The 14% rate is illustrative."
+    },
+    {
+     "type": "calc",
+     "title": "The credit proportion",
+     "lines": [
+      [
+       "Total sales",
+       "1,000,000"
+      ],
+      [
+       "Taxable",
+       "800,000 (80%)"
+      ],
+      [
+       "Exempt",
+       "200,000 (20%)"
+      ],
+      [
+       "Input tax",
+       "84,000"
+      ],
+      [
+       "Creditable at 80%",
+       "67,200"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The net",
+     "lines": [
+      [
+       "Output tax on 800,000 at 14%",
+       "112,000"
+      ],
+      [
+       "- Creditable input tax",
+       "(67,200)"
+      ],
+      [
+       "Net due",
+       "44,800"
+      ],
+      [
+       "Not creditable",
+       "16,800 (a cost)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: 44,800 is due and the 16,800 is a cost because it relates to the exempt activity. Crediting all 84,000 would leave 28,000 due - 16,800 short with no basis."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الخصم على توريد السلع والتقييم",
+  "sub": "شرط الاستخدام، والخصم الجزئي، والفاتورة",
+  "tree": [
+   {
+    "t": "الشرط",
+    "kids": [
+     "استخدام",
+     "فاتورة"
+    ]
+   },
+   {
+    "t": "الحساب",
+    "kids": [
+     "كامل",
+     "جزئي",
+     "صفر"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الخصم مشروط بـ:",
+    "opts": [
+     "الاستخدام والفاتورة",
+     "الربح",
+     "الحجم",
+     "الموقع"
+    ],
+    "a": 0,
+    "why": "شرطان."
+   },
+   {
+    "q": "٨٠٠٬٠٠٠ ÷ ١٬٠٠٠٬٠٠٠ يساوي:",
+    "opts": [
+     "٨٠٪",
+     "٢٠٪",
+     "٥٠٪",
+     "٩٠٪"
+    ],
+    "a": 0,
+    "why": "نسبة الخاضع."
+   },
+   {
+    "q": "٨٤٬٠٠٠ × ٨٠٪ يساوي:",
+    "opts": [
+     "٦٧٬٢٠٠",
+     "١٦٬٨٠٠",
+     "٨٤٬٠٠٠",
+     "٤٤٬٨٠٠"
+    ],
+    "a": 0,
+    "why": "القابل للخصم."
+   },
+   {
+    "q": "٨٠٠٬٠٠٠ × ١٤٪ يساوي:",
+    "opts": [
+     "١١٢٬٠٠٠",
+     "٨٤٬٠٠٠",
+     "٤٤٬٨٠٠",
+     "٦٧٬٢٠٠"
+    ],
+    "a": 0,
+    "why": "المخرجات."
+   },
+   {
+    "q": "١١٢٬٠٠٠ − ٦٧٬٢٠٠ يساوي:",
+    "opts": [
+     "٤٤٬٨٠٠",
+     "٢٨٬٠٠٠",
+     "١٦٬٨٠٠",
+     "٥٦٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الصافي."
+   },
+   {
+    "q": "غير القابل للخصم يُعالج:",
+    "opts": [
+     "تكلفة",
+     "إيرادًا",
+     "ترحيلًا دائمًا",
+     "استردادًا"
+    ],
+    "a": 0,
+    "why": "يخص المعفى."
+   },
+   {
+    "q": "الخصم الجزئي يُحسب:",
+    "opts": [
+     "بأساس معقول موثق",
+     "بالتقدير الحر",
+     "بلا أساس",
+     "بالنصف دائمًا"
+    ],
+    "a": 0,
+    "why": "قابلية الدفاع."
+   },
+   {
+    "q": "بلا فاتورة صحيحة:",
+    "opts": [
+     "لا خصم",
+     "خصم كامل",
+     "خصم نصف",
+     "تقدير"
+    ],
+    "a": 0,
+    "why": "شرط الخصم."
+   }
+  ]
+ },
+ "en": {
+  "title": "Input credit on supplies and apportionment",
+  "sub": "The use condition, the partial credit, and the invoice",
+  "tree": [
+   {
+    "t": "The condition",
+    "kids": [
+     "Use",
+     "Invoice"
+    ]
+   },
+   {
+    "t": "The computation",
+    "kids": [
+     "Full",
+     "Partial",
+     "None"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The credit is conditional on:",
+    "opts": [
+     "Use and invoice",
+     "Profit",
+     "Size",
+     "Location"
+    ],
+    "a": 0,
+    "why": "Two conditions."
+   },
+   {
+    "q": "800,000 / 1,000,000 equals:",
+    "opts": [
+     "80%",
+     "20%",
+     "50%",
+     "90%"
+    ],
+    "a": 0,
+    "why": "The taxable share."
+   },
+   {
+    "q": "84,000 x 80% equals:",
+    "opts": [
+     "67,200",
+     "16,800",
+     "84,000",
+     "44,800"
+    ],
+    "a": 0,
+    "why": "The creditable part."
+   },
+   {
+    "q": "800,000 x 14% equals:",
+    "opts": [
+     "112,000",
+     "84,000",
+     "44,800",
+     "67,200"
+    ],
+    "a": 0,
+    "why": "Output tax."
+   },
+   {
+    "q": "112,000 - 67,200 equals:",
+    "opts": [
+     "44,800",
+     "28,000",
+     "16,800",
+     "56,000"
+    ],
+    "a": 0,
+    "why": "The net."
+   },
+   {
+    "q": "The non-creditable part is treated as:",
+    "opts": [
+     "A cost",
+     "Income",
+     "Always carried",
+     "A refund"
+    ],
+    "a": 0,
+    "why": "It relates to the exempt."
+   },
+   {
+    "q": "A partial credit is computed:",
+    "opts": [
+     "On a reasonable, documented basis",
+     "Freely",
+     "Without a basis",
+     "Always at half"
+    ],
+    "a": 0,
+    "why": "Defensibility."
+   },
+   {
+    "q": "Without a valid invoice:",
+    "opts": [
+     "No credit",
+     "A full credit",
+     "Half",
+     "An estimate"
+    ],
+    "a": 0,
+    "why": "A condition of the credit."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الرابع (القيمة المضافة)، البند ٧: «الخصم من ضريبة القيمة المضافة على توريد السلع والتقييم». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part four (VAT), item 7: the input credit on supplies and apportionment. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-77"
+}
