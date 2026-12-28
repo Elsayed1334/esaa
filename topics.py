@@ -137,7 +137,10 @@ PARTS = [
      ('es2-59','ما لا يُعد مقابل خدمات في الضريبة المستقطعة','What is not consideration for services'),
      ('es2-60','مصروفات الفرع والمقر الرئيسي في الضريبة','Branch and head office costs for tax'),
      ('es2-61','عائد أذون وسندات الخزانة كوعاء مستقل','The return on treasury bills and bonds as a separate base'),
-     ('es2-62','المراجعة الضريبية لقياس الضريبة المؤجلة','Reviewing the measurement of deferred tax')
+     ('es2-62','المراجعة الضريبية لقياس الضريبة المؤجلة','Reviewing the measurement of deferred tax'),
+     ('es2-63','الأحكام العامة للضريبة على أرباح الأشخاص الاعتبارية','General rules of the tax on corporate profits'),
+     ('es2-64','قواعد تحديد وقياس الوعاء والمشكلات الخاصة','Determining and measuring the tax base, and the special problems'),
+     ('es2-65','تسعير المعاملات بين الأطراف المرتبطة','Pricing transactions between related parties')
    ]},
    {'k':'E','ar':'حوكمة الشركات والمخاطر','en':'Corporate governance and risk','pct':'—','topics':[
      ('es2-05','حوكمة الشركات وإدارة المخاطر','Corporate governance and risk management'),

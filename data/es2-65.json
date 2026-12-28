@@ -1,0 +1,567 @@
+{
+ "crumb_ar": "المستوى النهائي · الضرائب",
+ "crumb_en": "Final level · Taxation",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التفصيل",
+   "The detail"
+  ],
+  [
+   "مثال رقمي",
+   "Worked example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "لما شركتان مرتبطتان تتعاملان، السعر بينهما ليس سعر سوق. القانون يعطي خمس طرق لتحديد سعر يمكن الدفاع عنه، ويطلب ملفًا يوثق الاختيار. الهدف: منع نقل الربح من بلد لبلد عبر سعر داخلي."
+    },
+    {
+     "type": "table",
+     "title": "الطرق الخمس",
+     "head": [
+      "الطريقة",
+      "الأساس"
+     ],
+     "rows": [
+      [
+       "سعر المقارنة الخارجي",
+       "سعر معاملة مماثلة"
+      ],
+      [
+       "سعر إعادة البيع",
+       "البيع لمنفصل ناقص هامش"
+      ],
+      [
+       "التكلفة زائد",
+       "التكلفة زائد ربح"
+      ],
+      [
+       "هامش الربح الصافي",
+       "مقارنة صافي الهامش"
+      ],
+      [
+       "تقسيم الربح",
+       "توزيع الربح المشترك"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الطريقة ليست اختيارًا حرًا؛ تُختار الأنسب للصفقة، ويُوثّق سبب الاختيار. وأي طريقة تُطبّق بلا ملف تُضعف الموقف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "When two related companies transact, the price between them is not a market price. The law provides five methods for a defensible price and requires a file documenting the choice. The aim: stopping profit from moving between countries through an internal price."
+    },
+    {
+     "type": "table",
+     "title": "The five methods",
+     "head": [
+      "Method",
+      "Basis"
+     ],
+     "rows": [
+      [
+       "Comparable uncontrolled price",
+       "The price of a comparable transaction"
+      ],
+      [
+       "Resale price",
+       "The sale to an unrelated party less a margin"
+      ],
+      [
+       "Cost plus",
+       "Cost plus a profit"
+      ],
+      [
+       "Net margin",
+       "Comparing the net margin"
+      ],
+      [
+       "Profit split",
+       "Splitting the combined profit"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: the method is not a free choice; the most appropriate one is selected and the reason documented. A method applied without a file weakens the position."
+    }
+   ]
+  },
+  {
+   "h_ar": "التفصيل",
+   "h_en": "The detail",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الملف المحلي والملف الرئيسي هما التوثيق: من نحن، وما العلاقة، وما المعاملات، وما الطريقة ولماذا، وما الأرقام. والتوثيق يُطلب عادة قبل الفحص، وتأخره قد يُعتبر مخالفة."
+    },
+    {
+     "type": "table",
+     "title": "محتوى الملف",
+     "head": [
+      "العنصر",
+      "الغرض"
+     ],
+     "rows": [
+      [
+       "هيكل المجموعة",
+       "فهم العلاقة"
+      ],
+      [
+       "وصف المعاملات",
+       "تحديد ما يُسعّر"
+      ],
+      [
+       "اختيار الطريقة",
+       "تبرير المنهج"
+      ],
+      [
+       "المقارنات",
+       "دعم السعر"
+      ],
+      [
+       "الالتزام",
+       "عقوبات عند الإخلال"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وإذا نتج عن الفحص تعديل في السعر، فإن أثره يمتد للوعاء والفروق والفوائد. ولهذا فإن الملف ليس إجراءً شكليًا: هو ما يحدد إن كان التعديل سيحدث أصلًا."
+    },
+    {
+     "type": "note",
+     "t": "وسؤال متكرر: هل تكفي طريقة واحدة لكل المعاملات؟ لا؛ كل معاملة تُقيَّم بطبيعتها، وقد تختلف الطريقة بين بيع سلعة وتقديم خدمة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The local file and the master file are the documentation: who we are, what the relationship is, what the transactions are, which method and why, and what the numbers are. Documentation is usually requested before an examination, and delay may itself be a breach."
+    },
+    {
+     "type": "table",
+     "title": "What the file contains",
+     "head": [
+      "Element",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "Group structure",
+       "Understanding the relationship"
+      ],
+      [
+       "A description of the transactions",
+       "What is being priced"
+      ],
+      [
+       "The choice of method",
+       "Justifying the approach"
+      ],
+      [
+       "Comparables",
+       "Supporting the price"
+      ],
+      [
+       "Compliance",
+       "Penalties where breached"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "If an examination adjusts the price, the effect runs through the base, the differences and interest. The file is therefore not a formality: it decides whether an adjustment happens at all."
+    },
+    {
+     "type": "note",
+     "t": "A recurring question: is one method enough for every transaction? No; each is assessed on its nature, and the method may differ between a sale of goods and a service."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي",
+   "h_en": "Worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مثال توضيحي: خمس طرق أعطت أسعارًا مختلفة لمعاملة واحدة: ١٬٠٠٠٬٠٠٠ / ٩٥٠٬٠٠٠ / ١٬٠٥٠٬٠٠٠ / ٩٨٠٬٠٠٠ / ١٬٠٢٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "المدى والوسيط",
+     "lines": [
+      [
+       "الطريقة ١",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "الطريقة ٢",
+       "٩٥٠٬٠٠٠"
+      ],
+      [
+       "الطريقة ٣",
+       "١٬٠٥٠٬٠٠٠"
+      ],
+      [
+       "الطريقة ٤",
+       "٩٨٠٬٠٠٠"
+      ],
+      [
+       "الطريقة ٥",
+       "١٬٠٢٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "النتيجة",
+     "lines": [
+      [
+       "المدى",
+       "٩٥٠٬٠٠٠ – ١٬٠٥٠٬٠٠٠"
+      ],
+      [
+       "الوسيط (الطريقة ١ بعد الترتيب)",
+       "١٬٠٠٠٬٠٠٠"
+      ],
+      [
+       "لو كان السعر المعلن ١٬٢٠٠٬٠٠٠",
+       "خارج المدى"
+      ],
+      [
+       "التعديل المحتمل",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "أثره في الوعاء",
+       "٢٠٠٬٠٠٠ زيادة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "القراءة: المدى ٩٥٠ ألفًا إلى ١٫٠٥ مليون، والوسيط مليون. السعر ١٫٢ مليون خارج المدى، فيُتوقع تعديل ٢٠٠٬٠٠٠ — ولهذا يُوثّق الاختيار قبل الفحص لا بعده."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An illustrative example: five methods gave different prices for one transaction: 1,000,000 / 950,000 / 1,050,000 / 980,000 / 1,020,000."
+    },
+    {
+     "type": "calc",
+     "title": "The range and the median",
+     "lines": [
+      [
+       "Method 1",
+       "1,000,000"
+      ],
+      [
+       "Method 2",
+       "950,000"
+      ],
+      [
+       "Method 3",
+       "1,050,000"
+      ],
+      [
+       "Method 4",
+       "980,000"
+      ],
+      [
+       "Method 5",
+       "1,020,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The result",
+     "lines": [
+      [
+       "The range",
+       "950,000 to 1,050,000"
+      ],
+      [
+       "The median (method 1 after sorting)",
+       "1,000,000"
+      ],
+      [
+       "If the stated price is 1,200,000",
+       "Outside the range"
+      ],
+      [
+       "The likely adjustment",
+       "200,000"
+      ],
+      [
+       "Its effect on the base",
+       "200,000 higher"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: the range is 950,000 to 1,050,000 and the median is 1,000,000. A price of 1,200,000 sits outside the range, so a 200,000 adjustment is expected - which is why the choice is documented before an examination, not after."
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "تسعير المعاملات بين الأطراف المرتبطة",
+  "sub": "الطرق الخمس، والملف المحلي والرئيسي، وأثر التعديل",
+  "tree": [
+   {
+    "t": "الطرق",
+    "kids": [
+     "مقارنة",
+     "إعادة بيع",
+     "تكلفة",
+     "هامش",
+     "تقسيم"
+    ]
+   },
+   {
+    "t": "الملف",
+    "kids": [
+     "محلي",
+     "رئيسي"
+    ]
+   },
+   {
+    "t": "الأثر",
+    "kids": [
+     "تعديل",
+     "وعاء"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "عدد الطرق في القانون:",
+    "opts": [
+     "خمس",
+     "ثلاث",
+     "سبع",
+     "اثنتان"
+    ],
+    "a": 0,
+    "why": "خمس طرق."
+   },
+   {
+    "q": "الوسيط بين ٩٥٠ و١٠٠٠ و١٠٢٠ و١٠٥٠ و٩٨٠:",
+    "opts": [
+     "١٬٠٠٠٬٠٠٠",
+     "٩٨٠٬٠٠٠",
+     "١٬٠٢٠٬٠٠٠",
+     "١٬٠٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "الخامس بعد الترتيب."
+   },
+   {
+    "q": "المدى الأعلى − الأدنى:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٢٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "١٥٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "١٫٠٥ − ٠٫٩٥."
+   },
+   {
+    "q": "سعر ١٬٢٠٠٬٠٠٠ مقارنة بالمدى:",
+    "opts": [
+     "خارج المدى",
+     "داخله",
+     "عند الوسيط",
+     "عند الأدنى"
+    ],
+    "a": 0,
+    "why": "أعلى من الحد."
+   },
+   {
+    "q": "التعديل المحتمل:",
+    "opts": [
+     "٢٠٠٬٠٠٠",
+     "١٠٠٬٠٠٠",
+     "٥٠٬٠٠٠",
+     "صفر"
+    ],
+    "a": 0,
+    "why": "١٫٢ − ١٫٠."
+   },
+   {
+    "q": "اختيار الطريقة:",
+    "opts": [
+     "الأنسب ويُوثّق",
+     "حر",
+     "الأولى دائمًا",
+     "بلا سبب"
+    ],
+    "a": 0,
+    "why": "تبرير مطلوب."
+   },
+   {
+    "q": "الملف الرئيسي يخص:",
+    "opts": [
+     "المجموعة",
+     "الشركة وحدها",
+     "المصلحة",
+     "المراجع"
+    ],
+    "a": 0,
+    "why": "على مستوى المجموعة."
+   },
+   {
+    "q": "تأخر التوثيق:",
+    "opts": [
+     "قد يُعد مخالفة",
+     "لا أثر",
+     "مقبول",
+     "يزيد الخصم"
+    ],
+    "a": 0,
+    "why": "التزام إجرائي."
+   }
+  ]
+ },
+ "en": {
+  "title": "Pricing transactions between related parties",
+  "sub": "The five methods, the local and master file, and the effect of an adjustment",
+  "tree": [
+   {
+    "t": "Methods",
+    "kids": [
+     "Comparable",
+     "Resale",
+     "Cost",
+     "Margin",
+     "Split"
+    ]
+   },
+   {
+    "t": "The file",
+    "kids": [
+     "Local",
+     "Master"
+    ]
+   },
+   {
+    "t": "Effect",
+    "kids": [
+     "Adjustment",
+     "Base"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The number of methods in the law is:",
+    "opts": [
+     "Five",
+     "Three",
+     "Seven",
+     "Two"
+    ],
+    "a": 0,
+    "why": "Five methods."
+   },
+   {
+    "q": "The median of 950, 1000, 1020, 1050 and 980 is:",
+    "opts": [
+     "1,000,000",
+     "980,000",
+     "1,020,000",
+     "1,050,000"
+    ],
+    "a": 0,
+    "why": "The fifth after sorting."
+   },
+   {
+    "q": "The range width (highest minus lowest) is:",
+    "opts": [
+     "100,000",
+     "200,000",
+     "50,000",
+     "150,000"
+    ],
+    "a": 0,
+    "why": "1.05 minus 0.95."
+   },
+   {
+    "q": "A price of 1,200,000 against the range is:",
+    "opts": [
+     "Outside the range",
+     "Inside it",
+     "At the median",
+     "At the lowest"
+    ],
+    "a": 0,
+    "why": "Above the top."
+   },
+   {
+    "q": "The likely adjustment is:",
+    "opts": [
+     "200,000",
+     "100,000",
+     "50,000",
+     "Nil"
+    ],
+    "a": 0,
+    "why": "1.2 minus 1.0."
+   },
+   {
+    "q": "Choosing the method:",
+    "opts": [
+     "The most appropriate, documented",
+     "Free",
+     "Always the first",
+     "Without reason"
+    ],
+    "a": 0,
+    "why": "Justification is required."
+   },
+   {
+    "q": "The master file concerns:",
+    "opts": [
+     "The group",
+     "The company alone",
+     "The authority",
+     "The auditor"
+    ],
+    "a": 0,
+    "why": "Group level."
+   },
+   {
+    "q": "Late documentation:",
+    "opts": [
+     "May be a breach",
+     "Has no effect",
+     "Is accepted",
+     "Increases the credit"
+    ],
+    "a": 0,
+    "why": "A procedural duty."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب، الجزء الأول، البند ٤: «الفرض الخمسة لتسعير المعاملات بين الأطراف المرتبطة والملف المحلي والرئيسي». الشرح والأمثلة والأسئلة من تأليفنا. النصوص القانونية والسعر المقرر يُقرآن من مصدرهما الرسمي: https://eta.gov.eg/ar/home — ولا ننقل نصوص القانون هنا.",
+ "source_en": "Official ESAA syllabus, final level, taxation, part one, item 4: the five transfer pricing methods and the local and master file. Explanations, examples and questions are ours. The legal text and the applicable rate are read from the official source: https://eta.gov.eg/ar/home - we do not reproduce the law's text here.",
+ "slug": "es2-65"
+}
