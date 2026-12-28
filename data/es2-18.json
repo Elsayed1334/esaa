@@ -1,31 +1,22 @@
 {
- "slug": "es2-18",
- "crumb_ar": "المستوى النهائي · الضرائب",
- "crumb_en": "Final level · Taxation",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
  "chips": [
   [
    "الفكرة ببساطة",
    "The idea"
   ],
   [
-   "تذاكر السفر والتأمين",
-   "Travel tickets and insurance"
+   "الإجراءات والتقرير",
+   "Procedures"
   ],
   [
-   "الأنشطة البنكية والتمويل",
-   "Banking and finance"
+   "مثال رقمي",
+   "Worked example"
   ],
   [
-   "المحررات الحكومية",
-   "Government documents"
-  ],
-  [
-   "المعادلات والقوانين",
-   "Formulas"
-  ],
-  [
-   "أسئلة",
-   "Questions"
+   "نقاط للحفظ",
+   "Memory points"
   ]
  ],
  "sections": [
@@ -35,637 +26,766 @@
    "ar": [
     {
      "type": "p",
-     "t": "الجزء الأخير من منهج الضرائب النهائي يخص التحاسب على ضريبة الدمغة ورسم التنمية في أنشطة بعينها: تذاكر السفر، والتأمين وإعادة التأمين، والأنشطة البنكية والتمويل، والمحررات الحكومية."
+     "t": "مهمة إعداد القوائم المالية خدمة محاسبية لا تأكيدية: المهني يجمع المعلومات التي قدمتها الإدارة ويعرضها في صورة قوائم، بلا فحص ولا مراجعة ولا ضمان. وهو لا يتحقق من صحة الأرقام بل من اكتمال العرض واتساقه مع المعلومات المقدمة."
     },
     {
      "type": "p",
-     "t": "وهذه الضرائب تُحسب على الواقعة لا على الربح: كل محرر أو خدمة لها وعاؤها وسعرها، والمكلف يختلف بحسب النشاط."
+     "t": "والخطر أن يفهم القارئ أن القوائم «مُدقَّقة». ولهذا يكون التقرير صريحًا في نفي أي تأكيد، ويكون على كل صفحة من القوائم إشارة إلى أن المهني لم يفحصها."
+    },
+    {
+     "type": "table",
+     "title": "الفرق عن المراجعة",
+     "head": [
+      "الوجه",
+      "إعداد القوائم",
+      "مراجعة"
+     ],
+     "rows": [
+      [
+       "طبيعة العمل",
+       "تجميع وعرض",
+       "فحص أدلة"
+      ],
+      [
+       "التأكيد",
+       "لا شيء",
+       "معقول"
+      ],
+      [
+       "المسؤولية عن الأرقام",
+       "الإدارة",
+       "الإدارة مع رأي المراجع"
+      ],
+      [
+       "التقرير",
+       "نفي التأكيد",
+       "رأي"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "اسأل: ما الواقعة؟ ثم من المكلف؟ ثم ما الوعاء؟ النسب من النص."
+     "t": "قاعدة: إن طلب العميل أي درجة من التأكيد، فالمهمة ليست إعدادًا بل مراجعة أو فحص. وقبولها كإعداد مع كلمة «معتمد» في التقرير مخالفة."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "The last part of the final tax syllabus covers stamp tax and the development fee in specific activities: travel tickets, insurance and reinsurance, banking and finance, and government documents."
+     "t": "A compilation engagement is an accounting service rather than an assurance one: the practitioner assembles information provided by management and presents it as statements, with no examination, no review and no assurance. They verify the completeness and consistency of the presentation, not the truth of the numbers."
     },
     {
      "type": "p",
-     "t": "These charges attach to the event, not to profit."
+     "t": "The risk is that a reader takes the statements as audited. The report therefore denies any assurance explicitly, and each page of the statements carries a reference to the fact that the practitioner did not examine them."
+    },
+    {
+     "type": "table",
+     "title": "Against an audit",
+     "head": [
+      "Face",
+      "A compilation",
+      "An audit"
+     ],
+     "rows": [
+      [
+       "The work",
+       "Assembly and presentation",
+       "Examination of evidence"
+      ],
+      [
+       "Assurance",
+       "None",
+       "Reasonable"
+      ],
+      [
+       "Responsibility for the numbers",
+       "Management",
+       "Management, with the auditor's opinion"
+      ],
+      [
+       "The report",
+       "A denial of assurance",
+       "An opinion"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "Event, taxpayer, base, then the rate from the text."
+     "t": "The rule: where the client wants any degree of assurance, the engagement is a review or an examination rather than a compilation. Accepting it as a compilation while using the word certified in the report is a violation."
     }
    ]
   },
   {
-   "h_ar": "تذاكر السفر والتأمين",
-   "h_en": "Travel tickets and insurance",
-   "ar": [
-    {
-     "type": "p",
-     "t": "تذاكر السفر تخضع لدمغة تُحسب على قيمة التذكرة أو على أساس يحدده النص، وتُحصل عند الإصدار عادة. وأقساط التأمين وإعادة التأمين تخضع لدمغة نسبية تُحصل مع القسط."
-    },
-    {
-     "type": "table",
-     "title": "النشاط",
-     "head": "",
-     "rows": [
-      [
-       "النشاط",
-       "الوعاء",
-       "ملاحظة"
-      ],
-      [
-       "تذاكر سفر",
-       "قيمة التذكرة أو أساس نصي",
-       "تُحصل عند الإصدار"
-      ],
-      [
-       "تأمين",
-       "القسط",
-       "تُحصل مع القسط"
-      ],
-      [
-       "إعادة تأمين",
-       "القسط",
-       "معالجة بحسب النص"
-      ],
-      [
-       "رسم التنمية",
-       "وعاء المعاملة",
-       "يُقرأ من النص"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "وإذا كانت الخدمة معفاة من ضريبة أخرى، فالدمغة قد تبقى قائمة: الإعفاء من ضريبة لا يُلغي ضريبة أخرى بلا نص."
-    },
-    {
-     "type": "note",
-     "t": "كل ضريبة مستقلة عن الأخرى: إعفاء من القيمة المضافة لا يعني إعفاءً من الدمغة."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Travel tickets carry stamp computed on the ticket value or a textual basis, usually collected at issue; insurance and reinsurance premiums carry proportional stamp collected with the premium."
-    },
-    {
-     "type": "table",
-     "title": "Activity",
-     "head": "",
-     "rows": [
-      [
-       "Activity",
-       "Base",
-       "Note"
-      ],
-      [
-       "Travel tickets",
-       "Ticket value or a textual basis",
-       "At issue"
-      ],
-      [
-       "Insurance",
-       "The premium",
-       "With the premium"
-      ],
-      [
-       "Reinsurance",
-       "The premium",
-       "Per the text"
-      ],
-      [
-       "Development fee",
-       "The transaction base",
-       "Read the text"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "An exemption from one tax does not remove another without a text."
-    },
-    {
-     "type": "note",
-     "t": "Each tax stands on its own."
-    }
-   ]
-  },
-  {
-   "h_ar": "الأنشطة البنكية والتمويل",
-   "h_en": "Banking and finance",
-   "ar": [
-    {
-     "type": "p",
-     "t": "الأنشطة البنكية والتمويل لها معالجة في الدمغة ورسم التنمية، وتختلف بحسب نوع العملية: قرض، فتح اعتماد، ضمان، أو حساب."
-    },
-    {
-     "type": "table",
-     "title": "العملية",
-     "head": "",
-     "rows": [
-      [
-       "العملية",
-       "الأساس",
-       "ملاحظة"
-      ],
-      [
-       "قرض",
-       "قيمة التمويل أو العائد",
-       "بحسب النص"
-      ],
-      [
-       "اعتماد مستندي",
-       "قيمة الاعتماد",
-       "بحسب النص"
-      ],
-      [
-       "ضمان",
-       "قيمة الضمان",
-       "بحسب النص"
-      ],
-      [
-       "حساب بنكي",
-       "نوع الحساب",
-       "دمغة نوعية أو نسبية"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "لا تُعمم معالجة عملية على أخرى: كل عملية لها نصها."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Banking and finance activities carry stamp and development fee treatment that differs by transaction type: loan, letter of credit, guarantee, or account."
-    },
-    {
-     "type": "table",
-     "title": "Transaction",
-     "head": "",
-     "rows": [
-      [
-       "Transaction",
-       "Base",
-       "Note"
-      ],
-      [
-       "Loan",
-       "Financing value or return",
-       "Per the text"
-      ],
-      [
-       "Letter of credit",
-       "Credit value",
-       "Per the text"
-      ],
-      [
-       "Guarantee",
-       "Guarantee value",
-       "Per the text"
-      ],
-      [
-       "Account",
-       "Account type",
-       "Specific or proportional"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "Do not generalise one transaction to another."
-    }
-   ]
-  },
-  {
-   "h_ar": "المحررات الحكومية",
-   "h_en": "Government documents",
-   "ar": [
-    {
-     "type": "p",
-     "t": "المحررات الحكومية والدفعات الرسمية تخضع لدمغة نوعية أو نسبية بحسب نوع المحرر، وتُحصل عند استخراج المحرر أو سداد الرسم."
-    },
-    {
-     "type": "table",
-     "title": "النوع",
-     "head": "",
-     "rows": [
-      [
-       "النوع",
-       "الأساس",
-       "ملاحظة"
-      ],
-      [
-       "محرر رسمي",
-       "مبلغ نوعي",
-       "عند الاستخراج"
-      ],
-      [
-       "عقد موثق",
-       "نسبة من القيمة",
-       "بحسب النص"
-      ],
-      [
-       "شهادة",
-       "مبلغ نوعي",
-       "ثابت بنص"
-      ],
-      [
-       "دفعة حكومية",
-       "على الإيصال",
-       "تُحصل معها"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "وجود رسم خدمة على المحرر لا يمنع الدمغة إن نص عليها القانون."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "Government documents and official payments carry specific or proportional stamp by document type, collected at issue."
-    },
-    {
-     "type": "table",
-     "title": "Type",
-     "head": "",
-     "rows": [
-      [
-       "Type",
-       "Base",
-       "Note"
-      ],
-      [
-       "Official document",
-       "A specific amount",
-       "At issue"
-      ],
-      [
-       "Notarised contract",
-       "A share of value",
-       "Per the text"
-      ],
-      [
-       "Certificate",
-       "A specific amount",
-       "Fixed by text"
-      ],
-      [
-       "Government payment",
-       "On the receipt",
-       "Collected with it"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "A service fee does not preclude stamp."
-    }
-   ]
-  },
-  {
-   "h_ar": "المعادلات والقوانين",
-   "h_en": "Formulas",
+   "h_ar": "الإجراءات والتقرير",
+   "h_en": "Procedures and the report",
    "ar": [
     {
      "type": "calc",
-     "title": "المعادلات",
+     "title": "التسلسل",
      "lines": [
       [
-       "الدمغة النسبية = الوعاء × النسبة",
-       "حساب"
+       "١. اتفاق الشروط",
+       "خدمة إعداد لا تأكيد"
       ],
       [
-       "الدمغة النوعية = مبلغ ثابت لكل واقعة",
-       "حساب"
+       "٢. الحصول على المعلومات",
+       "من الإدارة مع إقرار بها"
       ],
       [
-       "رسم التنمية = وعاء المعاملة × النسبة",
-       "حساب"
+       "٣. تجميع القوائم",
+       "بحسب إطار التقارير المتفق"
       ],
       [
-       "الضريبة تُحسب على الواقعة لا على الربح",
-       "طبيعة"
+       "٤. فحص العرض",
+       "اكتمال واتساق داخلي"
       ],
       [
-       "إعفاء ضريبة لا يُلغي أخرى بلا نص",
-       "استقلال"
+       "٥. إشارة على كل صفحة",
+       "«لم تُفحص ولم تُراجَع»"
       ],
       [
-       "النسب من النص الساري",
-       "قاعدة"
+       "٦. تقرير الإعداد",
+       "يذكر حدود الخدمة"
       ]
      ]
     },
     {
+     "type": "table",
+     "title": "ما يفعله وما لا يفعله",
+     "head": [
+      "يفعل",
+      "لا يفعل"
+     ],
+     "rows": [
+      [
+       "يجمع الأرقام كما قدمتها الإدارة",
+       "يتحقق من صحتها بأدلة"
+      ],
+      [
+       "يتأكد من اتساق العرض",
+       "يعطي رأيًا"
+      ],
+      [
+       "يشير إلى الإطار المستخدم",
+       "يضمن الاكتمال المطلق"
+      ],
+      [
+       "يوقع تقرير الإعداد",
+       "يشهد على العدالة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمسؤولية عن الأرقام تبقى على الإدارة: هي التي أعدّت المعلومات وهي التي تعرف النشاط. ودور المهني محاسبي وتقني، وخلط الدورين يجعل التقرير يوحي بمسؤولية ليست له."
+    },
+    {
      "type": "note",
-     "t": "ثلاث معادلات حساب وثلاث قواعد. الأكثر سؤالًا: تحديد الوعاء والمكلف لكل نشاط."
+     "t": "قاعدة: أي معلومة تبدو غير متسقة يجب أن تُستفسر ويُوثَّق الجواب. الإعداد لا يعني قبول كل ما يُقدَّم بلا سؤال."
     }
    ],
    "en": [
     {
      "type": "calc",
-     "title": "Formulas",
+     "title": "The sequence",
      "lines": [
       [
-       "Proportional stamp = base x rate",
-       "Computation"
+       "1. Agree the terms",
+       "a compilation service, not assurance"
       ],
       [
-       "Specific stamp = a fixed amount per event",
-       "Computation"
+       "2. Obtain the information",
+       "from management, with their acknowledgement"
       ],
       [
-       "Development fee = transaction base x rate",
-       "Computation"
+       "3. Assemble the statements",
+       "under the agreed reporting framework"
       ],
       [
-       "The charge attaches to the event, not profit",
-       "Nature"
+       "4. Review the presentation",
+       "completeness and internal consistency"
       ],
       [
-       "One exemption does not remove another",
-       "Independence"
+       "5. A reference on every page",
+       "not examined and not reviewed"
       ],
       [
-       "Rates come from the text in force",
-       "Rule"
+       "6. A compilation report",
+       "stating the limits of the service"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "What is done and not done",
+     "head": [
+      "Done",
+      "Not done"
+     ],
+     "rows": [
+      [
+       "Assemble the numbers as management provided them",
+       "Verify them against evidence"
+      ],
+      [
+       "Confirm the consistency of presentation",
+       "Give an opinion"
+      ],
+      [
+       "State the framework used",
+       "Guarantee absolute completeness"
+      ],
+      [
+       "Sign the compilation report",
+       "Attest to fairness"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Responsibility for the numbers stays with management: they prepared the information and they know the business. The practitioner's role is accounting and technical, and blending the two roles makes the report imply a responsibility it does not carry."
+    },
+    {
+     "type": "note",
+     "t": "The rule: information that looks inconsistent must be queried and the answer documented. Compilation does not mean accepting everything presented without question."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عميل يقدم ميزان مراجعة بمجاميع متساوية، لكن بند «أرصدة مدينة أخرى» ١٨٠٬٠٠٠ يشمل ٦٥٬٠٠٠ مسحوبة على حساب المالك الشخصي."
+    },
+    {
+     "type": "calc",
+     "title": "ما يفعله المهني",
+     "lines": [
+      [
+       "تجميع القوائم من الميزان",
+       "بلا تعديل من عنده"
+      ],
+      [
+       "استفسار عن طبيعة الرصيد",
+       "مكتوب وموثق"
+      ],
+      [
+       "إعادة تصنيفه إن كان سحبًا على المالك",
+       "بقرار الإدارة لا بقراره"
+      ],
+      [
+       "الإشارة في الإفصاح",
+       "طبيعة المعاملة والطرف"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ما لا يفعله",
+     "lines": [
+      [
+       "لا يقول «القوائم عادلة»",
+       "لا تأكيد"
+      ],
+      [
+       "لا يفحص مستندات السحب",
+       "لا فحص"
+      ],
+      [
+       "لا يوقّع كمراجع",
+       "دور مختلف"
+      ],
+      [
+       "لا يحذف البند بلا موافقة",
+       "مسؤولية الإدارة"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "Three formulas and three rules."
+     "t": "القراءة: الإعداد خدمة نزيهة حين تُفهم حدودها. الاستفسار والتوثيق يمنعان الخطأ، والتقرير يمنع سوء الفهم. أما من يستخدم تقرير إعداد كأنه مراجعة فيبني على ما لم يُقدَّم."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A client provides a trial balance that balances, but other receivables of 180,000 include 65,000 drawn on the owner's personal account."
+    },
+    {
+     "type": "calc",
+     "title": "What the practitioner does",
+     "lines": [
+      [
+       "Assemble the statements from the trial balance",
+       "with no adjustment of their own"
+      ],
+      [
+       "Query the nature of the balance",
+       "in writing and documented"
+      ],
+      [
+       "Reclassify it as a drawing if that is what it is",
+       "by management's decision, not theirs"
+      ],
+      [
+       "Refer to the nature of the transaction in disclosure",
+       "the party and the nature"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What the practitioner does not do",
+     "lines": [
+      [
+       "State that the statements are fairly presented",
+       "no assurance"
+      ],
+      [
+       "Examine the withdrawal documents",
+       "no examination"
+      ],
+      [
+       "Sign as auditor",
+       "a different role"
+      ],
+      [
+       "Remove the item without consent",
+       "management's responsibility"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The reading: compilation is an honest service once its limits are understood. Querying and documenting prevent error, and the report prevents misunderstanding. Using a compilation report as if it were an audit builds on what was never given."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الإعداد خدمة محاسبية لا تأكيدية.",
+      "لا فحص ولا مراجعة ولا ضمان.",
+      "المسؤولية عن الأرقام على الإدارة.",
+      "إشارة على كل صفحة بأن القوائم لم تُفحص.",
+      "التقرير ينفي التأكيد صراحةً.",
+      "العرض يُفحص للاكتمال والاتساق لا للصحة.",
+      "الاستفسار عن المعلومات غير المتسقة واجب.",
+      "لا تعديل بلا قرار الإدارة.",
+      "طلب أي تأكيد يغيّر نوع المهمة.",
+      "الإطار المستخدم يُذكر في التقرير."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "أرصدة مدينة أخرى",
+       "١٨٠٬٠٠٠"
+      ],
+      [
+       "منها على حساب المالك",
+       "٦٥٬٠٠٠"
+      ],
+      [
+       "الإجراء",
+       "استفسار وتوثيق"
+      ],
+      [
+       "التأكيد الممنوح",
+       "صفر"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Compilation is an accounting service, not assurance.",
+      "No examination, no review, no assurance.",
+      "Responsibility for the numbers rests with management.",
+      "Every page carries a reference that the statements were not examined.",
+      "The report denies assurance explicitly.",
+      "Presentation is reviewed for completeness and consistency, not truth.",
+      "Inconsistent information must be queried.",
+      "No adjustment without management's decision.",
+      "A request for assurance changes the engagement type.",
+      "The framework used is stated in the report."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Other receivables",
+       "180,000"
+      ],
+      [
+       "Of which on the owner's account",
+       "65,000"
+      ],
+      [
+       "The step taken",
+       "query and document"
+      ],
+      [
+       "Assurance given",
+       "none"
+      ]
+     ]
     }
    ]
   }
  ],
  "ar": {
-  "title": "الدمغة ورسم التنمية في أنشطة بعينها",
-  "sub": "المستوى النهائي · مادة الضرائب — الجزء الخامس: التحاسب على ضريبة الدمغة ورسم التنمية في أنشطة تذاكر السفر والتأمين وإعادة التأمين والأنشطة البنكية والتمويل والمحررات الحكومية.",
+  "title": "مهام إعداد القوائم المالية",
+  "sub": "المستوى النهائي · المراجعة — البند ١٠ من منهج الجمعية: خدمة الإعداد وحدودها، والتقرير النافي للتأكيد، والفرق عن المراجعة، بمثال رقمي.",
   "tree": [
    {
-    "t": "أنشطة",
+    "t": "الطبيعة",
     "kids": [
-     "تذاكر سفر",
-     "تأمين",
-     "إعادة تأمين",
-     "بنوك"
+     "خدمة محاسبية",
+     "بلا تأكيد",
+     "مسؤولية الإدارة",
+     "الحدود"
     ]
    },
    {
-    "t": "محررات",
+    "t": "العمل",
     "kids": [
-     "رسمي",
-     "موثق",
-     "شهادة"
+     "التجميع",
+     "العرض",
+     "الاستفسار",
+     "التوثيق"
     ]
    },
    {
-    "t": "الوعاء",
+    "t": "التقرير",
     "kids": [
-     "قيمة",
-     "قسط",
-     "مبلغ نوعي"
-    ]
-   },
-   {
-    "t": "حدود",
-    "kids": [
-     "استقلال الضرائب",
-     "النص"
+     "نفي التأكيد",
+     "إشارة كل صفحة",
+     "الإطار"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "دمغة أقساط التأمين تُحصل:",
+    "q": "مهمة الإعداد:",
     "opts": [
-     "مع القسط",
-     "سنويًا بمعرفة المصلحة",
-     "عند المطالبة",
-     "لا تُحصل"
+     "خدمة محاسبية بلا تأكيد",
+     "مراجعة مختصرة",
+     "فحص كامل",
+     "تأكيد محدود"
     ],
     "a": 0,
-    "why": "مع القسط."
+    "why": "طبيعتها."
    },
    {
-    "q": "تذاكر السفر تخضع لدمغة:",
+    "q": "المسؤولية عن الأرقام:",
     "opts": [
-     "عند الإصدار على أساس نصي",
-     "عند السفر",
-     "لا تخضع",
-     "عند الإلغاء"
+     "الإدارة",
+     "المهني",
+     "المنظم",
+     "القارئ"
     ],
     "a": 0,
-    "why": "عند الإصدار."
+    "why": "الإدارة أعدّت المعلومات."
    },
    {
-    "q": "إعفاء من ضريبة القيمة المضافة:",
+    "q": "إشارة على كل صفحة:",
     "opts": [
-     "لا يُلغي الدمغة بلا نص",
-     "يُلغي الدمغة",
-     "يُلغي رسم التنمية",
-     "يُلغي كل الضرائب"
+     "لم تُفحص ولم تُراجَع",
+     "معتمدة",
+     "مدققة",
+     "مراجعة"
     ],
     "a": 0,
-    "why": "استقلال الضرائب."
+    "why": "منع سوء الفهم."
    },
    {
-    "q": "الدمغة النوعية:",
+    "q": "طلب تأكيد من العميل:",
     "opts": [
-     "مبلغ ثابت لكل واقعة",
-     "نسبة من القيمة",
-     "تُحسب على الربح",
-     "لا وجود لها"
+     "يغيّر نوع المهمة",
+     "يُعطى بلا عمل",
+     "يُرفض دائمًا",
+     "لا أثر"
     ],
     "a": 0,
-    "why": "مبلغ ثابت."
+    "why": "الإعداد لا يعطي تأكيدًا."
    },
    {
-    "q": "كل عملية بنكية:",
+    "q": "العرض يُفحص لـ:",
     "opts": [
-     "لها نصها في الدمغة",
-     "كالأخرى دائمًا",
-     "معفاة",
-     "خارج القانون"
+     "الاكتمال والاتساق",
+     "الصحة القطعية",
+     "الربحية",
+     "السيولة"
     ],
     "a": 0,
-    "why": "لا تعميم."
+    "why": "حدود الخدمة."
    },
    {
-    "q": "وعاء ضريبة الدمغة:",
+    "q": "معلومة غير متسقة:",
     "opts": [
-     "الواقعة أو المحرر لا الربح",
-     "الربح الصافي",
-     "رأس المال",
-     "الإيراد السنوي"
+     "تُستفسر وتُوثَّق",
+     "تُقبل",
+     "تُحذف",
+     "تُهمل"
     ],
     "a": 0,
-    "why": "واقعة."
+    "why": "مسؤولية مهنية."
    },
    {
-    "q": "رسم الخدمة على محرر:",
+    "q": "تعديل بند:",
     "opts": [
-     "لا يمنع الدمغة إن نص عليها القانون",
-     "يمنع الدمغة",
-     "يُضاعفها",
-     "يُلغيها"
+     "بقرار الإدارة",
+     "بقرار المهني",
+     "لا يُعدَّل",
+     "بقرار المنظم"
     ],
     "a": 0,
-    "why": "استقلال."
+    "why": "مسؤولية الإدارة."
    },
    {
-    "q": "النسب في هذا الباب:",
+    "q": "١٨٠٬٠٠٠ منها ٦٥٬٠٠٠ على المالك:",
     "opts": [
-     "تُقرأ من النص الساري",
-     "ثابتة تاريخيًا",
-     "من القوائم",
-     "يحددها المكلف"
+     "تُستفسر ويُوثَّق الجواب",
+     "تُحذف",
+     "تُهمل",
+     "تُخفى"
     ],
     "a": 0,
-    "why": "النص."
+    "why": "المعاملة مع طرف ذي علاقة."
+   },
+   {
+    "q": "الإطار المستخدم:",
+    "opts": [
+     "يُذكر في التقرير",
+     "لا يُذكر",
+     "سري",
+     "اختياري"
+    ],
+    "a": 0,
+    "why": "شفافية."
+   },
+   {
+    "q": "«القوائم عادلة» في تقرير الإعداد:",
+    "opts": [
+     "غير جائزة",
+     "جائزة",
+     "مطلوبة",
+     "مستحسنة"
+    ],
+    "a": 0,
+    "why": "نفي التأكيد."
+   },
+   {
+    "q": "الاستفسار والتوثيق:",
+    "opts": [
+     "يمنعان الخطأ",
+     "يُلغيان الخدمة",
+     "يمنحان تأكيدًا",
+     "غير لازمين"
+    ],
+    "a": 0,
+    "why": "ممارسة سليمة."
+   },
+   {
+    "q": "الإعداد يشمل فحص المستندات:",
+    "opts": [
+     "لا",
+     "نعم",
+     "عند الطلب",
+     "دائمًا"
+    ],
+    "a": 0,
+    "why": "لا فحص."
    }
   ]
  },
  "en": {
-  "title": "Stamp tax and the development fee in specific activities",
-  "sub": "Final level, taxation - part five: stamp tax and development fee computation for travel tickets, insurance and reinsurance, banking and finance, and government documents.",
+  "title": "Compilation engagements",
+  "sub": "Final level · Auditing — syllabus item 10: the compilation service and its limits, the report denying assurance, and the difference from an audit, with a worked example.",
   "tree": [
    {
-    "t": "Activities",
+    "t": "Nature",
     "kids": [
-     "Tickets",
-     "Insurance",
-     "Reinsurance",
-     "Banks"
+     "An accounting service",
+     "No assurance",
+     "Management's responsibility",
+     "The limits"
     ]
    },
    {
-    "t": "Documents",
+    "t": "The work",
     "kids": [
-     "Official",
-     "Notarised",
-     "Certificate"
+     "Assembly",
+     "Presentation",
+     "Querying",
+     "Documentation"
     ]
    },
    {
-    "t": "Base",
+    "t": "The report",
     "kids": [
-     "Value",
-     "Premium",
-     "Specific amount"
-    ]
-   },
-   {
-    "t": "Limits",
-    "kids": [
-     "Independence",
-     "Text"
+     "Denial of assurance",
+     "A reference on each page",
+     "The framework"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "Insurance premium stamp is collected:",
+    "q": "A compilation engagement is:",
     "opts": [
-     "with the premium",
-     "annually by the authority",
-     "on claim",
-     "not at all"
+     "An accounting service with no assurance",
+     "A short audit",
+     "A full examination",
+     "Limited assurance"
     ],
     "a": 0,
-    "why": "With the premium."
+    "why": "Its nature."
    },
    {
-    "q": "Travel tickets carry stamp:",
+    "q": "Responsibility for the numbers rests with:",
     "opts": [
-     "at issue on a textual basis",
-     "on travel",
-     "not at all",
-     "on cancellation"
+     "Management",
+     "The practitioner",
+     "The regulator",
+     "The reader"
     ],
     "a": 0,
-    "why": "At issue."
+    "why": "Management prepared the information."
    },
    {
-    "q": "A VAT exemption:",
+    "q": "Every page carries a reference that:",
     "opts": [
-     "does not remove stamp without a text",
-     "removes stamp",
-     "removes the fee",
-     "removes all taxes"
+     "They were not examined or reviewed",
+     "They are certified",
+     "They are audited",
+     "They are reviewed"
     ],
     "a": 0,
-    "why": "Independence."
+    "why": "Preventing misunderstanding."
    },
    {
-    "q": "Specific stamp is:",
+    "q": "A client request for assurance:",
     "opts": [
-     "a fixed amount per event",
-     "a share of value",
-     "computed on profit",
-     "non-existent"
+     "Changes the engagement type",
+     "Is met without work",
+     "Is always refused",
+     "Has no effect"
     ],
     "a": 0,
-    "why": "Fixed amount."
+    "why": "Compilation gives none."
    },
    {
-    "q": "Each banking transaction:",
+    "q": "Presentation is reviewed for:",
     "opts": [
-     "has its own textual treatment",
-     "always matches others",
-     "is exempt",
-     "is outside the law"
+     "Completeness and consistency",
+     "Absolute truth",
+     "Profitability",
+     "Liquidity"
     ],
     "a": 0,
-    "why": "No generalisation."
+    "why": "The service's limits."
    },
    {
-    "q": "The stamp base is:",
+    "q": "Inconsistent information is:",
     "opts": [
-     "the event or document, not profit",
-     "net profit",
-     "capital",
-     "annual revenue"
+     "Queried and documented",
+     "Accepted",
+     "Deleted",
+     "Ignored"
     ],
     "a": 0,
-    "why": "An event."
+    "why": "A professional duty."
    },
    {
-    "q": "A service fee on a document:",
+    "q": "An item is adjusted:",
     "opts": [
-     "does not preclude stamp where the law says so",
-     "precludes stamp",
-     "doubles it",
-     "voids it"
+     "By management's decision",
+     "By the practitioner's decision",
+     "Never",
+     "By the regulator"
     ],
     "a": 0,
-    "why": "Independence."
+    "why": "Management's responsibility."
    },
    {
-    "q": "Rates here:",
+    "q": "180,000 including 65,000 on the owner's account:",
     "opts": [
-     "come from the text in force",
-     "are fixed historically",
-     "come from the statements",
-     "are set by the taxpayer"
+     "Is queried and the answer documented",
+     "Is deleted",
+     "Is ignored",
+     "Is hidden"
     ],
     "a": 0,
-    "why": "The text."
+    "why": "A related-party transaction."
+   },
+   {
+    "q": "The framework used is:",
+    "opts": [
+     "Stated in the report",
+     "Not stated",
+     "Confidential",
+     "Optional"
+    ],
+    "a": 0,
+    "why": "Transparency."
+   },
+   {
+    "q": "The statements are fairly presented, in a compilation report, is:",
+    "opts": [
+     "Not permissible",
+     "Permissible",
+     "Required",
+     "Advisable"
+    ],
+    "a": 0,
+    "why": "Assurance is denied."
+   },
+   {
+    "q": "Querying and documenting:",
+    "opts": [
+     "Prevent error",
+     "Cancel the service",
+     "Give assurance",
+     "Are unnecessary"
+    ],
+    "a": 0,
+    "why": "Sound practice."
+   },
+   {
+    "q": "Compilation includes examining documents:",
+    "opts": [
+     "No",
+     "Yes",
+     "On request",
+     "Always"
+    ],
+    "a": 0,
+    "why": "No examination."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الخامس «الضريبة على الدمغة» (التحاسب لضريبة الدمغة ورسم التنمية وخاصة أنشطة تذاكر السفر والتأمين وإعادة التأمين والأنشطة البنكية والتمويل والمحررات الحكومية). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والنسب تُقرأ من نص القانون واللائحة، والشرح والأمثلة من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, taxation: part five, stamp tax (stamp and development fee computation for travel tickets, insurance and reinsurance, banking and finance, and government documents). Official syllabus file: https://esaa.org.eg/trainees/ - rates are read from the law and regulations; explanation is our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ١٠: «مهام إعداد قوائم مالية». الشرح والأمثلة والأسئلة من تأليفنا، والمعيار المتعلق بمهام الإعداد يُقرأ من نصه الرسمي.",
+ "source_en": "Official ESAA syllabus, final level, auditing, item 10: compilation engagements. Explanations, examples and questions are ours; the related standard is read from its official text.",
+ "slug": "es2-18"
 }

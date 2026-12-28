@@ -1,31 +1,22 @@
 {
- "slug": "es2-17",
- "crumb_ar": "المستوى النهائي · الضرائب",
- "crumb_en": "Final level · Taxation",
+ "crumb_ar": "المستوى النهائي · المراجعة",
+ "crumb_en": "Final level · Auditing",
  "chips": [
   [
    "الفكرة ببساطة",
    "The idea"
   ],
   [
-   "النطاق والفرق عن الجدول",
-   "Scope and the schedule tax"
+   "الإجراءات والتقرير",
+   "Procedures"
   ],
   [
-   "حالات خاصة في التطبيق",
-   "Special application cases"
+   "مثال رقمي",
+   "Worked example"
   ],
   [
-   "الخصم ورد الضريبة",
-   "Credit and refunds"
-  ],
-  [
-   "المعادلات والقوانين",
-   "Formulas"
-  ],
-  [
-   "أسئلة",
-   "Questions"
+   "نقاط للحفظ",
+   "Memory points"
   ]
  ],
  "sections": [
@@ -35,665 +26,764 @@
    "ar": [
     {
      "type": "p",
-     "t": "ضريبة القيمة المضافة ضريبة على الاستهلاك تُفرض على التوريد وتُخصم مدخلاتها: المكلف يجمع الضريبة من العميل ويورد الفرق بعد خصم ما سدده على مدخلاته."
+     "t": "في مهمة الإجراءات المتفق عليها لا يعطي المهني رأيًا ولا استنتاجًا: ينفّذ إجراءات اتفق عليها مع الأطراف، ويبلغ بالنتائج الواقعية فقط. والمسؤولية عن الاستنتاجات تقع على القارئ الذي يعرف الإجراءات ويعرف ما يستنتجه منها."
     },
     {
      "type": "p",
-     "t": "والفرق الجوهري عن ضريبة الجدول أن الأخيرة تُفرض بسعر خاص على سلع وخدمات محددة بنص، وقد تجتمع مع القيمة المضافة على نفس السلعة."
+     "t": "ولهذا تكون المهمة مقيدة: لا تُنفَّذ إجراءات لم تُتفق، ولا تُعمَّم النتائج على ما لم يُفحص، ولا تُصاغ بصيغة رأي. وأي كلمة توحي بالضمان تُخرج التقرير من طبيعته."
+    },
+    {
+     "type": "table",
+     "title": "ما هي وما ليست",
+     "head": [
+      "هي",
+      "ليست"
+     ],
+     "rows": [
+      [
+       "تقرير بالنتائج الواقعية",
+       "رأيًا أو استنتاجًا"
+      ],
+      [
+       "إجراءات محددة متفق عليها",
+       "فحصًا كاملًا"
+      ],
+      [
+       "مقيدة الاستخدام على الأطراف",
+       "صالحًا لكل قارئ"
+      ],
+      [
+       "توزيعها مقيد عادةً",
+       "نشرًا عامًا"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "القيمة المضافة ضريبة على القيمة المضافة فعليًا (مخرجات − مدخلات)، وضريبة الجدول ضريبة على نوع بعينه."
+     "t": "قاعدة: التقرير يذكر أن المهمة لم تُعطِ رأيًا، وأن القارئ يستنتج بنفسه. وإسقاط هذه العبارة يحوّل المهمة إلى ضمان مضلل."
     }
    ],
    "en": [
     {
      "type": "p",
-     "t": "VAT is a consumption tax on supply with input credit: the taxpayer collects from the customer and remits the difference after deducting input tax."
+     "t": "In an agreed-upon procedures engagement the practitioner gives no opinion and no conclusion: they perform procedures agreed with the parties and report factual findings only. Responsibility for drawing conclusions rests with the reader who knows the procedures and what follows from them."
     },
     {
      "type": "p",
-     "t": "Schedule tax differs: a specific rate on listed goods and services, and it can apply alongside VAT."
+     "t": "The engagement is therefore constrained: no procedure outside the agreement, no generalizing findings beyond what was tested, and no wording that reads as a view. Any phrase implying assurance takes the report outside its nature."
+    },
+    {
+     "type": "table",
+     "title": "What it is and is not",
+     "head": [
+      "It is",
+      "It is not"
+     ],
+     "rows": [
+      [
+       "A report of factual findings",
+       "An opinion or a conclusion"
+      ],
+      [
+       "Specific agreed procedures",
+       "A full examination"
+      ],
+      [
+       "Restricted to the agreeing parties",
+       "Available to any reader"
+      ],
+      [
+       "Usually restricted in distribution",
+       "A public publication"
+      ]
+     ]
     },
     {
      "type": "note",
-     "t": "VAT is on value added; schedule tax is on a listed type."
+     "t": "The rule: the report states that no opinion is given and that the reader draws their own conclusions. Dropping that sentence turns the engagement into misleading assurance."
     }
    ]
   },
   {
-   "h_ar": "النطاق والفرق عن الجدول",
-   "h_en": "Scope and the schedule tax",
-   "ar": [
-    {
-     "type": "p",
-     "t": "الضريبة تُفرض على توريد السلع والخدمات داخل مصر وعلى الاستيراد، بنسب يحددها القانون ٦٧ لسنة ٢٠١٦ ولائحته، مع قائمة إعفاءات تُقرأ من النص لا من الذاكرة."
-    },
-    {
-     "type": "table",
-     "title": "التمييز",
-     "head": "",
-     "rows": [
-      [
-       "الوجه",
-       "القيمة المضافة",
-       "ضريبة الجدول"
-      ],
-      [
-       "الأساس",
-       "القيمة المضافة",
-       "نوع محدد"
-      ],
-      [
-       "السعر",
-       "عام أو خاص بحسب النص",
-       "سعر جدولي"
-      ],
-      [
-       "الخصم",
-       "يُخصم المدخل",
-       "لا خصم بنفس المنطق"
-      ],
-      [
-       "الإعفاء",
-       "قائمة إعفاءات",
-       "بحسب الجدول"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "وقراءة قائمة الإعفاءات مهارة امتحانية: الإعفاء قد يكون للسلعة أو للمعاملة أو للمكلف، ولكل حالة أثر مختلف على حق الخصم."
-    },
-    {
-     "type": "note",
-     "t": "إعفاء المخرجات قد يقطع حق خصم المدخلات: راجع النص قبل أن تفترض الحياد."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The tax applies to supplies of goods and services in Egypt and to imports at the rates in law 67 of 2016 and its regulations, with an exemption list read from the text."
-    },
-    {
-     "type": "table",
-     "title": "Distinction",
-     "head": "",
-     "rows": [
-      [
-       "Aspect",
-       "VAT",
-       "Schedule tax"
-      ],
-      [
-       "Base",
-       "Value added",
-       "A listed type"
-      ],
-      [
-       "Rate",
-       "General or specific per text",
-       "A schedule rate"
-      ],
-      [
-       "Credit",
-       "Input credited",
-       "No credit on that logic"
-      ],
-      [
-       "Exemption",
-       "A list",
-       "Per the schedule"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "Reading the exemption list is an exam skill: the exemption may attach to the good, the transaction or the person."
-    },
-    {
-     "type": "note",
-     "t": "An output exemption can cut the input credit."
-    }
-   ]
-  },
-  {
-   "h_ar": "حالات خاصة في التطبيق",
-   "h_en": "Special application cases",
-   "ar": [
-    {
-     "type": "p",
-     "t": "المنهج يذكر: المقاولات والتشييد والتقييم الذاتي، وخدمات الإعلانات وصناع المحتوى والخدمات الإلكترونية على وسائل التواصل، والخدمات المصدرة والمستوردة من غير المقيمين، والتسجيل للسلع والخدمات بالعملة الأجنبية."
-    },
-    {
-     "type": "table",
-     "title": "الحالة",
-     "head": "",
-     "rows": [
-      [
-       "الحالة",
-       "جوهر المعالجة",
-       "ملاحظة"
-      ],
-      [
-       "مقاولات وتشييد",
-       "ضريبة جدول وتقييم ذاتي",
-       "الالتزام على المكلف"
-      ],
-      [
-       "إعلانات ومحتوى",
-       "خدمات إلكترونية",
-       "مكان التوريد"
-      ],
-      [
-       "خدمات مصدرة",
-       "معاملة تصدير",
-       "بحسب النص"
-      ],
-      [
-       "مستورد من غير مقيم",
-       "استيراد خدمة",
-       "التسجيل والتحصيل"
-      ],
-      [
-       "تسجيل بالعملة الأجنبية",
-       "قواعد تسجيل",
-       "للمكلفين بعملات"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "المحتوى الرقمي والإعلانات من أكثر ما تغيّر تنظيميًا: تُقرأ القواعد السارية لا القديمة."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The syllabus names construction and self-assessment, advertising and content creator and electronic services, exported services and services imported from non-residents, and foreign currency registration."
-    },
-    {
-     "type": "table",
-     "title": "Case",
-     "head": "",
-     "rows": [
-      [
-       "Case",
-       "Core treatment",
-       "Note"
-      ],
-      [
-       "Construction",
-       "Schedule tax and self assessment",
-       "Duty on the taxpayer"
-      ],
-      [
-       "Ads and content",
-       "Electronic services",
-       "Place of supply"
-      ],
-      [
-       "Exported services",
-       "Export treatment",
-       "Per the text"
-      ],
-      [
-       "Imported service",
-       "Service import",
-       "Registration and collection"
-      ],
-      [
-       "Foreign currency",
-       "Registration rules",
-       "For such taxpayers"
-      ]
-     ]
-    },
-    {
-     "type": "note",
-     "t": "Digital content rules change often: read the rules in force."
-    }
-   ]
-  },
-  {
-   "h_ar": "الخصم ورد الضريبة",
-   "h_en": "Credit and refunds",
-   "ar": [
-    {
-     "type": "p",
-     "t": "حق الخصم مشروط بضريبة مسددة على مدخلات مرتبطة بتوريد خاضع، وبوجود فاتورة صحيحة. والرصيد الدائن يُرد أو يُرحّل بحسب الحالات التي يحددها النص."
-    },
-    {
-     "type": "table",
-     "title": "الشروط",
-     "head": "",
-     "rows": [
-      [
-       "الشرط",
-       "المضمون",
-       "ملاحظة"
-      ],
-      [
-       "ارتباط المدخل",
-       "بتوريد خاضع",
-       "شرط جوهري"
-      ],
-      [
-       "فاتورة صحيحة",
-       "بيانات كاملة",
-       "ضمانة"
-      ],
-      [
-       "التسجيل",
-       "مكلف مسجل",
-       "شرط"
-      ],
-      [
-       "المدة",
-       "حدود زمنية",
-       "من النص"
-      ],
-      [
-       "رد الرصيد",
-       "حالات محددة",
-       "بإجراءات"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "وضريبة الآلات والمعدات لها شروط تطبيق خاصة عند الاستيراد أو الشراء، وتُقرأ من النص واللائحة."
-    },
-    {
-     "type": "note",
-     "t": "بلا فاتورة صحيحة لا خصم: هذا أول ما يُسأل عنه في المراجعة الضريبية للقيمة المضافة."
-    }
-   ],
-   "en": [
-    {
-     "type": "p",
-     "t": "The credit requires input tax on inputs linked to a taxable supply and a valid invoice; a credit balance is refunded or carried forward in defined cases."
-    },
-    {
-     "type": "table",
-     "title": "Conditions",
-     "head": "",
-     "rows": [
-      [
-       "Condition",
-       "Content",
-       "Note"
-      ],
-      [
-       "Link",
-       "To a taxable supply",
-       "Essential"
-      ],
-      [
-       "Valid invoice",
-       "Complete data",
-       "A safeguard"
-      ],
-      [
-       "Registration",
-       "A registered taxpayer",
-       "A condition"
-      ],
-      [
-       "Period",
-       "Time limits",
-       "From the text"
-      ],
-      [
-       "Refund",
-       "Defined cases",
-       "By procedure"
-      ]
-     ]
-    },
-    {
-     "type": "p",
-     "t": "Machinery and equipment have their own conditions on import or purchase."
-    },
-    {
-     "type": "note",
-     "t": "No valid invoice means no credit."
-    }
-   ]
-  },
-  {
-   "h_ar": "المعادلات والقوانين",
-   "h_en": "Formulas",
+   "h_ar": "الإجراءات والتقرير",
+   "h_en": "Procedures and the report",
    "ar": [
     {
      "type": "calc",
-     "title": "المعادلات",
+     "title": "التسلسل",
      "lines": [
       [
-       "الضريبة المستحقة = ضريبة المخرجات − ضريبة المدخلات القابلة للخصم",
-       "الخصم"
+       "١. اتفاق مكتوب على الإجراءات",
+       "لا إضافة ولا حذف بعد البدء"
       ],
       [
-       "الضريبة = القيمة الخاضعة × السعر المقرر",
-       "الحساب"
+       "٢. تنفيذ الإجراءات",
+       "بمهارة مهنية"
       ],
       [
-       "لا خصم بلا فاتورة صحيحة وارتباط بتوريد خاضع",
-       "شرط"
+       "٣. وصف النتائج",
+       "واقعية بلا تفسير"
       ],
       [
-       "ضريبة الجدول تُفرض على نوع محدد وقد تجتمع مع القيمة المضافة",
-       "تمييز"
+       "٤. تقرير مقيد",
+       "يذكر أنه لا رأي ولا استنتاج"
       ],
       [
-       "الإعفاء قد يقطع حق الخصم",
-       "أثر"
-      ],
-      [
-       "النسب والقوائم من النص الساري",
-       "قاعدة"
+       "٥. توزيع محدد",
+       "على الأطراف المعنية"
       ]
      ]
     },
     {
+     "type": "table",
+     "title": "صياغة النتائج",
+     "head": [
+      "الصياغة الخاطئة",
+      "الصياغة الصحيحة"
+     ],
+     "rows": [
+      [
+       "«الحسابات سليمة»",
+       "«تطابق ٤٥ من ٥٠ فاتورة مع سجل الشراء»"
+      ],
+      [
+       "«لا توجد مخالفات»",
+       "«لم نجد مخالفة في العينة المتفق عليها»"
+      ],
+      [
+       "«الرقابة فعالة»",
+       "«نُفِّذت الإجراءات المتفق عليها ولم تظهر استثناءات في العينة»"
+      ],
+      [
+       "«نوصي بالاعتماد»",
+       "لا توصية في هذا النوع من المهام"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والمعيار يطلب أن يكون وصف النتائج دقيقًا بما يكفي ليتمكن القارئ من إعادة الحساب: العينة وحجمها والاستثناءات وطبيعة الاختبار. الوصف العام يترك القارئ يبني استنتاجًا لا يدعمه الدليل."
+    },
+    {
      "type": "note",
-     "t": "المعادلة الأولى هي جوهر الباب: احفظ اتجاه الطرح، وتذكّر شرط الفاتورة."
+     "t": "قاعدة: إن طلب العميل رأيًا، فالمهمة ليست إجراءات متفق عليها بل فحص أو مراجعة، وتُغيَّر الشروط قبل البدء لا بعد إصدار التقرير."
     }
    ],
    "en": [
     {
      "type": "calc",
-     "title": "Formulas",
+     "title": "The sequence",
      "lines": [
       [
-       "Tax due = output tax - deductible input tax",
-       "Credit"
+       "1. Written agreement on the procedures",
+       "no addition or removal once started"
       ],
       [
-       "Tax = taxable value x the set rate",
-       "Computation"
+       "2. Perform the procedures",
+       "with professional skill"
       ],
       [
-       "No credit without a valid invoice and a taxable link",
-       "Condition"
+       "3. Describe the findings",
+       "factually, without interpretation"
       ],
       [
-       "Schedule tax is on a listed type and may combine with VAT",
-       "Distinction"
+       "4. A restricted report",
+       "stating that no opinion or conclusion is given"
       ],
       [
-       "An exemption may cut the credit",
-       "Effect"
+       "5. Specified distribution",
+       "to the parties concerned"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Wording the findings",
+     "head": [
+      "The wrong wording",
+      "The right wording"
+     ],
+     "rows": [
+      [
+       "The accounts are sound",
+       "45 of 50 invoices agree to the purchase ledger"
       ],
       [
-       "Rates and lists from the text in force",
-       "Rule"
+       "There are no violations",
+       "No exception was found in the agreed sample"
+      ],
+      [
+       "Controls are effective",
+       "The agreed procedures found no exceptions in the sample"
+      ],
+      [
+       "We recommend approval",
+       "No recommendation is made in this engagement"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The standard requires findings described precisely enough for the reader to recompute: the sample, its size, the exceptions and the nature of the test. A general description leaves the reader drawing a conclusion the evidence does not support."
+    },
+    {
+     "type": "note",
+     "t": "The rule: where the client asks for an opinion, the engagement is not agreed-upon procedures but an examination or a review, and the terms change before work begins rather than after the report is issued."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مهمة على حسابات الموردين: الإجراء المتفق عليه فحص ٥٠ فاتورة من أصل ٤٬٠٠٠ فاتورة، ومطابقتها مع أمر الشراء وسجل الاستلام."
+    },
+    {
+     "type": "calc",
+     "title": "النتائج",
+     "lines": [
+      [
+       "عدد الفواتير المفحوصة",
+       "٥٠"
+      ],
+      [
+       "مطابقة كاملة",
+       "٤٥"
+      ],
+      [
+       "بلا أمر شراء",
+       "٣"
+      ],
+      [
+       "بلا سجل استلام",
+       "٢"
+      ],
+      [
+       "نسبة الاستثناء = ٥ ÷ ٥٠",
+       "١٠٪ من العينة"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "ما يجوز وما لا يجوز قوله",
+     "lines": [
+      [
+       "يجوز: «في ٥ من ٥٠ لم يوجد أمر شراء أو سجل استلام»",
+       "—"
+      ],
+      [
+       "يجوز: «قيمة الفواتير الخمس ١٢٠٬٠٠٠»",
+       "—"
+      ],
+      [
+       "لا يجوز: «الرقابة الداخلية ضعيفة»",
+       "استنتاج لا إجراء"
+      ],
+      [
+       "لا يجوز: «النسبة على كل الموردين ١٠٪»",
+       "تعميم خارج العينة"
       ]
      ]
     },
     {
      "type": "note",
-     "t": "The first formula carries the subject."
+     "t": "الدرس: الرقم نفسه (١٠٪ من العينة) لا يقول شيئًا عن المجتمع كله. ومن يقرأ التقرير ليستنتج نسبة الخطأ في كل الفواتير يبني على ما لم يُفحص، والتقرير لا يمنحه ذلك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "An engagement on supplier accounts: the agreed procedure is to examine 50 invoices out of 4,000 and match each to the purchase order and the goods received note."
+    },
+    {
+     "type": "calc",
+     "title": "The findings",
+     "lines": [
+      [
+       "Invoices examined",
+       "50"
+      ],
+      [
+       "Fully matched",
+       "45"
+      ],
+      [
+       "With no purchase order",
+       "3"
+      ],
+      [
+       "With no goods received note",
+       "2"
+      ],
+      [
+       "Exception rate, 5 / 50",
+       "10% of the sample"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "What may and may not be said",
+     "lines": [
+      [
+       "Permitted: in 5 of 50 there was no purchase order or goods received note",
+       "-"
+      ],
+      [
+       "Permitted: the five invoices total 120,000",
+       "-"
+      ],
+      [
+       "Not permitted: internal control is weak",
+       "a conclusion, not a procedure"
+      ],
+      [
+       "Not permitted: the rate across all suppliers is 10%",
+       "generalising beyond the sample"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The lesson: the number itself, 10% of the sample, says nothing about the population. A reader who infers the error rate across all invoices builds on what was not tested, and the report does not grant that."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الإجراءات المتفق عليها: نتائج واقعية بلا رأي.",
+      "لا إجراء خارج الاتفاق.",
+      "لا تعميم خارج العينة.",
+      "التقرير يذكر صراحةً أنه لا رأي ولا استنتاج.",
+      "التوزيع مقيد على الأطراف.",
+      "الصياغة تسمح للقارئ بإعادة الحساب.",
+      "طلب رأي يعني تغيير نوع المهمة قبل البدء.",
+      "وصف العينة وحجمها والاستثناءات إلزامي.",
+      "لا توصيات في هذا النوع.",
+      "الاستنتاج مسؤولية القارئ لا المهني."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "العينة",
+       "٥٠"
+      ],
+      [
+       "مطابقة",
+       "٤٥"
+      ],
+      [
+       "استثناءات",
+       "٥"
+      ],
+      [
+       "نسبة العينة",
+       "١٠٪"
+      ],
+      [
+       "قيمة الاستثناءات",
+       "١٢٠٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Agreed-upon procedures report factual findings with no opinion.",
+      "No procedure outside the agreement.",
+      "No generalizing beyond the sample.",
+      "The report states plainly that no opinion or conclusion is given.",
+      "Distribution is restricted to the parties.",
+      "Wording lets the reader recompute.",
+      "A request for an opinion changes the engagement type before work begins.",
+      "Describing the sample, its size and the exceptions is required.",
+      "No recommendations in this engagement.",
+      "Drawing the conclusion is the reader's responsibility."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Value"
+     ],
+     "rows": [
+      [
+       "The sample",
+       "50"
+      ],
+      [
+       "Matched",
+       "45"
+      ],
+      [
+       "Exceptions",
+       "5"
+      ],
+      [
+       "Sample rate",
+       "10%"
+      ],
+      [
+       "Value of the exceptions",
+       "120,000"
+      ]
+     ]
     }
    ]
   }
  ],
  "ar": {
-  "title": "الضريبة على القيمة المضافة: النطاق والخصم وحالات التطبيق",
-  "sub": "المستوى النهائي · مادة الضرائب — الجزء الرابع: مشكلات قياس ضريبة القيمة المضافة وفق القانون ٦٧ لسنة ٢٠١٦ ولائحته، والفرق بين الضريبة وضريبة الجدول وقائمة الإعفاءات، والمقاولات والتقييم الذاتي، والإعلانات وصناع المحتوى والخدمات الإلكترونية، والخدمات المصدرة والمستوردة، والتسجيل بالعملة الأجنبية، والخصم والفواتير ورد الضريبة.",
+  "title": "مهام الإجراءات المتفق عليها",
+  "sub": "المستوى النهائي · المراجعة — البند ٩ من منهج الجمعية: طبيعة المهمة، وحدود الصياغة، ووصف النتائج الواقعية، بمثال رقمي كامل.",
   "tree": [
    {
-    "t": "النطاق",
+    "t": "الطبيعة",
     "kids": [
-     "توريد",
-     "استيراد",
-     "إعفاءات"
+     "بلا رأي",
+     "اتفاق مسبق",
+     "توزيع مقيد",
+     "مسؤولية القارئ"
     ]
    },
    {
-    "t": "الجدول",
+    "t": "التنفيذ",
     "kids": [
-     "نوع محدد",
-     "سعر جدولي"
+     "الإجراءات",
+     "العينة",
+     "الاستثناءات",
+     "التوثيق"
     ]
    },
    {
-    "t": "حالات",
+    "t": "الصياغة",
     "kids": [
-     "مقاولات",
-     "محتوى",
-     "تصدير",
-     "استيراد خدمة"
-    ]
-   },
-   {
-    "t": "الخصم",
-    "kids": [
-     "فاتورة",
-     "ارتباط",
-     "رد"
+     "واقعية",
+     "قابلة لإعادة الحساب",
+     "بلا توصية"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "الضريبة المستحقة على القيمة المضافة:",
+    "q": "الإجراءات المتفق عليها تعطي:",
     "opts": [
-     "ضريبة المخرجات − المدخلات القابلة للخصم",
-     "المخرجات فقط",
-     "المدخلات فقط",
-     "الوعاء × السعر دون خصم"
+     "نتائج واقعية بلا رأي",
+     "رأيًا",
+     "ضمانًا مطلقًا",
+     "استنتاجًا إيجابيًا"
     ],
     "a": 0,
-    "why": "جوهر الخصم."
+    "why": "طبيعتها."
    },
    {
-    "q": "ضريبة الجدول:",
+    "q": "إجراء خارج الاتفاق:",
     "opts": [
-     "تُفرض على نوع محدد بنص وقد تجتمع مع القيمة المضافة",
-     "بديل دائم للقيمة المضافة",
-     "لا وجود لها",
-     "تُفرض على كل السلع"
-    ],
-    "a": 0,
-    "why": "تمييز."
-   },
-   {
-    "q": "شرط الخصم الأساسي:",
-    "opts": [
-     "فاتورة صحيحة وارتباط بتوريد خاضع",
-     "موافقة المصلحة",
-     "سداد نقدي فقط",
-     "تسجيل العميل"
-    ],
-    "a": 0,
-    "why": "شرط جوهري."
-   },
-   {
-    "q": "إعفاء المخرجات قد:",
-    "opts": [
-     "يقطع حق خصم المدخلات",
-     "يزيد الخصم",
-     "لا أثر له",
-     "يُلغي التسجيل"
-    ],
-    "a": 0,
-    "why": "أثر الإعفاء."
-   },
-   {
-    "q": "الخدمات المستوردة من غير مقيم:",
-    "opts": [
-     "لها معالجة استيراد خدمة وتسجيل",
-     "معفاة دائمًا",
-     "لا تخضع",
-     "تُهمل"
-    ],
-    "a": 0,
-    "why": "استيراد خدمة."
-   },
-   {
-    "q": "خدمات الإعلانات والمحتوى الرقمي:",
-    "opts": [
-     "قواعدها تُقرأ من النص الساري",
-     "ثابتة منذ ٢٠١٦",
-     "معفاة",
-     "بلا تنظيم"
-    ],
-    "a": 0,
-    "why": "تحديث."
-   },
-   {
-    "q": "التقييم الذاتي في المقاولات:",
-    "opts": [
-     "التزام على المكلف بحسب النص",
-     "إلغاء للضريبة",
-     "خاص بالمصلحة",
+     "لا يُنفَّذ",
+     "يُنفَّذ بحرية",
+     "مطلوب",
      "اختياري"
     ],
     "a": 0,
-    "why": "تقييم ذاتي."
+    "why": "حد المهمة."
    },
    {
-    "q": "رد الرصيد الدائن:",
+    "q": "التقرير يجب أن يذكر:",
     "opts": [
-     "بحسب حالات يحددها النص",
-     "دائمًا بلا شرط",
-     "ممنوع",
-     "بموافقة العميل"
+     "أنه لا رأي ولا استنتاج",
+     "الرأي الإيجابي",
+     "التوصيات",
+     "الضمان"
     ],
     "a": 0,
-    "why": "حالات محددة."
+    "why": "حماية القارئ."
+   },
+   {
+    "q": "٥ استثناءات من ٥٠:",
+    "opts": [
+     "١٠٪ من العينة",
+     "١٠٪ من المجتمع",
+     "صفر",
+     "٥٠٪"
+    ],
+    "a": 0,
+    "why": "العينة لا المجتمع."
+   },
+   {
+    "q": "التعميم على كل الفواتير:",
+    "opts": [
+     "غير جائز",
+     "جائز",
+     "مطلوب",
+     "لا يخص"
+    ],
+    "a": 0,
+    "why": "خارج العينة."
+   },
+   {
+    "q": "طلب العميل رأيًا:",
+    "opts": [
+     "تغيير نوع المهمة قبل البدء",
+     "إعطاء رأي بلا عمل",
+     "رفض نهائي",
+     "لا أثر"
+    ],
+    "a": 0,
+    "why": "الشروط تتغير مسبقًا."
+   },
+   {
+    "q": "التوزيع:",
+    "opts": [
+     "مقيد على الأطراف",
+     "عام",
+     "للمنظم فقط",
+     "بلا قيود"
+    ],
+    "a": 0,
+    "why": "طبيعة المهمة."
+   },
+   {
+    "q": "وصف النتائج يجب أن يكون:",
+    "opts": [
+     "قابلًا لإعادة الحساب",
+     "عامًا",
+     "مختصرًا جدًا",
+     "شفهيًا"
+    ],
+    "a": 0,
+    "why": "دقة الوصف."
+   },
+   {
+    "q": "«الرقابة فعالة» في هذا التقرير:",
+    "opts": [
+     "استنتاج غير جائز",
+     "نتيجة واقعية",
+     "توصية",
+     "إفصاح"
+    ],
+    "a": 0,
+    "why": "ليس إجراءً."
+   },
+   {
+    "q": "لا توجد توصيات لأن:",
+    "opts": [
+     "المهمة لا تعطي رأيًا",
+     "التوصيات ممنوعة قانونًا",
+     "العميل رفض",
+     "الوقت ضيق"
+    ],
+    "a": 0,
+    "why": "طبيعة التقرير."
+   },
+   {
+    "q": "مسؤولية الاستنتاج:",
+    "opts": [
+     "القارئ",
+     "المهني",
+     "المُصدر",
+     "المنظم"
+    ],
+    "a": 0,
+    "why": "حد المهمة."
+   },
+   {
+    "q": "قيمة الاستثناءات تُذكر:",
+    "opts": [
+     "كرقم واقعي",
+     "كتقدير",
+     "لا تُذكر",
+     "كاستنتاج"
+    ],
+    "a": 0,
+    "why": "واقعية."
    }
   ]
  },
  "en": {
-  "title": "Value added tax: scope, credit and application cases",
-  "sub": "Final level, taxation - part four: VAT measurement under law 67 of 2016 and its regulations, the difference from the schedule tax and the exemption list, construction and self assessment, advertising, content creators and electronic services, exported and imported services, foreign currency registration, credit, invoices and refunds.",
+  "title": "Agreed-upon procedures engagements",
+  "sub": "Final level · Auditing — syllabus item 9: the nature of the engagement, the limits of wording, and describing factual findings, with a full worked example.",
   "tree": [
    {
-    "t": "Scope",
+    "t": "Nature",
     "kids": [
-     "Supply",
-     "Import",
-     "Exemptions"
+     "No opinion",
+     "Prior agreement",
+     "Restricted distribution",
+     "Reader's responsibility"
     ]
    },
    {
-    "t": "Schedule",
+    "t": "Execution",
     "kids": [
-     "Listed type",
-     "Schedule rate"
+     "Procedures",
+     "The sample",
+     "Exceptions",
+     "Documentation"
     ]
    },
    {
-    "t": "Cases",
+    "t": "Wording",
     "kids": [
-     "Construction",
-     "Content",
-     "Export",
-     "Service import"
-    ]
-   },
-   {
-    "t": "Credit",
-    "kids": [
-     "Invoice",
-     "Link",
-     "Refund"
+     "Factual",
+     "Recomputable",
+     "No recommendation"
     ]
    }
   ],
   "mcq": [
    {
-    "q": "VAT due equals:",
+    "q": "Agreed-upon procedures give:",
     "opts": [
-     "output tax minus deductible input tax",
-     "output only",
-     "input only",
-     "base x rate without credit"
+     "Factual findings with no opinion",
+     "An opinion",
+     "Absolute assurance",
+     "A positive conclusion"
     ],
     "a": 0,
-    "why": "The credit core."
+    "why": "Its nature."
    },
    {
-    "q": "Schedule tax:",
+    "q": "A procedure outside the agreement:",
     "opts": [
-     "applies to a listed type and may combine with VAT",
-     "always replaces VAT",
-     "does not exist",
-     "applies to all goods"
+     "Is not performed",
+     "Is performed freely",
+     "Is required",
+     "Is optional"
     ],
     "a": 0,
-    "why": "Distinction."
+    "why": "The engagement's limit."
    },
    {
-    "q": "The core credit condition:",
+    "q": "The report must state:",
     "opts": [
-     "a valid invoice and a taxable link",
-     "authority approval",
-     "cash payment only",
-     "client registration"
+     "That no opinion or conclusion is given",
+     "A positive opinion",
+     "Recommendations",
+     "Assurance"
     ],
     "a": 0,
-    "why": "Essential."
+    "why": "Protecting the reader."
    },
    {
-    "q": "An output exemption may:",
+    "q": "5 exceptions in 50:",
     "opts": [
-     "cut the input credit",
-     "raise the credit",
-     "have no effect",
-     "cancel registration"
+     "10% of the sample",
+     "10% of the population",
+     "Zero",
+     "50%"
     ],
     "a": 0,
-    "why": "The effect."
+    "why": "The sample, not the population."
    },
    {
-    "q": "Services imported from a non-resident:",
+    "q": "Generalising to all invoices is:",
     "opts": [
-     "follow service import and registration rules",
-     "are always exempt",
-     "are not taxed",
-     "are ignored"
+     "Not permitted",
+     "Permitted",
+     "Required",
+     "Irrelevant"
     ],
     "a": 0,
-    "why": "Service import."
+    "why": "Beyond the sample."
    },
    {
-    "q": "Advertising and digital content:",
+    "q": "A client request for an opinion:",
     "opts": [
-     "follow the rules in force",
-     "fixed since 2016",
-     "exempt",
-     "unregulated"
+     "Changes the engagement type before work starts",
+     "Gives an opinion without work",
+     "Is refused outright",
+     "Has no effect"
     ],
     "a": 0,
-    "why": "Currency."
+    "why": "Terms change in advance."
    },
    {
-    "q": "Self assessment in construction:",
+    "q": "Distribution is:",
     "opts": [
-     "a duty on the taxpayer per the text",
-     "voids the tax",
-     "for the authority",
-     "optional"
+     "Restricted to the parties",
+     "Public",
+     "To the regulator only",
+     "Unrestricted"
     ],
     "a": 0,
-    "why": "Self assessment."
+    "why": "The engagement's nature."
    },
    {
-    "q": "Refunding a credit balance:",
+    "q": "Findings must be:",
     "opts": [
-     "in cases the text defines",
-     "always unconditional",
-     "prohibited",
-     "with client consent"
+     "Recomputable",
+     "General",
+     "Very brief",
+     "Verbal"
     ],
     "a": 0,
-    "why": "Defined cases."
+    "why": "Precision."
+   },
+   {
+    "q": "Controls are effective, in this report, is:",
+    "opts": [
+     "An impermissible conclusion",
+     "A factual finding",
+     "A recommendation",
+     "A disclosure"
+    ],
+    "a": 0,
+    "why": "It is not a procedure."
+   },
+   {
+    "q": "No recommendations are made because:",
+    "opts": [
+     "The engagement gives no opinion",
+     "They are banned by law",
+     "The client refused",
+     "Time is short"
+    ],
+    "a": 0,
+    "why": "The report's nature."
+   },
+   {
+    "q": "Responsibility for the conclusion rests with:",
+    "opts": [
+     "The reader",
+     "The practitioner",
+     "The preparer",
+     "The regulator"
+    ],
+    "a": 0,
+    "why": "The engagement's limit."
+   },
+   {
+    "q": "The value of exceptions is stated:",
+    "opts": [
+     "As a factual figure",
+     "As an estimate",
+     "Not at all",
+     "As a conclusion"
+    ],
+    "a": 0,
+    "why": "Factual reporting."
    }
   ]
  },
- "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة الضرائب: الجزء الرابع «الضريبة على القيمة المضافة» (مشكلات قياس الضريبة وفق القانون ٦٧ لسنة ٢٠١٦ ولائحته التنفيذية؛ الفرق بين الضريبة وضريبة الجدول وقراءة قائمة الإعفاءات؛ مشكلات ضريبة الجدول لأنشطة المقاولات والتشييد والتقييم الذاتي؛ التحاسب لخدمات الإعلانات وصناع المحتوى والخدمات الإلكترونية؛ الخدمات المصدرة والمستوردة؛ التسجيل بالعملة الأجنبية؛ الخصم والفواتير؛ رد الضريبة والرصيد الدائن والآلات والمعدات). ملف المنهج الرسمي: https://esaa.org.eg/trainees/المنهج/ — والنسب والقوائم تُقرأ من النص، والشرح من تأليفنا.",
- "source_en": "Official ESAA syllabus, final level, taxation: part four, value added tax (measurement under law 67 of 2016 and its regulations; the difference from the schedule tax and the exemption list; construction and self assessment; advertising, content creators and electronic services; exported and imported services; foreign currency registration; credit, invoices; refunds and machinery). Official syllabus file: https://esaa.org.eg/trainees/ - rates and lists are read from the text; explanation is our own."
+ "source_ar": "منهج ESAA الرسمي — المستوى النهائي، مادة المراجعة، البند ٩: «مهام إجراءات متفق عليها». الشرح والأمثلة والأسئلة من تأليفنا، والمعيار المتعلق بهذه المهام يُقرأ من نصه الرسمي.",
+ "source_en": "Official ESAA syllabus, final level, auditing, item 9: agreed-upon procedures engagements. Explanations, examples and questions are ours; the related standard is read from its official text.",
+ "slug": "es2-17"
 }

@@ -77,7 +77,9 @@ PARTS = [
      ('es2-13','مراجعة التقديرات المحاسبية','Reviewing accounting estimates'),
      ('es2-14','مراجعة قياس القيمة العادلة','Reviewing fair value measurement'),
      ('es2-15','اختبار المعلومات المالية المستقبلية','Examining prospective financial information'),
-     ('es2-16','مهام التأكد الأخرى: الإطار والمستويات','Other assurance engagements: framework and levels')
+     ('es2-16','مهام التأكد الأخرى: الإطار والمستويات','Other assurance engagements: framework and levels'),
+     ('es2-17','مهام الإجراءات المتفق عليها','Agreed-upon procedures engagements'),
+     ('es2-18','مهام إعداد القوائم المالية','Compilation engagements')
    ]},
    {'k':'C','ar':'التمويل والإدارة المالية','en':'Finance and financial management','pct':'—','topics':[
      ('es2-03','التمويل والإدارة المالية: القرار والتمويل','Finance and financial management: decisions and funding'),
