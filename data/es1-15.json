@@ -24,6 +24,10 @@
    "Joint and by-products"
   ],
   [
+   "قياس وعرض التكاليف",
+   "Measuring and presenting cost"
+  ],
+  [
    "المعادلات والقوانين",
    "Formulas and rules"
   ],
@@ -320,6 +324,126 @@
     {
      "type": "note",
      "t": "The basis is chosen to reflect benefit and is disclosed, because changing it moves profit between products but not the company total."
+    }
+   ]
+  },
+  {
+   "h_ar": "قياس وعرض التكاليف",
+   "h_en": "Measuring and presenting cost",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بعد تجميع التكلفة تُقاس: تكلفة الإنتاج التام، ثم تكلفة المبيعات، ثم المخزون آخر الفترة. والعرض في القوائم يتبع هذا الترتيب، وأي خطأ في مرحلة ينزل إلى المخزون والربح معًا."
+    },
+    {
+     "type": "table",
+     "title": "تسلسل القياس",
+     "head": [
+      "المرحلة",
+      "المعادلة"
+     ],
+     "rows": [
+      [
+       "تكلفة الإنتاج التام",
+       "إنتاج تحت التشغيل أول + تكاليف الفترة − إنتاج تحت التشغيل آخر"
+      ],
+      [
+       "تكلفة المبيعات",
+       "إنتاج تام أول + تكلفة الإنتاج التام − إنتاج تام آخر"
+      ],
+      [
+       "المخزون آخر الفترة",
+       "إنتاج تام آخر + مواد ومستلزمات"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال توضيحي",
+     "lines": [
+      [
+       "إنتاج تحت التشغيل أول",
+       "٥٠٬٠٠٠"
+      ],
+      [
+       "تكاليف الفترة",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "إنتاج تحت التشغيل آخر",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "تكلفة الإنتاج التام",
+       "٥٧٠٬٠٠٠"
+      ],
+      [
+       "إنتاج تام أول ٤٠٬٠٠٠ وآخر ٦٠٬٠٠٠",
+       "تكلفة المبيعات ٥٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: مجموع تكلفة المبيعات + مخزون آخر الفترة = التكلفة المتاحة. أي إجابة لا تتوازن على هذه المعادلة فيها خطأ في مرحلة سابقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Once cost is accumulated it is measured: cost of goods completed, then cost of sales, then closing inventory. Presentation in the statements follows that order, and an error at one stage flows into both inventory and profit."
+    },
+    {
+     "type": "table",
+     "title": "The measurement sequence",
+     "head": [
+      "Stage",
+      "The equation"
+     ],
+     "rows": [
+      [
+       "Cost of goods completed",
+       "Opening WIP + period costs - closing WIP"
+      ],
+      [
+       "Cost of sales",
+       "Opening finished goods + cost completed - closing finished goods"
+      ],
+      [
+       "Closing inventory",
+       "Closing finished goods + materials"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "An illustrative example",
+     "lines": [
+      [
+       "Opening WIP",
+       "50,000"
+      ],
+      [
+       "Period costs",
+       "600,000"
+      ],
+      [
+       "Closing WIP",
+       "80,000"
+      ],
+      [
+       "Cost of goods completed",
+       "570,000"
+      ],
+      [
+       "Opening finished 40,000, closing 60,000",
+       "Cost of sales 550,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: cost of sales plus closing inventory equals cost available. Any answer that does not balance on that equation has an error at an earlier stage."
     }
    ]
   },

@@ -36,6 +36,10 @@
    "Equivalent units and losses in numbers"
   ],
   [
+   "تبويب التكاليف",
+   "Classifying costs"
+  ],
+  [
    "المعادلات والقوانين",
    "Formulas and laws"
   ],
@@ -906,6 +910,134 @@
     {
      "type": "note",
      "t": "The recurring exam question: is the loss normal or abnormal? The answer decides whether it is absorbed into inventory or reported in the result, and misclassifying it changes profit without changing the real cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "تبويب التكاليف",
+   "h_en": "Classifying costs",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التبويب هو ترتيب التكلفة قبل قياسها: بحسب طبيعتها (مواد، أجور، مصروفات أخرى)، وبحسب وظيفتها (إنتاج، تسويق، إدارة)، وبحسب سلوكها (ثابتة، متغيرة، مختلطة)، وبحسب علاقتها بالمنتج (مباشرة، غير مباشرة)."
+    },
+    {
+     "type": "table",
+     "title": "أربعة تبويبات",
+     "head": [
+      "الأساس",
+      "النتيجة"
+     ],
+     "rows": [
+      [
+       "الطبيعة",
+       "مواد وأجور ومصروفات"
+      ],
+      [
+       "الوظيفة",
+       "إنتاج وتسويق وإدارة"
+      ],
+      [
+       "السلوك",
+       "ثابت ومتغير ومختلط"
+      ],
+      [
+       "العلاقة",
+       "مباشر وغير مباشر"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال توضيحي",
+     "lines": [
+      [
+       "مواد مباشرة",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "أجور مباشرة",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "تكاليف إنتاج غير مباشرة",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "تكلفة الإنتاج",
+       "٦٠٠٬٠٠٠"
+      ],
+      [
+       "مصروف تسويق (فترة)",
+       "٥٠٬٠٠٠ لا يدخل المخزون"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: التكلفة غير المباشرة تُحمَّل بأساس معقول (ساعات، آلات، مواد)، وأي أساس يُختار يُوثّق ويُطبّق بثبات. وتكلفة الفترة لا تدخل تقييم المخزون."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Classification orders cost before it is measured: by nature (materials, labour, other expenses), by function (production, selling, administration), by behaviour (fixed, variable, mixed), and by relation to the product (direct, indirect)."
+    },
+    {
+     "type": "table",
+     "title": "Four classifications",
+     "head": [
+      "Basis",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Nature",
+       "Materials, labour, expenses"
+      ],
+      [
+       "Function",
+       "Production, selling, administration"
+      ],
+      [
+       "Behaviour",
+       "Fixed, variable, mixed"
+      ],
+      [
+       "Relation",
+       "Direct, indirect"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "An illustrative example",
+     "lines": [
+      [
+       "Direct materials",
+       "300,000"
+      ],
+      [
+       "Direct labour",
+       "200,000"
+      ],
+      [
+       "Production overhead",
+       "100,000"
+      ],
+      [
+       "Cost of production",
+       "600,000"
+      ],
+      [
+       "Selling expense (period)",
+       "50,000, not in inventory"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: overhead is absorbed on a reasonable basis (hours, machine time, materials), and the basis chosen is documented and applied consistently. Period cost does not enter inventory valuation."
     }
    ]
   },

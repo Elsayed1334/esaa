@@ -24,6 +24,10 @@
    "The budget sequence in numbers"
   ],
   [
+   "الموازنة المرنة",
+   "The flexible budget"
+  ],
+  [
    "المعادلات والقوانين",
    "Formulas and rules"
   ],
@@ -372,6 +376,126 @@
     {
      "type": "note",
      "t": "The classic exam error: computing purchases from sales instead of production."
+    }
+   ]
+  },
+  {
+   "h_ar": "الموازنة المرنة",
+   "h_en": "The flexible budget",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الموازنة الثابتة تُعد لمستوى نشاط واحد، فإذا اختلف النشاط الفعلي صار مقارنة الانحرافات مضللة. والموازنة المرنة تُعاد على النشاط الفعلي، فتفصل انحراف النشاط عن انحراف الكفاءة والسعر."
+    },
+    {
+     "type": "table",
+     "title": "أي مقارنة؟",
+     "head": [
+      "المقارنة",
+      "ما تكشفه"
+     ],
+     "rows": [
+      [
+       "الفعلي مع الثابتة",
+       "انحراف إجمالي مختلط"
+      ],
+      [
+       "الفعلي مع المرنة",
+       "انحراف كفاءة وسعر"
+      ],
+      [
+       "المرنة مع الثابتة",
+       "انحراف حجم النشاط"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "مثال توضيحي",
+     "lines": [
+      [
+       "موازنة ثابتة على ١٠٬٠٠٠ وحدة",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "الفعلي ١٢٬٠٠٠ وحدة",
+       "٢٥٨٬٠٠٠"
+      ],
+      [
+       "المرنة على ١٢٬٠٠٠ (٢٠ للوحدة)",
+       "٢٤٠٬٠٠٠"
+      ],
+      [
+       "انحراف النشاط",
+       "+٤٠٬٠٠٠ (أكبر)"
+      ],
+      [
+       "انحراف الكفاءة/السعر",
+       "+١٨٬٠٠٠ (أسوأ)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "قاعدة: الفرق بين الفعلي والمرنة يُنسب إلى الأداء، والفرق بين المرنة والثابتة يُنسب إلى النشاط. الخلط بينهما يجعل تقييم المدير ظالمًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A static budget is set for one level of activity, so when actual activity differs the variance comparison misleads. A flexible budget is restated at actual activity, separating the activity variance from the efficiency and price variances."
+    },
+    {
+     "type": "table",
+     "title": "Which comparison?",
+     "head": [
+      "Comparison",
+      "What it reveals"
+     ],
+     "rows": [
+      [
+       "Actual against static",
+       "A mixed total variance"
+      ],
+      [
+       "Actual against flexible",
+       "Efficiency and price"
+      ],
+      [
+       "Flexible against static",
+       "The activity volume variance"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "An illustrative example",
+     "lines": [
+      [
+       "Static budget at 10,000 units",
+       "200,000"
+      ],
+      [
+       "Actual at 12,000 units",
+       "258,000"
+      ],
+      [
+       "Flexible at 12,000 (20 a unit)",
+       "240,000"
+      ],
+      [
+       "The activity variance",
+       "+40,000 (larger)"
+      ],
+      [
+       "The efficiency and price variance",
+       "+18,000 (worse)"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The rule: the gap between actual and flexible belongs to performance, and the gap between flexible and static belongs to activity. Mixing them judges the manager unfairly."
     }
    ]
   },
