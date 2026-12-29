@@ -652,6 +652,118 @@
    ]
   },
   {
+   "h_ar": "حفظ السجلات والدفاتر",
+   "h_en": "Keeping books and records",
+   "ar": [
+    {
+     "type": "p",
+     "t": "القانون يفرض على المزاول وعلى المنشأة حفظ الدفاتر والسجلات والمستندات التي تثبت القيود، وحفظها مدة يحددها القانون لا العرف، مع إتاحتها للجهة الرقابية عند الطلب. والإخلال بالحفظ مخالفة تأديبية مستقلة عن خطأ الرأي المهني."
+    },
+    {
+     "type": "table",
+     "title": "ما يجب حفظه",
+     "head": [
+      "المستند",
+      "الغرض"
+     ],
+     "rows": [
+      [
+       "الدفاتر والسجلات",
+       "إثبات القيود والأرصدة"
+      ],
+      [
+       "أوراق العمل",
+       "إثبات أن الرأي بُني على دليل"
+      ],
+      [
+       "مراسلات العميل والإقرارات",
+       "إثبات النطاق والمسؤولية"
+      ],
+      [
+       "سجل الاستقلال",
+       "إثبات عدم وجود تعارض"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المدة: لا تُحفظ من الذاكرة",
+     "lines": [
+      [
+       "مدة الحفظ",
+       "تُقرأ من القانون واللوائح السارية"
+      ],
+      [
+       "قاعدة عملية",
+       "احفظ أطول من الحد الأدنى بهامش"
+      ],
+      [
+       "عند التقاضي",
+       "الحفظ يستمر حتى انتهاء النزاع"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "السرية لا تتعارض مع الحفظ: الحفظ واجب، والإفصاح بغير حق هو المخالفة. ومن يُطلب منه الإفصاح القانوني يوثّق الطلب ويقتصر على ما طُلب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The law requires the practitioner and the entity to keep the books, records and documents supporting the entries, for a period the law sets rather than custom, and to make them available to the regulator on request. A failure to keep records is a disciplinary breach separate from a wrong professional opinion."
+    },
+    {
+     "type": "table",
+     "title": "What is kept",
+     "head": [
+      "Document",
+      "Purpose"
+     ],
+     "rows": [
+      [
+       "Books and records",
+       "Evidence of entries and balances"
+      ],
+      [
+       "Working papers",
+       "Evidence the opinion rested on evidence"
+      ],
+      [
+       "Client correspondence and representations",
+       "Evidence of scope and responsibility"
+      ],
+      [
+       "Independence record",
+       "Evidence no conflict existed"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The period: not from memory",
+     "lines": [
+      [
+       "Retention period",
+       "Read from the law and regulations in force"
+      ],
+      [
+       "Practical rule",
+       "Keep beyond the minimum with a margin"
+      ],
+      [
+       "During litigation",
+       "Retention continues until the dispute ends"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Confidentiality does not conflict with retention: keeping is a duty, and disclosing without right is the breach. A practitioner required by law to disclose documents the request and limits the disclosure to what was asked."
+    }
+   ]
+  },
+  {
    "h_ar": "المعادلات والقوانين",
    "h_en": "Formulas and rules",
    "ar": [
