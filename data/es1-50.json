@@ -399,6 +399,66 @@
      "t": "Learn the equation: a party plus a transaction plus non-market terms or incomplete disclosure equals significant risk. Where one element is absent the risk falls but does not vanish."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: ليس كل ما يظهر في سجل الأطراف ذات العلاقة محرفًا، لكن كل معاملة جوهرية مع طرف ذي علاقة بلا إفصاح تُعد نقصًا في الإفصاح حتى لو كان الرقم صحيحًا.",
+      "وأضف فحص الأطراف المقنّعة: شركة تُدار من نفس الأشخاص باسم مختلف، أو مورد جديد يظهر فجأة بحجم كبير. المؤشرات ليست دليلًا لكنها توجه الفحص.",
+      "القراءة: الرقم قد يكون تحت الأهمية ويبقى الإفصاح جوهريًا. من يقيس كل شيء بالأهمية المالية يخطئ في الإفصاح النوعي."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: not everything in the related party register is a misstatement, but every material undisclosed related party transaction is a disclosure failure even where the figure is right.",
+      "Add the search for disguised parties: a company run by the same people under another name, or a new supplier appearing suddenly at a large volume. Indicators are not proof, but they direct the testing.",
+      "The reading: a figure may sit below materiality and the disclosure still be material. Measuring everything by financial materiality gets qualitative disclosure wrong."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الطرف ذو العلاقة هو من يستطيع التأثير في المنشأة أو تتأثر به: مساهم مؤثر، أو مدير، أو شركة شقيقة، أو قريب لأحدهم.",
+      "الإجراءات: الإجراءات تبدأ من مصادر لا من الأرقام: محاضر مجلس الإدارة، وسجل المساهمين، وإقرارات الإدارة، ومقارنة قائمة…",
+      "قاعدة: ليس كل ما يظهر في سجل الأطراف ذات العلاقة محرفًا، لكن كل معاملة جوهرية مع طرف ذي علاقة بلا إفصاح تُعد نقصًا في…",
+      "وأضف فحص الأطراف المقنّعة: شركة تُدار من نفس الأشخاص باسم مختلف، أو مورد جديد يظهر فجأة بحجم كبير.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A related party is someone who can influence the entity or be influenced by it: a significant shareholder, a director, a sister…",
+      "Procedures: Procedures start from sources rather than figures: board minutes, the shareholder register, management…",
+      "The rule: not everything in the related party register is a misstatement, but every material undisclosed related party…",
+      "Add the search for disguised parties: a company run by the same people under another name, or a new supplier appearing…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

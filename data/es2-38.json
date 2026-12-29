@@ -342,6 +342,33 @@
      "t": "Six relations."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تحليل القوائم يحوّل الأرقام إلى قرار: هل الشركة قادرة على السداد؟",
+      "مجموعات المؤشرات: المؤشرات خمس مجموعات: السيولة، والربحية، والنشاط (الكفاءة)، والمديونية (الهيكل)، والسوقية.",
+      "حدود التحليل: الحدود: التكلفة التاريخية، واختلاف السياسات المحاسبية، والتقديرات، والتجميع، والموسمية، وتجميل القوائم قبل…",
+      "نسبة واحدة لا تُحكم: الربط بين مجموعتين هو الذي يكشف الحقيقة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Statement analysis turns numbers into a decision on payment, profit, asset use and financial safety, through ratios compared with…",
+      "Ratio groups: Five groups: liquidity, profitability, activity, leverage and market ratios, read together.",
+      "Limits of analysis: Limits: historical cost, differing policies, estimates, aggregation, seasonality, window dressing and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

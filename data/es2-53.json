@@ -407,6 +407,66 @@
      "t": "Keep the two questions apart: how the value is presented (accounting) and whether the difference is taxable (tax). Confusing them is the most common error in this item."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: إعادة التقييم المحاسبية وإعادة التقييم الضريبية ليستا شيئًا واحدًا. القوائم تعرض القيمة الجديدة، والوعاء الضريبي يتبع نص القانون لا المعيار.",
+      "وسؤال متكرر: هل يُعاد حساب الإهلاك السابق؟ لا. إعادة التقييم تؤثر في الإهلاك من تاريخها، لا في سنوات سابقة.",
+      "القراءة: إعادة التقييم غيّرت الأساس فزاد الإهلاك ٨٠٬٠٠٠ سنويًا، أما الفرق ٤٠٠٬٠٠٠ نفسه فمعالجته الضريبية ليست من المعيار بل من القانون — ومن هنا يبدأ معظم الخطأ في الامتحان."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: an accounting revaluation and a tax revaluation are not the same thing. The statements show the new value; the tax base follows the law, not the standard.",
+      "A recurring question: is earlier depreciation recomputed? No. A revaluation affects depreciation from its own date, not earlier years.",
+      "The reading: the revaluation changed the basis, lifting depreciation by 80,000 a year, while the tax treatment of the 400,000 itself comes from the law, not the standard - which is where most exam errors start."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: لما شركة تغيّر شكلها القانوني (تضامن تصبح مساهمة مثلًا)، أصولها ما اتغيرتش لكن قيمتها في الدفاتر القديمة بقت قديمة.",
+      "التفصيل: التغيير في الشكل القانوني لا يخلق أصلًا جديدًا، فالتكلفة التاريخية موجودة، لكن الشكل الجديد قد يُلزم بإعادة…",
+      "قاعدة: إعادة التقييم المحاسبية وإعادة التقييم الضريبية ليستا شيئًا واحدًا.",
+      "وسؤال متكرر: هل يُعاد حساب الإهلاك السابق؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: When a company changes its legal form (a partnership becoming a company, for instance), its assets have not changed but their…",
+      "The detail: A change of legal form does not create a new asset: the historical cost exists, but the new form may require…",
+      "The rule: an accounting revaluation and a tax revaluation are not the same thing.",
+      "A recurring question: is earlier depreciation recomputed? No.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

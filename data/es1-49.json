@@ -405,6 +405,66 @@
      "t": "Remember the chain: the type of service decides the need, the type of report decides what is proven, and the complementary user control decides whether reliance is complete. Three questions settle it."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: تقرير النوع الأول لا يثبت أن الرقابة عملت، بل يثبت تصميمها فقط. من يعتمد عليه كدليل تشغيل يبني رأيه على نصف دليل.",
+      "والخطأ الشائع: اعتبار تقرير المنشأة شهادة براءة. التقرير يصف رقابة في تاريخ أو فترة، ولا يعني أن بيانات عميلك بعينها صحيحة.",
+      "القراءة: ٤٪ تحت ٥٪ لكنها قريبة، والاعتماد مشروط بتنفيذ رقابة العميل المكملة. ومن يعتمد على تقرير المنشأة بلا فحص هذه الرقابة يعتمد على نصف نظام."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a Type 1 report does not show that a control operated, only that it was designed. Relying on it as operating evidence builds the opinion on half the evidence.",
+      "The common error: treating the service report as a certificate of cleanliness. It describes a control at a date or over a period; it does not mean your client's own data is correct.",
+      "The reading: 4% is under 5% but close, and reliance is conditional on the client operating its complementary control. Relying on the service report without testing that control relies on half a system."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المنشأة التي تقدم خدمات تؤدي إجراءات نيابة عن العميل: معالجة معاملات، أو الاحتفاظ بسجلات، أو إدارة أصول.",
+      "التفصيل: قبل الاعتماد على تقرير المنشأة يُسأل: هل يغطي الفترة المطلوبة؟",
+      "قاعدة: تقرير النوع الأول لا يثبت أن الرقابة عملت، بل يثبت تصميمها فقط.",
+      "والخطأ الشائع: اعتبار تقرير المنشأة شهادة براءة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A service organisation performs procedures on the client's behalf: processing transactions, keeping records, or managing assets.",
+      "The detail: Before relying on the service report the auditor asks: does it cover the required period? Does it cover the…",
+      "The rule: a Type 1 report does not show that a control operated, only that it was designed.",
+      "The common error: treating the service report as a certificate of cleanliness.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

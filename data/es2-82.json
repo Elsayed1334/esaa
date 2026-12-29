@@ -311,6 +311,66 @@
      "t": "The reading: 400,000 is material against a 300,000 threshold and 100,000 is not. The judgement moves with the amount."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الالتزام ليس رأيًا قانونيًا من المراجع، لكنه فحص لما يترتب على المخالفة من أثر جوهري على القوائم.",
+      "وسؤال متكرر: هل المراجع مسؤول عن كشف كل مخالفة قانونية؟ لا؛ مسؤوليته عن الأثر الجوهري، وقد يحتاج رأي خبير قانوني.",
+      "القراءة: ٤٠٠٬٠٠٠ جوهري مقابل حد ٣٠٠٬٠٠٠، و١٠٠٬٠٠٠ ليس كذلك. والحكم يتغير بالمبلغ لا بنوع المخالفة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: compliance is not a legal opinion from the auditor, but a test of whether a breach has a material effect on the statements.",
+      "A recurring question: is the auditor responsible for finding every legal breach? No; the responsibility is for the material effect, and a legal expert's view may be needed.",
+      "The reading: 400,000 is material against a 300,000 threshold and 100,000 is not. The judgement moves with the amount."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: مراجعة البيئة تعني أن المراجع لا ينظر للقوائم وحدها: ينظر إلى القوانين واللوائح التي تحكم النشاط وإلى التزام المنشأة بها، لأن…",
+      "التفصيل: الفحص يبدأ بفهم الإطار: ما القوانين التي تحكم النشاط؟",
+      "قاعدة: الالتزام ليس رأيًا قانونيًا من المراجع، لكنه فحص لما يترتب على المخالفة من أثر جوهري على القوائم.",
+      "وسؤال متكرر: هل المراجع مسؤول عن كشف كل مخالفة قانونية؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Auditing the environment means the auditor does not look at the statements alone: they look at the laws and regulations governing…",
+      "The detail: Testing starts with understanding the framework: which laws govern the activity? Then are there declared…",
+      "The rule: compliance is not a legal opinion from the auditor, but a test of whether a breach has a material effect on…",
+      "A recurring question: is the auditor responsible for finding every legal breach? No; the responsibility is for the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

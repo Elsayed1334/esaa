@@ -1,114 +1,1063 @@
-{"slug":"es1-32","crumb_ar":"المستوى المتوسط · المحاسبة المالية","crumb_en":"Intermediate level · Financial accounting",
-"chips":[["الفكرة ببساطة","The idea"],["تكلفة المخزون","Inventory cost"],["صافي القيمة البيعية","Net realisable value"],["عقود الإنشاء","Construction contracts"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"بندان في المنهج الرسمي يجتمعان في سؤال واحد: «ما قيمة الأصل الذي لم يُبع بعد؟» المخزون أصل قصير الأجل ينتظر البيع، وعقد الإنشاء أصل طويل الأجل يتحول إلى إيراد بالتدريج. الأول يُقاس بالأقل من التكلفة وصافي القيمة البيعية، والثاني بنسبة الإتمام لا بتاريخ التسليم."},
-{"type":"p","t":"القاعدة الحاكمة في المخزون: التكلفة سقف لا أرض. لا ترفع المخزون فوق تكلفته مهما ارتفعت أسعار السوق، لكن تخفضه إلى صافي القيمة البيعية إذا هبطت. والقاعدة الحاكمة في العقد: الخسارة المتوقعة تُعترف فورًا، والربح المتوقع لا يُعترف إلا بمقدار ما تحقق فعليًا من إتمام."},
-{"type":"note","t":"لماذا يهم هذا في الامتحان: أكثر خطأين يتكرران هما رسملة تكاليف لا تدخل في التكلفة (تخزين ومصاريف إدارية)، والاعتراف بإيراد العقد كاملًا عند التوقيع. الاثنان يقلبان رقم الربح."}],
-"en":[{"type":"p","t":"Two official items meet in one question: what is an asset that has not yet been sold worth? Inventory is a short-lived asset waiting to be sold; a construction contract is a long-lived asset turning into revenue progressively. The first is measured at the lower of cost and net realisable value; the second by percentage of completion, not by delivery date."},
-{"type":"p","t":"The governing rule for inventory: cost is a ceiling, not a floor. Inventory is never carried above cost however high market prices go, but is written down to net realisable value when they fall. The governing rule for a contract: an expected loss is recognised at once, while expected profit is recognised only as work is actually completed."},
-{"type":"note","t":"Why it matters in the exam: the two most repeated errors are capitalising costs that do not belong in cost (storage and administration), and recognising the whole contract revenue at signature. Both invert the profit figure."}]},
-{"h_ar":"تكلفة المخزون: ما يدخل وما يُستبعد","h_en":"Inventory cost: what goes in and what stays out",
-"ar":[{"type":"p","t":"تكلفة المخزون ثلاث طبقات: تكاليف الشراء (سعر الفاتورة بعد خصم الخصومات التجارية، مع الرسوم الجمركية والنقل والتأمين)، وتكاليف التحويل (العمالة المباشرة والتكاليف الصناعية غير المباشرة الثابتة والمتغيرة الموزعة على الطاقة العادية)، وتكاليف أخرى لازمة لإيصال المخزون إلى مكانه وحالته."},
-{"type":"table","title":"ما يدخل وما لا يدخل","head":["البند","يدخل في التكلفة؟","السبب"],"rows":[
-["شحن الشراء والتأمين عليه","نعم","تكلفة إيصال"],
-["تكاليف تخزين تزيد عن الحاجة الإنتاجية","لا","مصروف فترة"],
-["مصاريف إدارية عامة","لا","ليست إيصالًا للمخزون"],
-["تكاليف بيع وتسويق","لا","تُستهلك بالبيع لا بالحيازة"],
-["فائدة على قرض لشراء مخزون","لا (استثناء ضيق)","الفائدة لا تُرسمل في المخزون"],
-["تكاليف غير طبيعية (تلف وهدر)","لا","ليست تكلفة إنتاج عادية"],
-["تكاليف إنتاج غير مباشرة ثابتة عن طاقة غير عادية","لا تُوزع بالكامل","تُحمّل للفترة"]]},
-{"type":"note","t":"معيار المخزون يمنع أيضًا طريقة الوارد أخيرًا صادر أولًا (LIFO). المسموح: الوارد أولًا صادر أولًا أو المتوسط المرجح. أي سؤال يعرض LIFO كخيار صحيح فهو فخ."}],
-"en":[{"type":"p","t":"Inventory cost has three layers: purchase costs (invoice price after trade discounts, plus duties, freight and insurance), conversion costs (direct labour and fixed and variable production overhead absorbed at normal capacity), and other costs needed to bring the inventory to its present location and condition."},
-{"type":"table","title":"In and out of cost","head":["Item","In cost?","Reason"],"rows":[
-["Purchase freight and insurance","Yes","Cost of bringing it in"],
-["Storage beyond normal production needs","No","Period expense"],
-["General administration","No","Does not bring inventory in"],
-["Selling and marketing","No","Consumed by sale, not by holding"],
-["Interest on a loan to buy inventory","No (narrow exception)","Interest is not capitalised into inventory"],
-["Abnormal spoilage and waste","No","Not normal production cost"],
-["Fixed overhead at abnormal capacity","Not in full","Charged to the period"]]},
-{"type":"note","t":"The inventory standard also prohibits last-in-first-out. What is allowed is first-in-first-out or weighted average. Any question offering LIFO as the right answer is a trap."}]},
-{"h_ar":"صافي القيمة البيعية والاضمحلال والرد","h_en":"Net realisable value, write-down and reversal",
-"ar":[{"type":"calc","title":"المعادلات","lines":[["صافي القيمة البيعية = سعر البيع التقديري − تكاليف الإتمام − تكاليف البيع","NRV"],["القيمة الدفترية = الأقل من التكلفة وصافي القيمة البيعية","rule"],["الاضمحلال = التكلفة − صافي القيمة البيعية (إذا كان موجبًا)","write-down"],["الرد بحد التكلفة الأصلية، ولا يرفع الأصل فوقها","reversal"]]},
-{"type":"p","t":"الاضمحلال يُعترف به في قائمة الدخل (داخل تكلفة المبيعات أو بند مستقل)، ويُكوَّن له مخصص أو يُخفض حساب المخزون مباشرة. والرد مسموح عند ارتفاع صافي القيمة البيعية، لكنه لا يتجاوز التكلفة الأصلية أبدًا، لأن ارتفاع القيمة فوق التكلفة ربح غير محقق لا يُعترف به."},
-{"type":"p","t":"التقييم يتم صنفًا بصنف أو مجموعة متشابهة، لا على إجمالي المخزون. فلا يجوز أن يستر صنف رابح على اضمحلال صنف خاسر، وهذا فرق عملي يُسأل عنه كثيرًا."}],
-"en":[{"type":"calc","title":"The equations","lines":[["NRV = estimated selling price - costs to complete - selling costs","NRV"],["Carrying amount = lower of cost and NRV","rule"],["Write-down = cost - NRV, when positive","write-down"],["Reversal is capped at original cost and never lifts the asset above it","reversal"]]},
-{"type":"p","t":"A write-down goes to profit or loss (within cost of sales or as a separate line), through an allowance or by reducing inventory directly. Reversal is allowed when NRV recovers, but never above original cost, because value above cost is unrealised gain and is not recognised."},
-{"type":"p","t":"Assessment is item by item or by similar group, not on total inventory. One profitable line must not hide the write-down of a losing line, and this practical point is examined often."}]},
-{"h_ar":"مثال رقمي كامل: المخزون","h_en":"A full worked example: inventory",
-"ar":[{"type":"p","t":"اشترت المنشأة ١٬٠٠٠ وحدة بمبلغ ١٠٠٬٠٠٠ جنيه، وأنفقت ٢٠٬٠٠٠ جنيه تكاليف تحويل، فتكلفة المخزون ١٢٠٬٠٠٠ جنيه، أي ١٢٠ جنيهًا للوحدة."},
-{"type":"calc","title":"الحالة الأولى: القيمة أعلى من التكلفة","lines":[["سعر البيع التقديري ١٤٠٬٠٠٠ − إتمام ٨٬٠٠٠ − بيع ٦٬٠٠٠","١٢٦٬٠٠٠"],["التكلفة","١٢٠٬٠٠٠"],["الأقل هو التكلفة، فلا اضمحلال","١٢٠٬٠٠٠"]]},
-{"type":"calc","title":"الحالة الثانية: القيمة هبطت","lines":[["سعر البيع التقديري ١٢٥٬٠٠٠ − إتمام ٨٬٠٠٠ − بيع ٥٬٠٠٠","١١٢٬٠٠٠"],["التكلفة","١٢٠٬٠٠٠"],["الاضمحلال = ١٢٠٬٠٠٠ − ١١٢٬٠٠٠","٨٬٠٠٠"]]},
-{"type":"p","t":"القيد: من ح/ خسارة اضمحلال المخزون ٨٬٠٠٠ إلى ح/ مخصص اضمحلال المخزون ٨٬٠٠٠. ويظهر المخزون في الميزانية بصافي ١١٢٬٠٠٠."},
-{"type":"p","t":"في السنة التالية ارتفع صافي القيمة البيعية إلى ١١٨٬٠٠٠ جنيه، فالرد ٦٬٠٠٠ جنيه وتصبح القيمة الدفترية ١١٨٬٠٠٠، وهي أقل من التكلفة ١٢٠٬٠٠٠ فيُعترف بالرد كاملًا. ولو ارتفعت إلى ١٣٠٬٠٠٠ لكان الرد ٨٬٠٠٠ فقط بحد التكلفة."},
-{"type":"note","t":"لاحظ الاتساق: ١١٢٬٠٠٠ + ٦٬٠٠٠ = ١١٨٬٠٠٠، والمخصص بعد الرد ٢٬٠٠٠، وهو الفرق بين التكلفة ١٢٠٬٠٠٠ والقيمة ١١٨٬٠٠٠."}],
-"en":[{"type":"p","t":"The entity bought 1,000 units for 100,000 and spent 20,000 on conversion, so inventory cost is 120,000, or 120 a unit."},
-{"type":"calc","title":"Case one: value above cost","lines":[["Estimated selling price 140,000 - 8,000 to complete - 6,000 to sell","126,000"],["Cost","120,000"],["Lower amount is cost, so no write-down","120,000"]]},
-{"type":"calc","title":"Case two: value has fallen","lines":[["Estimated selling price 125,000 - 8,000 to complete - 5,000 to sell","112,000"],["Cost","120,000"],["Write-down = 120,000 - 112,000","8,000"]]},
-{"type":"p","t":"Entry: debit inventory write-down expense 8,000 and credit allowance for inventory write-down 8,000. The balance sheet shows 112,000 net."},
-{"type":"p","t":"Next year NRV rose to 118,000. The reversal is 6,000, taking carrying amount to 118,000, below the 120,000 cost, so the full reversal is recognised. Had NRV risen to 130,000, the reversal would be capped at 8,000 by cost."},
-{"type":"note","t":"The arithmetic reconciles: 112,000 + 6,000 = 118,000, and the allowance left after reversal is 2,000, the gap between cost of 120,000 and value of 118,000."}]},
-{"h_ar":"عقود الإنشاء: نسبة الإتمام","h_en":"Construction contracts: percentage of completion",
-"ar":[{"type":"p","t":"عقد الإنشاء اتفاق يُنفَّذ على مدى أكثر من فترة مالية، وتُعترف إيراداته وتكاليفه بحسب مرحلة الإتمام لا عند التسليم. والطريقة العملية الأكثر استخدامًا: التكلفة المتكبدة حتى تاريخه مقسومة على إجمالي التكلفة المقدرة للعقد."},
-{"type":"calc","title":"المعادلات","lines":[["نسبة الإتمام = التكلفة المتكبدة حتى تاريخه ÷ إجمالي التكلفة المقدرة","progress"],["الإيراد التراكمي = قيمة العقد × نسبة الإتمام","revenue"],["إيراد الفترة = الإيراد التراكمي − الإيراد المعترف به سابقًا","period"],["الخسارة المتوقعة = التكلفة المقدرة − قيمة العقد (إذا كانت موجبة) وتُعترف فورًا","loss"]]},
-{"type":"p","t":"إذا كان العقد بسعر ثابت، فالخسارة المتوقعة تُعترف بالكامل فور معرفتها بغض النظر عن نسبة الإتمام. وإذا كان العقد على أساس التكلفة زائد مبلغ محدد، فالإيراد هو التكلفة المسموح بها زائد ذلك المبلغ، ويُعالج الفرق في تقديرات التكلفة في الفترة التي يُعرف فيها."},
-{"type":"p","t":"التكاليف المتكبدة قبل الفوز بالعقد تُعالج مصروفًا في العادة، وتُرسمل فقط إذا كان احتمال الفوز مرتفعًا وكانت التكلفة قابلة للاسترداد، ثم تُستهلك على مدة العقد."}],
-"en":[{"type":"p","t":"A construction contract runs over more than one accounting period, and its revenue and costs are recognised by stage of completion, not on delivery. The practical method most used: cost incurred to date divided by total estimated cost."},
-{"type":"calc","title":"The equations","lines":[["Progress = cost incurred to date / total estimated cost","progress"],["Cumulative revenue = contract value x progress","revenue"],["Period revenue = cumulative revenue - revenue already recognised","period"],["Expected loss = estimated cost - contract value, when positive, recognised at once","loss"]]},
-{"type":"p","t":"On a fixed price contract, an expected loss is recognised in full as soon as it is known, whatever the stage of completion. On a cost plus fixed fee contract, revenue is the allowable cost plus the fee, and a change in the cost estimate is dealt with in the period it becomes known."},
-{"type":"p","t":"Costs incurred before winning the contract are normally expensed, and capitalised only where the award is highly probable and the cost is recoverable, then amortised over the contract term."}]},
-{"h_ar":"مثال رقمي كامل: العقد ثم الخسارة","h_en":"A full worked example: the contract, then the loss",
-"ar":[{"type":"p","t":"عقد بسعر ثابت ١٬٠٠٠٬٠٠٠ جنيه، والتكلفة المقدرة عند التوقيع ٨٠٠٬٠٠٠ جنيه."},
-{"type":"calc","title":"السنة الأولى","lines":[["التكلفة المتكبدة ٢٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠","٢٥٪"],["الإيراد ١٬٠٠٠٬٠٠٠ × ٢٥٪","٢٥٠٬٠٠٠"],["التكلفة","٢٠٠٬٠٠٠"],["ربح السنة الأولى","٥٠٬٠٠٠"]]},
-{"type":"p","t":"في السنة الثانية ارتفعت التكلفة المقدرة الإجمالية إلى ١٬١٠٠٬٠٠٠ جنيه، والتكلفة المتكبدة تراكميًا ٧٠٠٬٠٠٠ جنيه."},
-{"type":"calc","title":"السنة الثانية","lines":[["نسبة الإتمام ٧٠٠٬٠٠٠ ÷ ١٬١٠٠٬٠٠٠","٦٣٫٦٤٪"],["الإيراد التراكمي ١٬٠٠٠٬٠٠٠ × ٦٣٫٦٤٪","٦٣٦٬٣٦٤"],["إيراد السنة الثانية = ٦٣٦٬٣٦٤ − ٢٥٠٬٠٠٠","٣٨٦٬٣٦٤"],["تكلفة السنة الثانية = ٧٠٠٬٠٠٠ − ٢٠٠٬٠٠٠","٥٠٠٬٠٠٠"],["الخسارة المتوقعة الكلية = ١٬١٠٠٬٠٠٠ − ١٬٠٠٠٬٠٠٠","١٠٠٬٠٠٠"],["المتبقي بعد خسارة ٦٣٬٦٣٦ المحققة = ١٠٠٬٠٠٠ − ٦٣٬٦٣٦","٣٦٬٣٦٤"],["نتيجة السنة الثانية = ٣٨٦٬٣٦٤ − ٥٠٠٬٠٠٠ − ٣٦٬٣٦٤","(١٥٠٬٠٠٠)"],["النتيجة التراكمية = ٥٠٬٠٠٠ − ١٥٠٬٠٠٠","(١٠٠٬٠٠٠)"]]},
-{"type":"p","t":"القيد: من ح/ خسائر عقود الإنشاء ٣٦٬٣٦٤ إلى ح/ مخصص خسائر متوقعة على العقود ٣٦٬٣٦٤. وبذلك حملت السنة الثانية كامل الخسارة المتوقعة، ولم تُرحّل إلى سنة الإتمام."},
-{"type":"note","t":"الاختبار السريع: الإيراد التراكمي ٦٣٦٬٣٦٤ − التكلفة التراكمية ٧٠٠٬٠٠٠ − المخصص ٣٦٬٣٦٤ = (١٠٠٬٠٠٠)، وهو رقم الخسارة المتوقعة بالضبط. أي فرق يعني خطأ في الحساب."}],
-"en":[{"type":"p","t":"A fixed price contract of 1,000,000 with estimated cost at signature of 800,000."},
-{"type":"calc","title":"Year one","lines":[["Cost incurred 200,000 / 800,000","25%"],["Revenue 1,000,000 x 25%","250,000"],["Cost","200,000"],["Year one profit","50,000"]]},
-{"type":"p","t":"In year two the total estimated cost rose to 1,100,000, with cumulative cost incurred of 700,000."},
-{"type":"calc","title":"Year two","lines":[["Progress 700,000 / 1,100,000","63.64%"],["Cumulative revenue 1,000,000 x 63.64%","636,364"],["Year two revenue = 636,364 - 250,000","386,364"],["Year two cost = 700,000 - 200,000","500,000"],["Total expected loss = 1,100,000 - 1,000,000","100,000"],["Still unrecognised after the 63,636 actual loss = 100,000 - 63,636","36,364"],["Year two result = 386,364 - 500,000 - 36,364","(150,000)"],["Cumulative result = 50,000 - 150,000","(100,000)"]]},
-{"type":"p","t":"Entry: debit contract loss 36,364 and credit provision for expected contract losses 36,364. Year two therefore carries the whole expected loss, and none is deferred to the completion year."},
-{"type":"note","t":"Quick check: cumulative revenue 636,364 - cumulative cost 700,000 - provision 36,364 = (100,000), exactly the expected loss. Any difference means an arithmetic error."}]},
-{"h_ar":"نقاط للحفظ وأخطاء شائعة","h_en":"Memory points and common errors",
-"ar":[{"type":"ul","items":["التكلفة سقف في المخزون: لا رفع فوقها، والنزول إلى صافي القيمة البيعية واجب.","الرد مسموح لكن بحد التكلفة، والزيادة فوقها ربح غير محقق.","طريقة الوارد أخيرًا صادر أولًا ممنوعة؛ المسموح الوارد أولًا صادر أولًا والمتوسط المرجح.","تكاليف التخزين والمصاريف الإدارية وتكاليف البيع لا تدخل في التكلفة.","الخسارة المتوقعة في العقد تُعترف فورًا، والربح المتوقع لا يُعترف به مقدمًا.","الإيراد التراكمي يُحسب على التكلفة التراكمية، لا على تكلفة الفترة وحدها.","عقود الإنشاء في المعايير الحديثة اندمجت في معيار الإيراد، لكن المنهج الرسمي ما زال يفرد لها بندًا مستقلًا فذاكره كما هو.","التقييم صنفًا بصنف لا على الإجمالي."]},
-{"type":"table","title":"خلاصة البندين","head":["الوجه","المخزون","عقود الإنشاء"],"rows":[
-["الأساس","الأقل من التكلفة وصافي القيمة البيعية","نسبة الإتمام"],
-["توقيت الاعتراف","عند البيع","بالتدريج مع التنفيذ"],
-["الخسارة المتوقعة","اضمحلال فوري عند الهبوط","تُعترف فورًا وبالكامل"],
-["الربح المتوقع","لا يُعترف قبل البيع","بمقدار ما تحقق من إتمام"],
-["الفخ الشائع","رسملة تكاليف لا تدخل، أو طريقة ممنوعة","إيراد كامل عند التوقيع أو تجاهل الخسارة"]]}],
-"en":[{"type":"ul","items":["Cost is a ceiling for inventory: never above it, and down to NRV whenever it falls.","Reversal is allowed but capped at cost; anything above cost is unrealised gain.","Last in, first out is prohibited; first in, first out and weighted average are allowed.","Storage, administration and selling costs stay out of cost.","An expected contract loss is recognised at once; expected profit is never recognised early.","Cumulative revenue is measured on cumulative cost, not on the period cost alone.","Modern standards folded construction contracts into the revenue standard, but the official syllabus still gives the item its own heading, so study it as written.","Assess inventory item by item, not in total."]},
-{"type":"table","title":"The two items side by side","head":["Face","Inventory","Construction contracts"],"rows":[
-["Basis","Lower of cost and NRV","Percentage of completion"],
-["When recognised","On sale","Progressively as work is done"],
-["Expected loss","Written down as soon as value falls","Recognised at once and in full"],
-["Expected profit","Not before sale","Only to the extent earned"],
-["Usual trap","Capitalising excluded costs, or a prohibited method","Full revenue at signature, or ignoring the loss"]]}]}],
-"ar":{"title":"المخزون وعقود الإنشاء","sub":"المستوى المتوسط · مادة المحاسبة المالية — البند الحادي عشر: تقييم المخزون بالتكلفة وصافي القيمة البيعية، والاعتراف بإيراد عقود الإنشاء بنسبة الإتمام.",
-"tree":[{"t":"المخزون","kids":["تكلفة الشراء والتحويل","ما يُستبعد","الوارد أولًا والمتوسط","صافي القيمة البيعية","الاضمحلال والرد"]},
-{"t":"عقود الإنشاء","kids":["نسبة الإتمام","الإيراد التراكمي","إيراد الفترة","الخسارة المتوقعة","التكلفة قبل الفوز بالعقد"]}],
-"mcq":[
-{"q":"يُقاس المخزون في الميزانية بـ:","opts":["التكلفة دائمًا","الأقل من التكلفة وصافي القيمة البيعية","القيمة السوقية دائمًا","الأعلى من التكلفة والقيمة البيعية"],"a":1,"why":"القاعدة: الأقل من التكلفة وصافي القيمة البيعية، فالتكلفة سقف."},
-{"q":"أي طريقة تكلفة يمنعها معيار المخزون؟","opts":["الوارد أولًا صادر أولًا","المتوسط المرجح","الوارد أخيرًا صادر أولًا","التكلفة المعيارية"],"a":2,"why":"طريقة الوارد أخيرًا صادر أولًا ممنوعة؛ المسموح الوارد أولًا والمتوسط المرجح."},
-{"q":"تكلفة صنف ١٢٠٬٠٠٠، سعر البيع التقديري ١٢٥٬٠٠٠، تكاليف إتمام ٨٬٠٠٠، تكاليف بيع ٥٬٠٠٠. الاضمحلال:","opts":["لا يوجد","٨٬٠٠٠","١٢٬٠٠٠","٥٬٠٠٠"],"a":1,"why":"صافي القيمة البيعية ١١٢٬٠٠٠، والفرق ٨٬٠٠٠."},
-{"q":"ارتفع صافي القيمة البيعية بعد الاضمحلال فوق التكلفة الأصلية. قيمة الرد:","opts":["كامل الارتفاع","بحد التكلفة الأصلية","لا رد إطلاقًا","بحد المخصص المكوَّن"],"a":1,"why":"الرد لا يرفع القيمة الدفترية فوق التكلفة."},
-{"q":"نسبة الإتمام تُحسب بـ:","opts":["التكلفة المتكبدة ÷ إجمالي التكلفة المقدرة","قيمة العقد ÷ التكلفة","الوقت المنقضي دائمًا","المبالغ المحصلة ÷ قيمة العقد"],"a":0,"why":"الطريقة العملية: التكلفة المتكبدة إلى إجمالي التكلفة المقدرة."},
-{"q":"عقد ١٬٠٠٠٬٠٠٠ وتكلفة مقدرة ١٬١٠٠٬٠٠٠. تُعترف الخسارة المتوقعة:","opts":["فورًا وبالكامل","على أساس نسبة الإتمام","عند التسليم","لا تُعترف"],"a":0,"why":"الخسارة المتوقعة تُعترف بالكامل فور معرفتها."},
-{"q":"تكلفة متكبدة ٣٠٠٬٠٠٠ من إجمالي مقدر ١٬٢٠٠٬٠٠٠ وقيمة عقد ١٬٥٠٠٬٠٠٠. الإيراد التراكمي:","opts":["٣٠٠٬٠٠٠","٣٧٥٬٠٠٠","٤٥٠٬٠٠٠","٥٠٠٬٠٠٠"],"a":1,"why":"النسبة ٢٥٪، والإيراد ١٬٥٠٠٬٠٠٠ × ٢٥٪ = ٣٧٥٬٠٠٠."},
-{"q":"أي بند لا يدخل في تكلفة المخزون؟","opts":["الشحن والتأمين على الشراء","العمالة المباشرة","تكاليف تخزين تزيد عن الحاجة الإنتاجية","التكاليف الصناعية غير المباشرة بالطاقة العادية"],"a":2,"why":"التخزين الزائد مصروف فترة."}]},
-"en":{"title":"Inventory and construction contracts","sub":"Intermediate level · Financial accounting — item eleven: measuring inventory at the lower of cost and net realisable value, and recognising construction contract revenue by percentage of completion.",
-"tree":[{"t":"Inventory","kids":["Purchase and conversion cost","What is excluded","First in and weighted average","Net realisable value","Write-down and reversal"]},
-{"t":"Construction contracts","kids":["Percentage of completion","Cumulative revenue","Period revenue","Expected loss","Pre-contract cost"]}],
-"mcq":[
-{"q":"Inventory is measured in the balance sheet at:","opts":["Cost at all times","The lower of cost and net realisable value","Market value at all times","The higher of cost and selling value"],"a":1,"why":"The rule is the lower of cost and NRV, so cost is a ceiling."},
-{"q":"Which cost method does the inventory standard prohibit?","opts":["First in, first out","Weighted average","Last in, first out","Standard cost"],"a":2,"why":"Last in, first out is prohibited; FIFO and weighted average are allowed."},
-{"q":"An item costs 120,000; estimated selling price 125,000; costs to complete 8,000; selling costs 5,000. The write-down is:","opts":["None","8,000","12,000","5,000"],"a":1,"why":"NRV is 112,000 and the difference is 8,000."},
-{"q":"After a write-down, NRV rises above original cost. The reversal is:","opts":["The whole rise","Capped at original cost","Not allowed at all","Capped at the allowance raised"],"a":1,"why":"A reversal never lifts carrying amount above cost."},
-{"q":"Progress towards completion is measured as:","opts":["Cost incurred / total estimated cost","Contract value / cost","Elapsed time in all cases","Cash collected / contract value"],"a":0,"why":"The practical method is cost incurred over total estimated cost."},
-{"q":"A contract of 1,000,000 has an estimated cost of 1,100,000. The expected loss is recognised:","opts":["At once and in full","By percentage of completion","On completion","Not at all"],"a":0,"why":"An expected loss is recognised in full as soon as it is known."},
-{"q":"Cost incurred 300,000 of an estimated total 1,200,000, contract value 1,500,000. Cumulative revenue is:","opts":["300,000","375,000","450,000","500,000"],"a":1,"why":"Progress is 25%, so revenue is 1,500,000 x 25% = 375,000."},
-{"q":"Which cost is excluded from inventory cost?","opts":["Freight and insurance on purchase","Direct labour","Storage beyond normal production needs","Production overhead at normal capacity"],"a":2,"why":"Excess storage is a period expense."}]},
-"source_ar":"منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند الحادي عشر: المخزون وعقود الإنشاء. المرجع الفني: معيار المحاسبة المصري ٢ (المخزون) ومعيار ٨ (عقود الإنشاء)، وهما المكافئان لمعياري IAS 2 وIAS 11. وقد حلّ معيار الإيراد الحديث محل معيار عقود الإنشاء في المعايير الدولية، لكن البند ما زال قائمًا في المنهج الرسمي كما هو. والأمثلة والأرقام من تأليفنا.",
-"source_en":"ESAA official syllabus, intermediate level, financial accounting, item eleven: inventories and construction contracts. Technical reference: Egyptian Accounting Standard 2 (inventories) and Standard 8 (construction contracts), the equivalents of IAS 2 and IAS 11. The modern revenue standard has replaced the construction contracts standard internationally, but the item still stands in the official syllabus. Examples and figures are our own."}
+{
+ "slug": "es1-32",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "تكلفة المخزون",
+   "Inventory cost"
+  ],
+  [
+   "صافي القيمة البيعية",
+   "Net realisable value"
+  ],
+  [
+   "عقود الإنشاء",
+   "Construction contracts"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "بندان في المنهج الرسمي يجتمعان في سؤال واحد: «ما قيمة الأصل الذي لم يُبع بعد؟» المخزون أصل قصير الأجل ينتظر البيع، وعقد الإنشاء أصل طويل الأجل يتحول إلى إيراد بالتدريج. الأول يُقاس بالأقل من التكلفة وصافي القيمة البيعية، والثاني بنسبة الإتمام لا بتاريخ التسليم."
+    },
+    {
+     "type": "p",
+     "t": "القاعدة الحاكمة في المخزون: التكلفة سقف لا أرض. لا ترفع المخزون فوق تكلفته مهما ارتفعت أسعار السوق، لكن تخفضه إلى صافي القيمة البيعية إذا هبطت. والقاعدة الحاكمة في العقد: الخسارة المتوقعة تُعترف فورًا، والربح المتوقع لا يُعترف إلا بمقدار ما تحقق فعليًا من إتمام."
+    },
+    {
+     "type": "note",
+     "t": "لماذا يهم هذا في الامتحان: أكثر خطأين يتكرران هما رسملة تكاليف لا تدخل في التكلفة (تخزين ومصاريف إدارية)، والاعتراف بإيراد العقد كاملًا عند التوقيع. الاثنان يقلبان رقم الربح."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Two official items meet in one question: what is an asset that has not yet been sold worth? Inventory is a short-lived asset waiting to be sold; a construction contract is a long-lived asset turning into revenue progressively. The first is measured at the lower of cost and net realisable value; the second by percentage of completion, not by delivery date."
+    },
+    {
+     "type": "p",
+     "t": "The governing rule for inventory: cost is a ceiling, not a floor. Inventory is never carried above cost however high market prices go, but is written down to net realisable value when they fall. The governing rule for a contract: an expected loss is recognised at once, while expected profit is recognised only as work is actually completed."
+    },
+    {
+     "type": "note",
+     "t": "Why it matters in the exam: the two most repeated errors are capitalising costs that do not belong in cost (storage and administration), and recognising the whole contract revenue at signature. Both invert the profit figure."
+    }
+   ]
+  },
+  {
+   "h_ar": "تكلفة المخزون: ما يدخل وما يُستبعد",
+   "h_en": "Inventory cost: what goes in and what stays out",
+   "ar": [
+    {
+     "type": "p",
+     "t": "تكلفة المخزون ثلاث طبقات: تكاليف الشراء (سعر الفاتورة بعد خصم الخصومات التجارية، مع الرسوم الجمركية والنقل والتأمين)، وتكاليف التحويل (العمالة المباشرة والتكاليف الصناعية غير المباشرة الثابتة والمتغيرة الموزعة على الطاقة العادية)، وتكاليف أخرى لازمة لإيصال المخزون إلى مكانه وحالته."
+    },
+    {
+     "type": "table",
+     "title": "ما يدخل وما لا يدخل",
+     "head": [
+      "البند",
+      "يدخل في التكلفة؟",
+      "السبب"
+     ],
+     "rows": [
+      [
+       "شحن الشراء والتأمين عليه",
+       "نعم",
+       "تكلفة إيصال"
+      ],
+      [
+       "تكاليف تخزين تزيد عن الحاجة الإنتاجية",
+       "لا",
+       "مصروف فترة"
+      ],
+      [
+       "مصاريف إدارية عامة",
+       "لا",
+       "ليست إيصالًا للمخزون"
+      ],
+      [
+       "تكاليف بيع وتسويق",
+       "لا",
+       "تُستهلك بالبيع لا بالحيازة"
+      ],
+      [
+       "فائدة على قرض لشراء مخزون",
+       "لا (استثناء ضيق)",
+       "الفائدة لا تُرسمل في المخزون"
+      ],
+      [
+       "تكاليف غير طبيعية (تلف وهدر)",
+       "لا",
+       "ليست تكلفة إنتاج عادية"
+      ],
+      [
+       "تكاليف إنتاج غير مباشرة ثابتة عن طاقة غير عادية",
+       "لا تُوزع بالكامل",
+       "تُحمّل للفترة"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "معيار المخزون يمنع أيضًا طريقة الوارد أخيرًا صادر أولًا (LIFO). المسموح: الوارد أولًا صادر أولًا أو المتوسط المرجح. أي سؤال يعرض LIFO كخيار صحيح فهو فخ."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Inventory cost has three layers: purchase costs (invoice price after trade discounts, plus duties, freight and insurance), conversion costs (direct labour and fixed and variable production overhead absorbed at normal capacity), and other costs needed to bring the inventory to its present location and condition."
+    },
+    {
+     "type": "table",
+     "title": "In and out of cost",
+     "head": [
+      "Item",
+      "In cost?",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Purchase freight and insurance",
+       "Yes",
+       "Cost of bringing it in"
+      ],
+      [
+       "Storage beyond normal production needs",
+       "No",
+       "Period expense"
+      ],
+      [
+       "General administration",
+       "No",
+       "Does not bring inventory in"
+      ],
+      [
+       "Selling and marketing",
+       "No",
+       "Consumed by sale, not by holding"
+      ],
+      [
+       "Interest on a loan to buy inventory",
+       "No (narrow exception)",
+       "Interest is not capitalised into inventory"
+      ],
+      [
+       "Abnormal spoilage and waste",
+       "No",
+       "Not normal production cost"
+      ],
+      [
+       "Fixed overhead at abnormal capacity",
+       "Not in full",
+       "Charged to the period"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The inventory standard also prohibits last-in-first-out. What is allowed is first-in-first-out or weighted average. Any question offering LIFO as the right answer is a trap."
+    }
+   ]
+  },
+  {
+   "h_ar": "صافي القيمة البيعية والاضمحلال والرد",
+   "h_en": "Net realisable value, write-down and reversal",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "صافي القيمة البيعية = سعر البيع التقديري − تكاليف الإتمام − تكاليف البيع",
+       "NRV"
+      ],
+      [
+       "القيمة الدفترية = الأقل من التكلفة وصافي القيمة البيعية",
+       "rule"
+      ],
+      [
+       "الاضمحلال = التكلفة − صافي القيمة البيعية (إذا كان موجبًا)",
+       "write-down"
+      ],
+      [
+       "الرد بحد التكلفة الأصلية، ولا يرفع الأصل فوقها",
+       "reversal"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الاضمحلال يُعترف به في قائمة الدخل (داخل تكلفة المبيعات أو بند مستقل)، ويُكوَّن له مخصص أو يُخفض حساب المخزون مباشرة. والرد مسموح عند ارتفاع صافي القيمة البيعية، لكنه لا يتجاوز التكلفة الأصلية أبدًا، لأن ارتفاع القيمة فوق التكلفة ربح غير محقق لا يُعترف به."
+    },
+    {
+     "type": "p",
+     "t": "التقييم يتم صنفًا بصنف أو مجموعة متشابهة، لا على إجمالي المخزون. فلا يجوز أن يستر صنف رابح على اضمحلال صنف خاسر، وهذا فرق عملي يُسأل عنه كثيرًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "NRV = estimated selling price - costs to complete - selling costs",
+       "NRV"
+      ],
+      [
+       "Carrying amount = lower of cost and NRV",
+       "rule"
+      ],
+      [
+       "Write-down = cost - NRV, when positive",
+       "write-down"
+      ],
+      [
+       "Reversal is capped at original cost and never lifts the asset above it",
+       "reversal"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A write-down goes to profit or loss (within cost of sales or as a separate line), through an allowance or by reducing inventory directly. Reversal is allowed when NRV recovers, but never above original cost, because value above cost is unrealised gain and is not recognised."
+    },
+    {
+     "type": "p",
+     "t": "Assessment is item by item or by similar group, not on total inventory. One profitable line must not hide the write-down of a losing line, and this practical point is examined often."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل: المخزون",
+   "h_en": "A full worked example: inventory",
+   "ar": [
+    {
+     "type": "p",
+     "t": "اشترت المنشأة ١٬٠٠٠ وحدة بمبلغ ١٠٠٬٠٠٠ جنيه، وأنفقت ٢٠٬٠٠٠ جنيه تكاليف تحويل، فتكلفة المخزون ١٢٠٬٠٠٠ جنيه، أي ١٢٠ جنيهًا للوحدة."
+    },
+    {
+     "type": "calc",
+     "title": "الحالة الأولى: القيمة أعلى من التكلفة",
+     "lines": [
+      [
+       "سعر البيع التقديري ١٤٠٬٠٠٠ − إتمام ٨٬٠٠٠ − بيع ٦٬٠٠٠",
+       "١٢٦٬٠٠٠"
+      ],
+      [
+       "التكلفة",
+       "١٢٠٬٠٠٠"
+      ],
+      [
+       "الأقل هو التكلفة، فلا اضمحلال",
+       "١٢٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الحالة الثانية: القيمة هبطت",
+     "lines": [
+      [
+       "سعر البيع التقديري ١٢٥٬٠٠٠ − إتمام ٨٬٠٠٠ − بيع ٥٬٠٠٠",
+       "١١٢٬٠٠٠"
+      ],
+      [
+       "التكلفة",
+       "١٢٠٬٠٠٠"
+      ],
+      [
+       "الاضمحلال = ١٢٠٬٠٠٠ − ١١٢٬٠٠٠",
+       "٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القيد: من ح/ خسارة اضمحلال المخزون ٨٬٠٠٠ إلى ح/ مخصص اضمحلال المخزون ٨٬٠٠٠. ويظهر المخزون في الميزانية بصافي ١١٢٬٠٠٠."
+    },
+    {
+     "type": "p",
+     "t": "في السنة التالية ارتفع صافي القيمة البيعية إلى ١١٨٬٠٠٠ جنيه، فالرد ٦٬٠٠٠ جنيه وتصبح القيمة الدفترية ١١٨٬٠٠٠، وهي أقل من التكلفة ١٢٠٬٠٠٠ فيُعترف بالرد كاملًا. ولو ارتفعت إلى ١٣٠٬٠٠٠ لكان الرد ٨٬٠٠٠ فقط بحد التكلفة."
+    },
+    {
+     "type": "note",
+     "t": "لاحظ الاتساق: ١١٢٬٠٠٠ + ٦٬٠٠٠ = ١١٨٬٠٠٠، والمخصص بعد الرد ٢٬٠٠٠، وهو الفرق بين التكلفة ١٢٠٬٠٠٠ والقيمة ١١٨٬٠٠٠."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The entity bought 1,000 units for 100,000 and spent 20,000 on conversion, so inventory cost is 120,000, or 120 a unit."
+    },
+    {
+     "type": "calc",
+     "title": "Case one: value above cost",
+     "lines": [
+      [
+       "Estimated selling price 140,000 - 8,000 to complete - 6,000 to sell",
+       "126,000"
+      ],
+      [
+       "Cost",
+       "120,000"
+      ],
+      [
+       "Lower amount is cost, so no write-down",
+       "120,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Case two: value has fallen",
+     "lines": [
+      [
+       "Estimated selling price 125,000 - 8,000 to complete - 5,000 to sell",
+       "112,000"
+      ],
+      [
+       "Cost",
+       "120,000"
+      ],
+      [
+       "Write-down = 120,000 - 112,000",
+       "8,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Entry: debit inventory write-down expense 8,000 and credit allowance for inventory write-down 8,000. The balance sheet shows 112,000 net."
+    },
+    {
+     "type": "p",
+     "t": "Next year NRV rose to 118,000. The reversal is 6,000, taking carrying amount to 118,000, below the 120,000 cost, so the full reversal is recognised. Had NRV risen to 130,000, the reversal would be capped at 8,000 by cost."
+    },
+    {
+     "type": "note",
+     "t": "The arithmetic reconciles: 112,000 + 6,000 = 118,000, and the allowance left after reversal is 2,000, the gap between cost of 120,000 and value of 118,000."
+    }
+   ]
+  },
+  {
+   "h_ar": "عقود الإنشاء: نسبة الإتمام",
+   "h_en": "Construction contracts: percentage of completion",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عقد الإنشاء اتفاق يُنفَّذ على مدى أكثر من فترة مالية، وتُعترف إيراداته وتكاليفه بحسب مرحلة الإتمام لا عند التسليم. والطريقة العملية الأكثر استخدامًا: التكلفة المتكبدة حتى تاريخه مقسومة على إجمالي التكلفة المقدرة للعقد."
+    },
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نسبة الإتمام = التكلفة المتكبدة حتى تاريخه ÷ إجمالي التكلفة المقدرة",
+       "progress"
+      ],
+      [
+       "الإيراد التراكمي = قيمة العقد × نسبة الإتمام",
+       "revenue"
+      ],
+      [
+       "إيراد الفترة = الإيراد التراكمي − الإيراد المعترف به سابقًا",
+       "period"
+      ],
+      [
+       "الخسارة المتوقعة = التكلفة المقدرة − قيمة العقد (إذا كانت موجبة) وتُعترف فورًا",
+       "loss"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "إذا كان العقد بسعر ثابت، فالخسارة المتوقعة تُعترف بالكامل فور معرفتها بغض النظر عن نسبة الإتمام. وإذا كان العقد على أساس التكلفة زائد مبلغ محدد، فالإيراد هو التكلفة المسموح بها زائد ذلك المبلغ، ويُعالج الفرق في تقديرات التكلفة في الفترة التي يُعرف فيها."
+    },
+    {
+     "type": "p",
+     "t": "التكاليف المتكبدة قبل الفوز بالعقد تُعالج مصروفًا في العادة، وتُرسمل فقط إذا كان احتمال الفوز مرتفعًا وكانت التكلفة قابلة للاسترداد، ثم تُستهلك على مدة العقد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A construction contract runs over more than one accounting period, and its revenue and costs are recognised by stage of completion, not on delivery. The practical method most used: cost incurred to date divided by total estimated cost."
+    },
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "Progress = cost incurred to date / total estimated cost",
+       "progress"
+      ],
+      [
+       "Cumulative revenue = contract value x progress",
+       "revenue"
+      ],
+      [
+       "Period revenue = cumulative revenue - revenue already recognised",
+       "period"
+      ],
+      [
+       "Expected loss = estimated cost - contract value, when positive, recognised at once",
+       "loss"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "On a fixed price contract, an expected loss is recognised in full as soon as it is known, whatever the stage of completion. On a cost plus fixed fee contract, revenue is the allowable cost plus the fee, and a change in the cost estimate is dealt with in the period it becomes known."
+    },
+    {
+     "type": "p",
+     "t": "Costs incurred before winning the contract are normally expensed, and capitalised only where the award is highly probable and the cost is recoverable, then amortised over the contract term."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل: العقد ثم الخسارة",
+   "h_en": "A full worked example: the contract, then the loss",
+   "ar": [
+    {
+     "type": "p",
+     "t": "عقد بسعر ثابت ١٬٠٠٠٬٠٠٠ جنيه، والتكلفة المقدرة عند التوقيع ٨٠٠٬٠٠٠ جنيه."
+    },
+    {
+     "type": "calc",
+     "title": "السنة الأولى",
+     "lines": [
+      [
+       "التكلفة المتكبدة ٢٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠",
+       "٢٥٪"
+      ],
+      [
+       "الإيراد ١٬٠٠٠٬٠٠٠ × ٢٥٪",
+       "٢٥٠٬٠٠٠"
+      ],
+      [
+       "التكلفة",
+       "٢٠٠٬٠٠٠"
+      ],
+      [
+       "ربح السنة الأولى",
+       "٥٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "في السنة الثانية ارتفعت التكلفة المقدرة الإجمالية إلى ١٬١٠٠٬٠٠٠ جنيه، والتكلفة المتكبدة تراكميًا ٧٠٠٬٠٠٠ جنيه."
+    },
+    {
+     "type": "calc",
+     "title": "السنة الثانية",
+     "lines": [
+      [
+       "نسبة الإتمام ٧٠٠٬٠٠٠ ÷ ١٬١٠٠٬٠٠٠",
+       "٦٣٫٦٤٪"
+      ],
+      [
+       "الإيراد التراكمي ١٬٠٠٠٬٠٠٠ × ٦٣٫٦٤٪",
+       "٦٣٦٬٣٦٤"
+      ],
+      [
+       "إيراد السنة الثانية = ٦٣٦٬٣٦٤ − ٢٥٠٬٠٠٠",
+       "٣٨٦٬٣٦٤"
+      ],
+      [
+       "تكلفة السنة الثانية = ٧٠٠٬٠٠٠ − ٢٠٠٬٠٠٠",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "الخسارة المتوقعة الكلية = ١٬١٠٠٬٠٠٠ − ١٬٠٠٠٬٠٠٠",
+       "١٠٠٬٠٠٠"
+      ],
+      [
+       "المتبقي بعد خسارة ٦٣٬٦٣٦ المحققة = ١٠٠٬٠٠٠ − ٦٣٬٦٣٦",
+       "٣٦٬٣٦٤"
+      ],
+      [
+       "نتيجة السنة الثانية = ٣٨٦٬٣٦٤ − ٥٠٠٬٠٠٠ − ٣٦٬٣٦٤",
+       "(١٥٠٬٠٠٠)"
+      ],
+      [
+       "النتيجة التراكمية = ٥٠٬٠٠٠ − ١٥٠٬٠٠٠",
+       "(١٠٠٬٠٠٠)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القيد: من ح/ خسائر عقود الإنشاء ٣٦٬٣٦٤ إلى ح/ مخصص خسائر متوقعة على العقود ٣٦٬٣٦٤. وبذلك حملت السنة الثانية كامل الخسارة المتوقعة، ولم تُرحّل إلى سنة الإتمام."
+    },
+    {
+     "type": "note",
+     "t": "الاختبار السريع: الإيراد التراكمي ٦٣٦٬٣٦٤ − التكلفة التراكمية ٧٠٠٬٠٠٠ − المخصص ٣٦٬٣٦٤ = (١٠٠٬٠٠٠)، وهو رقم الخسارة المتوقعة بالضبط. أي فرق يعني خطأ في الحساب."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "A fixed price contract of 1,000,000 with estimated cost at signature of 800,000."
+    },
+    {
+     "type": "calc",
+     "title": "Year one",
+     "lines": [
+      [
+       "Cost incurred 200,000 / 800,000",
+       "25%"
+      ],
+      [
+       "Revenue 1,000,000 x 25%",
+       "250,000"
+      ],
+      [
+       "Cost",
+       "200,000"
+      ],
+      [
+       "Year one profit",
+       "50,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "In year two the total estimated cost rose to 1,100,000, with cumulative cost incurred of 700,000."
+    },
+    {
+     "type": "calc",
+     "title": "Year two",
+     "lines": [
+      [
+       "Progress 700,000 / 1,100,000",
+       "63.64%"
+      ],
+      [
+       "Cumulative revenue 1,000,000 x 63.64%",
+       "636,364"
+      ],
+      [
+       "Year two revenue = 636,364 - 250,000",
+       "386,364"
+      ],
+      [
+       "Year two cost = 700,000 - 200,000",
+       "500,000"
+      ],
+      [
+       "Total expected loss = 1,100,000 - 1,000,000",
+       "100,000"
+      ],
+      [
+       "Still unrecognised after the 63,636 actual loss = 100,000 - 63,636",
+       "36,364"
+      ],
+      [
+       "Year two result = 386,364 - 500,000 - 36,364",
+       "(150,000)"
+      ],
+      [
+       "Cumulative result = 50,000 - 150,000",
+       "(100,000)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Entry: debit contract loss 36,364 and credit provision for expected contract losses 36,364. Year two therefore carries the whole expected loss, and none is deferred to the completion year."
+    },
+    {
+     "type": "note",
+     "t": "Quick check: cumulative revenue 636,364 - cumulative cost 700,000 - provision 36,364 = (100,000), exactly the expected loss. Any difference means an arithmetic error."
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ وأخطاء شائعة",
+   "h_en": "Memory points and common errors",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "التكلفة سقف في المخزون: لا رفع فوقها، والنزول إلى صافي القيمة البيعية واجب.",
+      "الرد مسموح لكن بحد التكلفة، والزيادة فوقها ربح غير محقق.",
+      "طريقة الوارد أخيرًا صادر أولًا ممنوعة؛ المسموح الوارد أولًا صادر أولًا والمتوسط المرجح.",
+      "تكاليف التخزين والمصاريف الإدارية وتكاليف البيع لا تدخل في التكلفة.",
+      "الخسارة المتوقعة في العقد تُعترف فورًا، والربح المتوقع لا يُعترف به مقدمًا.",
+      "الإيراد التراكمي يُحسب على التكلفة التراكمية، لا على تكلفة الفترة وحدها.",
+      "عقود الإنشاء في المعايير الحديثة اندمجت في معيار الإيراد، لكن المنهج الرسمي ما زال يفرد لها بندًا مستقلًا فذاكره كما هو.",
+      "التقييم صنفًا بصنف لا على الإجمالي."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "خلاصة البندين",
+     "head": [
+      "الوجه",
+      "المخزون",
+      "عقود الإنشاء"
+     ],
+     "rows": [
+      [
+       "الأساس",
+       "الأقل من التكلفة وصافي القيمة البيعية",
+       "نسبة الإتمام"
+      ],
+      [
+       "توقيت الاعتراف",
+       "عند البيع",
+       "بالتدريج مع التنفيذ"
+      ],
+      [
+       "الخسارة المتوقعة",
+       "اضمحلال فوري عند الهبوط",
+       "تُعترف فورًا وبالكامل"
+      ],
+      [
+       "الربح المتوقع",
+       "لا يُعترف قبل البيع",
+       "بمقدار ما تحقق من إتمام"
+      ],
+      [
+       "الفخ الشائع",
+       "رسملة تكاليف لا تدخل، أو طريقة ممنوعة",
+       "إيراد كامل عند التوقيع أو تجاهل الخسارة"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Cost is a ceiling for inventory: never above it, and down to NRV whenever it falls.",
+      "Reversal is allowed but capped at cost; anything above cost is unrealised gain.",
+      "Last in, first out is prohibited; first in, first out and weighted average are allowed.",
+      "Storage, administration and selling costs stay out of cost.",
+      "An expected contract loss is recognised at once; expected profit is never recognised early.",
+      "Cumulative revenue is measured on cumulative cost, not on the period cost alone.",
+      "Modern standards folded construction contracts into the revenue standard, but the official syllabus still gives the item its own heading, so study it as written.",
+      "Assess inventory item by item, not in total."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The two items side by side",
+     "head": [
+      "Face",
+      "Inventory",
+      "Construction contracts"
+     ],
+     "rows": [
+      [
+       "Basis",
+       "Lower of cost and NRV",
+       "Percentage of completion"
+      ],
+      [
+       "When recognised",
+       "On sale",
+       "Progressively as work is done"
+      ],
+      [
+       "Expected loss",
+       "Written down as soon as value falls",
+       "Recognised at once and in full"
+      ],
+      [
+       "Expected profit",
+       "Not before sale",
+       "Only to the extent earned"
+      ],
+      [
+       "Usual trap",
+       "Capitalising excluded costs, or a prohibited method",
+       "Full revenue at signature, or ignoring the loss"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "صافي القيمة البيعية = سعر البيع التقديري − تكاليف الإتمام − تكاليف البيع",
+       "NRV"
+      ],
+      [
+       "القيمة الدفترية = الأقل من التكلفة وصافي القيمة البيعية",
+       "rule"
+      ],
+      [
+       "الاضمحلال = التكلفة − صافي القيمة البيعية (إذا كان موجبًا)",
+       "write-down"
+      ],
+      [
+       "الرد بحد التكلفة الأصلية، ولا يرفع الأصل فوقها",
+       "reversal"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نسبة الإتمام = التكلفة المتكبدة حتى تاريخه ÷ إجمالي التكلفة المقدرة",
+       "progress"
+      ],
+      [
+       "الإيراد التراكمي = قيمة العقد × نسبة الإتمام",
+       "revenue"
+      ],
+      [
+       "إيراد الفترة = الإيراد التراكمي − الإيراد المعترف به سابقًا",
+       "period"
+      ],
+      [
+       "الخسارة المتوقعة = التكلفة المقدرة − قيمة العقد (إذا كانت موجبة) وتُعترف فورًا",
+       "loss"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في الأمثلة داخل الفصل؛ الأرقام هنا للتوضيح فقط، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "NRV = estimated selling price - costs to complete - selling costs",
+       "NRV"
+      ],
+      [
+       "Carrying amount = lower of cost and NRV",
+       "rule"
+      ],
+      [
+       "Write-down = cost - NRV, when positive",
+       "write-down"
+      ],
+      [
+       "Reversal is capped at original cost and never lifts the asset above it",
+       "reversal"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "Progress = cost incurred to date / total estimated cost",
+       "progress"
+      ],
+      [
+       "Cumulative revenue = contract value x progress",
+       "revenue"
+      ],
+      [
+       "Period revenue = cumulative revenue - revenue already recognised",
+       "period"
+      ],
+      [
+       "Expected loss = estimated cost - contract value, when positive, recognised at once",
+       "loss"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; the figures here are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "• تكلفة المخزون: ما يدخل وما يُستبعد: تكلفة المخزون ثلاث طبقات: تكاليف الشراء (سعر الفاتورة بعد خصم الخصومات التجارية، مع الرسوم الجمركية والنقل والتأمين)، وتكاليف التحويل (العمالة…",
+      "• صافي القيمة البيعية والاضمحلال والرد: الاضمحلال يُعترف به في قائمة الدخل (داخل تكلفة المبيعات أو بند مستقل)، ويُكوَّن له مخصص أو يُخفض حساب المخزون مباشرة.",
+      "• مثال رقمي كامل: المخزون: اشترت المنشأة ١٬٠٠٠ وحدة بمبلغ ١٠٠٬٠٠٠ جنيه، وأنفقت ٢٠٬٠٠٠ جنيه تكاليف تحويل، فتكلفة المخزون ١٢٠٬٠٠٠ جنيه، أي ١٢٠ جنيهًا…",
+      "• عقود الإنشاء: نسبة الإتمام: عقد الإنشاء اتفاق يُنفَّذ على مدى أكثر من فترة مالية، وتُعترف إيراداته وتكاليفه بحسب مرحلة الإتمام لا عند التسليم.",
+      "• مثال رقمي كامل: العقد ثم الخسارة: عقد بسعر ثابت ١٬٠٠٠٬٠٠٠ جنيه، والتكلفة المقدرة عند التوقيع ٨٠٠٬٠٠٠…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "• Inventory cost: what goes in and what stays out: Inventory cost has three layers: purchase costs (invoice price after trade discounts, plus duties, freight and insurance), conversion costs (direct…",
+      "• Net realisable value, write-down and reversal: A write-down goes to profit or loss (within cost of sales or as a separate line), through an allowance or by reducing inventory directly.",
+      "• A full worked example: inventory: The entity bought 1,000 units for 100,000 and spent 20,000 on conversion, so inventory cost is 120,000, or 120 a…",
+      "• Construction contracts: percentage of completion: A construction contract runs over more than one accounting period, and its revenue and costs are recognised by stage of completion, not on delivery.",
+      "• A full worked example: the contract, then the loss: A fixed price contract of 1,000,000 with estimated cost at signature of…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المخزون وعقود الإنشاء",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — البند الحادي عشر: تقييم المخزون بالتكلفة وصافي القيمة البيعية، والاعتراف بإيراد عقود الإنشاء بنسبة الإتمام.",
+  "tree": [
+   {
+    "t": "المخزون",
+    "kids": [
+     "تكلفة الشراء والتحويل",
+     "ما يُستبعد",
+     "الوارد أولًا والمتوسط",
+     "صافي القيمة البيعية",
+     "الاضمحلال والرد"
+    ]
+   },
+   {
+    "t": "عقود الإنشاء",
+    "kids": [
+     "نسبة الإتمام",
+     "الإيراد التراكمي",
+     "إيراد الفترة",
+     "الخسارة المتوقعة",
+     "التكلفة قبل الفوز بالعقد"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "يُقاس المخزون في الميزانية بـ:",
+    "opts": [
+     "التكلفة دائمًا",
+     "الأقل من التكلفة وصافي القيمة البيعية",
+     "القيمة السوقية دائمًا",
+     "الأعلى من التكلفة والقيمة البيعية"
+    ],
+    "a": 1,
+    "why": "القاعدة: الأقل من التكلفة وصافي القيمة البيعية، فالتكلفة سقف."
+   },
+   {
+    "q": "أي طريقة تكلفة يمنعها معيار المخزون؟",
+    "opts": [
+     "الوارد أولًا صادر أولًا",
+     "المتوسط المرجح",
+     "الوارد أخيرًا صادر أولًا",
+     "التكلفة المعيارية"
+    ],
+    "a": 2,
+    "why": "طريقة الوارد أخيرًا صادر أولًا ممنوعة؛ المسموح الوارد أولًا والمتوسط المرجح."
+   },
+   {
+    "q": "تكلفة صنف ١٢٠٬٠٠٠، سعر البيع التقديري ١٢٥٬٠٠٠، تكاليف إتمام ٨٬٠٠٠، تكاليف بيع ٥٬٠٠٠. الاضمحلال:",
+    "opts": [
+     "لا يوجد",
+     "٨٬٠٠٠",
+     "١٢٬٠٠٠",
+     "٥٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "صافي القيمة البيعية ١١٢٬٠٠٠، والفرق ٨٬٠٠٠."
+   },
+   {
+    "q": "ارتفع صافي القيمة البيعية بعد الاضمحلال فوق التكلفة الأصلية. قيمة الرد:",
+    "opts": [
+     "كامل الارتفاع",
+     "بحد التكلفة الأصلية",
+     "لا رد إطلاقًا",
+     "بحد المخصص المكوَّن"
+    ],
+    "a": 1,
+    "why": "الرد لا يرفع القيمة الدفترية فوق التكلفة."
+   },
+   {
+    "q": "نسبة الإتمام تُحسب بـ:",
+    "opts": [
+     "التكلفة المتكبدة ÷ إجمالي التكلفة المقدرة",
+     "قيمة العقد ÷ التكلفة",
+     "الوقت المنقضي دائمًا",
+     "المبالغ المحصلة ÷ قيمة العقد"
+    ],
+    "a": 0,
+    "why": "الطريقة العملية: التكلفة المتكبدة إلى إجمالي التكلفة المقدرة."
+   },
+   {
+    "q": "عقد ١٬٠٠٠٬٠٠٠ وتكلفة مقدرة ١٬١٠٠٬٠٠٠. تُعترف الخسارة المتوقعة:",
+    "opts": [
+     "فورًا وبالكامل",
+     "على أساس نسبة الإتمام",
+     "عند التسليم",
+     "لا تُعترف"
+    ],
+    "a": 0,
+    "why": "الخسارة المتوقعة تُعترف بالكامل فور معرفتها."
+   },
+   {
+    "q": "تكلفة متكبدة ٣٠٠٬٠٠٠ من إجمالي مقدر ١٬٢٠٠٬٠٠٠ وقيمة عقد ١٬٥٠٠٬٠٠٠. الإيراد التراكمي:",
+    "opts": [
+     "٣٠٠٬٠٠٠",
+     "٣٧٥٬٠٠٠",
+     "٤٥٠٬٠٠٠",
+     "٥٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "النسبة ٢٥٪، والإيراد ١٬٥٠٠٬٠٠٠ × ٢٥٪ = ٣٧٥٬٠٠٠."
+   },
+   {
+    "q": "أي بند لا يدخل في تكلفة المخزون؟",
+    "opts": [
+     "الشحن والتأمين على الشراء",
+     "العمالة المباشرة",
+     "تكاليف تخزين تزيد عن الحاجة الإنتاجية",
+     "التكاليف الصناعية غير المباشرة بالطاقة العادية"
+    ],
+    "a": 2,
+    "why": "التخزين الزائد مصروف فترة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Inventory and construction contracts",
+  "sub": "Intermediate level · Financial accounting — item eleven: measuring inventory at the lower of cost and net realisable value, and recognising construction contract revenue by percentage of completion.",
+  "tree": [
+   {
+    "t": "Inventory",
+    "kids": [
+     "Purchase and conversion cost",
+     "What is excluded",
+     "First in and weighted average",
+     "Net realisable value",
+     "Write-down and reversal"
+    ]
+   },
+   {
+    "t": "Construction contracts",
+    "kids": [
+     "Percentage of completion",
+     "Cumulative revenue",
+     "Period revenue",
+     "Expected loss",
+     "Pre-contract cost"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Inventory is measured in the balance sheet at:",
+    "opts": [
+     "Cost at all times",
+     "The lower of cost and net realisable value",
+     "Market value at all times",
+     "The higher of cost and selling value"
+    ],
+    "a": 1,
+    "why": "The rule is the lower of cost and NRV, so cost is a ceiling."
+   },
+   {
+    "q": "Which cost method does the inventory standard prohibit?",
+    "opts": [
+     "First in, first out",
+     "Weighted average",
+     "Last in, first out",
+     "Standard cost"
+    ],
+    "a": 2,
+    "why": "Last in, first out is prohibited; FIFO and weighted average are allowed."
+   },
+   {
+    "q": "An item costs 120,000; estimated selling price 125,000; costs to complete 8,000; selling costs 5,000. The write-down is:",
+    "opts": [
+     "None",
+     "8,000",
+     "12,000",
+     "5,000"
+    ],
+    "a": 1,
+    "why": "NRV is 112,000 and the difference is 8,000."
+   },
+   {
+    "q": "After a write-down, NRV rises above original cost. The reversal is:",
+    "opts": [
+     "The whole rise",
+     "Capped at original cost",
+     "Not allowed at all",
+     "Capped at the allowance raised"
+    ],
+    "a": 1,
+    "why": "A reversal never lifts carrying amount above cost."
+   },
+   {
+    "q": "Progress towards completion is measured as:",
+    "opts": [
+     "Cost incurred / total estimated cost",
+     "Contract value / cost",
+     "Elapsed time in all cases",
+     "Cash collected / contract value"
+    ],
+    "a": 0,
+    "why": "The practical method is cost incurred over total estimated cost."
+   },
+   {
+    "q": "A contract of 1,000,000 has an estimated cost of 1,100,000. The expected loss is recognised:",
+    "opts": [
+     "At once and in full",
+     "By percentage of completion",
+     "On completion",
+     "Not at all"
+    ],
+    "a": 0,
+    "why": "An expected loss is recognised in full as soon as it is known."
+   },
+   {
+    "q": "Cost incurred 300,000 of an estimated total 1,200,000, contract value 1,500,000. Cumulative revenue is:",
+    "opts": [
+     "300,000",
+     "375,000",
+     "450,000",
+     "500,000"
+    ],
+    "a": 1,
+    "why": "Progress is 25%, so revenue is 1,500,000 x 25% = 375,000."
+   },
+   {
+    "q": "Which cost is excluded from inventory cost?",
+    "opts": [
+     "Freight and insurance on purchase",
+     "Direct labour",
+     "Storage beyond normal production needs",
+     "Production overhead at normal capacity"
+    ],
+    "a": 2,
+    "why": "Excess storage is a period expense."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند الحادي عشر: المخزون وعقود الإنشاء. المرجع الفني: معيار المحاسبة المصري ٢ (المخزون) ومعيار ٨ (عقود الإنشاء)، وهما المكافئان لمعياري IAS 2 وIAS 11. وقد حلّ معيار الإيراد الحديث محل معيار عقود الإنشاء في المعايير الدولية، لكن البند ما زال قائمًا في المنهج الرسمي كما هو. والأمثلة والأرقام من تأليفنا.",
+ "source_en": "ESAA official syllabus, intermediate level, financial accounting, item eleven: inventories and construction contracts. Technical reference: Egyptian Accounting Standard 2 (inventories) and Standard 8 (construction contracts), the equivalents of IAS 2 and IAS 11. The modern revenue standard has replaced the construction contracts standard internationally, but the item still stands in the official syllabus. Examples and figures are our own."
+}

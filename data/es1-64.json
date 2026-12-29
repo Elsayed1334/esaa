@@ -295,6 +295,66 @@
      "t": "The reading: 400,000 is adjusting because the condition existed, and 1,000,000 is non-adjusting because it arose later. The classification is the whole difference."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التصنيف يسبق المعالجة. من يعدّل القوائم لحدث جديد يخفي السنة التي كانت، ومن يُفصح عن حدث معدّل يترك رقمًا خاطئًا.",
+      "وسؤال متكرر: هل يبحث المراجع عن كل حدث لاحق؟ لا؛ إجراءاته مصممة لتغطية الفترة حتى تاريخ التقرير بأدلة كافية، لا لمسح كل شيء.",
+      "القراءة: ٤٠٠٬٠٠٠ معدّل لأنه ظرف قائم، و١٬٠٠٠٬٠٠٠ غير معدّل لأنه نشأ بعدها. والتصنيف هو كل الفرق."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: classification precedes treatment. Adjusting for a new event hides the year that was; merely disclosing an adjusting event leaves a wrong figure.",
+      "A recurring question: does the auditor search for every subsequent event? No; procedures are designed to cover the period to the report date with sufficient evidence, not to sweep everything.",
+      "The reading: 400,000 is adjusting because the condition existed, and 1,000,000 is non-adjusting because it arose later. The classification is the whole difference."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الأحداث اللاحقة هي ما يقع بين تاريخ القوائم وتاريخ تقرير المراجع.",
+      "التفصيل: أمثلة معدِّلة: حكم قضائي في نزاع قائم، أو إفلاس عميل كانت مديونيته قائمة.",
+      "قاعدة: التصنيف يسبق المعالجة.",
+      "وسؤال متكرر: هل يبحث المراجع عن كل حدث لاحق؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Subsequent events are what happens between the date of the statements and the date of the auditor's report.",
+      "The detail: Adjusting examples: a court ruling on an existing dispute, or a customer's bankruptcy where the receivable…",
+      "The rule: classification precedes treatment.",
+      "A recurring question: does the auditor search for every subsequent event? No; procedures are designed to cover the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

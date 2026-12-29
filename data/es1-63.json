@@ -303,6 +303,66 @@
      "t": "The reading: 30% of assets makes the component significant here, and 5% may not. The judgement is documented and responsibility does not transfer."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: استخدام عمل الآخرين لا ينقل المسؤولية. من يعتمد على عمل غيره بلا تقييم يتبنى أخطاءه بلا فحص.",
+      "وسؤال متكرر: هل يمكن الاعتماد على المراجع الداخلي كبديل عن إجراءات المراجع الخارجي؟ لا؛ الاعتماد محدود ويُقيَّم، ولا يُغني عن إجراءات جوهرية.",
+      "القراءة: ٣٠٪ من الأصول يجعل المكوّن مهمًا في المثال، و٥٪ قد لا. والحكم يُوثّق، والمسؤولية لا تنتقل."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: using others' work does not transfer responsibility. Relying on it without evaluation adopts its errors unchecked.",
+      "A recurring question: may internal audit replace the external auditor's procedures? No; reliance is limited and assessed, and it does not replace substantive procedures.",
+      "The reading: 30% of assets makes the component significant here, and 5% may not. The judgement is documented and responsibility does not transfer."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المراجع لا يعمل وحده: يستخدم عمل مراجع آخر (لمكوّن في مجموعة)، أو خبير، أو مراجع داخلي.",
+      "التفصيل: في المجموعة، يحدد المراجع الرئيسي المكونات المهمة، ويوجّه مراجع المكوّن بما يحتاجه، ويقيّم عمله ومستنداته، ثم…",
+      "قاعدة: استخدام عمل الآخرين لا ينقل المسؤولية.",
+      "وسؤال متكرر: هل يمكن الاعتماد على المراجع الداخلي كبديل عن إجراءات المراجع الخارجي؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An auditor does not work alone: they use the work of another auditor (a component in a group), an expert, or internal audit.",
+      "The detail: In a group, the group auditor identifies significant components, directs the component auditor on what is…",
+      "The rule: using others' work does not transfer responsibility.",
+      "A recurring question: may internal audit replace the external auditor's procedures? No; reliance is limited and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

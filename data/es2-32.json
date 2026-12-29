@@ -430,6 +430,34 @@
      "t": "The numeric examples are exam material."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: إصدار الأسهم هو زيادة رأس المال.",
+      "أنواع الإصدارات: الإصدار عند التأسيس يُغطى المؤسسون، والإصدار اللاحق قد يكون طرحًا خاصًا أو عامًا.",
+      "حقوق الاكتتاب وقيمتها: في زيادة نقدية بحقوق اكتتاب، يحصل المساهم القديم على حق شراء أسهم جديدة بسعر أقل من السوق، فيقل سعر السهم بعد…",
+      "تجميع وتجزئة الأسهم وتخفيض رأس المال: تجميع الأسهم يقلل العدد ويرفع القيمة الاسمية، والتجزئة تزيد العدد وتخفض القيمة الاسمية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Issuing shares increases capital: at formation, a later cash issue, a bonus issue from reserves, or capitalising retained…",
+      "Types of issues: Formation issues go to founders; later issues may be private or public; a bonus issue is granted from…",
+      "Rights issues and their value: In a rights issue the old shareholder may buy new shares below market, so the price falls to a theoretical…",
+      "Splits, consolidation and capital reduction: A consolidation cuts the number and raises par value; a split does the opposite; neither changes equity.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

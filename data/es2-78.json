@@ -303,6 +303,66 @@
      "t": "The reading: 30,000 is a credit balance in the first month, deducted the next, leaving 30,000 due. Ignoring the carry makes the business pay 60,000, twice what is due."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الرصيد الدائن ليس حقًا تلقائيًا في الاسترداد النقدي. الشروط والمستندات هي التي تحوله من رصيد إلى مبلغ في البنك.",
+      "وسؤال متكرر: هل يُرد الرصيد تلقائيًا كل شهر؟ لا؛ الرد يحتاج طلبًا وشروطًا، وإلا رُحّل.",
+      "القراءة: ٣٠٬٠٠٠ رصيد دائن في الشهر الأول، ويُخصم في الشهر التالي فيصير المستحق ٣٠٬٠٠٠. وإهمال الترحيل يجعل المنشأة تدفع ٦٠٬٠٠٠ أي ضعف المستحق."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a credit balance is not an automatic right to cash. The conditions and documents are what turn a balance into money in the bank.",
+      "A recurring question: is the balance refunded automatically each month? No; a refund needs an application and conditions, otherwise it is carried forward.",
+      "The reading: 30,000 is a credit balance in the first month, deducted the next, leaving 30,000 due. Ignoring the carry makes the business pay 60,000, twice what is due."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: لما يزيد ما سددته على مدخلاتك عن ضريبة مخرجاتك، يصبح لك رصيد دائن.",
+      "التفصيل: الرد يحتاج طلبًا ومستندات (فواتير المدخلات، إقرارات الفترات، كشوف بنكية)، ويُفحص قبل الصرف.",
+      "قاعدة: الرصيد الدائن ليس حقًا تلقائيًا في الاسترداد النقدي.",
+      "وسؤال متكرر: هل يُرد الرصيد تلقائيًا كل شهر؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: When the tax you paid on inputs exceeds the tax on outputs, you have a credit balance.",
+      "The detail: A refund needs an application and documents (input invoices, period returns, bank statements) and is examined…",
+      "The rule: a credit balance is not an automatic right to cash.",
+      "A recurring question: is the balance refunded automatically each month? No; a refund needs an application and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

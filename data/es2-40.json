@@ -442,6 +442,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الفشل في اكتشاف غش ليس بالضرورة إهمالًا. المعيار يطلب العناية المهنية في التخطيط والتنفيذ، لا ضمان الاكتشاف. ومن يساوي بينهما يخلط بين نتيجة العمل وجودته.",
+      "قاعدة: القاضي لا يسأل «هل اكتُشف الغش؟» بل «هل فعل المراجع ما يفعله مراجع كفء؟». والتوثيق هو ما يجيب على السؤال الثاني.",
+      "القراءة: رقم ٤ ملايين يتجاوز الأهمية النسبية، لكنه لا يثبت إهمالًا. المسألة كلها في المؤشرات والإجراءات والتوثيق — وهذه هي فجوة التوقعات في صورتها العملية."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a failure to detect fraud is not automatically negligence. The standard requires professional care in planning and performance, not a guarantee of detection. Equating the two confuses the outcome with the quality of the work.",
+      "The rule: the court does not ask whether the fraud was found but whether the auditor did what a competent auditor does. Documentation answers the second question.",
+      "The reading: 4 million exceeds materiality but does not prove negligence. Everything turns on indicators, procedures and documentation, which is the expectation gap in its practical form."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: فجوة التوقعات هي المسافة بين ما يعتقد الجمهور أن المراجع يفعله وما يفعله فعلًا.",
+      "الفرق بين الإهمال والفشل: والمعيار يطلب «العناية المهنية» وهي مفهوم مرن يُقاس بما يفعله مراجع كفء في الظروف نفسها.",
+      "قاعدة: الفشل في اكتشاف غش ليس بالضرورة إهمالًا.",
+      "قاعدة: القاضي لا يسأل «هل اكتُشف الغش؟» بل «هل فعل المراجع ما يفعله مراجع كفء؟».",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The expectation gap is the distance between what the public believes an auditor does and what the auditor actually does.",
+      "Negligence and failure: The standard requires professional care, a flexible concept measured by what a competent auditor does in the…",
+      "The rule: a failure to detect fraud is not automatically negligence.",
+      "The rule: the court does not ask whether the fraud was found but whether the auditor did what a competent auditor does.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -451,6 +451,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: إن طلب العميل أي درجة من التأكيد، فالمهمة ليست إعدادًا بل مراجعة أو فحص. وقبولها كإعداد مع كلمة «معتمد» في التقرير مخالفة.",
+      "قاعدة: أي معلومة تبدو غير متسقة يجب أن تُستفسر ويُوثَّق الجواب. الإعداد لا يعني قبول كل ما يُقدَّم بلا سؤال.",
+      "القراءة: الإعداد خدمة نزيهة حين تُفهم حدودها. الاستفسار والتوثيق يمنعان الخطأ، والتقرير يمنع سوء الفهم. أما من يستخدم تقرير إعداد كأنه مراجعة فيبني على ما لم يُقدَّم."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: where the client wants any degree of assurance, the engagement is a review or an examination rather than a compilation. Accepting it as a compilation while using the word certified in the report is a violation.",
+      "The rule: information that looks inconsistent must be queried and the answer documented. Compilation does not mean accepting everything presented without question.",
+      "The reading: compilation is an honest service once its limits are understood. Querying and documenting prevent error, and the report prevents misunderstanding. Using a compilation report as if it were an audit builds on what was never given."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: مهمة إعداد القوائم المالية خدمة محاسبية لا تأكيدية: المهني يجمع المعلومات التي قدمتها الإدارة ويعرضها في صورة قوائم، بلا فحص ولا…",
+      "الإجراءات والتقرير: والمسؤولية عن الأرقام تبقى على الإدارة: هي التي أعدّت المعلومات وهي التي تعرف النشاط.",
+      "قاعدة: إن طلب العميل أي درجة من التأكيد، فالمهمة ليست إعدادًا بل مراجعة أو فحص.",
+      "قاعدة: أي معلومة تبدو غير متسقة يجب أن تُستفسر ويُوثَّق الجواب.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A compilation engagement is an accounting service rather than an assurance one: the practitioner assembles information provided…",
+      "Procedures and the report: Responsibility for the numbers stays with management: they prepared the information and they know the business.",
+      "The rule: where the client wants any degree of assurance, the engagement is a review or an examination rather than a…",
+      "The rule: information that looks inconsistent must be queried and the answer documented.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

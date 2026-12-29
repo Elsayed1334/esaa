@@ -435,6 +435,66 @@
      "t": "Learn the phrase: \"nothing has come to our attention that causes us to believe that...\". It is the mark of the limited engagement, and writing \"opinion\" steps outside the scope of the work."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "لا تقل «رأي محدود». التأكيد المحدود يعني أن الإجراءات أقل، لا أن الرأي أضعف. والصياغة تحمل هذا المعنى بدقة، ومن يكتب «رأي» في مهمة مراجعة مرحلية يكتب ما لم يُطلب منه.",
+      "سؤال يتكرر: هل تُبلغ عن الغش في المراجعة المرحلية؟ نعم، ما يصل إلى علم المراجع يُبلغ عنه، وتُحدد مسؤوليته بالأدلة التي حصل عليها لا بأدلة لم يطلبها.",
+      "القراءة: التحليل لم يثبت خطأً ولم ينفه. وظيفته أن يوجه الاستفسار. والاستفسار وحده لا يكفي إذا كانت الأرقام اللاحقة تناقضه."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Never say \"limited opinion\". Limited assurance means fewer procedures, not a weaker opinion. The wording carries that meaning precisely, and writing \"opinion\" in an interim review states something that was never asked.",
+      "A recurring question: is fraud reported in an interim review? Yes, whatever comes to the auditor's attention is reported, and responsibility is measured by the evidence obtained, not by evidence never requested.",
+      "The reading: the analysis neither proved nor disproved an error. Its job is to direct the inquiry. And inquiry alone is not enough where later figures contradict it."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المخصص المحدود مهمة تأكيد أقل من المراجعة وأكثر من لا شيء.",
+      "الإجراءات: الإجراءات في المراجعة المرحلية تدور حول الفهم والاستفسار والتحليل، وتُكثف عند المؤشرات لا تُوزع بالتساوي.",
+      "لا تقل «رأي محدود». التأكيد المحدود يعني أن الإجراءات أقل، لا أن الرأي أضعف.",
+      "سؤال يتكرر: هل تُبلغ عن الغش في المراجعة المرحلية؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A limited scope engagement is an assurance job lighter than an audit and heavier than nothing.",
+      "Procedures: Procedures in an interim review centre on understanding, inquiry and analysis, and they intensify at…",
+      "Never say \"limited opinion\".",
+      "A recurring question: is fraud reported in an interim review? Yes, whatever comes to the auditor's attention is…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

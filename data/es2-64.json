@@ -311,6 +311,66 @@
      "t": "The reading: 1,147,500 on the first base and 1,170,000 after the cap. The rate and the limits are read from the law; the example shows the mechanics only."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التعديل يحتاج سندًا. كل بند مضاف أو مخصوم يجب أن يُشير إلى نص أو معيار، وإلا صار الوعاء رأيًا.",
+      "وسؤال متكرر: هل يُخصم المخصص لمجرد تكوينه؟ لا؛ يُخصم ما تحقق من خسارة، ويُقرأ النص في المخصصات التي لها معالجة خاصة.",
+      "القراءة: ١٬١٤٧٬٥٠٠ على الوعاء الأول و١٬١٧٠٬٠٠٠ بعد حد الخصم. والسعر والنسب تُقرأ من القانون؛ المثال يوضح الميكانيكا فقط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: an adjustment needs support. Every item added or deducted must point to a text or a standard, otherwise the base becomes an opinion.",
+      "A recurring question: is a provision deducted merely because it was raised? No; a realised loss is deducted, and the text is read for provisions with their own treatment.",
+      "The reading: 1,147,500 on the first base and 1,170,000 after the cap. The rate and the limits are read from the law; the example shows the mechanics only."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قياس الوعاء ليس «الربح المحاسبي» فقط: يبدأ منه ثم يُعدّل.",
+      "التفصيل: المشكلات الخاصة هي موضع الاختبار: العوائد المدينة والدائنة (فوائد وأعباء تمويلية)، شركات التمويل، التأجير…",
+      "قاعدة: التعديل يحتاج سندًا.",
+      "وسؤال متكرر: هل يُخصم المخصص لمجرد تكوينه؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Measuring the base is not simply accounting profit: it starts there and is then adjusted.",
+      "The detail: The special problems are where the exam lives: debit and credit returns (interest and finance charges),…",
+      "The rule: an adjustment needs support.",
+      "A recurring question: is a provision deducted merely because it was raised? No; a realised loss is deducted, and the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

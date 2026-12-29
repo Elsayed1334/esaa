@@ -303,6 +303,66 @@
      "t": "The reading: 450,000 is the tax on the documented base, and the assessment doubled it in the example not because the activity changed but because the basis was not evidenced. The real rate is read from the law."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: المحاسب يُعد ويُحسب ويساعد، لكن الالتزام القانوني على الممول. من يخلط بين الدورين يفترض مسؤولية ليست له.",
+      "وسؤال متكرر: هل التقدير يعني أن الضريبة أعلى دائمًا؟ لا، لكنه يزيل قدرتك على إثبات الرقم الصحيح، فتصبح النتيجة خارج سيطرتك.",
+      "القراءة: ٤٥٠٬٠٠٠ هي الضريبة على الوعاء الموثق، والتقدير ضاعفها في المثال لا لأن النشاط تغيّر بل لأن الأساس لم يُثبت. والسعر الحقيقي يُقرأ من القانون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the accountant prepares, computes and assists, but the legal duty sits with the taxpayer. Confusing the two assumes a liability that is not yours.",
+      "A recurring question: does an assessment always mean more tax? No, but it removes your ability to prove the right figure, so the outcome leaves your control.",
+      "The reading: 450,000 is the tax on the documented base, and the assessment doubled it in the example not because the activity changed but because the basis was not evidenced. The real rate is read from the law."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قبل أي حساب، لازم تعرف: مين الخاضع؟",
+      "التفصيل: النطاق يحدد أنواع الأشخاص الاعتبارية الخاضعة (شركات الأموال، شركات الأشخاص، الهيئات، وغيرها) والاستثناءات.",
+      "قاعدة: المحاسب يُعد ويُحسب ويساعد، لكن الالتزام القانوني على الممول.",
+      "وسؤال متكرر: هل التقدير يعني أن الضريبة أعلى دائمًا؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Before any arithmetic you need three answers: who is taxable? On what basis? And who files? This item is the gateway to the whole…",
+      "The detail: Scope defines which legal persons are taxable (companies, partnerships, bodies and others) and which are…",
+      "The rule: the accountant prepares, computes and assists, but the legal duty sits with the taxpayer.",
+      "A recurring question: does an assessment always mean more tax? No, but it removes your ability to prove the right…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -491,6 +491,66 @@
      "t": "Keep one question ready for any contemporary issue put to you: what evidence changed its form? What new risk to its reliability followed? And which procedure still works despite the change? Answering those three classifies the issue before any memorising."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "القاعدة الحاكمة: كل ضغط معاصر يعود في النهاية إلى سؤالين قديمين — هل الدليل موثوق؟ وهل المراجع محتفظ بحكمه المستقل؟ ما تغيّر هو شكل السؤال، لا جوهره.",
+      "مبدأ عملي: الأتمتة تزيد كمية ما يُفحص وتقلل احتمال أن يقرأه إنسان. لهذا يزيد التوثيق، لا يقل: كل نتيجة آلية تحتاج سطرًا يقول كيف تحققت من صحتها.",
+      "القراءة: ثلاث مشكلات معاصرة في شركة واحدة، وكل منها له أثر مختلف في التقرير. الأولى تحريف جوهري، والثانية ادعاء غير مسند خارج القوائم، والثالثة شك في الاستمرار. من يخلط بينها يخطئ في نوع الرأي."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The governing rule: every contemporary pressure reduces to two old questions - is the evidence reliable, and has the auditor kept an independent judgement? What changed is the shape of the question, not its substance.",
+      "A practical principle: automation increases the volume examined and reduces the chance a human reads it. Documentation therefore grows rather than shrinks: every automated result needs a line saying how its accuracy was checked.",
+      "The reading: three contemporary problems in one company, each with a different effect on the report. The first is a material misstatement, the second an unsupported claim outside the statements, the third a going concern uncertainty. Mixing them up produces the wrong type of opinion."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "خريطة المشكلات: «المشكلات المعاصرة» ليست قائمة موضة، بل مجموعة ضغوط غيّرت ما يُطلب من المراجع: بيانات تُنتج آليًا، وهجوم…",
+      "الأثر على المراجعة: خذ كل ضغط إلى الإجراء.",
+      "القاعدة الحاكمة: كل ضغط معاصر يعود في النهاية إلى سؤالين قديمين — هل الدليل موثوق؟",
+      "مبدأ عملي: الأتمتة تزيد كمية ما يُفحص وتقلل احتمال أن يقرأه إنسان.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The map: Contemporary issues are not a fashion list; they are pressures that changed what is asked of the auditor:…",
+      "The effect on the audit: Take each pressure down to a procedure.",
+      "The governing rule: every contemporary pressure reduces to two old questions - is the evidence reliable, and has the…",
+      "A practical principle: automation increases the volume examined and reduces the chance a human reads it.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -634,6 +634,34 @@
      "t": "Six formulas and six rules, and the questions turn on splitting a variance, checking the total, and the budget sequence."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "إعداد المعايير: المعيار يُبنى من دراسة الوقت والحركة، أو من بيانات تاريخية، أو من هندسة القيمة.",
+      "انحرافات المواد والأجور: انحراف المواد ينقسم إلى سعر (فرق السعر × الكمية الفعلية) وكمية (فرق الكمية × السعر المعياري).",
+      "انحرافات التكاليف غير المباشرة: التكاليف غير المباشرة تُحمَّل بمعدل مخطط، والفرق بين المحمَّل والفعلي يُحلَّل إلى انحراف موازنة (فعلي مقابل…",
+      "الموازنة المرنة: الموازنة الثابتة تُعد لمستوى نشاط واحد، فإذا اختلف النشاط الفعلي صار مقارنة الانحرافات مضللة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Setting the standards: A standard is built from time and motion study, historical data, or value engineering.",
+      "Material and labour variances: The material variance splits into price, the price gap times actual quantity, and usage, the quantity gap…",
+      "Overhead variances: Overhead is absorbed at a planned rate, and the gap between absorbed and actual splits into a budget…",
+      "The flexible budget: A static budget is set for one level of activity, so when actual activity differs the variance comparison…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

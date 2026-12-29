@@ -411,6 +411,66 @@
      "t": "Remember the dividing line: the economic decision at entity level rests on variable cost and capacity, while performance measurement rests on a market or full cost based price. Separating the two answers most questions in this item."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: القرار الاقتصادي للمنشأة ككل يُبنى على التكلفة المتغيرة والطاقة المتاحة، أما تقييم الأداء فيُبنى على سعر يعكس السوق أو التكلفة الكاملة. الخلط بين الغرضين هو أصل معظم الأخطاء.",
+      "وسؤال متكرر: هل يشتري القسم من الخارج بسعر أقل من سعر التحويل؟ إن كانت الطاقة متاحة والتكلفة المتغيرة أقل من سعر السوق، فالشراء الخارجي يضر المنشأة ككل، ويجب أن يظهر ذلك في التحليل لا في منع القرار.",
+      "القراءة: سعر التحويل ٧٥ خلق قرارًا خاطئًا لأن المشتري قارنه بسعر خارجي ٥٥، والمنشأة تكسب ٩٠٠٬٠٠٠ من الداخلي. المشكلة في السعر لا في القرار."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the economic decision for the entity as a whole rests on variable cost and available capacity, while performance measurement rests on a market or full cost based price. Mixing the two purposes is the source of most errors.",
+      "A frequent question: should a division buy outside at less than the transfer price? Where capacity is idle and variable cost is below market price, buying outside harms the entity as a whole, and the analysis should show that rather than forbid the decision.",
+      "The reading: the 75 transfer price produced a wrong decision because the buyer compared it with an outside price of 55, while the entity gains 900,000 from buying inside. The problem is the price, not the decision."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: سعر التحويل هو السعر الذي يُقيَّم به منتج قسم داخلي عندما يبيعه لقسم آخر في نفس المنشأة.",
+      "الطرق: خمس طرق شائعة، ولكل واحدة أثر مختلف على ربح القسمين وعلى قرار الشراء الداخلي.",
+      "قاعدة: القرار الاقتصادي للمنشأة ككل يُبنى على التكلفة المتغيرة والطاقة المتاحة، أما تقييم الأداء فيُبنى على سعر يعكس…",
+      "وسؤال متكرر: هل يشتري القسم من الخارج بسعر أقل من سعر التحويل؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A transfer price is the price at which an internal division's output is charged to another division in the same entity.",
+      "The methods: There are five common methods, each with a different effect on the two divisions' profit and on the internal…",
+      "The rule: the economic decision for the entity as a whole rests on variable cost and available capacity, while…",
+      "A frequent question: should a division buy outside at less than the transfer price? Where capacity is idle and variable…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

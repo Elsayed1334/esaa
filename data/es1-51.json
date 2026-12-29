@@ -415,6 +415,66 @@
      "t": "Remember the triad: competence, independence, documentation. Every engagement is tested against it before acceptance and after, and doubt about any one is resolved before work begins."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الاستقلال ليس حالة نفسية بل حالة موثقة. كل علاقة أو خدمة أخرى تقدمها للعميل تُقيَّم قبل القبول وبعده، ولا يُفترض أنها مقبولة لأنها «مساعدة صغيرة».",
+      "والسرية ليست مطلقة: تُرفع عند وجود التزام قانوني أو مهني بالإفصاح، أو عند الدفاع عن النفس في دعوى. والخطأ أن تُرفع لأسباب تجارية.",
+      "القراءة: النسبة ٧٠٪ ليست مخالفة في ذاتها، لكنها تستوجب تقييمًا موثقًا. المخالفة أن تُقبل بلا تقييم، أو أن يُدعى أن الرقم صغير."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: independence is not a state of mind but a documented state. Every relationship or additional service for the client is assessed before acceptance and afterwards, and is not assumed acceptable because it is a small favour.",
+      "Confidentiality is not absolute: it yields to a legal or professional duty to disclose, or to defending oneself in a claim. The error is lifting it for commercial reasons.",
+      "The reading: 70% is not a breach in itself, but it demands a documented assessment. The breach is accepting without one, or claiming the number is small."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: واجبات مراقب الحسابات هي ما يفرضه عليه القانون والميثاق: تعيين وقبول المهمة، والاستقلال، والسرية، والعناية المهنية، والإبلاغ عن…",
+      "التفصيل: الاستقلال يختبر في موضعين: الاستقلال الفعلي (لا مصلحة ولا علاقة تُضعف الحكم)، والاستقلال الظاهري (لا يبدو…",
+      "قاعدة: الاستقلال ليس حالة نفسية بل حالة موثقة.",
+      "والسرية ليست مطلقة: تُرفع عند وجود التزام قانوني أو مهني بالإفصاح، أو عند الدفاع عن النفس في دعوى.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The auditor's duties are what law and the code impose: accepting an engagement with competence and independence, independence…",
+      "The detail: Independence is tested in two places: independence in fact (no interest or relationship that weakens…",
+      "The rule: independence is not a state of mind but a documented state.",
+      "Confidentiality is not absolute: it yields to a legal or professional duty to disclose, or to defending oneself in a…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

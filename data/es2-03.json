@@ -680,6 +680,34 @@
      "t": "Six numbers govern the subject: flow, discount, net value, cost, cycle, free flow."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "القيمة الزمنية والتقييم: الريال اليوم لا يساوي ريالًا غدًا، لأن اليوم يمكن استثماره.",
+      "الموازنة الرأسمالية: قرار الاستثمار يُختبر بصافي القيمة الحالية أولًا: هل يزيد قيمة؟",
+      "تكلفة رأس المال: تكلفة رأس المال هي الحد الأدنى الذي يجب أن يتجاوزه أي مشروع.",
+      "رأس المال العامل والهيكل التمويلي: رأس المال العامل هو الفرق بين الأصول المتداولة والالتزامات المتداولة، وهو ما يستهلك النقد في النمو.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Time value and valuation: A riyal today is not a riyal tomorrow because today's can be invested.",
+      "Capital budgeting: An investment decision is tested first by net present value: does it add value? Then by internal rate of…",
+      "Cost of capital: The cost of capital is the floor any project must clear.",
+      "Working capital and financing structure: Working capital is current assets less current liabilities, and it is what consumes cash in growth.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

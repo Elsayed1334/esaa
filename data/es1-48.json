@@ -407,6 +407,66 @@
      "t": "Remember the numeric effect: element materiality can be six times tighter than statement materiality, which changes the sample size and not only the wording of the opinion."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: المراجع لا يفترض أن جزءًا من القوائم صحيح لأن الكل صحيح، ولا العكس. كل مهمة تُخطط لذاتها، وإن استفادت من فهم سابق.",
+      "والاستنتاج قد يكون معدلًا إذا كان البند نفسه محرفًا جوهريًا، حتى لو كانت بقية القوائم سليمة. الرأي يتبع ما أُكد عليه.",
+      "القراءة: نفس الشركة ونفس الأرقام، وحساسية مختلفة تمامًا. من يستخدم أهمية القوائم في مهمة بند واحد يقبل تحريفًا جوهريًا في ذلك البند."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the auditor does not assume a part is right because the whole is, nor the reverse. Each engagement is planned on its own, even where earlier understanding helps.",
+      "The conclusion may be modified where the item itself is materially misstated, even if the rest of the statements is sound. The opinion follows what was assured.",
+      "The reading: the same company and the same figures, with a completely different sensitivity. Using statement materiality in an element engagement accepts a material misstatement of that element."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الاعتبارات الخاصة تعني مهمة على جزء من القوائم: قائمة واحدة (مركز مالي أو دخل) أو عنصر أو حساب أو بند محدد.",
+      "التفصيل: في القائمة الواحدة يُسأل: هل الإطار يسمح بعرض قائمة واحدة؟",
+      "قاعدة: المراجع لا يفترض أن جزءًا من القوائم صحيح لأن الكل صحيح، ولا العكس.",
+      "والاستنتاج قد يكون معدلًا إذا كان البند نفسه محرفًا جوهريًا، حتى لو كانت بقية القوائم سليمة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Specific considerations means an engagement on part of the statements: a single statement (financial position or income) or a…",
+      "The detail: For a single statement the questions are: does the framework allow a single statement? Does disclosure make…",
+      "The rule: the auditor does not assume a part is right because the whole is, nor the reverse.",
+      "The conclusion may be modified where the item itself is materially misstated, even if the rest of the statements is…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

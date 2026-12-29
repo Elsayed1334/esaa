@@ -303,6 +303,66 @@
      "t": "The reading: the fixed amount and the rate coincide here only, and part once the value changes. The real rates and amounts are read from the law."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الدمغة ليست ضريبة دخل، فلا تُخصم من الوعاء كأنها ضريبة على الربح، ولا تُحسب على أساس سنوي كأنها التزام دوري واحد.",
+      "وسؤال متكرر: هل تُفرض الدمغة على كل عقد؟ لا؛ على ما يحدده القانون، والتوسع بالقياس مرفوض.",
+      "القراءة: الفئة الثابتة والنسبة يتصادفان هنا فقط، ويفترقان عند تغير القيمة. والنسب والفئات الحقيقية تُقرأ من القانون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: stamp tax is not an income tax, so it is not deducted from the base as if it were a tax on profit, nor computed annually as a single periodic liability.",
+      "A recurring question: is stamp tax charged on every contract? No; on what the law defines, and widening it by analogy is not accepted.",
+      "The reading: the fixed amount and the rate coincide here only, and part once the value changes. The real rates and amounts are read from the law."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: ضريبة الدمغة ورسم التنمية ضرائب على التصرفات والمستندات لا على الربح.",
+      "التفصيل: التطبيق يبدأ من تصنيف النشاط: هل هو من الأنشطة الخاضعة للدمغة؟",
+      "قاعدة: الدمغة ليست ضريبة دخل، فلا تُخصم من الوعاء كأنها ضريبة على الربح، ولا تُحسب على أساس سنوي كأنها التزام دوري واحد.",
+      "وسؤال متكرر: هل تُفرض الدمغة على كل عقد؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Stamp tax and the development fee are taxes on transactions and documents, not on profit.",
+      "The detail: Application starts by classifying the activity: is it among those subject to stamp tax? Then the fixed amount…",
+      "The rule: stamp tax is not an income tax, so it is not deducted from the base as if it were a tax on profit, nor…",
+      "A recurring question: is stamp tax charged on every contract? No; on what the law defines, and widening it by analogy…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

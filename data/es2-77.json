@@ -287,6 +287,66 @@
      "t": "The reading: 44,800 is due and the 16,800 is a cost because it relates to the exempt activity. Crediting all 84,000 would leave 28,000 due - 16,800 short with no basis."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الفاتورة شرط خصم لا إثبات لاحق. من اشترى بلا فاتورة صحيحة خسر الخصم ولو كان الشراء حقيقيًا.",
+      "وسؤال متكرر: هل تُخصم ضريبة شراء سيارة أو أثاث للمكتب؟ بحسب الاستخدام والنص؛ لا يُفترض الخصم المطلق.",
+      "القراءة: ٤٤٬٨٠٠ مستحقة، والـ١٦٬٨٠٠ تكلفة لأنها تخص النشاط المعفى. ولو خُصمت المدخلات كاملة (٨٤٬٠٠٠) لصار المستحق ٢٨٬٠٠٠ — نقص ١٦٬٨٠٠ بلا سند."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the invoice is a condition of the credit, not later evidence. Buying without a valid invoice loses the credit even where the purchase was real.",
+      "A recurring question: is tax on buying a car or office furniture creditable? Per the use and the text; an absolute credit is not assumed.",
+      "The reading: 44,800 is due and the 16,800 is a cost because it relates to the exempt activity. Crediting all 84,000 would leave 28,000 due - 16,800 short with no basis."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الخصم هو ما يجعل الضريبة على «القيمة المضافة» لا على كل المبيعات: تخصم ما سددته على مدخلاتك من ضريبة مخرجاتك.",
+      "التفصيل: الخصم الجزئي يُحسب بأساس معقول (نسبة المبيعات الخاضعة إلى الإجمالي مثلًا).",
+      "قاعدة: الفاتورة شرط خصم لا إثبات لاحق.",
+      "وسؤال متكرر: هل تُخصم ضريبة شراء سيارة أو أثاث للمكتب؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The credit is what makes the tax a tax on value added rather than on all sales: you deduct tax paid on inputs from tax on outputs.",
+      "The detail: A partial credit is computed on a reasonable basis (the share of taxable sales in the total, for example).",
+      "The rule: the invoice is a condition of the credit, not later evidence.",
+      "A recurring question: is tax on buying a car or office furniture creditable? Per the use and the text; an absolute…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

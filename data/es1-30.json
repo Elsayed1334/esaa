@@ -434,6 +434,33 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الجزء الأول من ميثاق السلوكيات هو «التطبيق العام»: المبادئ الأساسية الخمسة، وإطار المفاهيم الذي يحوّلها إلى قرار.",
+      "المبادئ الأساسية الخمسة: والسرية ليست مطلقة: تُرفع بإذن العميل أو بنص قانون أو بحكم قضائي، وفي حدود ما تسمح به المهنة.",
+      "التهديدات الخمسة: إطار المفاهيم يصنف التهديدات إلى خمسة أنواع.",
+      "الوقاية والاستقلالية: الوقاية قد تكون على مستوى المهنة (تشريع ومعايير وتعليم) أو على مستوى المهمة (مراجعة شريك آخر، لجنة، فصل…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Part one of the code is general application: the five fundamental principles and the conceptual framework that turns them into a…",
+      "The five fundamental principles: Confidentiality is not absolute: it lifts with consent, a legal provision or a court order, within…",
+      "Safeguards and independence: Safeguards may be at profession level (law, standards, education) or engagement level (a second partner, a…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -407,6 +407,66 @@
      "t": "Learn the triad: a disclosed basis, consistency in applying it, a restricted distribution. Every special purpose report is tested against those three."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: تغيير الأساس ليس خطأً إن كان معلنًا ومطبقًا باتساق. الخطأ أن تُقدم قوائم على أساس خاص كأنها قوائم كاملة بلا بيان الأساس.",
+      "وإذا كانت القوائم على أساس خاص تُستخدم خارج الجهة المقصودة، فالقيد لا يحمي المراجع من المسؤولية تلقائيًا، لكنه يوضح لمن صدر التقرير ولماذا.",
+      "القراءة: الفرق ١٧٬٠٠٠٬٠٠٠ ليس تحريفًا، بل نتيجة أساس مختلف. والتحريف يظهر لو لم يكن الأساس معلنًا أو لم يكن مطبقًا باتساق."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: changing the basis is not an error where it is disclosed and consistently applied. The error is presenting special basis statements as though they were a full set, with no statement of the basis.",
+      "Where special basis statements circulate beyond the intended user, the restriction does not automatically protect the auditor from liability, but it makes clear to whom the report was issued and why.",
+      "The reading: the 17,000,000 difference is not a misstatement but the product of a different basis. A misstatement appears only where the basis is undisclosed or inconsistently applied."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقرير لأغراض خاصة هو تقرير على معلومات غير قوائم كاملة، أو على قوائم أُعدت على أساس غير المعايير المحاسبية العامة.",
+      "التفصيل: في التقرير على أساس خاص يُسأل: هل الأساس معلن بوضوح؟",
+      "قاعدة: تغيير الأساس ليس خطأً إن كان معلنًا ومطبقًا باتساق.",
+      "وإذا كانت القوائم على أساس خاص تُستخدم خارج الجهة المقصودة، فالقيد لا يحمي المراجع من المسؤولية تلقائيًا، لكنه يوضح لمن…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A special purpose report covers information other than a complete set of statements, or statements prepared on a basis other than…",
+      "The detail: In a special basis report the questions are: is the basis clearly disclosed? Was it consistently applied? Do…",
+      "The rule: changing the basis is not an error where it is disclosed and consistently applied.",
+      "Where special basis statements circulate beyond the intended user, the restriction does not automatically protect the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

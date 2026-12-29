@@ -391,6 +391,66 @@
      "t": "Remember the boundaries: below 20% may still be significant influence through evidence, and above 50% may not be control where other rights exist. The percentage starts the analysis rather than ending it."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: طريقة حقوق الملكية تعني أن القيمة الدفترية تتحرك مع حصة المنشأة من ربح الشقيقة، لا مع القيمة السوقية للاستثمار. ومن يقيّمها بسعر السوق كل سنة يطبق طريقة أخرى.",
+      "وإن أصبحت الشقيقة تابعة بعد زيادة الملكية، تتحول المعالجة إلى تجميع من تاريخ السيطرة. التحول في المعالجة يتبع التحول في الحقيقة لا العكس.",
+      "القراءة: التوزيعات ٤٠٠٬٠٠٠ لم تُعد إيرادًا، بل خفضت القيمة الدفترية بحصة ١٢٠٬٠٠٠. من يعتبر التوزيعات إيرادًا يحسب الربح مرتين: مرة كحصة ربح ومرة كتوزيع."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: under the equity method the carrying amount moves with the share of the associate's profit, not with the investment's market price. Valuing it at market each year applies a different method.",
+      "Where increased ownership turns an associate into a subsidiary, the treatment changes to consolidation from the date of control. A change in accounting follows a change in substance, not the reverse.",
+      "The reading: the 400,000 distribution was not income but reduced the carrying amount by a share of 120,000. Treating distributions as income counts the profit twice, once as the share of profit and once as a distribution."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الشركة الشقيقة شركة يملك المستثمر فيها تأثيرًا كبيرًا بلا سيطرة، وعادة بين ٢٠٪ و٥٠٪ من حقوق التصويت.",
+      "التطبيق: الحركة في القيمة الدفترية أربع: التكلفة عند الشراء، ثم حصة الربح أو الخسارة، ثم حصة التوزيعات تُخصم، ثم…",
+      "قاعدة: طريقة حقوق الملكية تعني أن القيمة الدفترية تتحرك مع حصة المنشأة من ربح الشقيقة، لا مع القيمة السوقية للاستثمار.",
+      "وإن أصبحت الشقيقة تابعة بعد زيادة الملكية، تتحول المعالجة إلى تجميع من تاريخ السيطرة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An associate is an entity in which the investor has significant influence without control, usually between 20% and 50% of voting…",
+      "Applying the method: The carrying amount moves in four ways: cost on acquisition, then the share of profit or loss, then the share…",
+      "The rule: under the equity method the carrying amount moves with the share of the associate's profit, not with the…",
+      "Where increased ownership turns an associate into a subsidiary, the treatment changes to consolidation from the date of…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

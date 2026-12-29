@@ -562,6 +562,34 @@
      "t": "Seven formulas and six rules, and the questions turn on break-even, leverage and relevant cost in make-or-buy."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "هامش المساهمة ونقطة التعادل: هامش المساهمة للوحدة = سعر البيع − التكلفة المتغيرة للوحدة.",
+      "هامش الأمان والرافعة التشغيلية: هامش الأمان = المبيعات الفعلية − مبيعات التعادل، ويُقاس بالوحدات أو بالقيمة أو كنسبة.",
+      "مفاهيم التكلفة للأغراض المختلفة: نفس المبلغ قد يكون ملائمًا في قرار وغير ملائم في آخر.",
+      "استخدام التكلفة في القرارات: قرار التصنيع أو الشراء يُبنى على التكلفة المتغيرة للتصنيع مقابل سعر الشراء، مع التكاليف الثابتة التي يمكن…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Contribution and break-even: Unit contribution is the selling price less unit variable cost.",
+      "Margin of safety and operating leverage: Margin of safety is actual sales less break-even sales, in units, value or percentage, and it says how far…",
+      "Cost concepts for different purposes: The same amount can be relevant in one decision and irrelevant in another.",
+      "Using cost in decisions: A make-or-buy decision compares the variable cost of making with the purchase price, together with the fixed…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

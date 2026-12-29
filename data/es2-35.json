@@ -332,6 +332,33 @@
      "t": "All examples are computed."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قيمة السند هي القيمة الحالية لكل ما سيدفعه: كوبونات دورية + قيمة اسمية عند الاستحقاق، مخصومة بمعدل العائد المطلوب في السوق.",
+      "حساب القيمة والعائد: تُحسب القيمة بخصم كل تدفق بمعدله: القيمة = مجموع (الكوبون ÷ (١+ر)^ن) + (القيمة الاسمية ÷ (١+ر)^ن).",
+      "مخاطر السند: حامل السند يواجه: مخاطر سعر الفائدة (تغير السعر)، ومخاطر إعادة الاستثمار (إعادة توظيف الكوبونات بمعدل أقل)،…",
+      "ثلاث حالات فقط: سعر = الاسمية ⇒ العائد = الكوبون.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A bond value is the present value of its coupons and face amount discounted at the required market yield.",
+      "Value and yield: Value discounts each flow: coupons plus face at the required rate; yield to maturity is the rate equating…",
+      "Bond risks: Bond holders face interest rate risk, reinvestment risk, credit risk, inflation risk and liquidity risk.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

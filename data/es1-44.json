@@ -417,6 +417,66 @@
      "t": "Learn the working equation: higher risk means a stronger procedure, closer to the period end and wider. Lower risk means a lighter procedure while keeping the minimum the standard requires."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة لا تُنسى: المخاطر الجوهرية تُستجاب بإجراءات موضوعية دائمًا. لا تُغطى بخطر رقابة منخفض، ولا باعتماد كامل على الرقابة، لأن المعيار يطلب فحصًا مباشرًا للبند الجوهري.",
+      "وتذكّر عنصر عدم التوقع: لا تنفذ نفس الإجراءات بنفس الترتيب على نفس البنود كل سنة. تغيير التوقيت أو اختيار بنود لم تُفحص سابقًا يكشف ما يخفيه النمط المتوقع.",
+      "القراءة: الانحرافان في الرقابة أنقذا المراجع من اعتماد خاطئ، والتقدير ٢٬١٦٠٬٠٠٠ قريب من الأهمية ٣٬٠٠٠٬٠٠٠ فالمساحة ضيقة. الجمع بين التحريفات غير المصححة هو ما يحدد القرار النهائي، لا كل بند وحده."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "A rule not to forget: significant risks always draw substantive procedures. They are not covered by low control risk or by full reliance on controls, because the standard requires direct testing of the significant item.",
+      "And remember unpredictability: do not run the same procedures in the same order on the same items every year. Changing the timing, or selecting items never tested before, reveals what a predictable pattern conceals.",
+      "The reading: the two deviations saved the auditor from a wrong reliance, and the 2,160,000 projection sits close to materiality at 3,000,000, so the headroom is thin. It is the aggregate of uncorrected misstatements that decides, not any single item."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: بعد تقييم المخاطر يأتي السؤال العملي: ماذا أفعل بها؟",
+      "الاستجابات: اختر بين مسارين: الاعتماد على الرقابة (فحص رقابة ثم تقليل الإجراءات الموضوعية)، أو المسار الموضوعي المباشر…",
+      "قاعدة لا تُنسى: المخاطر الجوهرية تُستجاب بإجراءات موضوعية دائمًا.",
+      "وتذكّر عنصر عدم التوقع: لا تنفذ نفس الإجراءات بنفس الترتيب على نفس البنود كل سنة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: After assessing risk comes the practical question: what do I do about it? The response has two levels: a general response at the…",
+      "The responses: Choose between two routes: reliance on controls (test the control, then reduce substantive work), or a direct…",
+      "A rule not to forget: significant risks always draw substantive procedures.",
+      "And remember unpredictability: do not run the same procedures in the same order on the same items every year.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

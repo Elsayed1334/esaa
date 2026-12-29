@@ -407,6 +407,66 @@
      "t": "Remember the formula: impairment equals carrying amount minus recoverable amount, never below zero. Then the order: goodwill, then other assets pro rata."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: لا يُسجل اضمحلال بمبلغ أكبر من الفرق بين الدفترية والقابلة للاسترداد، ولا يُعكس اضمحلال الشهرة أبدًا. وما عدا الشهرة يجوز عكسه إذا تغيرت الظروف.",
+      "والقيمة الاستخدامية تُبنى على تدفقات معقولة ومدعومة، ومعدل خصم يعكس مخاطر الأصل. ومن يستخدم تدفقات مثالية ومعدلًا منخفضًا يصل إلى نتيجة لا تُختبر.",
+      "القراءة: الشهرة امتصت الاضمحلال كله في الحالة الأولى، ولم تكفِ في الثانية فوزّع الباقي تناسبيًا. الترتيب هو ما يحدد أي أصل يحمل الخسارة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: never record impairment above the gap between carrying amount and recoverable amount, and never reverse goodwill impairment. Other assets may be reversed where circumstances change.",
+      "Value in use rests on reasonable, supported cash flows and a discount rate reflecting the asset's risk. Ideal cash flows with a low rate produce a result that cannot be defended.",
+      "The reading: goodwill absorbed the whole impairment in the first case and could not in the second, so the rest went pro rata. The order decides which asset carries the loss."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الاضمحلال هو انخفاض القيمة الدفترية للأصل فوق ما يمكن استرداده.",
+      "وحدات توليد النقد: الأصل لا يُختبر وحده إن كان لا يولّد تدفقات مستقلة، فيُختبر داخل وحدة توليد النقد: أصغر مجموعة أصول تولّد…",
+      "قاعدة: لا يُسجل اضمحلال بمبلغ أكبر من الفرق بين الدفترية والقابلة للاسترداد، ولا يُعكس اضمحلال الشهرة أبدًا.",
+      "والقيمة الاستخدامية تُبنى على تدفقات معقولة ومدعومة، ومعدل خصم يعكس مخاطر الأصل.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Impairment is the fall of an asset's carrying amount below what can be recovered.",
+      "Cash generating units: An asset that does not generate independent cash flows is not tested alone but within a cash generating unit:…",
+      "The rule: never record impairment above the gap between carrying amount and recoverable amount, and never reverse…",
+      "Value in use rests on reasonable, supported cash flows and a discount rate reflecting the asset's risk.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

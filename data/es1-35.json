@@ -1,97 +1,879 @@
-{"slug":"es1-35","crumb_ar":"المستوى المتوسط · المحاسبة المالية","crumb_en":"Intermediate level · Financial accounting",
-"chips":[["الفكرة ببساطة","The idea"],["إيراد البيع","Revenue from goods"],["الخدمات والفوائد","Services and interest"],["المصري والدولي","Egyptian and IFRS"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"الإيراد هو التدفق الداخل من النشاط العادي، لا كل تدفق داخل. فتحصيل قرض أو بيع أصل ثابت أو إصدار سهم ليس إيرادًا. والسؤال الحاكم: متى تحققت الزيادة في المنافع الاقتصادية؟ والإجابة في النموذج المصري: عند انتقال مخاطر ومنافع الملكية في البضاعة، وعند إتمام الخدمة أو بنسبة إتمامها، وعند استحقاق الفائدة والإتاوة على أساس الزمن."},
-{"type":"p","t":"الاعتراف بالإيراد ليس قرارًا اختياريًا للتجميل. فالتعجيل به يضخم ربح السنة الحالية على حساب القادمة، والتأخير يخفضها، وكلاهما تحريف. ولذلك يشترط المعيار شرطين إضافيين مع انتقال المخاطر: إمكان قياس الإيراد بموثوقية، واحتمال كبير لتحصيل المنفعة."},
-{"type":"note","t":"اسأل دائمًا: من يحمل المخاطر الآن؟ إن كان البائع ما زال يحملها فالإيراد لم يتحقق، ولو تم التسليم ولو صدرت الفاتورة."}],
-"en":[{"type":"p","t":"Revenue is the inflow from ordinary activity, not every inflow. Collecting a loan, selling a fixed asset or issuing a share is not revenue. The governing question is when the increase in economic benefits occurred. Under the Egyptian model the answers are: when the risks and rewards of ownership of goods transfer, when a service is completed or by stage of completion, and when interest and royalties accrue on a time basis."},
-{"type":"p","t":"Recognising revenue is not an optional decision for cosmetic purposes. Recognising early inflates this year's profit at next year's expense, and deferring deflates it; both are misstatement. The standard therefore adds two conditions to the transfer of risks: the amount can be measured reliably, and the inflow is probable."},
-{"type":"note","t":"Always ask who carries the risk now. If the seller still carries it, revenue has not arisen, however much has been delivered or invoiced."}]},
-{"h_ar":"إيراد البيع: الشروط والحالات","h_en":"Revenue from goods: conditions and cases",
-"ar":[{"type":"p","t":"شروط الاعتراف بإيراد بيع البضاعة: انتقال مخاطر ومنافع الملكية إلى المشتري، وفقدان السيطرة الإدارية على البضاعة، وإمكان قياس الإيراد والتكاليف بموثوقية، واحتمال تحصيل المنفعة. والشروط تُطبَّق على جوهر المعاملة لا على شكلها."},
-{"type":"table","title":"حالات متكررة في الامتحان","head":["الحالة","يُعترف بالإيراد؟","السبب"],"rows":[
-["بيع مع حق الرد","بمقدار المتوقع ألا يُرد","لم تنتقل مخاطر الجزء المتوقع رده"],
-["بيع بالتقسيط مع نقل الملكية عند السداد","لا يُعترف كاملًا قبل نقل المخاطر","الشروط لم تكتمل"],
-["بيع باتفاق إعادة الشراء (تمويل في الجوهر)","لا","المعاملة قرض مضمون بالبضاعة"],
-["تسليم مع بقاء المخاطر عند البائع","لا قبل زوال المخاطر","الشرط الجوهري غائب"],
-["بيع بالوكالة عن طرف آخر","العمولة فقط","البائع وكيل لا أصيل"],
-["بيع بضاعة قابلة للاستهلاك سلفًا مع رد المبلغ","لا","الالتزام بالرد قائم"],
-["خدمة غير محددة المدة","القسط على أساس الزمن","المنفعة تُستهلك بالزمن"]]},
-{"type":"p","t":"وحالة البيع مع حق الرد لها معالجة صريحة: يُعترف بالإيراد في حدود المبلغ الذي يتوقع استحقاقه، ويُكوَّن التزام برد يقابل الجزء المتوقع رده، ويُعترف بأصل حق استرداد البضاعة في حدود التكلفة السابقة."}],
-"en":[{"type":"p","t":"Conditions for revenue from the sale of goods: risks and rewards of ownership transfer to the buyer, managerial control over the goods is lost, revenue and costs can be measured reliably, and the inflow is probable. The conditions apply to the substance of the transaction, not its form."},
-{"type":"table","title":"Recurring exam cases","head":["Case","Revenue recognised?","Why"],"rows":[
-["Sale with a right of return","Only the amount not expected to be returned","The risk on the expected returns has not transferred"],
-["Instalment sale with title passing on final payment","Not in full before the risks transfer","The conditions are not complete"],
-["Sale with an agreement to repurchase (a financing in substance)","No","It is a loan secured on the goods"],
-["Delivery where the seller keeps the risks","Not before the risks pass","The key condition is missing"],
-["Selling as agent for another party","The commission only","The seller is an agent, not a principal"],
-["Consumable goods sold with a refund right","No","The refund obligation stands"],
-["Service over an indefinite period","By time apportionment","The benefit is consumed with time"]]},
-{"type":"p","t":"A sale with a right of return has an explicit treatment: revenue is recognised up to the amount expected to be retained, a refund liability is raised for the part expected back, and a right to recover the returned goods is recognised up to the previous cost."}]},
-{"h_ar":"الخدمات والفوائد والإتاوات","h_en":"Services, interest and royalties",
-"ar":[{"type":"p","t":"إيراد الخدمات يُعترف به بنسبة الإتمام عندما يمكن تقدير نتيجة المعاملة بموثوقية. والتقدير يشمل الإيراد والتكاليف المتكبدة والتكاليف اللازمة لإتمام الخدمة. وإذا لم يمكن التقدير بموثوقية، يُعترف بالإيراد في حدود التكاليف المتكبدة القابلة للاسترداد فقط، ويُحمَّل الباقي مصروفًا."},
-{"type":"calc","title":"المعادلات","lines":[["نسبة الإتمام = التكلفة المتكبدة ÷ إجمالي التكلفة المقدرة","progress"],["إيراد الفترة = قيمة العقد × نسبة الإتمام − المعترف سابقًا","period"],["إيراد الفائدة = الأصل × المعدل × المدة ÷ ١٢","interest"],["الإتاوة = على أساس اتفاقية العقد، لا على أساس التحصيل","royalty"]]},
-{"type":"p","t":"الفوائد تُعترف على أساس الاستحقاق الزمني بمعدل الفائدة الفعلي، والإتاوات على أساس مبدأ الاستحقاق وفق اتفاقية العقد، والتوزيعات عندما يُثبت حق المساهم في الاستلام. وتُعرض في القوائم منفصلة عن إيراد النشاط إذا كانت الأهمية تستدعي ذلك."}],
-"en":[{"type":"p","t":"Service revenue is recognised by stage of completion where the outcome can be estimated reliably, and the estimate covers revenue, costs incurred and costs to complete. Where no reliable estimate is possible, revenue is recognised only up to recoverable costs incurred and the rest is expensed."},
-{"type":"calc","title":"The equations","lines":[["Progress = cost incurred / total estimated cost","progress"],["Period revenue = contract value x progress - already recognised","period"],["Interest revenue = principal x rate x months / 12","interest"],["Royalty accrues on the contract basis, not on the cash basis","royalty"]]},
-{"type":"p","t":"Interest is recognised on a time basis at the effective rate, royalties on an accrual basis per the agreement, and dividends when the shareholder's right to receive is established. They are shown separately from operating revenue where materiality requires."}]},
-{"h_ar":"الفروق بين النص المصري والنموذج الدولي الحالي","h_en":"Differences between the Egyptian text and the current IFRS model",
-"ar":[{"type":"p","t":"البند في المنهج الرسمي هو الإيراد وفق المعيار المصري رقم ١١، ومكافئة الدولي IAS 18. ونموذجه: انتقال مخاطر ومنافع الملكية، ثم الخدمات والفوائد والإتاوات. والامتحان على هذا النموذج."},
-{"type":"note","t":"هذا فرق يغيّر الإجابة، لا فرق صياغة: المعيار الدولي الحالي IFRS 15 استبدل نموذج المخاطر والمنافع بخمس خطوات — تحديد العقد، تحديد التزامات الأداء، تحديد سعر المعاملة، توزيعه على الالتزامات، ثم الاعتراف عند الوفاء بكل التزام (بنقطة نقل السيطرة لا بنقل المخاطر). وعليه تختلف إجابات حالات بعينها: الترخيص (حق الوصول أم حق الاستخدام)، والتمويل الجوهري داخل العقد، والوكيل والأصيل، والمتغيرات مثل الخصومات وحق الرد. فمن يجيب من IFRS 15 في امتحان ESAA قد يصيب في المبدأ ويخطئ في الرقم. أجب من النص المصري الساري، وراجعه على موقع الهيئة العامة للرقابة المالية."},
-{"type":"p","t":"ومن هنا جاء التنبيه نفسه في بند عقود الإنشاء: المعيار الدولي الحديث دمج عقود الإنشاء في معيار الإيراد، والمنهج الرسمي ما زال يفرد لها بندًا مستقلًا يعالجه بنسبة الإتمام."}],
-"en":[{"type":"p","t":"The syllabus item is revenue under Egyptian standard 11, whose IFRS equivalent is IAS 18. Its model: transfer of risks and rewards for goods, then services, interest and royalties. The exam is on this model."},
-{"type":"note","t":"This is a difference that changes the answer, not a matter of wording: current IFRS 15 replaced the risks and rewards model with five steps (identify the contract, identify performance obligations, determine the transaction price, allocate it, recognise on satisfaction of each obligation at the point control passes, not the point risks pass). Specific cases therefore differ: licences as right of access or right of use, significant financing components, agent versus principal, and variable amounts such as discounts and returns. Answering from IFRS 15 in an ESAA exam may get the principle right and the figure wrong. Answer from the Egyptian text in force and check it on the Financial Regulatory Authority site."},
-{"type":"p","t":"The same warning appears in the construction contracts item: modern IFRS folded contracts into the revenue standard, while the official syllabus still gives them a separate item measured by percentage of completion."}]},
-{"h_ar":"مثال رقمي كامل: الرد والوكالة والخدمة","h_en":"A full worked example: returns, agency and services",
-"ar":[{"type":"calc","title":"بيع مع حق الرد: بيع ١٠٠٬٠٠٠ وتكلفة ٧٠٬٠٠٠ وتوقع رد ١٠٪","lines":[["الإيراد المعترف به = ١٠٠٬٠٠٠ × ٩٠٪","٩٠٬٠٠٠"],["التكلفة المعترف بها = ٧٠٬٠٠٠ × ٩٠٪","٦٣٬٠٠٠"],["التزام الرد المكوَّن = ١٠٠٬٠٠٠ × ١٠٪","١٠٬٠٠٠"],["أصل حق استرداد البضاعة = ٧٠٬٠٠٠ × ١٠٪","٧٬٠٠٠"],["مجمل الربح المعترف به = ٩٠٬٠٠٠ − ٦٣٬٠٠٠","٢٧٬٠٠٠"]]},
-{"type":"p","t":"القيود: من ح/ المدينون ١٠٠٬٠٠٠ إلى ح/ الإيراد ٩٠٬٠٠٠ وح/ التزام الرد ١٠٬٠٠٠. ومن ح/ تكلفة المبيعات ٦٣٬٠٠٠ ومن ح/ أصل حق الاسترداد ٧٬٠٠٠ إلى ح/ المخزون ٧٠٬٠٠٠."},
-{"type":"calc","title":"بيع بالوكالة: إجمالي ١٠٠٬٠٠٠ وعمولة ١٠٪","lines":[["المنشأة وكيل لا أصيل","agency"],["الإيراد المعترف به = ١٠٠٬٠٠٠ × ١٠٪","١٠٬٠٠٠"],["الـ٩٠٬٠٠٠ الباقية تُرد للمُوكِّل ولا تدخل الإيراد","٩٠٬٠٠٠"],["الخطأ الشائع: تسجيل ١٠٠٬٠٠٠ إيرادًا","تضخيم"]]},
-{"type":"calc","title":"خدمة: عقد ١٢٠٬٠٠٠ وتكلفة مقدرة ٩٠٬٠٠٠ ومتكبد ٣٠٬٠٠٠","lines":[["نسبة الإتمام = ٣٠٬٠٠٠ ÷ ٩٠٬٠٠٠","٣٣٫٣٣٪"],["الإيراد = ١٢٠٬٠٠٠ × ٣٣٫٣٣٪","٤٠٬٠٠٠"],["التكلفة","٣٠٬٠٠٠"],["ربح الفترة","١٠٬٠٠٠"]]},
-{"type":"calc","title":"فائدة: قرض ٥٠٠٬٠٠٠ بمعدل ٦٪ لمدة ٤ أشهر","lines":[["٥٠٠٬٠٠٠ × ٦٪ × ٤ ÷ ١٢","١٠٬٠٠٠"],["تُعترف بالاستحقاق لا بالتحصيل","accrual"]]}],
-"en":[{"type":"calc","title":"Sale with right of return: sale 100,000, cost 70,000, 10% expected back","lines":[["Revenue recognised = 100,000 x 90%","90,000"],["Cost recognised = 70,000 x 90%","63,000"],["Refund liability = 100,000 x 10%","10,000"],["Right to recover goods = 70,000 x 10%","7,000"],["Gross profit recognised = 90,000 - 63,000","27,000"]]},
-{"type":"p","t":"Entries: debit receivables 100,000, credit revenue 90,000 and refund liability 10,000. Then debit cost of sales 63,000 and the right to recover asset 7,000, credit inventory 70,000."},
-{"type":"calc","title":"Agency sale: gross 100,000, commission 10%","lines":[["The entity is an agent, not a principal","agency"],["Revenue recognised = 100,000 x 10%","10,000"],["The remaining 90,000 belongs to the principal and is not revenue","90,000"],["The common error: booking 100,000 as revenue","overstatement"]]},
-{"type":"calc","title":"Service: contract 120,000, estimated cost 90,000, incurred 30,000","lines":[["Progress = 30,000 / 90,000","33.33%"],["Revenue = 120,000 x 33.33%","40,000"],["Cost","30,000"],["Period profit","10,000"]]},
-{"type":"calc","title":"Interest: a 500,000 loan at 6% for four months","lines":[["500,000 x 6% x 4 / 12","10,000"],["Recognised on accrual, not on receipt","accrual"]]}]},
-{"h_ar":"نقاط للحفظ","h_en":"Memory points",
-"ar":[{"type":"ul","items":["الإيراد من النشاط العادي فقط، لا من بيع الأصول أو الاقتراض.","الشرط الجوهري: انتقال مخاطر ومنافع الملكية، لا التسليم ولا الفاتورة.","بيع باتفاق إعادة شراء = تمويل، لا إيراد.","الوكيل يعترف بالعمولة، والأصيل بالإجمالي.","حق الرد: إيراد بالمبلغ المتوقع، والتزام رد، وأصل حق استرداد.","الخدمة بنسبة الإتمام، وبحد التكاليف القابلة للاسترداد عند تعذر التقدير.","الفائدة بالاستحقاق الزمني، والإتاوة باتفاقية العقد، والتوزيع عند ثبوت الحق.","الامتحان على النموذج المصري المبني على IAS 18، لا على خطوات IFRS 15 الخمس."]},
-{"type":"table","title":"خلاصة الأرقام في هذا الموضوع","head":["الحالة","الرقم"],"rows":[
-["بيع ١٠٠٬٠٠٠ مع رد متوقع ١٠٪","إيراد ٩٠٬٠٠٠ وتكلفة ٦٣٬٠٠٠ والتزام رد ١٠٬٠٠٠"],
-["وكالة بعمولة ١٠٪ على ١٠٠٬٠٠٠","إيراد ١٠٬٠٠٠"],
-["خدمة ١٢٠٬٠٠٠ وتكلفة ٩٠٬٠٠٠ ومتكبد ٣٠٬٠٠٠","إيراد ٤٠٬٠٠٠ وربح ١٠٬٠٠٠"],
-["قرض ٥٠٠٬٠٠٠ × ٦٪ لأربعة أشهر","فائدة ١٠٬٠٠٠"]]}],
-"en":[{"type":"ul","items":["Revenue comes from ordinary activity only, not from selling assets or borrowing.","The key condition is transfer of risks and rewards, not delivery and not invoicing.","A sale with an agreement to repurchase is financing, not revenue.","An agent recognises the commission; a principal recognises the gross amount.","Right of return: revenue for the expected amount, a refund liability, and a right to recover the goods.","Services by stage of completion, capped at recoverable costs where no reliable estimate exists.","Interest on a time basis, royalties per the agreement, dividends when the right arises.","The exam is on the Egyptian model built on IAS 18, not on the five steps of IFRS 15."]},
-{"type":"table","title":"The figures in this topic","head":["Case","Figure"],"rows":[
-["Sale of 100,000 with 10% expected returns","Revenue 90,000, cost 63,000, refund liability 10,000"],
-["Agency at 10% commission on 100,000","Revenue 10,000"],
-["Service of 120,000, cost 90,000, incurred 30,000","Revenue 40,000, profit 10,000"],
-["Loan 500,000 at 6% for four months","Interest 10,000"]]}]}],
-"ar":{"title":"الإيراد","sub":"المستوى المتوسط · مادة المحاسبة المالية — البند الرابع عشر: شروط الاعتراف بإيراد البيع والخدمات والفوائد والإتاوات، وحالات حق الرد والوكالة، والفرق بين النص المصري والنموذج الدولي الحالي.",
-"tree":[{"t":"إيراد البيع","kids":["انتقال المخاطر والمنافع","فقدان السيطرة","قياس موثوق","احتمال التحصيل"]},
-{"t":"حالات","kids":["حق الرد","الوكالة","إعادة الشراء","التقسيط"]},
-{"t":"الخدمات والفوائد","kids":["نسبة الإتمام","حد التكاليف القابلة للاسترداد","الاستحقاق الزمني","الإتاوات والتوزيعات"]}],
-"mcq":[
-{"q":"الشرط الجوهري للاعتراف بإيراد بيع البضاعة هو:","opts":["إصدار الفاتورة","انتقال مخاطر ومنافع الملكية","تحصيل الثمن","تسليم البضاعة ولو بقيت المخاطر"],"a":1,"why":"المعيار يقوم على انتقال المخاطر والمنافع لا على الشكل."},
-{"q":"بيع باتفاق إعادة الشراء بسعر محدد يُعالج كـ:","opts":["إيراد بيع","تمويل مضمون بالبضاعة","إيراد مؤجل يُعترف بالتدريج","أصل محتمل"],"a":1,"why":"الجوهر تمويل، فلا إيراد."},
-{"q":"بيع ١٠٠٬٠٠٠ مع توقع رد ١٠٪. الإيراد المعترف به:","opts":["١٠٠٬٠٠٠","٩٠٬٠٠٠","٧٠٬٠٠٠","١٠٬٠٠٠"],"a":1,"why":"يُعترف بالمبلغ المتوقع استحقاقه فقط."},
-{"q":"بيع بالوكالة عن طرف آخر بإجمالي ١٠٠٬٠٠٠ وعمولة ١٠٪. الإيراد:","opts":["١٠٠٬٠٠٠","٩٠٬٠٠٠","١٠٬٠٠٠","صفر"],"a":2,"why":"الوكيل يعترف بالعمولة فقط."},
-{"q":"عقد خدمة ١٢٠٬٠٠٠ وتكلفة مقدرة ٩٠٬٠٠٠ ومتكبد ٣٠٬٠٠٠. الإيراد:","opts":["٣٠٬٠٠٠","٤٠٬٠٠٠","٦٠٬٠٠٠","١٢٠٬٠٠٠"],"a":1,"why":"نسبة الإتمام ٣٣٫٣٣٪ × ١٢٠٬٠٠٠ = ٤٠٬٠٠٠."},
-{"q":"إذا تعذر تقدير نتيجة عقد الخدمة بموثوقية، يُعترف بالإيراد:","opts":["كاملًا","بحد التكاليف المتكبدة القابلة للاسترداد","صفر دائمًا","بنسبة ٥٠٪"],"a":1,"why":"الحد هو التكاليف القابلة للاسترداد، والباقي مصروف."},
-{"q":"إيراد الفائدة على قرض ٥٠٠٬٠٠٠ بمعدل ٦٪ لأربعة أشهر:","opts":["٣٠٬٠٠٠","١٠٬٠٠٠","٥٬٠٠٠","٢٤٠٬٠٠٠"],"a":1,"why":"٥٠٠٬٠٠٠ × ٦٪ × ٤ ÷ ١٢ = ١٠٬٠٠٠."},
-{"q":"الفرق بين النموذج المصري والنموذج الدولي الحالي في الإيراد:","opts":["لا فرق","المصري على انتقال المخاطر والمنافع، والدولي الحالي على خمس خطوات ونقل السيطرة","المصري يمنع الاعتراف بالإيراد","الدولي يعترف عند التحصيل"],"a":1,"why":"IAS 18 مقابل IFRS 15، والامتحان على النص المصري."}]},
-"en":{"title":"Revenue","sub":"Intermediate level · Financial accounting — item fourteen: recognition of revenue from goods, services, interest and royalties, right of return and agency cases, and the gap between the Egyptian text and the current IFRS model.",
-"tree":[{"t":"Revenue from goods","kids":["Risks and rewards transfer","Loss of control","Reliable measurement","Probable collection"]},
-{"t":"Cases","kids":["Right of return","Agency","Repurchase","Instalments"]},
-{"t":"Services and interest","kids":["Stage of completion","Recoverable cost cap","Time basis","Royalties and dividends"]}],
-"mcq":[
-{"q":"The key condition for recognising revenue from goods is:","opts":["Invoicing","Transfer of the risks and rewards of ownership","Collecting the price","Delivery even if risks remain"],"a":1,"why":"The standard rests on risks and rewards, not on form."},
-{"q":"A sale with an agreement to repurchase at a fixed price is treated as:","opts":["Sales revenue","Financing secured on the goods","Deferred revenue recognised over time","A contingent asset"],"a":1,"why":"The substance is financing, so no revenue."},
-{"q":"A sale of 100,000 with 10% expected returns. Revenue recognised is:","opts":["100,000","90,000","70,000","10,000"],"a":1,"why":"Only the amount expected to be retained is recognised."},
-{"q":"An agency sale of 100,000 with a 10% commission. Revenue is:","opts":["100,000","90,000","10,000","Nil"],"a":2,"why":"An agent recognises the commission only."},
-{"q":"A service contract of 120,000, estimated cost 90,000, incurred 30,000. Revenue is:","opts":["30,000","40,000","60,000","120,000"],"a":1,"why":"Progress 33.33% x 120,000 = 40,000."},
-{"q":"Where the outcome of a service contract cannot be estimated reliably, revenue is recognised:","opts":["In full","Up to recoverable costs incurred","Never","At 50%"],"a":1,"why":"Capped at recoverable costs, with the rest expensed."},
-{"q":"Interest revenue on a 500,000 loan at 6% for four months is:","opts":["30,000","10,000","5,000","240,000"],"a":1,"why":"500,000 x 6% x 4 / 12 = 10,000."},
-{"q":"The difference between the Egyptian and current IFRS revenue models:","opts":["No difference","The Egyptian model uses risks and rewards while current IFRS uses five steps and transfer of control","The Egyptian model prohibits recognising revenue","IFRS recognises on cash receipt"],"a":1,"why":"IAS 18 against IFRS 15; the exam is on the Egyptian text."}]},
-"source_ar":"منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند الرابع عشر: الإيراد. المرجع الفني: معيار المحاسبة المصري ١١ (الإيراد) ومكافئة الدولي IAS 18، والنص المصري الساري يُراجع على موقع الهيئة العامة للرقابة المالية. والفرق عن IFRS 15 مذكور صراحةً لأنه يغيّر الإجابة. والأمثلة والأرقام من تأليفنا.",
-"source_en":"ESAA official syllabus, intermediate level, financial accounting, item fourteen: revenue. Technical reference: Egyptian Accounting Standard 11 (revenue) and its IFRS equivalent IAS 18; the Egyptian text in force is checked on the Financial Regulatory Authority site. The difference from IFRS 15 is stated explicitly because it changes the answer. Examples and figures are our own."}
+{
+ "slug": "es1-35",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "إيراد البيع",
+   "Revenue from goods"
+  ],
+  [
+   "الخدمات والفوائد",
+   "Services and interest"
+  ],
+  [
+   "المصري والدولي",
+   "Egyptian and IFRS"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الإيراد هو التدفق الداخل من النشاط العادي، لا كل تدفق داخل. فتحصيل قرض أو بيع أصل ثابت أو إصدار سهم ليس إيرادًا. والسؤال الحاكم: متى تحققت الزيادة في المنافع الاقتصادية؟ والإجابة في النموذج المصري: عند انتقال مخاطر ومنافع الملكية في البضاعة، وعند إتمام الخدمة أو بنسبة إتمامها، وعند استحقاق الفائدة والإتاوة على أساس الزمن."
+    },
+    {
+     "type": "p",
+     "t": "الاعتراف بالإيراد ليس قرارًا اختياريًا للتجميل. فالتعجيل به يضخم ربح السنة الحالية على حساب القادمة، والتأخير يخفضها، وكلاهما تحريف. ولذلك يشترط المعيار شرطين إضافيين مع انتقال المخاطر: إمكان قياس الإيراد بموثوقية، واحتمال كبير لتحصيل المنفعة."
+    },
+    {
+     "type": "note",
+     "t": "اسأل دائمًا: من يحمل المخاطر الآن؟ إن كان البائع ما زال يحملها فالإيراد لم يتحقق، ولو تم التسليم ولو صدرت الفاتورة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Revenue is the inflow from ordinary activity, not every inflow. Collecting a loan, selling a fixed asset or issuing a share is not revenue. The governing question is when the increase in economic benefits occurred. Under the Egyptian model the answers are: when the risks and rewards of ownership of goods transfer, when a service is completed or by stage of completion, and when interest and royalties accrue on a time basis."
+    },
+    {
+     "type": "p",
+     "t": "Recognising revenue is not an optional decision for cosmetic purposes. Recognising early inflates this year's profit at next year's expense, and deferring deflates it; both are misstatement. The standard therefore adds two conditions to the transfer of risks: the amount can be measured reliably, and the inflow is probable."
+    },
+    {
+     "type": "note",
+     "t": "Always ask who carries the risk now. If the seller still carries it, revenue has not arisen, however much has been delivered or invoiced."
+    }
+   ]
+  },
+  {
+   "h_ar": "إيراد البيع: الشروط والحالات",
+   "h_en": "Revenue from goods: conditions and cases",
+   "ar": [
+    {
+     "type": "p",
+     "t": "شروط الاعتراف بإيراد بيع البضاعة: انتقال مخاطر ومنافع الملكية إلى المشتري، وفقدان السيطرة الإدارية على البضاعة، وإمكان قياس الإيراد والتكاليف بموثوقية، واحتمال تحصيل المنفعة. والشروط تُطبَّق على جوهر المعاملة لا على شكلها."
+    },
+    {
+     "type": "table",
+     "title": "حالات متكررة في الامتحان",
+     "head": [
+      "الحالة",
+      "يُعترف بالإيراد؟",
+      "السبب"
+     ],
+     "rows": [
+      [
+       "بيع مع حق الرد",
+       "بمقدار المتوقع ألا يُرد",
+       "لم تنتقل مخاطر الجزء المتوقع رده"
+      ],
+      [
+       "بيع بالتقسيط مع نقل الملكية عند السداد",
+       "لا يُعترف كاملًا قبل نقل المخاطر",
+       "الشروط لم تكتمل"
+      ],
+      [
+       "بيع باتفاق إعادة الشراء (تمويل في الجوهر)",
+       "لا",
+       "المعاملة قرض مضمون بالبضاعة"
+      ],
+      [
+       "تسليم مع بقاء المخاطر عند البائع",
+       "لا قبل زوال المخاطر",
+       "الشرط الجوهري غائب"
+      ],
+      [
+       "بيع بالوكالة عن طرف آخر",
+       "العمولة فقط",
+       "البائع وكيل لا أصيل"
+      ],
+      [
+       "بيع بضاعة قابلة للاستهلاك سلفًا مع رد المبلغ",
+       "لا",
+       "الالتزام بالرد قائم"
+      ],
+      [
+       "خدمة غير محددة المدة",
+       "القسط على أساس الزمن",
+       "المنفعة تُستهلك بالزمن"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وحالة البيع مع حق الرد لها معالجة صريحة: يُعترف بالإيراد في حدود المبلغ الذي يتوقع استحقاقه، ويُكوَّن التزام برد يقابل الجزء المتوقع رده، ويُعترف بأصل حق استرداد البضاعة في حدود التكلفة السابقة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Conditions for revenue from the sale of goods: risks and rewards of ownership transfer to the buyer, managerial control over the goods is lost, revenue and costs can be measured reliably, and the inflow is probable. The conditions apply to the substance of the transaction, not its form."
+    },
+    {
+     "type": "table",
+     "title": "Recurring exam cases",
+     "head": [
+      "Case",
+      "Revenue recognised?",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Sale with a right of return",
+       "Only the amount not expected to be returned",
+       "The risk on the expected returns has not transferred"
+      ],
+      [
+       "Instalment sale with title passing on final payment",
+       "Not in full before the risks transfer",
+       "The conditions are not complete"
+      ],
+      [
+       "Sale with an agreement to repurchase (a financing in substance)",
+       "No",
+       "It is a loan secured on the goods"
+      ],
+      [
+       "Delivery where the seller keeps the risks",
+       "Not before the risks pass",
+       "The key condition is missing"
+      ],
+      [
+       "Selling as agent for another party",
+       "The commission only",
+       "The seller is an agent, not a principal"
+      ],
+      [
+       "Consumable goods sold with a refund right",
+       "No",
+       "The refund obligation stands"
+      ],
+      [
+       "Service over an indefinite period",
+       "By time apportionment",
+       "The benefit is consumed with time"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A sale with a right of return has an explicit treatment: revenue is recognised up to the amount expected to be retained, a refund liability is raised for the part expected back, and a right to recover the returned goods is recognised up to the previous cost."
+    }
+   ]
+  },
+  {
+   "h_ar": "الخدمات والفوائد والإتاوات",
+   "h_en": "Services, interest and royalties",
+   "ar": [
+    {
+     "type": "p",
+     "t": "إيراد الخدمات يُعترف به بنسبة الإتمام عندما يمكن تقدير نتيجة المعاملة بموثوقية. والتقدير يشمل الإيراد والتكاليف المتكبدة والتكاليف اللازمة لإتمام الخدمة. وإذا لم يمكن التقدير بموثوقية، يُعترف بالإيراد في حدود التكاليف المتكبدة القابلة للاسترداد فقط، ويُحمَّل الباقي مصروفًا."
+    },
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نسبة الإتمام = التكلفة المتكبدة ÷ إجمالي التكلفة المقدرة",
+       "progress"
+      ],
+      [
+       "إيراد الفترة = قيمة العقد × نسبة الإتمام − المعترف سابقًا",
+       "period"
+      ],
+      [
+       "إيراد الفائدة = الأصل × المعدل × المدة ÷ ١٢",
+       "interest"
+      ],
+      [
+       "الإتاوة = على أساس اتفاقية العقد، لا على أساس التحصيل",
+       "royalty"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الفوائد تُعترف على أساس الاستحقاق الزمني بمعدل الفائدة الفعلي، والإتاوات على أساس مبدأ الاستحقاق وفق اتفاقية العقد، والتوزيعات عندما يُثبت حق المساهم في الاستلام. وتُعرض في القوائم منفصلة عن إيراد النشاط إذا كانت الأهمية تستدعي ذلك."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Service revenue is recognised by stage of completion where the outcome can be estimated reliably, and the estimate covers revenue, costs incurred and costs to complete. Where no reliable estimate is possible, revenue is recognised only up to recoverable costs incurred and the rest is expensed."
+    },
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "Progress = cost incurred / total estimated cost",
+       "progress"
+      ],
+      [
+       "Period revenue = contract value x progress - already recognised",
+       "period"
+      ],
+      [
+       "Interest revenue = principal x rate x months / 12",
+       "interest"
+      ],
+      [
+       "Royalty accrues on the contract basis, not on the cash basis",
+       "royalty"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Interest is recognised on a time basis at the effective rate, royalties on an accrual basis per the agreement, and dividends when the shareholder's right to receive is established. They are shown separately from operating revenue where materiality requires."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفروق بين النص المصري والنموذج الدولي الحالي",
+   "h_en": "Differences between the Egyptian text and the current IFRS model",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند في المنهج الرسمي هو الإيراد وفق المعيار المصري رقم ١١، ومكافئة الدولي IAS 18. ونموذجه: انتقال مخاطر ومنافع الملكية، ثم الخدمات والفوائد والإتاوات. والامتحان على هذا النموذج."
+    },
+    {
+     "type": "note",
+     "t": "هذا فرق يغيّر الإجابة، لا فرق صياغة: المعيار الدولي الحالي IFRS 15 استبدل نموذج المخاطر والمنافع بخمس خطوات — تحديد العقد، تحديد التزامات الأداء، تحديد سعر المعاملة، توزيعه على الالتزامات، ثم الاعتراف عند الوفاء بكل التزام (بنقطة نقل السيطرة لا بنقل المخاطر). وعليه تختلف إجابات حالات بعينها: الترخيص (حق الوصول أم حق الاستخدام)، والتمويل الجوهري داخل العقد، والوكيل والأصيل، والمتغيرات مثل الخصومات وحق الرد. فمن يجيب من IFRS 15 في امتحان ESAA قد يصيب في المبدأ ويخطئ في الرقم. أجب من النص المصري الساري، وراجعه على موقع الهيئة العامة للرقابة المالية."
+    },
+    {
+     "type": "p",
+     "t": "ومن هنا جاء التنبيه نفسه في بند عقود الإنشاء: المعيار الدولي الحديث دمج عقود الإنشاء في معيار الإيراد، والمنهج الرسمي ما زال يفرد لها بندًا مستقلًا يعالجه بنسبة الإتمام."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The syllabus item is revenue under Egyptian standard 11, whose IFRS equivalent is IAS 18. Its model: transfer of risks and rewards for goods, then services, interest and royalties. The exam is on this model."
+    },
+    {
+     "type": "note",
+     "t": "This is a difference that changes the answer, not a matter of wording: current IFRS 15 replaced the risks and rewards model with five steps (identify the contract, identify performance obligations, determine the transaction price, allocate it, recognise on satisfaction of each obligation at the point control passes, not the point risks pass). Specific cases therefore differ: licences as right of access or right of use, significant financing components, agent versus principal, and variable amounts such as discounts and returns. Answering from IFRS 15 in an ESAA exam may get the principle right and the figure wrong. Answer from the Egyptian text in force and check it on the Financial Regulatory Authority site."
+    },
+    {
+     "type": "p",
+     "t": "The same warning appears in the construction contracts item: modern IFRS folded contracts into the revenue standard, while the official syllabus still gives them a separate item measured by percentage of completion."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل: الرد والوكالة والخدمة",
+   "h_en": "A full worked example: returns, agency and services",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "بيع مع حق الرد: بيع ١٠٠٬٠٠٠ وتكلفة ٧٠٬٠٠٠ وتوقع رد ١٠٪",
+     "lines": [
+      [
+       "الإيراد المعترف به = ١٠٠٬٠٠٠ × ٩٠٪",
+       "٩٠٬٠٠٠"
+      ],
+      [
+       "التكلفة المعترف بها = ٧٠٬٠٠٠ × ٩٠٪",
+       "٦٣٬٠٠٠"
+      ],
+      [
+       "التزام الرد المكوَّن = ١٠٠٬٠٠٠ × ١٠٪",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "أصل حق استرداد البضاعة = ٧٠٬٠٠٠ × ١٠٪",
+       "٧٬٠٠٠"
+      ],
+      [
+       "مجمل الربح المعترف به = ٩٠٬٠٠٠ − ٦٣٬٠٠٠",
+       "٢٧٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القيود: من ح/ المدينون ١٠٠٬٠٠٠ إلى ح/ الإيراد ٩٠٬٠٠٠ وح/ التزام الرد ١٠٬٠٠٠. ومن ح/ تكلفة المبيعات ٦٣٬٠٠٠ ومن ح/ أصل حق الاسترداد ٧٬٠٠٠ إلى ح/ المخزون ٧٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "بيع بالوكالة: إجمالي ١٠٠٬٠٠٠ وعمولة ١٠٪",
+     "lines": [
+      [
+       "المنشأة وكيل لا أصيل",
+       "agency"
+      ],
+      [
+       "الإيراد المعترف به = ١٠٠٬٠٠٠ × ١٠٪",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "الـ٩٠٬٠٠٠ الباقية تُرد للمُوكِّل ولا تدخل الإيراد",
+       "٩٠٬٠٠٠"
+      ],
+      [
+       "الخطأ الشائع: تسجيل ١٠٠٬٠٠٠ إيرادًا",
+       "تضخيم"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "خدمة: عقد ١٢٠٬٠٠٠ وتكلفة مقدرة ٩٠٬٠٠٠ ومتكبد ٣٠٬٠٠٠",
+     "lines": [
+      [
+       "نسبة الإتمام = ٣٠٬٠٠٠ ÷ ٩٠٬٠٠٠",
+       "٣٣٫٣٣٪"
+      ],
+      [
+       "الإيراد = ١٢٠٬٠٠٠ × ٣٣٫٣٣٪",
+       "٤٠٬٠٠٠"
+      ],
+      [
+       "التكلفة",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "ربح الفترة",
+       "١٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "فائدة: قرض ٥٠٠٬٠٠٠ بمعدل ٦٪ لمدة ٤ أشهر",
+     "lines": [
+      [
+       "٥٠٠٬٠٠٠ × ٦٪ × ٤ ÷ ١٢",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "تُعترف بالاستحقاق لا بالتحصيل",
+       "accrual"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Sale with right of return: sale 100,000, cost 70,000, 10% expected back",
+     "lines": [
+      [
+       "Revenue recognised = 100,000 x 90%",
+       "90,000"
+      ],
+      [
+       "Cost recognised = 70,000 x 90%",
+       "63,000"
+      ],
+      [
+       "Refund liability = 100,000 x 10%",
+       "10,000"
+      ],
+      [
+       "Right to recover goods = 70,000 x 10%",
+       "7,000"
+      ],
+      [
+       "Gross profit recognised = 90,000 - 63,000",
+       "27,000"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Entries: debit receivables 100,000, credit revenue 90,000 and refund liability 10,000. Then debit cost of sales 63,000 and the right to recover asset 7,000, credit inventory 70,000."
+    },
+    {
+     "type": "calc",
+     "title": "Agency sale: gross 100,000, commission 10%",
+     "lines": [
+      [
+       "The entity is an agent, not a principal",
+       "agency"
+      ],
+      [
+       "Revenue recognised = 100,000 x 10%",
+       "10,000"
+      ],
+      [
+       "The remaining 90,000 belongs to the principal and is not revenue",
+       "90,000"
+      ],
+      [
+       "The common error: booking 100,000 as revenue",
+       "overstatement"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Service: contract 120,000, estimated cost 90,000, incurred 30,000",
+     "lines": [
+      [
+       "Progress = 30,000 / 90,000",
+       "33.33%"
+      ],
+      [
+       "Revenue = 120,000 x 33.33%",
+       "40,000"
+      ],
+      [
+       "Cost",
+       "30,000"
+      ],
+      [
+       "Period profit",
+       "10,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Interest: a 500,000 loan at 6% for four months",
+     "lines": [
+      [
+       "500,000 x 6% x 4 / 12",
+       "10,000"
+      ],
+      [
+       "Recognised on accrual, not on receipt",
+       "accrual"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "نقاط للحفظ",
+   "h_en": "Memory points",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الإيراد من النشاط العادي فقط، لا من بيع الأصول أو الاقتراض.",
+      "الشرط الجوهري: انتقال مخاطر ومنافع الملكية، لا التسليم ولا الفاتورة.",
+      "بيع باتفاق إعادة شراء = تمويل، لا إيراد.",
+      "الوكيل يعترف بالعمولة، والأصيل بالإجمالي.",
+      "حق الرد: إيراد بالمبلغ المتوقع، والتزام رد، وأصل حق استرداد.",
+      "الخدمة بنسبة الإتمام، وبحد التكاليف القابلة للاسترداد عند تعذر التقدير.",
+      "الفائدة بالاستحقاق الزمني، والإتاوة باتفاقية العقد، والتوزيع عند ثبوت الحق.",
+      "الامتحان على النموذج المصري المبني على IAS 18، لا على خطوات IFRS 15 الخمس."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "خلاصة الأرقام في هذا الموضوع",
+     "head": [
+      "الحالة",
+      "الرقم"
+     ],
+     "rows": [
+      [
+       "بيع ١٠٠٬٠٠٠ مع رد متوقع ١٠٪",
+       "إيراد ٩٠٬٠٠٠ وتكلفة ٦٣٬٠٠٠ والتزام رد ١٠٬٠٠٠"
+      ],
+      [
+       "وكالة بعمولة ١٠٪ على ١٠٠٬٠٠٠",
+       "إيراد ١٠٬٠٠٠"
+      ],
+      [
+       "خدمة ١٢٠٬٠٠٠ وتكلفة ٩٠٬٠٠٠ ومتكبد ٣٠٬٠٠٠",
+       "إيراد ٤٠٬٠٠٠ وربح ١٠٬٠٠٠"
+      ],
+      [
+       "قرض ٥٠٠٬٠٠٠ × ٦٪ لأربعة أشهر",
+       "فائدة ١٠٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Revenue comes from ordinary activity only, not from selling assets or borrowing.",
+      "The key condition is transfer of risks and rewards, not delivery and not invoicing.",
+      "A sale with an agreement to repurchase is financing, not revenue.",
+      "An agent recognises the commission; a principal recognises the gross amount.",
+      "Right of return: revenue for the expected amount, a refund liability, and a right to recover the goods.",
+      "Services by stage of completion, capped at recoverable costs where no reliable estimate exists.",
+      "Interest on a time basis, royalties per the agreement, dividends when the right arises.",
+      "The exam is on the Egyptian model built on IAS 18, not on the five steps of IFRS 15."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The figures in this topic",
+     "head": [
+      "Case",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Sale of 100,000 with 10% expected returns",
+       "Revenue 90,000, cost 63,000, refund liability 10,000"
+      ],
+      [
+       "Agency at 10% commission on 100,000",
+       "Revenue 10,000"
+      ],
+      [
+       "Service of 120,000, cost 90,000, incurred 30,000",
+       "Revenue 40,000, profit 10,000"
+      ],
+      [
+       "Loan 500,000 at 6% for four months",
+       "Interest 10,000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "نسبة الإتمام = التكلفة المتكبدة ÷ إجمالي التكلفة المقدرة",
+       "progress"
+      ],
+      [
+       "إيراد الفترة = قيمة العقد × نسبة الإتمام − المعترف سابقًا",
+       "period"
+      ],
+      [
+       "إيراد الفائدة = الأصل × المعدل × المدة ÷ ١٢",
+       "interest"
+      ],
+      [
+       "الإتاوة = على أساس اتفاقية العقد، لا على أساس التحصيل",
+       "royalty"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في الأمثلة داخل الفصل؛ الأرقام هنا للتوضيح فقط، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "Progress = cost incurred / total estimated cost",
+       "progress"
+      ],
+      [
+       "Period revenue = contract value x progress - already recognised",
+       "period"
+      ],
+      [
+       "Interest revenue = principal x rate x months / 12",
+       "interest"
+      ],
+      [
+       "Royalty accrues on the contract basis, not on the cash basis",
+       "royalty"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; the figures here are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الإيراد هو التدفق الداخل من النشاط العادي، لا كل تدفق داخل.",
+      "إيراد البيع: الشروط والحالات: شروط الاعتراف بإيراد بيع البضاعة: انتقال مخاطر ومنافع الملكية إلى المشتري، وفقدان السيطرة الإدارية على…",
+      "الخدمات والفوائد والإتاوات: إيراد الخدمات يُعترف به بنسبة الإتمام عندما يمكن تقدير نتيجة المعاملة بموثوقية.",
+      "الفروق بين النص المصري والنموذج الدولي الحالي: البند في المنهج الرسمي هو الإيراد وفق المعيار المصري رقم ١١، ومكافئة الدولي IAS 18.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Revenue is the inflow from ordinary activity, not every inflow.",
+      "Revenue from goods: conditions and cases: Conditions for revenue from the sale of goods: risks and rewards of ownership transfer to the buyer,…",
+      "Services, interest and royalties: Service revenue is recognised by stage of completion where the outcome can be estimated reliably, and the…",
+      "Differences between the Egyptian text and the current IFRS model: The syllabus item is revenue under Egyptian standard 11, whose IFRS equivalent is IAS 18.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "الإيراد",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — البند الرابع عشر: شروط الاعتراف بإيراد البيع والخدمات والفوائد والإتاوات، وحالات حق الرد والوكالة، والفرق بين النص المصري والنموذج الدولي الحالي.",
+  "tree": [
+   {
+    "t": "إيراد البيع",
+    "kids": [
+     "انتقال المخاطر والمنافع",
+     "فقدان السيطرة",
+     "قياس موثوق",
+     "احتمال التحصيل"
+    ]
+   },
+   {
+    "t": "حالات",
+    "kids": [
+     "حق الرد",
+     "الوكالة",
+     "إعادة الشراء",
+     "التقسيط"
+    ]
+   },
+   {
+    "t": "الخدمات والفوائد",
+    "kids": [
+     "نسبة الإتمام",
+     "حد التكاليف القابلة للاسترداد",
+     "الاستحقاق الزمني",
+     "الإتاوات والتوزيعات"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "الشرط الجوهري للاعتراف بإيراد بيع البضاعة هو:",
+    "opts": [
+     "إصدار الفاتورة",
+     "انتقال مخاطر ومنافع الملكية",
+     "تحصيل الثمن",
+     "تسليم البضاعة ولو بقيت المخاطر"
+    ],
+    "a": 1,
+    "why": "المعيار يقوم على انتقال المخاطر والمنافع لا على الشكل."
+   },
+   {
+    "q": "بيع باتفاق إعادة الشراء بسعر محدد يُعالج كـ:",
+    "opts": [
+     "إيراد بيع",
+     "تمويل مضمون بالبضاعة",
+     "إيراد مؤجل يُعترف بالتدريج",
+     "أصل محتمل"
+    ],
+    "a": 1,
+    "why": "الجوهر تمويل، فلا إيراد."
+   },
+   {
+    "q": "بيع ١٠٠٬٠٠٠ مع توقع رد ١٠٪. الإيراد المعترف به:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "٧٠٬٠٠٠",
+     "١٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "يُعترف بالمبلغ المتوقع استحقاقه فقط."
+   },
+   {
+    "q": "بيع بالوكالة عن طرف آخر بإجمالي ١٠٠٬٠٠٠ وعمولة ١٠٪. الإيراد:",
+    "opts": [
+     "١٠٠٬٠٠٠",
+     "٩٠٬٠٠٠",
+     "١٠٬٠٠٠",
+     "صفر"
+    ],
+    "a": 2,
+    "why": "الوكيل يعترف بالعمولة فقط."
+   },
+   {
+    "q": "عقد خدمة ١٢٠٬٠٠٠ وتكلفة مقدرة ٩٠٬٠٠٠ ومتكبد ٣٠٬٠٠٠. الإيراد:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "٤٠٬٠٠٠",
+     "٦٠٬٠٠٠",
+     "١٢٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "نسبة الإتمام ٣٣٫٣٣٪ × ١٢٠٬٠٠٠ = ٤٠٬٠٠٠."
+   },
+   {
+    "q": "إذا تعذر تقدير نتيجة عقد الخدمة بموثوقية، يُعترف بالإيراد:",
+    "opts": [
+     "كاملًا",
+     "بحد التكاليف المتكبدة القابلة للاسترداد",
+     "صفر دائمًا",
+     "بنسبة ٥٠٪"
+    ],
+    "a": 1,
+    "why": "الحد هو التكاليف القابلة للاسترداد، والباقي مصروف."
+   },
+   {
+    "q": "إيراد الفائدة على قرض ٥٠٠٬٠٠٠ بمعدل ٦٪ لأربعة أشهر:",
+    "opts": [
+     "٣٠٬٠٠٠",
+     "١٠٬٠٠٠",
+     "٥٬٠٠٠",
+     "٢٤٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٥٠٠٬٠٠٠ × ٦٪ × ٤ ÷ ١٢ = ١٠٬٠٠٠."
+   },
+   {
+    "q": "الفرق بين النموذج المصري والنموذج الدولي الحالي في الإيراد:",
+    "opts": [
+     "لا فرق",
+     "المصري على انتقال المخاطر والمنافع، والدولي الحالي على خمس خطوات ونقل السيطرة",
+     "المصري يمنع الاعتراف بالإيراد",
+     "الدولي يعترف عند التحصيل"
+    ],
+    "a": 1,
+    "why": "IAS 18 مقابل IFRS 15، والامتحان على النص المصري."
+   }
+  ]
+ },
+ "en": {
+  "title": "Revenue",
+  "sub": "Intermediate level · Financial accounting — item fourteen: recognition of revenue from goods, services, interest and royalties, right of return and agency cases, and the gap between the Egyptian text and the current IFRS model.",
+  "tree": [
+   {
+    "t": "Revenue from goods",
+    "kids": [
+     "Risks and rewards transfer",
+     "Loss of control",
+     "Reliable measurement",
+     "Probable collection"
+    ]
+   },
+   {
+    "t": "Cases",
+    "kids": [
+     "Right of return",
+     "Agency",
+     "Repurchase",
+     "Instalments"
+    ]
+   },
+   {
+    "t": "Services and interest",
+    "kids": [
+     "Stage of completion",
+     "Recoverable cost cap",
+     "Time basis",
+     "Royalties and dividends"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The key condition for recognising revenue from goods is:",
+    "opts": [
+     "Invoicing",
+     "Transfer of the risks and rewards of ownership",
+     "Collecting the price",
+     "Delivery even if risks remain"
+    ],
+    "a": 1,
+    "why": "The standard rests on risks and rewards, not on form."
+   },
+   {
+    "q": "A sale with an agreement to repurchase at a fixed price is treated as:",
+    "opts": [
+     "Sales revenue",
+     "Financing secured on the goods",
+     "Deferred revenue recognised over time",
+     "A contingent asset"
+    ],
+    "a": 1,
+    "why": "The substance is financing, so no revenue."
+   },
+   {
+    "q": "A sale of 100,000 with 10% expected returns. Revenue recognised is:",
+    "opts": [
+     "100,000",
+     "90,000",
+     "70,000",
+     "10,000"
+    ],
+    "a": 1,
+    "why": "Only the amount expected to be retained is recognised."
+   },
+   {
+    "q": "An agency sale of 100,000 with a 10% commission. Revenue is:",
+    "opts": [
+     "100,000",
+     "90,000",
+     "10,000",
+     "Nil"
+    ],
+    "a": 2,
+    "why": "An agent recognises the commission only."
+   },
+   {
+    "q": "A service contract of 120,000, estimated cost 90,000, incurred 30,000. Revenue is:",
+    "opts": [
+     "30,000",
+     "40,000",
+     "60,000",
+     "120,000"
+    ],
+    "a": 1,
+    "why": "Progress 33.33% x 120,000 = 40,000."
+   },
+   {
+    "q": "Where the outcome of a service contract cannot be estimated reliably, revenue is recognised:",
+    "opts": [
+     "In full",
+     "Up to recoverable costs incurred",
+     "Never",
+     "At 50%"
+    ],
+    "a": 1,
+    "why": "Capped at recoverable costs, with the rest expensed."
+   },
+   {
+    "q": "Interest revenue on a 500,000 loan at 6% for four months is:",
+    "opts": [
+     "30,000",
+     "10,000",
+     "5,000",
+     "240,000"
+    ],
+    "a": 1,
+    "why": "500,000 x 6% x 4 / 12 = 10,000."
+   },
+   {
+    "q": "The difference between the Egyptian and current IFRS revenue models:",
+    "opts": [
+     "No difference",
+     "The Egyptian model uses risks and rewards while current IFRS uses five steps and transfer of control",
+     "The Egyptian model prohibits recognising revenue",
+     "IFRS recognises on cash receipt"
+    ],
+    "a": 1,
+    "why": "IAS 18 against IFRS 15; the exam is on the Egyptian text."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند الرابع عشر: الإيراد. المرجع الفني: معيار المحاسبة المصري ١١ (الإيراد) ومكافئة الدولي IAS 18، والنص المصري الساري يُراجع على موقع الهيئة العامة للرقابة المالية. والفرق عن IFRS 15 مذكور صراحةً لأنه يغيّر الإجابة. والأمثلة والأرقام من تأليفنا.",
+ "source_en": "ESAA official syllabus, intermediate level, financial accounting, item fourteen: revenue. Technical reference: Egyptian Accounting Standard 11 (revenue) and its IFRS equivalent IAS 18; the Egyptian text in force is checked on the Financial Regulatory Authority site. The difference from IFRS 15 is stated explicitly because it changes the answer. Examples and figures are our own."
+}

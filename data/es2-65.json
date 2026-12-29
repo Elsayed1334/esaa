@@ -319,6 +319,66 @@
      "t": "The reading: the range is 950,000 to 1,050,000 and the median is 1,000,000. A price of 1,200,000 sits outside the range, so a 200,000 adjustment is expected - which is why the choice is documented before an examination, not after."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الطريقة ليست اختيارًا حرًا؛ تُختار الأنسب للصفقة، ويُوثّق سبب الاختيار. وأي طريقة تُطبّق بلا ملف تُضعف الموقف.",
+      "وسؤال متكرر: هل تكفي طريقة واحدة لكل المعاملات؟ لا؛ كل معاملة تُقيَّم بطبيعتها، وقد تختلف الطريقة بين بيع سلعة وتقديم خدمة.",
+      "القراءة: المدى ٩٥٠ ألفًا إلى ١٫٠٥ مليون، والوسيط مليون. السعر ١٫٢ مليون خارج المدى، فيُتوقع تعديل ٢٠٠٬٠٠٠ — ولهذا يُوثّق الاختيار قبل الفحص لا بعده."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the method is not a free choice; the most appropriate one is selected and the reason documented. A method applied without a file weakens the position.",
+      "A recurring question: is one method enough for every transaction? No; each is assessed on its nature, and the method may differ between a sale of goods and a service.",
+      "The reading: the range is 950,000 to 1,050,000 and the median is 1,000,000. A price of 1,200,000 sits outside the range, so a 200,000 adjustment is expected - which is why the choice is documented before an examination, not after."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: لما شركتان مرتبطتان تتعاملان، السعر بينهما ليس سعر سوق.",
+      "التفصيل: الملف المحلي والملف الرئيسي هما التوثيق: من نحن، وما العلاقة، وما المعاملات، وما الطريقة ولماذا، وما الأرقام.",
+      "قاعدة: الطريقة ليست اختيارًا حرًا؛ تُختار الأنسب للصفقة، ويُوثّق سبب الاختيار.",
+      "وسؤال متكرر: هل تكفي طريقة واحدة لكل المعاملات؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: When two related companies transact, the price between them is not a market price.",
+      "The detail: The local file and the master file are the documentation: who we are, what the relationship is, what the…",
+      "The rule: the method is not a free choice; the most appropriate one is selected and the reason documented.",
+      "A recurring question: is one method enough for every transaction? No; each is assessed on its nature, and the method…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

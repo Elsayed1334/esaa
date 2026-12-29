@@ -441,6 +441,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الافتراضات تُصنَّف إلى افتراضات عامة وافتراضات خاصة بالمنشأة. المراجع يقيّم المعقولية في إطارها، ولا يقيّم حسن النية وحده.",
+      "قاعدة: إن كانت الافتراضات غير معقولة أو التجميع غير متسق، فالنتيجة رأي سلبي أو تحفظ بحسب الجسامة، لا تقرير بلا رأي مع ملاحظة.",
+      "القراءة: التوقع ليس خطأً حسابيًا، بل افتراضه الرئيسي يخالف التاريخ بلا دليل. والفرق ٥٤٪ في الربح يعني أن الافتراض جوهري، فيصبح الحكم على معقوليته هو جوهر المهمة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: assumptions are classified as general and entity-specific. The auditor judges reasonableness within that frame, not good faith alone.",
+      "The rule: where assumptions are unreasonable or the compilation inconsistent, the result is an adverse opinion or a qualification by severity, not a no-opinion report with a note.",
+      "The reading: the projection is not an arithmetic error, but its key assumption contradicts history without evidence. A 54% gap in profit makes the assumption material, so judging its reasonableness is the heart of the engagement."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المعلومات المالية المستقبلية أرقام عن فترة لم تحدث، تُبنى على افتراضات.",
+      "إجراءات المراجع: وفرق مهم بين مهمة الفحص ومهمة الإجراءات المتفق عليها: الفحص يعطي رأيًا عن التجميع والمعقولية، والإجراءات…",
+      "قاعدة: الافتراضات تُصنَّف إلى افتراضات عامة وافتراضات خاصة بالمنشأة.",
+      "قاعدة: إن كانت الافتراضات غير معقولة أو التجميع غير متسق، فالنتيجة رأي سلبي أو تحفظ بحسب الجسامة، لا تقرير بلا رأي مع…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Prospective financial information is a set of numbers for a period that has not happened, built on assumptions.",
+      "The auditor's procedures: An important difference separates an examination from an agreed-upon procedures engagement: the examination…",
+      "The rule: assumptions are classified as general and entity-specific.",
+      "The rule: where assumptions are unreasonable or the compilation inconsistent, the result is an adverse opinion or a…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

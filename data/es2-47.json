@@ -432,6 +432,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الضريبة المستقطعة من المنبع ليست ضريبة إضافية، بل طريقة تحصيل مقدمة: يُلزم القانون من يدفع مبلغًا لغير مقيم (أو في حالات محددة)…",
+      "المبالغ الخاضعة والخاضعون: يخضع للاستقطاع ما يسدده المقيم لغير المقيم مقابل خدمات أو نشاط داخل مصر، بسعر يحدده النص، مع حالات إعفاء…",
+      "ما لا يعد مقابل خدمات: القانون يحدد أنواعًا لا تُعد من مقابل الخدمات فلا يقع عليها الاستقطاع بهذا الوصف.",
+      "مصروفات الفرع وعوائد الأذون: اعتماد مصروفات تصيب الفرع أو الشركة التابعة في مصروفات المركز الرئيسي له شروط: إثبات الصلة بالنشاط، وعدم…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Withholding is not an extra tax but a collection method: the payer must deduct part of a payment to a non-resident and remit it.",
+      "Covered payments and persons: Withholding covers payments by a resident to a non-resident for services or activity in Egypt, at the rate in…",
+      "What is not service consideration: The law lists types that are not service consideration and so fall outside withholding on that basis; the…",
+      "Branch expenses and bill yields: Charging head office expenses to a branch or subsidiary is conditional on a link to the activity, limits,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

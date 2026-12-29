@@ -450,6 +450,34 @@
      "t": "Seven rules and no arithmetic, and the questions turn on the two event types, the assurance levels and the related party risk."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأحداث اللاحقة: الأحداث اللاحقة تقع بين تاريخ القوائم وتاريخ تقرير المراجع.",
+      "الفحص المحدود ومستويات التأكيد: الفحص المحدود لفترة مؤقتة يعطي تأكيدًا محدودًا: إجراءاته استفسارات وإجراءات تحليلية أساسًا، واستنتاجه يقول…",
+      "المنشآت الصغيرة والمنشآت الخدمية: المنشأة الصغيرة ليست مراجعة أقل بل مختلفة التطبيق: قد لا يوجد فصل مهام لأن الإدارة تحمل السلطة كلها، فيزيد…",
+      "الأطراف ذات العلاقة في المراجعة: خطر الأطراف ذات العلاقة ليس في المعاملة نفسها، بل في عدم الإفصاح عنها أو في إتمامها بشروط لا تُعقد مع طرف…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Subsequent events: Subsequent events fall between the reporting date and the report date.",
+      "Limited review and assurance levels: A limited review of interim information gives limited assurance: its procedures are mainly inquiry and…",
+      "Small entities and service organisations: A small entity is not a smaller audit but a differently applied one: segregation of duties may be impossible…",
+      "Related parties in the audit: The related party risk is not the transaction itself but the failure to disclose it, or completing it on…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

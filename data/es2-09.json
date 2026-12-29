@@ -446,6 +446,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: أربعة بنود في المنهج تجمعها فكرة واحدة: أن القوائم تحوي تقديرات وتوقعات، والمراجع مسؤول أن يختبر الأساس الذي بُنيت عليه لا أن…",
+      "الاستمرارية: الاستمرارية فرض محاسبي: تُعد القوائم على أساس أن المنشأة ستستمر.",
+      "التقديرات المحاسبية: التقدير نتيجة عدم يقين في القياس (مخصص، إهلاك، خسائر ائتمانية متوقعة).",
+      "القيمة العادلة والمعلومات المستقبلية: قياس القيمة العادلة يعتمد على مدخلات متدرجة: أسعار سوقية مباشرة، ثم مدخلات ملحوظة، ثم غير ملحوظة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Four syllabus items share one idea: statements contain estimates and forecasts, and the auditor tests the basis, not the number…",
+      "Going concern: Going concern is an accounting assumption.",
+      "Accounting estimates: An estimate reflects measurement uncertainty.",
+      "Fair value and prospective information: Fair value uses a hierarchy of inputs: quoted prices, then observable inputs, then unobservable.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

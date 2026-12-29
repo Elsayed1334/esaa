@@ -311,6 +311,66 @@
      "t": "The reading: the same total is not enough; the exam asks about timing. Remitting by stage complies, while lumping everything at the end may be late even if the full amount is paid."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: في التقييم الذاتي المنشأة هي الممول والمسؤول في نفس الوقت؛ والخطأ في تحديد ذلك ينتج عدم توريد أو توريدًا مزدوجًا.",
+      "وسؤال متكرر: هل تُفرض الضريبة على الدفعة المقدمة؟ التوقيت يتبع نص القانون وطبيعة العقد، ولا يُفترض أنه واحد في كل العقود.",
+      "القراءة: العدد نفسه لا يكفي؛ الاختبار يسأل عن التوقيت. ومن يورد على المراحل يكون مطابقًا، ومن يجمع كل شيء في النهاية قد يكون متأخرًا ولو دفع المبلغ كاملًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: under self-assessment the business is both the taxpayer and the party liable; getting that wrong produces either no remittance or a double one.",
+      "A recurring question: is tax charged on an advance payment? Timing follows the legal text and the nature of the contract; it is not assumed to be the same in every contract.",
+      "The reading: the same total is not enough; the exam asks about timing. Remitting by stage complies, while lumping everything at the end may be late even if the full amount is paid."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المقاولات والتشييد لها معالجة خاصة في القيمة المضافة: التوريد قد يكون على مراحل، والتقييم الذاتي يجعل المنشأة تحسب الضريبة على…",
+      "التفصيل: في عقود التشييد، التوقيت هو المشكلة: هل تُفرض الضريبة عند التوقيع، أم عند الفواتير المرحلية، أم عند التسليم؟",
+      "قاعدة: في التقييم الذاتي المنشأة هي الممول والمسؤول في نفس الوقت؛ والخطأ في تحديد ذلك ينتج عدم توريد أو توريدًا مزدوجًا.",
+      "وسؤال متكرر: هل تُفرض الضريبة على الدفعة المقدمة؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Construction and contracting have their own treatment under VAT: a supply may run in stages, and self-assessment makes the…",
+      "The detail: In construction contracts timing is the problem: is tax charged on signature, on stage invoices, or on…",
+      "The rule: under self-assessment the business is both the taxpayer and the party liable; getting that wrong produces…",
+      "A recurring question: is tax charged on an advance payment? Timing follows the legal text and the nature of the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

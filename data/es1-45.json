@@ -435,6 +435,66 @@
      "t": "One more: never write \"qualified opinion\" without naming the item and its effect. A report that says qualified but not in what leaves its reader where they started."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "ترتيب العناصر ليس شكلًا: تقديم الرأي في الأعلى لأن القارئ يحتاجه أولًا، وتأخير التاريخ إلى ما بعد كفاية الأدلة لأن التاريخ يثبت تغطية الأحداث اللاحقة.",
+      "الخطأ الشائع: استخدام «الامتناع» عند وجود تحريف. الامتناع للنقص في الأدلة فقط. ومن عنده تحريف جوهري ومنتشر يستخدم الرأي العكسي، لأن القوائم مضللة لا مجهولة.",
+      "القراءة: الرقمان متقاربان في الحجم ومختلفان في النوع. الأول تحريف يُعرف أثره فيُدان، والثاني جهل لا يُدعى فيه علم. من يعرف الفرق يعرف نوع الرأي قبل أن يحسب."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The order is not decoration: the opinion comes first because the reader needs it first, and the date comes last because it certifies that evidence was sufficient and subsequent events were covered.",
+      "The common error: using a disclaimer where a misstatement exists. A disclaimer belongs to a lack of evidence. Where the statements are materially and pervasively misstated the adverse opinion is right, because the statements mislead rather than remain unknown.",
+      "The reading: two similar magnitudes with different natures. The first is a misstatement whose effect is known, so it is condemned; the second is ignorance where no knowledge can be claimed. Knowing the difference settles the opinion before any arithmetic."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقرير هو المنتج الذي يقرأه الناس.",
+      "أنواع الرأي وقرارها: القرار يعتمد على سؤالين لا على سؤال واحد: هل المشكلة تحريف في القوائم أم نقص في الأدلة؟",
+      "ترتيب العناصر ليس شكلًا: تقديم الرأي في الأعلى لأن القارئ يحتاجه أولًا، وتأخير التاريخ إلى ما بعد كفاية الأدلة لأن…",
+      "الخطأ الشائع: استخدام «الامتناع» عند وجود تحريف.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The report is the product people read, so it rests on a documented conclusion rather than an impression.",
+      "The opinion types and how to decide: The decision turns on two questions, not one: is the problem a misstatement in the statements or a lack of…",
+      "The order is not decoration: the opinion comes first because the reader needs it first, and the date comes last because…",
+      "The common error: using a disclaimer where a misstatement exists.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

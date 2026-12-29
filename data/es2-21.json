@@ -430,6 +430,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: ثلاثة مواضيع تربطها فكرة المخاطر: الأدوات المالية هي أدوات التعرض للمخاطر، ومحاسبة التغطية هي محاولة تحييد أثرها، والإيجار هو…",
+      "الأدوات المالية: الأداة المالية تُعترف عندما تصبح المنشأة طرفًا في شروط العقد، وتُصنَّف أصلًا ماليًا أو التزامًا ماليًا أو…",
+      "محاسبة التغطية: التغطية تربط أداة تحوط بالبند المحوط لكي يتحرك أثرهما معًا في نفس الفترة.",
+      "الإيجار والبيع وإعادة الاستئجار: المستأجر يعترف بأصل حق استخدام والتزام إيجار، إلا في حالات الإعفاء المبسطة للعقود القصيرة أو منخفضة القيمة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Three topics share the risk theme: financial instruments, hedge accounting and leases.",
+      "Financial instruments: A financial instrument is recognised when the entity becomes party to the contract, and classified by…",
+      "Hedge accounting: Hedge accounting links a hedging instrument to a hedged item so their effects move together; types are fair…",
+      "Leases and sale and leaseback: A lessee recognises a right of use asset and a lease liability, with simplifications for short or low value…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -407,6 +407,66 @@
      "t": "Remember the triad: control, fair value of net assets, full elimination. Every question in the consolidated position comes back to one of the three."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: لا يُعترف بربح من بيع داخل المجموعة. البيع بين شركتين تابعتين لا يغيّر شيئًا من موقع المجموعة تجاه الغير، فإثبات الربح يعني إثبات ما لم يحدث.",
+      "وسؤال متكرر: هل تُجمع التابعة التي تُحقق خسائر؟ نعم، الخسائر لا تُلغي السيطرة. أما حقوق غير المسيطرة فقد تصبح سالبة إذا استوعبت الخسائر حصتها.",
+      "القراءة: الشهرة ٨٠٠٬٠٠٠ وحقوق غير مسيطرة ١٬٨٠٠٬٠٠٠ نتيجتان لنفس الأرقام بترتيب مختلف. والربح الداخلي يُلغى كاملًا لا بنسبة الملكية."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: no profit is recognised on a sale within the group. A sale between two subsidiaries changes nothing in the group's position towards outsiders, so recognising profit recognises what did not happen.",
+      "A frequent question: is a loss-making subsidiary consolidated? Yes, losses do not remove control. The non-controlling interest may become negative where losses absorb its share.",
+      "The reading: goodwill of 800,000 and NCI of 1,800,000 are two results from the same figures in a different order. And intra-group profit is eliminated in full, not in proportion to ownership."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الميزانية المجمعة تعرض الشركة الأم وشركاتها التابعة كمنشأة واحدة.",
+      "خطوات التجميع: الخطوات خمس: تحديد تاريخ الاستحواذ، وقياس صافي الأصول العادلة، وحساب الشهرة، وتحديد حقوق غير المسيطرة، ثم…",
+      "قاعدة: لا يُعترف بربح من بيع داخل المجموعة.",
+      "وسؤال متكرر: هل تُجمع التابعة التي تُحقق خسائر؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The consolidated statement presents the parent and its subsidiaries as one entity.",
+      "The consolidation steps: There are five steps: fix the acquisition date, measure the fair value of net assets, compute goodwill,…",
+      "The rule: no profit is recognised on a sale within the group.",
+      "A frequent question: is a loss-making subsidiary consolidated? Yes, losses do not remove control.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

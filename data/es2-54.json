@@ -311,6 +311,66 @@
      "t": "The reading: same loss, same profit, a different tax result because the right to carry forward changed. The example shows the mechanics; the amount allowed stays a matter of the legal text."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الخسارة حق مرتبط بالشخص الاعتباري ونشاطه، لا سلعة تُنقل مع الأسهم. وأي إجابة تفترض أن الخسائر تنتقل بحرية تُعد خطأً.",
+      "وسؤال متكرر: هل تغيير الملكية يلغي الخسائر تلقائيًا؟ ليس تلقائيًا — الأثر بحسب النص وبحسب نسبة التغيير وطبيعته، ولهذا يُقرأ النص قبل الحساب.",
+      "القراءة: نفس الخسارة ونفس الربح، لكن النتيجة الضريبية اختلفت لأن حق الترحيل تغيّر. المثال يوضح الميكانيكا، والمبلغ المسموح يبقى رهن نص القانون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a loss is a right tied to the entity and its activity, not a commodity that travels with the shares. Any answer that assumes losses move freely is wrong.",
+      "A recurring question: does a change of ownership cancel the losses automatically? Not automatically - the effect depends on the text, the size of the change and its nature, which is why the text is read before the arithmetic.",
+      "The reading: same loss, same profit, a different tax result because the right to carry forward changed. The example shows the mechanics; the amount allowed stays a matter of the legal text."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الخسارة الضريبية تُرحّل لتخصم من أرباح لاحقة، لكن هذا الحق مش مطلق: لما ملكية رأس المال تتغير تغيرًا جوهريًا، القانون يقيّد…",
+      "التفصيل: الترحيل العادي يعمل بترتيب: تُخصم الخسارة من أرباح السنة التالية، وما تبقى يُرحّل، مع حدود زمنية يحددها…",
+      "قاعدة: الخسارة حق مرتبط بالشخص الاعتباري ونشاطه، لا سلعة تُنقل مع الأسهم.",
+      "وسؤال متكرر: هل تغيير الملكية يلغي الخسائر تلقائيًا؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A tax loss is carried forward against later profits, but that right is not absolute: where the ownership of the capital changes…",
+      "The detail: Ordinary carry-forward works in order: the loss is set against the next year's profit, the remainder is…",
+      "The rule: a loss is a right tied to the entity and its activity, not a commodity that travels with the shares.",
+      "A recurring question: does a change of ownership cancel the losses automatically? Not automatically - the effect…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

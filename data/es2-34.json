@@ -548,6 +548,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "أنواع السندات: المنهج يذكر: سندات الشركات، وسندات التوريق، وسندات الكوبون الصفرية، وعلاوة الإصدار وخصمه ومعدل الفائدة…",
+      "صكوك التمويل: الصكوك أدوات تمويل إسلامية تمثل حصصًا في ملكية أصل أو مشروع أو منفعة، ويعود حاملها بعائد مرتبط بأداء ذلك الأصل.",
+      "الإصدار والتسعير الأولي: عند الإصدار يُسعَّر السند بمعدل عائد يتناسب مع مخاطرة المصدر وأجل الاستحقاق وظروف السوق.",
+      "الاسترداد قبل الاستحقاق: المُصدر قد يحتفظ بحق استرداد السند قبل تاريخ الاستحقاق (سند قابل للاسترداد)، ويمارس الحق عادة حين تنخفض أسعار…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Types of bonds: The syllabus names corporate bonds, securitisation bonds, zero coupon bonds, issue premium and discount with…",
+      "Sukuk: Sukuk are Islamic financing instruments representing ownership in an asset, project or usufruct, with a…",
+      "Issuance and initial pricing: At issue the bond is priced at a yield matching issuer risk, maturity and market conditions; a price below…",
+      "Redemption before maturity: An issuer may hold the right to redeem a bond before maturity (a callable bond), usually exercising it when…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

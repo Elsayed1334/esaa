@@ -279,6 +279,66 @@
      "t": "The reading: 14,000 is the correct tax, and the wrong method gives 15,960 - 1,960 too much on a single invoice. The real rate is read from the law."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: استخراج الضريبة من مبلغ شامل يحتاج قسمة، لا ضربًا. ضرب الشامل في النسبة ينتج ضريبة أكبر من الصحيح.",
+      "وسؤال متكرر: هل الخصم التجاري يخفض الوعاء؟ بحسب النص وطبيعة الخصم؛ وليس كل خصم يخفض القيمة الخاضعة.",
+      "القراءة: ١٤٬٠٠٠ هي الضريبة الصحيحة، والطريقة الخاطئة تعطي ١٥٬٩٦٠ أي زيادة ١٬٩٦٠ في فاتورة واحدة. والسعر الحقيقي يُقرأ من القانون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: extracting tax from a gross amount needs division, not multiplication. Multiplying the gross by the rate gives a tax larger than the correct one.",
+      "A recurring question: does a trade discount reduce the base? Per the text and the nature of the discount; not every discount reduces the taxable value.",
+      "The reading: 14,000 is the correct tax, and the wrong method gives 15,960 - 1,960 too much on a single invoice. The real rate is read from the law."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قياس القيمة المضافة يبدأ من سؤال: ما قيمة التوريد التي تُحسب عليها الضريبة؟",
+      "التفصيل: القانون ٦٧ لسنة ٢٠١٦ حدد قواعد القياس، ومنها القيمة السوقية عند غياب سعر محدد، ومعالجة التوريدات غير المدفوعة…",
+      "قاعدة: استخراج الضريبة من مبلغ شامل يحتاج قسمة، لا ضربًا.",
+      "وسؤال متكرر: هل الخصم التجاري يخفض الوعاء؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Measuring VAT starts with a question: what is the value of the supply on which tax is charged? The stated price may include the…",
+      "The detail: Law 67 of 2016 set the measurement rules, including market value where no stated price exists, and the…",
+      "The rule: extracting tax from a gross amount needs division, not multiplication.",
+      "A recurring question: does a trade discount reduce the base? Per the text and the nature of the discount; not every…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

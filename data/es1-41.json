@@ -357,6 +357,66 @@
      "t": "Learn the sentence as it stands: an opinion on whether the statements are presented fairly, in all material respects, in accordance with the applicable framework. Every word in it carries meaning that can be examined."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة الامتحان: المسؤولية عن منع الغش واكتشافه على الإدارة، والمراجع مسؤول عن الحصول على تأكيد معقول بأن القوائم خالية من تحريف جوهري، سواء كان بسبب غش أو خطأ.",
+      "سؤال يتكرر: هل يتحمل المراجع مسؤولية عدم اكتشاف غش محكم بلا مؤشرات؟ لا، ما دام قد خطط ونفذ بمهنية. المسؤولية تقع على الإهمال في التخطيط أو التنفيذ، لا على النتيجة وحدها.",
+      "القراءة: تحديد النطاق قرار مهني موثق، لا اتفاق تجاري. ومن يقبل استبعادًا جوهريًا مقابل الأتعاب يخالف المسؤولية قبل أن يخالف الشكل."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The exam rule: preventing and detecting fraud is management's responsibility; the auditor is responsible for obtaining reasonable assurance that the statements are free from material misstatement, whether caused by fraud or error.",
+      "A recurring question: is the auditor responsible for missing a well-concealed fraud with no indicators? No, provided the work was planned and performed with professional care. Responsibility attaches to negligence in planning or performance, not to the outcome alone.",
+      "The reading: a scope decision is a documented professional judgement, not a commercial agreement. Accepting a material exclusion in exchange for the fee breaches responsibility before it breaches appearance."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: هدف مراجعة القوائم المالية أن يعبّر المراجع عن رأي في صدق وعدالة القوائم من كل جوانبها الجوهرية وفقًا للإطار المحاسبي المطبق.",
+      "التفصيل: المسؤوليات المهنية تُختبر في أربعة مواضع: الالتزام بالمعايير، والشك المهني، والحكم المهني، وكفاية الأدلة.",
+      "قاعدة الامتحان: المسؤولية عن منع الغش واكتشافه على الإدارة، والمراجع مسؤول عن الحصول على تأكيد معقول بأن القوائم خالية…",
+      "سؤال يتكرر: هل يتحمل المراجع مسؤولية عدم اكتشاف غش محكم بلا مؤشرات؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The objective of an audit of financial statements is for the auditor to express an opinion on whether the statements are…",
+      "The detail: Professional responsibility is tested in four places: compliance with the standards, professional scepticism,…",
+      "The exam rule: preventing and detecting fraud is management's responsibility; the auditor is responsible for obtaining…",
+      "A recurring question: is the auditor responsible for missing a well-concealed fraud with no indicators? No, provided…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

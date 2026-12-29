@@ -469,6 +469,66 @@
      "t": "And remember that an environmental claim in a published report is a separate responsibility: if the report is within the scope of the audit the auditor must read it and check its consistency with the statements; if it is outside the scope the auditor must state that position clearly in the report."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: المراجع لا يتحول إلى مهندس بيئة. هو يقرر هل التقدير مبني على أساس مقبول، وهل الإفصاح كافٍ، وهل الأدلة الفنية موثوقة، ويستعين بخبير عند الحاجة مع تحمّله مسؤولية تقييم عمل الخبير.",
+      "مؤشر خطر يجب ألا يُتجاهل: مخصص ثابت لا يتغير لسنوات بينما توسّع النشاط، أو التزام بيئي يُفصح عنه في تقرير الإدارة ولا يظهر له أثر في القوائم. التناقض بين المصدرين دليل على نقص، لا على سلامة.",
+      "الخلاصة: الرقم في القوائم يتحدد من التقدير الفني ومعدل الخصم والتوقيت، لا من عدد القراءات. ومن يعامل القراءات كأنها معاملات مالية يخطئ في التقدير وفي الإفصاح معًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the auditor does not become an environmental engineer. The auditor decides whether the estimate rests on an acceptable basis, whether disclosure is adequate and whether the technical evidence is reliable, and uses an expert where needed while remaining responsible for evaluating the expert's work.",
+      "A risk indicator not to ignore: a provision frozen for years while activity expanded, or an environmental obligation disclosed in the management report with no trace in the statements. The contradiction between the two sources is evidence of a gap, not of health.",
+      "The point: the number in the statements comes from the technical estimate, the discount rate and the timing, not from the count of readings. Treating readings as if they were financial transactions gets both the estimate and the disclosure wrong."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: «مراجعة البيئة» تعني فحص المعلومات البيئية: التزامات المنشأة تجاه البيئة، والأرقام التي تنتج عنها في القوائم المالية، والبيانات…",
+      "الإجراءات: ابدأ من الالتزام نفسه: هل للمنشأة تراخيص بيئية سارية؟",
+      "قاعدة: المراجع لا يتحول إلى مهندس بيئة.",
+      "مؤشر خطر يجب ألا يُتجاهل: مخصص ثابت لا يتغير لسنوات بينما توسّع النشاط، أو التزام بيئي يُفصح عنه في تقرير الإدارة ولا…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Environmental auditing means examining environmental information: the entity's obligations towards the environment, the numbers…",
+      "Procedures: Start from the obligation itself: are the entity's environmental permits valid? Are there violations, notices…",
+      "The rule: the auditor does not become an environmental engineer.",
+      "A risk indicator not to ignore: a provision frozen for years while activity expanded, or an environmental obligation…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -311,6 +311,66 @@
      "t": "The reading: 945,000 is the correct tax in the example, and the 180,000 comes from charging tax on income never realised. Decree 172 and standard 24 are read in their detail."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: مكان البند في القوائم لا يحدد معالجته الضريبية. المعيار يعرض، والقانون يفرض، وقد يختلفان.",
+      "وسؤال متكرر: هل يُضاف كل بند في الدخل الشامل؟ لا؛ التكييف لكل بند على حدة، وليس الحكم واحدًا لكل ما هو خارج قائمة الدخل.",
+      "القراءة: ٩٤٥٬٠٠٠ هي الضريبة الصحيحة في المثال، والزيادة ١٨٠٬٠٠٠ ناتجة عن فرض ضريبة على دخل لم يتحقق. والقرار ١٧٢ ومعيار ٢٤ يُقرآن في تفاصيلهما."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: where an item sits in the statements does not decide its tax treatment. The standard presents; the law charges; the two may differ.",
+      "A recurring question: is every item in other comprehensive income added? No; each is classified on its own, and there is no single rule for everything outside the income statement.",
+      "The reading: 945,000 is the correct tax in the example, and the 180,000 comes from charging tax on income never realised. Decree 172 and standard 24 are read in their detail."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: في المحاسبة بعض المبالغ لا تمر بقائمة الدخل: تُسجل مباشرة في حقوق الملكية أو ضمن الدخل الشامل.",
+      "التفصيل: قرار وزير المالية ١٧٢ لسنة ٢٠١٥ ومعيار المحاسبة ٢٤ نظّما معالجة المبالغ التي تُعالج خارج قائمة الدخل.",
+      "قاعدة: مكان البند في القوائم لا يحدد معالجته الضريبية.",
+      "وسؤال متكرر: هل يُضاف كل بند في الدخل الشامل؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: In accounting some amounts never pass through the income statement: they go straight to equity or into other comprehensive income.",
+      "The detail: Minister of Finance Decree 172 of 2015 and accounting standard 24 set the treatment of amounts dealt with…",
+      "The rule: where an item sits in the statements does not decide its tax treatment.",
+      "A recurring question: is every item in other comprehensive income added? No; each is classified on its own, and there…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

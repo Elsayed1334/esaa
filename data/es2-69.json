@@ -303,6 +303,66 @@
      "t": "The reading: 120,000 in the example, and the 150,000 is the price of a wrong classification. The real rate is read from Law 30 of 2023 and its amendments."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الازدواج ليس خصمًا تلقائيًا. القانون يحدد متى يُعالج، ومن يتحمله، وبأي آلية — والاستنتاج بلا نص ينتج خصمًا بلا سند.",
+      "وسؤال متكرر: هل تُخصم خسارة البيع من ربح النشاط؟ الأثر بحسب النص، ولا يُفترض الخصم المطلق.",
+      "القراءة: ١٢٠٬٠٠٠ في المثال، والفرق ١٥٠٬٠٠٠ ثمن تصنيف خاطئ. والسعر الحقيقي يُقرأ من قانون ٣٠ لسنة ٢٠٢٣ وتعديلاته."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: double taxation relief is not automatic. The law decides when it applies, who bears it and by what mechanism - and inferring it without a text produces a deduction with no basis.",
+      "A recurring question: is a loss on sale deducted from activity profit? The effect follows the text; an absolute deduction is not assumed.",
+      "The reading: 120,000 in the example, and the 150,000 is the price of a wrong classification. The real rate is read from Law 30 of 2023 and its amendments."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: بيع ورقة مالية أو حصة في شركة ينتج ربحًا رأسماليًا، لا ربحًا تشغيليًا.",
+      "التفصيل: قانون ٣٠ لسنة ٢٠٢٣ عدّل معالجة الأرباح الرأسمالية وتداول الأوراق المالية وأرباح بيع الحصص.",
+      "قاعدة: الازدواج ليس خصمًا تلقائيًا.",
+      "وسؤال متكرر: هل تُخصم خسارة البيع من ربح النشاط؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Selling a security or a shareholding produces a capital gain, not an operating one.",
+      "The detail: Law 30 of 2023 amended the treatment of capital gains, securities trading and gains on the sale of…",
+      "The rule: double taxation relief is not automatic.",
+      "A recurring question: is a loss on sale deducted from activity profit? The effect follows the text; an absolute…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

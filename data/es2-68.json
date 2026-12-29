@@ -303,6 +303,66 @@
      "t": "The reading: 2,290,000 is the tax on activity and dividends in the example, and the gain has its own classification. The real rates are read from Law 95 and its amendments."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التصنيف يسبق الحساب. سهم مُتداول للاستثمار يختلف عن سهم في شركة تابعة، والمعالجة تتبع التصنيف لا الشكل.",
+      "وسؤال متكرر: هل فرق البيع إيراد عادي؟ التصنيف يحدده النص وطبيعة الورقة ومدة الاحتفاظ، ولا يُفترض أنه عادي لمجرد ظهوره في قائمة الدخل.",
+      "القراءة: ٢٬٢٩٠٬٠٠٠ هي الضريبة على النشاط والتوزيعات في المثال، وفرق البيع له تكييفه. والسعران الحقيقيان يُقرآن من قانون ٩٥ وتعديلاته."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: classification precedes arithmetic. A share held as an investment differs from a share in a subsidiary, and treatment follows the classification, not the form.",
+      "A recurring question: is a gain on sale ordinary income? The classification is set by the text and by the instrument and holding period; it is not assumed ordinary merely because it appears in the income statement.",
+      "The reading: 2,290,000 is the tax on activity and dividends in the example, and the gain has its own classification. The real rates are read from Law 95 and its amendments."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: إيراد الاستثمار في الأدوات المالية (أرباح أسهم، عوائد، فروق بيع) ليس كربح النشاط: القانون يعطيه معالجة خاصة، وقد يكون له سعر أو…",
+      "التفصيل: قانون ٩٥ لسنة ١٩٩٢ نظّم معالجة إيرادات الأوراق المالية، وعُدّل بقانون ٣٠ لسنة ٢٠٢٣.",
+      "قاعدة: التصنيف يسبق الحساب.",
+      "وسؤال متكرر: هل فرق البيع إيراد عادي؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Income from investing in financial instruments (dividends, returns, gains on sale) is not business profit: the law gives it a…",
+      "The detail: Law 95 of 1992 set the treatment of income from securities and was amended by Law 30 of 2023.",
+      "The rule: classification precedes arithmetic.",
+      "A recurring question: is a gain on sale ordinary income? The classification is set by the text and by the instrument…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

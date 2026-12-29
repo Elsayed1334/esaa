@@ -442,6 +442,34 @@
      "t": "The first two formulas carry impairment questions."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تقارير الأداء المالي تجيب على سؤال واحد: ما الذي تحقق فعلًا في الفترة؟",
+      "الاعتراف بالإيراد: الاعتراف يمر بخمس خطوات: تحديد العقد، وتحديد التزامات الأداء، وتحديد سعر المعاملة، وتوزيع السعر على…",
+      "الأصول غير المتداولة والاضمحلال: الأصل غير المتداول يُعترف به بتكلفة تُوزَّع على عمره، ويُختبر للاضمحلال عند وجود مؤشر: القيمة الدفترية…",
+      "الأصول غير الملموسة: الأصل غير الملموس يُعترف به إذا كان قابلًا للتحديد وخاضعًا للسيطرة ويُتوقع منه منفعة مستقبلية، وبشروط…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Performance reporting answers what was actually achieved, starting with revenue because its timing drives profit, then…",
+      "Revenue recognition: Recognition runs in five steps: identify the contract, the performance obligations, the transaction price,…",
+      "Non-current assets and impairment: A non-current asset is recognised at cost allocated over its life and tested for impairment when indicators…",
+      "Intangible assets: An intangible is recognised when identifiable, controlled, expected to bring benefit and meeting the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

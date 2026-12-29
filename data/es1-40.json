@@ -1,86 +1,861 @@
-{"slug":"es1-40","crumb_ar":"المستوى المتوسط · المحاسبة المالية","crumb_en":"Intermediate level · Financial accounting",
-"chips":[["الفكرة ببساطة","The idea"],["مجموعات النسب","The ratio groups"],["دوبونت","DuPont"],["مثال كامل","Full example"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"التحليل المالي يحوّل القوائم إلى قرار: هل المنشأة قادرة على السداد؟ هل تربح من نشاطها أم من مصدر آخر؟ هل تنمو بكفاءة أم بضخ أموال؟ والنسبة وحدها بلا مرجع لا تعني شيئًا: تُقارن بسنوات سابقة، وبمنافسين في القطاع، وبموازنة مرسومة."},
-{"type":"p","t":"وأربع أدوات تعمل معًا: النسب (علاقة بين بندين)، والتحليل الأفقي (تغير البند عبر الزمن)، والحجم المشترك (كل بند كنسبة من المبيعات أو الأصول)، والاتجاه (خط زمني لنسبة واحدة). والنسبة المعزولة مضللة حتى تُقرأ مع مجموعتها."},
-{"type":"note","t":"قاعدة الحكم: لا تحكم على نسبة من سنة واحدة. الانحراف الحقيقي هو ما يستمر ثلاث سنوات أو يخرج عن القطاع، لا ما يتغير مرة واحدة."}],
-"en":[{"type":"p","t":"Financial analysis turns statements into a decision: can the entity pay? Does it earn from its activity or from something else? Is it growing efficiently or by injecting money? A ratio without a benchmark means nothing: it is compared with prior years, with sector peers, and with a budget."},
-{"type":"p","t":"Four tools work together: ratios (a relation between two items), horizontal analysis (an item's change over time), common size (each item as a share of sales or assets), and trend (one ratio across time). An isolated ratio misleads until it is read with its group."},
-{"type":"note","t":"The judgement rule: never decide on one year's ratio. A real signal persists three years or departs from the sector; a single-year movement usually does not."}]},
-{"h_ar":"مجموعات النسب","h_en":"The ratio groups",
-"ar":[{"type":"calc","title":"السيولة والنشاط","lines":[["نسبة التداول = الأصول المتداولة ÷ الخصوم المتداولة","liquidity"],["النسبة السريعة = (المتداول − المخزون) ÷ الخصوم المتداولة","liquidity"],["النسبة النقدية = النقدية ÷ الخصوم المتداولة","liquidity"],["دوران المخزون = تكلفة المبيعات ÷ المخزون، والأيام = ٣٦٥ ÷ الدوران","activity"],["دوران المدينين = المبيعات ÷ المدينون، والأيام = ٣٦٥ ÷ الدوران","activity"],["دوران الأصول = المبيعات ÷ إجمالي الأصول","activity"]]},
-{"type":"calc","title":"الرفع والربحية والسوق","lines":[["الدين ÷ الأصول، والدين ÷ حقوق الملكية","leverage"],["تغطية الفوائد = الربح التشغيلي ÷ الفائدة","coverage"],["هامش مجمل وتشغيلي وصافي = الربح ÷ المبيعات","profitability"],["ROA = صافي الربح ÷ إجمالي الأصول، ROE = صافي الربح ÷ حقوق الملكية","return"],["مكرر الربح = سعر السهم ÷ نصيب السهم، وتوزيعية السهم ÷ السعر","market"]]},
-{"type":"p","t":"وتُقرأ كل مجموعة بمنطقها: سيولة عالية جدًا قد تعني نقدًا معطلًا لا أمانًا، ودوران مخزون مرتفع جدًا قد يعني نقصًا في المخزون يهدد المبيعات، ورفع منخفض جدًا قد يعني تفويتًا لرافعة رخيصة. والنسبة ليست هدفًا في ذاتها بل مؤشرًا يحتاج تفسيرًا."}],
-"en":[{"type":"calc","title":"Liquidity and activity","lines":[["Current ratio = current assets / current liabilities","liquidity"],["Quick ratio = (current assets - inventory) / current liabilities","liquidity"],["Cash ratio = cash / current liabilities","liquidity"],["Inventory turnover = cost of sales / inventory, days = 365 / turnover","activity"],["Receivables turnover = sales / receivables, days = 365 / turnover","activity"],["Asset turnover = sales / total assets","activity"]]},
-{"type":"calc","title":"Leverage, profitability and market","lines":[["Debt / assets, and debt / equity","leverage"],["Interest cover = operating profit / interest","coverage"],["Gross, operating and net margin = profit / sales","profitability"],["ROA = net profit / total assets; ROE = net profit / equity","return"],["Price to earnings = share price / earnings per share; dividend yield = dividend / price","market"]]},
-{"type":"p","t":"Each group is read on its own logic: very high liquidity can mean idle cash rather than safety, very high inventory turnover can mean stock shortages that threaten sales, and very low leverage can mean forgoing cheap gearing. A ratio is a signal needing interpretation, not a goal in itself."}]},
-{"h_ar":"تحليل دوبونت: تفكيك العائد","h_en":"DuPont: breaking the return down",
-"ar":[{"type":"calc","title":"المعادلة","lines":[["ROE = هامش الربح الصافي × دوران الأصول × مضاعف حقوق الملكية","three parts"],["مضاعف حقوق الملكية = إجمالي الأصول ÷ حقوق الملكية","multiplier"],["المعنى: ربحية المبيعات × كفاءة استخدام الأصول × درجة الرفع","reading"]]},
-{"type":"p","t":"قيمة التفكيك أنه يحدد مصدر العائد: منشأتان قد تحققان ٢٠٪ عائدًا على حقوق الملكية، واحدة بهامش مرتفع ودوران منخفض، والأخرى بهامش رفيع ودوران مرتفع ورفع كبير. والأخيرة أكثر هشاشة في الأزمات لأن رفعها يضاعف الخسارة كما يضاعف الربح."}],
-"en":[{"type":"calc","title":"The equation","lines":[["ROE = net margin x asset turnover x equity multiplier","three parts"],["Equity multiplier = total assets / equity","multiplier"],["Reading: sales profitability x asset efficiency x degree of leverage","reading"]]},
-{"type":"p","t":"The value of the breakdown is that it names the source of the return: two entities can both earn 20% on equity, one on a high margin and low turnover, the other on a thin margin with high turnover and heavy leverage. The second is more fragile in a downturn, because leverage multiplies losses as it multiplies gains."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"المبيعات ١٬٠٠٠٬٠٠٠، تكلفة المبيعات ٦٠٠٬٠٠٠، مصاريف التشغيل ٢٥٠٬٠٠٠، الفائدة ٣٠٬٠٠٠، الضريبة ٣٠٬٠٠٠. الأصول ٨٠٠٬٠٠٠ (متداولة ٣٠٠٬٠٠٠: مخزون ١٢٠٬٠٠٠، مدينون ١٠٠٬٠٠٠، نقد ٨٠٬٠٠٠)، الخصوم المتداولة ٢٠٠٬٠٠٠، إجمالي الخصوم ٥٠٠٬٠٠٠، حقوق الملكية ٣٠٠٬٠٠٠."},
-{"type":"calc","title":"النتائج","lines":[["مجمل الربح ٤٠٠٬٠٠٠ والربح التشغيلي ١٥٠٬٠٠٠ وصافي الربح","٩٠٬٠٠٠"],["نسبة التداول = ٣٠٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠","١٫٥"],["السريعة = (٣٠٠٬٠٠٠ − ١٢٠٬٠٠٠) ÷ ٢٠٠٬٠٠٠","٠٫٩"],["النقدية = ٨٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠","٠٫٤"],["رأس المال العامل = ٣٠٠٬٠٠٠ − ٢٠٠٬٠٠٠","١٠٠٬٠٠٠"]]},
-{"type":"calc","title":"النشاط والرفع","lines":[["دوران المخزون = ٦٠٠٬٠٠٠ ÷ ١٢٠٬٠٠٠ = ٥ مرات","٧٣ يومًا"],["دوران المدينين = ١٬٠٠٠٬٠٠٠ ÷ ١٠٠٬٠٠٠ = ١٠ مرات","٣٦٫٥ يومًا"],["دوران الأصول = ١٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠","١٫٢٥"],["الدين ÷ الأصول = ٥٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠","٦٢٫٥٪"],["الدين ÷ حقوق الملكية = ٥٠٠٬٠٠٠ ÷ ٣٠٠٬٠٠٠","١٫٦٧"],["تغطية الفوائد = ١٥٠٬٠٠٠ ÷ ٣٠٬٠٠٠","٥ مرات"]]},
-{"type":"calc","title":"الربحية ودوبونت","lines":[["هامش مجمل ٤٠٪، تشغيلي ١٥٪، صافي ٩٪","مئوية"],["ROA = ٩٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠","١١٫٢٥٪"],["ROE = ٩٠٬٠٠٠ ÷ ٣٠٠٬٠٠٠","٣٠٪"],["دوبونت = ٩٪ × ١٫٢٥ × ٢٫٦٦٧","٣٠٪"]]},
-{"type":"note","t":"اقرأ الأرقام معًا: تغطية فوائد ٥ مرات مقبولة، لكن الدين ٦٢٫٥٪ من الأصول و١٫٦٧ من حقوق الملكية يعني أن نصف العائد جاء من الرفع لا من النشاط، وسيولة سريعة ٠٫٩ تعني أن المخزون لا يزال مطلوبًا للسداد. ثلاث إشارات معًا تُغيّر القراءة، وواحدة لا تكفي."}],
-"en":[{"type":"p","t":"Sales 1,000,000, cost of sales 600,000, operating expenses 250,000, interest 30,000, tax 30,000. Assets 800,000 (current 300,000: inventory 120,000, receivables 100,000, cash 80,000), current liabilities 200,000, total liabilities 500,000, equity 300,000."},
-{"type":"calc","title":"The results","lines":[["Gross profit 400,000, operating profit 150,000, net profit","90,000"],["Current ratio = 300,000 / 200,000","1.5"],["Quick ratio = (300,000 - 120,000) / 200,000","0.9"],["Cash ratio = 80,000 / 200,000","0.4"],["Working capital = 300,000 - 200,000","100,000"]]},
-{"type":"calc","title":"Activity and leverage","lines":[["Inventory turnover = 600,000 / 120,000 = 5 times","73 days"],["Receivables turnover = 1,000,000 / 100,000 = 10 times","36.5 days"],["Asset turnover = 1,000,000 / 800,000","1.25"],["Debt / assets = 500,000 / 800,000","62.5%"],["Debt / equity = 500,000 / 300,000","1.67"],["Interest cover = 150,000 / 30,000","5 times"]]},
-{"type":"calc","title":"Profitability and DuPont","lines":[["Gross margin 40%, operating 15%, net 9%","percentages"],["ROA = 90,000 / 800,000","11.25%"],["ROE = 90,000 / 300,000","30%"],["DuPont = 9% x 1.25 x 2.667","30%"]]},
-{"type":"note","t":"Read the figures together: interest cover of five times is acceptable, but debt at 62.5% of assets and 1.67 of equity means half the return comes from leverage rather than activity, and a quick ratio of 0.9 means inventory is still needed to pay. Three signals together change the reading; one never does."}]},
-{"h_ar":"جودة الأرباح، والمصري والدولي، ونقاط للحفظ","h_en":"Earnings quality, Egyptian and IFRS, and memory points",
-"ar":[{"type":"p","t":"جودة الأرباح: ربح لا يُترجم إلى نقد ليس ربحًا عالي الجودة. وإشارات الإنذار المتكررة: المدينون ينمون أسرع من المبيعات، والمخزون ينمو أسرع من تكلفة المبيعات، والتدفق التشغيلي أقل من صافي الربح لسنوات، ورسملة مصروفات كان يجب تحميلها، وتغير السياسات المحاسبية بلا مبرر تجاري."},
-{"type":"p","t":"والبند في المنهج الرسمي هو التحليل المالي وتفسير القوائم، ولا يوجد معيار محاسبي واحد يقابله لأنه أداة تحليل لا معالجة. لكن التحليل يتأثر بالمعايير: فالنسب المحسوبة على قوائم معدة وفق النص المصري تختلف عن نظيرتها وفق النماذج الدولية عندما تختلف المعالجة — مثل الإيجار بين IAS 17 وIFRS 16، والأدوات المالية بين IAS 39 وIFRS 9. فإن قارنت منشأة محلية بأخرى دولية فوحّد أساس المعالجة أولًا."},
-{"type":"note","t":"قبل الاعتماد على أي تفصيل خلافي أو رقم رسمي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية، والأرقام الرسمية من مصادرها. وأرقام هذا الموضوع كلها توضيحية من تأليفنا."},
-{"type":"ul","items":["النسبة بلا مرجع لا تعني شيئًا: قارن بالزمن والقطاع والموازنة.","السيولة تقيس القدرة على السداد القريب، لا الربحية.","النسبة السريعة تستبعد المخزون لأنه الأبطأ تحولًا إلى نقد.","دوران المخزون والمدينين يُقرأ بالأيام لا بالمرات فقط.","تغطية الفوائد تقيس هامش الأمان في الأرباح التشغيلية.","ROE يتفكك إلى هامش × دوران × مضاعف، والرفع هو الجزء الهش.","جودة الأرباح: الربح الذي لا يتحول إلى نقد إشارة إنذار.","التحليل يتأثر بأساس المعايير، فوحّد الأساس قبل المقارنة بين منشأتين."]},
-{"type":"table","title":"أرقام المثال","head":["النسبة","القيمة"],"rows":[
-["التداول","١٫٥"],
-["السريعة","٠٫٩"],
-["دوران المخزون","٥ مرات / ٧٣ يومًا"],
-["الدين ÷ حقوق الملكية","١٫٦٧"],
-["تغطية الفوائد","٥ مرات"],
-["ROA","١١٫٢٥٪"],
-["ROE","٣٠٪"]]}],
-"en":[{"type":"p","t":"Earnings quality: profit that does not convert into cash is not high-quality profit. The recurring warning signs: receivables growing faster than sales, inventory growing faster than cost of sales, operating cash below net profit for several years, costs capitalised that should have been charged, and accounting policy changes with no commercial reason."},
-{"type":"p","t":"The syllabus item is financial analysis and interpretation of statements, and no single accounting standard corresponds to it because it is an analytical tool rather than a treatment. Analysis is still shaped by standards: ratios computed on statements prepared under the Egyptian text differ from those under international models where the treatment differs, such as leases between IAS 17 and IFRS 16, and financial instruments between IAS 39 and IFRS 9. When comparing a local entity with an international one, align the basis first."},
-{"type":"note","t":"Before relying on any disputed detail or official figure: check the Egyptian text in force on the Financial Regulatory Authority site, and take official figures from their own sources. Every figure in this topic is illustrative and our own."},
-{"type":"ul","items":["A ratio without a benchmark means nothing: compare with time, sector and budget.","Liquidity measures near-term payment capacity, not profitability.","The quick ratio excludes inventory because it converts to cash slowest.","Inventory and receivables turnover is read in days, not only in turns.","Interest cover measures the safety margin in operating profit.","ROE breaks into margin x turnover x multiplier, and leverage is the fragile part.","Earnings quality: profit that does not turn into cash is a warning.","Analysis depends on the standards' basis, so align the basis before comparing two entities."]},
-{"type":"table","title":"The example figures","head":["Ratio","Value"],"rows":[
-["Current","1.5"],
-["Quick","0.9"],
-["Inventory turnover","5 times / 73 days"],
-["Debt / equity","1.67"],
-["Interest cover","5 times"],
-["ROA","11.25%"],
-["ROE","30%"]]}]}],
-"ar":{"title":"التحليل المالي وتفسير القوائم","sub":"المستوى المتوسط · مادة المحاسبة المالية — البند التاسع عشر: نسب السيولة والنشاط والرفع والربحية، وتحليل دوبونت، والحجم المشترك والاتجاه، وجودة الأرباح.",
-"tree":[{"t":"النسب","kids":["السيولة","النشاط","الرفع","الربحية","السوقية"]},
-{"t":"الأدوات","kids":["الأفقي","الحجم المشترك","الاتجاه","دوبونت"]},
-{"t":"الحكم","kids":["المرجع والمقارنة","جودة الأرباح","إشارات الإنذار","أساس المعايير"]}],
-"mcq":[
-{"q":"أصول متداولة ٣٠٠٬٠٠٠ وخصوم متداولة ٢٠٠٬٠٠٠. نسبة التداول:","opts":["١٫٥","٠٫٦٧","١٠٠٬٠٠٠","٢"],"a":0,"why":"٣٠٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠ = ١٫٥."},
-{"q":"ومخزون ١٢٠٬٠٠٠. النسبة السريعة:","opts":["١٫٥","٠٫٩","٠٫٤","١٫٢"],"a":1,"why":"(٣٠٠٬٠٠٠ − ١٢٠٬٠٠٠) ÷ ٢٠٠٬٠٠٠ = ٠٫٩."},
-{"q":"تكلفة مبيعات ٦٠٠٬٠٠٠ ومخزون ١٢٠٬٠٠٠. أيام المخزون:","opts":["٥ أيام","٧٣ يومًا","١٢٠ يومًا","٣٦٫٥ يومًا"],"a":1,"why":"الدوران ٥ مرات، و٣٦٥ ÷ ٥ = ٧٣."},
-{"q":"تغطية الفوائد ٥ مرات تعني:","opts":["الربح التشغيلي خمسة أضعاف الفائدة","الفائدة خمسة أضعاف الربح","الدين خمسة أضعاف حقوق الملكية","السيولة خمسة أضعاف"],"a":0,"why":"الربح التشغيلي ÷ الفائدة = ٥."},
-{"q":"تفكيك دوبونت لـROE هو:","opts":["هامش × دوران × مضاعف حقوق الملكية","هامش + دوران + مضاعف","صافي الربح ÷ المبيعات","الأصول ÷ الخصوم"],"a":0,"why":"ثلاثة أجزاء مضروبة."},
-{"q":"ارتفاع المدينين أسرع من المبيعات لثلاث سنوات إشارة إلى:","opts":["تحسن السيولة","ضعف جودة الأرباح","زيادة الربحية","انخفاض الرفع"],"a":1,"why":"ربح لا يتحول إلى نقد."},
-{"q":"النسبة التي تستبعد المخزون من الأصول المتداولة هي:","opts":["نسبة التداول","النسبة السريعة","النسبة النقدية","دوران الأصول"],"a":1,"why":"السريعة تستبعد المخزون."},
-{"q":"مقارنة نسب منشأة محلية بمنشأة دولية تتطلب أولًا:","opts":["تجاهل الفروق","توحيد أساس المعالجة المحاسبية","استخدام سنة مختلفة","حساب النسب بالدولار"],"a":1,"why":"اختلاف المعالجة يغيّر النسب."}]},
-"en":{"title":"Financial analysis and interpretation of statements","sub":"Intermediate level · Financial accounting — item nineteen: liquidity, activity, leverage and profitability ratios, DuPont analysis, common size and trend, and earnings quality.",
-"tree":[{"t":"Ratios","kids":["Liquidity","Activity","Leverage","Profitability","Market"]},
-{"t":"Tools","kids":["Horizontal","Common size","Trend","DuPont"]},
-{"t":"Judgement","kids":["Benchmarks","Earnings quality","Warning signs","Standards basis"]}],
-"mcq":[
-{"q":"Current assets 300,000 and current liabilities 200,000. The current ratio is:","opts":["1.5","0.67","100,000","2"],"a":0,"why":"300,000 / 200,000 = 1.5."},
-{"q":"With inventory of 120,000, the quick ratio is:","opts":["1.5","0.9","0.4","1.2"],"a":1,"why":"(300,000 - 120,000) / 200,000 = 0.9."},
-{"q":"Cost of sales 600,000 and inventory 120,000. Inventory days are:","opts":["5 days","73 days","120 days","36.5 days"],"a":1,"why":"Turnover is 5 times, and 365 / 5 = 73."},
-{"q":"Interest cover of five times means:","opts":["Operating profit is five times the interest","Interest is five times the profit","Debt is five times equity","Liquidity is five times"],"a":0,"why":"Operating profit / interest = 5."},
-{"q":"The DuPont breakdown of ROE is:","opts":["Margin x turnover x equity multiplier","Margin plus turnover plus multiplier","Net profit / sales","Assets / liabilities"],"a":0,"why":"Three multiplied parts."},
-{"q":"Receivables rising faster than sales for three years signals:","opts":["Better liquidity","Weak earnings quality","Higher profitability","Lower leverage"],"a":1,"why":"Profit that does not convert to cash."},
-{"q":"The ratio that excludes inventory from current assets is:","opts":["Current ratio","Quick ratio","Cash ratio","Asset turnover"],"a":1,"why":"The quick ratio excludes inventory."},
-{"q":"Comparing a local entity's ratios with an international one requires first:","opts":["Ignoring the differences","Aligning the accounting basis","Using a different year","Converting the ratios to dollars"],"a":1,"why":"Different treatment changes the ratios."}]},
-"source_ar":"منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند التاسع عشر: التحليل المالي وتفسير القوائم. ولا يوجد معيار محاسبي واحد يقابل هذا البند لأنه أداة تحليل، والقوائم المحللة تُعد وفق معايير المحاسبة المصرية التي تُراجع على موقع الهيئة العامة للرقابة المالية. والأرقام في هذا الموضوع توضيحية من تأليفنا.",
-"source_en":"ESAA official syllabus, intermediate level, financial accounting, item nineteen: financial analysis and interpretation of statements. No single accounting standard corresponds to this item because it is an analytical tool, and the statements analysed are prepared under Egyptian standards, checked on the Financial Regulatory Authority site. The figures in this topic are illustrative and our own."}
+{
+ "slug": "es1-40",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "مجموعات النسب",
+   "The ratio groups"
+  ],
+  [
+   "دوبونت",
+   "DuPont"
+  ],
+  [
+   "مثال كامل",
+   "Full example"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "التحليل المالي يحوّل القوائم إلى قرار: هل المنشأة قادرة على السداد؟ هل تربح من نشاطها أم من مصدر آخر؟ هل تنمو بكفاءة أم بضخ أموال؟ والنسبة وحدها بلا مرجع لا تعني شيئًا: تُقارن بسنوات سابقة، وبمنافسين في القطاع، وبموازنة مرسومة."
+    },
+    {
+     "type": "p",
+     "t": "وأربع أدوات تعمل معًا: النسب (علاقة بين بندين)، والتحليل الأفقي (تغير البند عبر الزمن)، والحجم المشترك (كل بند كنسبة من المبيعات أو الأصول)، والاتجاه (خط زمني لنسبة واحدة). والنسبة المعزولة مضللة حتى تُقرأ مع مجموعتها."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة الحكم: لا تحكم على نسبة من سنة واحدة. الانحراف الحقيقي هو ما يستمر ثلاث سنوات أو يخرج عن القطاع، لا ما يتغير مرة واحدة."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Financial analysis turns statements into a decision: can the entity pay? Does it earn from its activity or from something else? Is it growing efficiently or by injecting money? A ratio without a benchmark means nothing: it is compared with prior years, with sector peers, and with a budget."
+    },
+    {
+     "type": "p",
+     "t": "Four tools work together: ratios (a relation between two items), horizontal analysis (an item's change over time), common size (each item as a share of sales or assets), and trend (one ratio across time). An isolated ratio misleads until it is read with its group."
+    },
+    {
+     "type": "note",
+     "t": "The judgement rule: never decide on one year's ratio. A real signal persists three years or departs from the sector; a single-year movement usually does not."
+    }
+   ]
+  },
+  {
+   "h_ar": "مجموعات النسب",
+   "h_en": "The ratio groups",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "السيولة والنشاط",
+     "lines": [
+      [
+       "نسبة التداول = الأصول المتداولة ÷ الخصوم المتداولة",
+       "liquidity"
+      ],
+      [
+       "النسبة السريعة = (المتداول − المخزون) ÷ الخصوم المتداولة",
+       "liquidity"
+      ],
+      [
+       "النسبة النقدية = النقدية ÷ الخصوم المتداولة",
+       "liquidity"
+      ],
+      [
+       "دوران المخزون = تكلفة المبيعات ÷ المخزون، والأيام = ٣٦٥ ÷ الدوران",
+       "activity"
+      ],
+      [
+       "دوران المدينين = المبيعات ÷ المدينون، والأيام = ٣٦٥ ÷ الدوران",
+       "activity"
+      ],
+      [
+       "دوران الأصول = المبيعات ÷ إجمالي الأصول",
+       "activity"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الرفع والربحية والسوق",
+     "lines": [
+      [
+       "الدين ÷ الأصول، والدين ÷ حقوق الملكية",
+       "leverage"
+      ],
+      [
+       "تغطية الفوائد = الربح التشغيلي ÷ الفائدة",
+       "coverage"
+      ],
+      [
+       "هامش مجمل وتشغيلي وصافي = الربح ÷ المبيعات",
+       "profitability"
+      ],
+      [
+       "ROA = صافي الربح ÷ إجمالي الأصول، ROE = صافي الربح ÷ حقوق الملكية",
+       "return"
+      ],
+      [
+       "مكرر الربح = سعر السهم ÷ نصيب السهم، وتوزيعية السهم ÷ السعر",
+       "market"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وتُقرأ كل مجموعة بمنطقها: سيولة عالية جدًا قد تعني نقدًا معطلًا لا أمانًا، ودوران مخزون مرتفع جدًا قد يعني نقصًا في المخزون يهدد المبيعات، ورفع منخفض جدًا قد يعني تفويتًا لرافعة رخيصة. والنسبة ليست هدفًا في ذاتها بل مؤشرًا يحتاج تفسيرًا."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Liquidity and activity",
+     "lines": [
+      [
+       "Current ratio = current assets / current liabilities",
+       "liquidity"
+      ],
+      [
+       "Quick ratio = (current assets - inventory) / current liabilities",
+       "liquidity"
+      ],
+      [
+       "Cash ratio = cash / current liabilities",
+       "liquidity"
+      ],
+      [
+       "Inventory turnover = cost of sales / inventory, days = 365 / turnover",
+       "activity"
+      ],
+      [
+       "Receivables turnover = sales / receivables, days = 365 / turnover",
+       "activity"
+      ],
+      [
+       "Asset turnover = sales / total assets",
+       "activity"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Leverage, profitability and market",
+     "lines": [
+      [
+       "Debt / assets, and debt / equity",
+       "leverage"
+      ],
+      [
+       "Interest cover = operating profit / interest",
+       "coverage"
+      ],
+      [
+       "Gross, operating and net margin = profit / sales",
+       "profitability"
+      ],
+      [
+       "ROA = net profit / total assets; ROE = net profit / equity",
+       "return"
+      ],
+      [
+       "Price to earnings = share price / earnings per share; dividend yield = dividend / price",
+       "market"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Each group is read on its own logic: very high liquidity can mean idle cash rather than safety, very high inventory turnover can mean stock shortages that threaten sales, and very low leverage can mean forgoing cheap gearing. A ratio is a signal needing interpretation, not a goal in itself."
+    }
+   ]
+  },
+  {
+   "h_ar": "تحليل دوبونت: تفكيك العائد",
+   "h_en": "DuPont: breaking the return down",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلة",
+     "lines": [
+      [
+       "ROE = هامش الربح الصافي × دوران الأصول × مضاعف حقوق الملكية",
+       "three parts"
+      ],
+      [
+       "مضاعف حقوق الملكية = إجمالي الأصول ÷ حقوق الملكية",
+       "multiplier"
+      ],
+      [
+       "المعنى: ربحية المبيعات × كفاءة استخدام الأصول × درجة الرفع",
+       "reading"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "قيمة التفكيك أنه يحدد مصدر العائد: منشأتان قد تحققان ٢٠٪ عائدًا على حقوق الملكية، واحدة بهامش مرتفع ودوران منخفض، والأخرى بهامش رفيع ودوران مرتفع ورفع كبير. والأخيرة أكثر هشاشة في الأزمات لأن رفعها يضاعف الخسارة كما يضاعف الربح."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equation",
+     "lines": [
+      [
+       "ROE = net margin x asset turnover x equity multiplier",
+       "three parts"
+      ],
+      [
+       "Equity multiplier = total assets / equity",
+       "multiplier"
+      ],
+      [
+       "Reading: sales profitability x asset efficiency x degree of leverage",
+       "reading"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The value of the breakdown is that it names the source of the return: two entities can both earn 20% on equity, one on a high margin and low turnover, the other on a thin margin with high turnover and heavy leverage. The second is more fragile in a downturn, because leverage multiplies losses as it multiplies gains."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "المبيعات ١٬٠٠٠٬٠٠٠، تكلفة المبيعات ٦٠٠٬٠٠٠، مصاريف التشغيل ٢٥٠٬٠٠٠، الفائدة ٣٠٬٠٠٠، الضريبة ٣٠٬٠٠٠. الأصول ٨٠٠٬٠٠٠ (متداولة ٣٠٠٬٠٠٠: مخزون ١٢٠٬٠٠٠، مدينون ١٠٠٬٠٠٠، نقد ٨٠٬٠٠٠)، الخصوم المتداولة ٢٠٠٬٠٠٠، إجمالي الخصوم ٥٠٠٬٠٠٠، حقوق الملكية ٣٠٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "النتائج",
+     "lines": [
+      [
+       "مجمل الربح ٤٠٠٬٠٠٠ والربح التشغيلي ١٥٠٬٠٠٠ وصافي الربح",
+       "٩٠٬٠٠٠"
+      ],
+      [
+       "نسبة التداول = ٣٠٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠",
+       "١٫٥"
+      ],
+      [
+       "السريعة = (٣٠٠٬٠٠٠ − ١٢٠٬٠٠٠) ÷ ٢٠٠٬٠٠٠",
+       "٠٫٩"
+      ],
+      [
+       "النقدية = ٨٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠",
+       "٠٫٤"
+      ],
+      [
+       "رأس المال العامل = ٣٠٠٬٠٠٠ − ٢٠٠٬٠٠٠",
+       "١٠٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "النشاط والرفع",
+     "lines": [
+      [
+       "دوران المخزون = ٦٠٠٬٠٠٠ ÷ ١٢٠٬٠٠٠ = ٥ مرات",
+       "٧٣ يومًا"
+      ],
+      [
+       "دوران المدينين = ١٬٠٠٠٬٠٠٠ ÷ ١٠٠٬٠٠٠ = ١٠ مرات",
+       "٣٦٫٥ يومًا"
+      ],
+      [
+       "دوران الأصول = ١٬٠٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠",
+       "١٫٢٥"
+      ],
+      [
+       "الدين ÷ الأصول = ٥٠٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠",
+       "٦٢٫٥٪"
+      ],
+      [
+       "الدين ÷ حقوق الملكية = ٥٠٠٬٠٠٠ ÷ ٣٠٠٬٠٠٠",
+       "١٫٦٧"
+      ],
+      [
+       "تغطية الفوائد = ١٥٠٬٠٠٠ ÷ ٣٠٬٠٠٠",
+       "٥ مرات"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الربحية ودوبونت",
+     "lines": [
+      [
+       "هامش مجمل ٤٠٪، تشغيلي ١٥٪، صافي ٩٪",
+       "مئوية"
+      ],
+      [
+       "ROA = ٩٠٬٠٠٠ ÷ ٨٠٠٬٠٠٠",
+       "١١٫٢٥٪"
+      ],
+      [
+       "ROE = ٩٠٬٠٠٠ ÷ ٣٠٠٬٠٠٠",
+       "٣٠٪"
+      ],
+      [
+       "دوبونت = ٩٪ × ١٫٢٥ × ٢٫٦٦٧",
+       "٣٠٪"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "اقرأ الأرقام معًا: تغطية فوائد ٥ مرات مقبولة، لكن الدين ٦٢٫٥٪ من الأصول و١٫٦٧ من حقوق الملكية يعني أن نصف العائد جاء من الرفع لا من النشاط، وسيولة سريعة ٠٫٩ تعني أن المخزون لا يزال مطلوبًا للسداد. ثلاث إشارات معًا تُغيّر القراءة، وواحدة لا تكفي."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Sales 1,000,000, cost of sales 600,000, operating expenses 250,000, interest 30,000, tax 30,000. Assets 800,000 (current 300,000: inventory 120,000, receivables 100,000, cash 80,000), current liabilities 200,000, total liabilities 500,000, equity 300,000."
+    },
+    {
+     "type": "calc",
+     "title": "The results",
+     "lines": [
+      [
+       "Gross profit 400,000, operating profit 150,000, net profit",
+       "90,000"
+      ],
+      [
+       "Current ratio = 300,000 / 200,000",
+       "1.5"
+      ],
+      [
+       "Quick ratio = (300,000 - 120,000) / 200,000",
+       "0.9"
+      ],
+      [
+       "Cash ratio = 80,000 / 200,000",
+       "0.4"
+      ],
+      [
+       "Working capital = 300,000 - 200,000",
+       "100,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Activity and leverage",
+     "lines": [
+      [
+       "Inventory turnover = 600,000 / 120,000 = 5 times",
+       "73 days"
+      ],
+      [
+       "Receivables turnover = 1,000,000 / 100,000 = 10 times",
+       "36.5 days"
+      ],
+      [
+       "Asset turnover = 1,000,000 / 800,000",
+       "1.25"
+      ],
+      [
+       "Debt / assets = 500,000 / 800,000",
+       "62.5%"
+      ],
+      [
+       "Debt / equity = 500,000 / 300,000",
+       "1.67"
+      ],
+      [
+       "Interest cover = 150,000 / 30,000",
+       "5 times"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Profitability and DuPont",
+     "lines": [
+      [
+       "Gross margin 40%, operating 15%, net 9%",
+       "percentages"
+      ],
+      [
+       "ROA = 90,000 / 800,000",
+       "11.25%"
+      ],
+      [
+       "ROE = 90,000 / 300,000",
+       "30%"
+      ],
+      [
+       "DuPont = 9% x 1.25 x 2.667",
+       "30%"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Read the figures together: interest cover of five times is acceptable, but debt at 62.5% of assets and 1.67 of equity means half the return comes from leverage rather than activity, and a quick ratio of 0.9 means inventory is still needed to pay. Three signals together change the reading; one never does."
+    }
+   ]
+  },
+  {
+   "h_ar": "جودة الأرباح، والمصري والدولي، ونقاط للحفظ",
+   "h_en": "Earnings quality, Egyptian and IFRS, and memory points",
+   "ar": [
+    {
+     "type": "p",
+     "t": "جودة الأرباح: ربح لا يُترجم إلى نقد ليس ربحًا عالي الجودة. وإشارات الإنذار المتكررة: المدينون ينمون أسرع من المبيعات، والمخزون ينمو أسرع من تكلفة المبيعات، والتدفق التشغيلي أقل من صافي الربح لسنوات، ورسملة مصروفات كان يجب تحميلها، وتغير السياسات المحاسبية بلا مبرر تجاري."
+    },
+    {
+     "type": "p",
+     "t": "والبند في المنهج الرسمي هو التحليل المالي وتفسير القوائم، ولا يوجد معيار محاسبي واحد يقابله لأنه أداة تحليل لا معالجة. لكن التحليل يتأثر بالمعايير: فالنسب المحسوبة على قوائم معدة وفق النص المصري تختلف عن نظيرتها وفق النماذج الدولية عندما تختلف المعالجة — مثل الإيجار بين IAS 17 وIFRS 16، والأدوات المالية بين IAS 39 وIFRS 9. فإن قارنت منشأة محلية بأخرى دولية فوحّد أساس المعالجة أولًا."
+    },
+    {
+     "type": "note",
+     "t": "قبل الاعتماد على أي تفصيل خلافي أو رقم رسمي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية، والأرقام الرسمية من مصادرها. وأرقام هذا الموضوع كلها توضيحية من تأليفنا."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "النسبة بلا مرجع لا تعني شيئًا: قارن بالزمن والقطاع والموازنة.",
+      "السيولة تقيس القدرة على السداد القريب، لا الربحية.",
+      "النسبة السريعة تستبعد المخزون لأنه الأبطأ تحولًا إلى نقد.",
+      "دوران المخزون والمدينين يُقرأ بالأيام لا بالمرات فقط.",
+      "تغطية الفوائد تقيس هامش الأمان في الأرباح التشغيلية.",
+      "ROE يتفكك إلى هامش × دوران × مضاعف، والرفع هو الجزء الهش.",
+      "جودة الأرباح: الربح الذي لا يتحول إلى نقد إشارة إنذار.",
+      "التحليل يتأثر بأساس المعايير، فوحّد الأساس قبل المقارنة بين منشأتين."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "النسبة",
+      "القيمة"
+     ],
+     "rows": [
+      [
+       "التداول",
+       "١٫٥"
+      ],
+      [
+       "السريعة",
+       "٠٫٩"
+      ],
+      [
+       "دوران المخزون",
+       "٥ مرات / ٧٣ يومًا"
+      ],
+      [
+       "الدين ÷ حقوق الملكية",
+       "١٫٦٧"
+      ],
+      [
+       "تغطية الفوائد",
+       "٥ مرات"
+      ],
+      [
+       "ROA",
+       "١١٫٢٥٪"
+      ],
+      [
+       "ROE",
+       "٣٠٪"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Earnings quality: profit that does not convert into cash is not high-quality profit. The recurring warning signs: receivables growing faster than sales, inventory growing faster than cost of sales, operating cash below net profit for several years, costs capitalised that should have been charged, and accounting policy changes with no commercial reason."
+    },
+    {
+     "type": "p",
+     "t": "The syllabus item is financial analysis and interpretation of statements, and no single accounting standard corresponds to it because it is an analytical tool rather than a treatment. Analysis is still shaped by standards: ratios computed on statements prepared under the Egyptian text differ from those under international models where the treatment differs, such as leases between IAS 17 and IFRS 16, and financial instruments between IAS 39 and IFRS 9. When comparing a local entity with an international one, align the basis first."
+    },
+    {
+     "type": "note",
+     "t": "Before relying on any disputed detail or official figure: check the Egyptian text in force on the Financial Regulatory Authority site, and take official figures from their own sources. Every figure in this topic is illustrative and our own."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "A ratio without a benchmark means nothing: compare with time, sector and budget.",
+      "Liquidity measures near-term payment capacity, not profitability.",
+      "The quick ratio excludes inventory because it converts to cash slowest.",
+      "Inventory and receivables turnover is read in days, not only in turns.",
+      "Interest cover measures the safety margin in operating profit.",
+      "ROE breaks into margin x turnover x multiplier, and leverage is the fragile part.",
+      "Earnings quality: profit that does not turn into cash is a warning.",
+      "Analysis depends on the standards' basis, so align the basis before comparing two entities."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Ratio",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Current",
+       "1.5"
+      ],
+      [
+       "Quick",
+       "0.9"
+      ],
+      [
+       "Inventory turnover",
+       "5 times / 73 days"
+      ],
+      [
+       "Debt / equity",
+       "1.67"
+      ],
+      [
+       "Interest cover",
+       "5 times"
+      ],
+      [
+       "ROA",
+       "11.25%"
+      ],
+      [
+       "ROE",
+       "30%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة الحكم: لا تحكم على نسبة من سنة واحدة. الانحراف الحقيقي هو ما يستمر ثلاث سنوات أو يخرج عن القطاع، لا ما يتغير مرة واحدة.",
+      "اقرأ الأرقام معًا: تغطية فوائد ٥ مرات مقبولة، لكن الدين ٦٢٫٥٪ من الأصول و١٫٦٧ من حقوق الملكية يعني أن نصف العائد جاء من الرفع لا من النشاط، وسيولة سريعة ٠٫٩ تعني أن المخزون لا يزال مطلوبًا للسداد. ثلاث إشارات معًا تُغيّر القراءة، وواحدة لا تكفي.",
+      "قبل الاعتماد على أي تفصيل خلافي أو رقم رسمي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية، والأرقام الرسمية من مصادرها. وأرقام هذا الموضوع كلها توضيحية من تأليفنا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The judgement rule: never decide on one year's ratio. A real signal persists three years or departs from the sector; a single-year movement usually does not.",
+      "Read the figures together: interest cover of five times is acceptable, but debt at 62.5% of assets and 1.67 of equity means half the return comes from leverage rather than activity, and a quick ratio of 0.9 means inventory is still needed to pay. Three signals together change the reading; one never does.",
+      "Before relying on any disputed detail or official figure: check the Egyptian text in force on the Financial Regulatory Authority site, and take official figures from their own sources. Every figure in this topic is illustrative and our own."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التحليل المالي يحوّل القوائم إلى قرار: هل المنشأة قادرة على السداد؟",
+      "مجموعات النسب: وتُقرأ كل مجموعة بمنطقها: سيولة عالية جدًا قد تعني نقدًا معطلًا لا أمانًا، ودوران مخزون مرتفع جدًا قد يعني…",
+      "تحليل دوبونت: تفكيك العائد: قيمة التفكيك أنه يحدد مصدر العائد: منشأتان قد تحققان ٢٠٪ عائدًا على حقوق الملكية، واحدة بهامش مرتفع ودوران…",
+      "قاعدة الحكم: لا تحكم على نسبة من سنة واحدة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Financial analysis turns statements into a decision: can the entity pay? Does it earn from its activity or from something else?…",
+      "The ratio groups: Each group is read on its own logic: very high liquidity can mean idle cash rather than safety, very high…",
+      "DuPont: breaking the return down: The value of the breakdown is that it names the source of the return: two entities can both earn 20% on…",
+      "The judgement rule: never decide on one year's ratio.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "التحليل المالي وتفسير القوائم",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — البند التاسع عشر: نسب السيولة والنشاط والرفع والربحية، وتحليل دوبونت، والحجم المشترك والاتجاه، وجودة الأرباح.",
+  "tree": [
+   {
+    "t": "النسب",
+    "kids": [
+     "السيولة",
+     "النشاط",
+     "الرفع",
+     "الربحية",
+     "السوقية"
+    ]
+   },
+   {
+    "t": "الأدوات",
+    "kids": [
+     "الأفقي",
+     "الحجم المشترك",
+     "الاتجاه",
+     "دوبونت"
+    ]
+   },
+   {
+    "t": "الحكم",
+    "kids": [
+     "المرجع والمقارنة",
+     "جودة الأرباح",
+     "إشارات الإنذار",
+     "أساس المعايير"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "أصول متداولة ٣٠٠٬٠٠٠ وخصوم متداولة ٢٠٠٬٠٠٠. نسبة التداول:",
+    "opts": [
+     "١٫٥",
+     "٠٫٦٧",
+     "١٠٠٬٠٠٠",
+     "٢"
+    ],
+    "a": 0,
+    "why": "٣٠٠٬٠٠٠ ÷ ٢٠٠٬٠٠٠ = ١٫٥."
+   },
+   {
+    "q": "ومخزون ١٢٠٬٠٠٠. النسبة السريعة:",
+    "opts": [
+     "١٫٥",
+     "٠٫٩",
+     "٠٫٤",
+     "١٫٢"
+    ],
+    "a": 1,
+    "why": "(٣٠٠٬٠٠٠ − ١٢٠٬٠٠٠) ÷ ٢٠٠٬٠٠٠ = ٠٫٩."
+   },
+   {
+    "q": "تكلفة مبيعات ٦٠٠٬٠٠٠ ومخزون ١٢٠٬٠٠٠. أيام المخزون:",
+    "opts": [
+     "٥ أيام",
+     "٧٣ يومًا",
+     "١٢٠ يومًا",
+     "٣٦٫٥ يومًا"
+    ],
+    "a": 1,
+    "why": "الدوران ٥ مرات، و٣٦٥ ÷ ٥ = ٧٣."
+   },
+   {
+    "q": "تغطية الفوائد ٥ مرات تعني:",
+    "opts": [
+     "الربح التشغيلي خمسة أضعاف الفائدة",
+     "الفائدة خمسة أضعاف الربح",
+     "الدين خمسة أضعاف حقوق الملكية",
+     "السيولة خمسة أضعاف"
+    ],
+    "a": 0,
+    "why": "الربح التشغيلي ÷ الفائدة = ٥."
+   },
+   {
+    "q": "تفكيك دوبونت لـROE هو:",
+    "opts": [
+     "هامش × دوران × مضاعف حقوق الملكية",
+     "هامش + دوران + مضاعف",
+     "صافي الربح ÷ المبيعات",
+     "الأصول ÷ الخصوم"
+    ],
+    "a": 0,
+    "why": "ثلاثة أجزاء مضروبة."
+   },
+   {
+    "q": "ارتفاع المدينين أسرع من المبيعات لثلاث سنوات إشارة إلى:",
+    "opts": [
+     "تحسن السيولة",
+     "ضعف جودة الأرباح",
+     "زيادة الربحية",
+     "انخفاض الرفع"
+    ],
+    "a": 1,
+    "why": "ربح لا يتحول إلى نقد."
+   },
+   {
+    "q": "النسبة التي تستبعد المخزون من الأصول المتداولة هي:",
+    "opts": [
+     "نسبة التداول",
+     "النسبة السريعة",
+     "النسبة النقدية",
+     "دوران الأصول"
+    ],
+    "a": 1,
+    "why": "السريعة تستبعد المخزون."
+   },
+   {
+    "q": "مقارنة نسب منشأة محلية بمنشأة دولية تتطلب أولًا:",
+    "opts": [
+     "تجاهل الفروق",
+     "توحيد أساس المعالجة المحاسبية",
+     "استخدام سنة مختلفة",
+     "حساب النسب بالدولار"
+    ],
+    "a": 1,
+    "why": "اختلاف المعالجة يغيّر النسب."
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial analysis and interpretation of statements",
+  "sub": "Intermediate level · Financial accounting — item nineteen: liquidity, activity, leverage and profitability ratios, DuPont analysis, common size and trend, and earnings quality.",
+  "tree": [
+   {
+    "t": "Ratios",
+    "kids": [
+     "Liquidity",
+     "Activity",
+     "Leverage",
+     "Profitability",
+     "Market"
+    ]
+   },
+   {
+    "t": "Tools",
+    "kids": [
+     "Horizontal",
+     "Common size",
+     "Trend",
+     "DuPont"
+    ]
+   },
+   {
+    "t": "Judgement",
+    "kids": [
+     "Benchmarks",
+     "Earnings quality",
+     "Warning signs",
+     "Standards basis"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Current assets 300,000 and current liabilities 200,000. The current ratio is:",
+    "opts": [
+     "1.5",
+     "0.67",
+     "100,000",
+     "2"
+    ],
+    "a": 0,
+    "why": "300,000 / 200,000 = 1.5."
+   },
+   {
+    "q": "With inventory of 120,000, the quick ratio is:",
+    "opts": [
+     "1.5",
+     "0.9",
+     "0.4",
+     "1.2"
+    ],
+    "a": 1,
+    "why": "(300,000 - 120,000) / 200,000 = 0.9."
+   },
+   {
+    "q": "Cost of sales 600,000 and inventory 120,000. Inventory days are:",
+    "opts": [
+     "5 days",
+     "73 days",
+     "120 days",
+     "36.5 days"
+    ],
+    "a": 1,
+    "why": "Turnover is 5 times, and 365 / 5 = 73."
+   },
+   {
+    "q": "Interest cover of five times means:",
+    "opts": [
+     "Operating profit is five times the interest",
+     "Interest is five times the profit",
+     "Debt is five times equity",
+     "Liquidity is five times"
+    ],
+    "a": 0,
+    "why": "Operating profit / interest = 5."
+   },
+   {
+    "q": "The DuPont breakdown of ROE is:",
+    "opts": [
+     "Margin x turnover x equity multiplier",
+     "Margin plus turnover plus multiplier",
+     "Net profit / sales",
+     "Assets / liabilities"
+    ],
+    "a": 0,
+    "why": "Three multiplied parts."
+   },
+   {
+    "q": "Receivables rising faster than sales for three years signals:",
+    "opts": [
+     "Better liquidity",
+     "Weak earnings quality",
+     "Higher profitability",
+     "Lower leverage"
+    ],
+    "a": 1,
+    "why": "Profit that does not convert to cash."
+   },
+   {
+    "q": "The ratio that excludes inventory from current assets is:",
+    "opts": [
+     "Current ratio",
+     "Quick ratio",
+     "Cash ratio",
+     "Asset turnover"
+    ],
+    "a": 1,
+    "why": "The quick ratio excludes inventory."
+   },
+   {
+    "q": "Comparing a local entity's ratios with an international one requires first:",
+    "opts": [
+     "Ignoring the differences",
+     "Aligning the accounting basis",
+     "Using a different year",
+     "Converting the ratios to dollars"
+    ],
+    "a": 1,
+    "why": "Different treatment changes the ratios."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند التاسع عشر: التحليل المالي وتفسير القوائم. ولا يوجد معيار محاسبي واحد يقابل هذا البند لأنه أداة تحليل، والقوائم المحللة تُعد وفق معايير المحاسبة المصرية التي تُراجع على موقع الهيئة العامة للرقابة المالية. والأرقام في هذا الموضوع توضيحية من تأليفنا.",
+ "source_en": "ESAA official syllabus, intermediate level, financial accounting, item nineteen: financial analysis and interpretation of statements. No single accounting standard corresponds to this item because it is an analytical tool, and the statements analysed are prepared under Egyptian standards, checked on the Financial Regulatory Authority site. The figures in this topic are illustrative and our own."
+}

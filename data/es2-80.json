@@ -303,6 +303,66 @@
      "t": "The reading: 300,000 is a real misstatement but below 500,000, so the opinion stands - and it must still be communicated. The gap opens when that is translated into \"nothing\"."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الجواب المهني على الفجوة تعليم وتواصل، لا وعد بضمان أوسع. ومن يوعد بضمان مطلق يوسّع مسؤوليته بلا مقابل مهني.",
+      "وسؤال متكرر: هل المراجع مسؤول عن كشف الغش؟ مسؤوليته محددة في المعيار: إجراءات للكشف عن تحريف جوهري، لا تحقيق شامل. والخلط بين الاثنين هو جوهر الفجوة.",
+      "القراءة: ٣٠٠٬٠٠٠ تحريف حقيقي لكنه أقل من ٥٠٠٬٠٠٠، فلا يغيّر الرأي — ويجب أن يُبلَّغ عنه. الفجوة تنشأ حين يُترجم هذا إلى «لا شيء»."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the professional answer to the gap is education and communication, not a promise of wider assurance. Promising absolute assurance widens liability with no professional return.",
+      "A recurring question: is the auditor responsible for detecting fraud? The responsibility is defined in the standard: procedures to detect material misstatement, not a full investigation. Confusing the two is the heart of the gap.",
+      "The reading: 300,000 is a real misstatement but below 500,000, so the opinion stands - and it must still be communicated. The gap opens when that is translated into \"nothing\"."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: فجوة التوقعات ليست خطأً مهنيًا بالضرورة: هي الفرق بين ما يفهمه الجمهور من كلمة «مراجعة» وما يقدمه المراجع فعلًا وفق المعايير.",
+      "التفصيل: الفجوة تظهر في ثلاثة مواضع: تقرير المراجع، ومتطلبات الإفصاح، والتواصل مع لجنة المراجعة.",
+      "قاعدة: الجواب المهني على الفجوة تعليم وتواصل، لا وعد بضمان أوسع.",
+      "وسؤال متكرر: هل المراجع مسؤول عن كشف الغش؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The expectation gap is not necessarily a professional failure: it is the distance between what the public understands by an audit…",
+      "The detail: The gap shows in three places: the auditor's report, disclosure requirements, and communication with the…",
+      "The rule: the professional answer to the gap is education and communication, not a promise of wider assurance.",
+      "A recurring question: is the auditor responsible for detecting fraud? The responsibility is defined in the standard:…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

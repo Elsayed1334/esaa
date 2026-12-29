@@ -424,6 +424,34 @@
      "t": "Five computed formulas."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: تقييم السهم يجيب على سؤال: ما قيمته اليوم؟",
+      "الطرق العادية والزمنية: القيمة الاسمية والقيمة الدفترية والقيمة السوقية طرق بسيطة، لكنها لا تعكس التوقعات.",
+      "الطرق المعتمدة على السوق: مضاعف الربحية (P/E) يقارن سعر السهم بربحية السهم، ومضاعف القيمة الدفترية يقارن السعر بحقوق الملكية للسهم.",
+      "الأسهم الممتازة: السهم الممتاز له حق أول في التوزيعات وفي التصفية قبل العادي، وغالبًا بتوزيع ثابت، وقد يكون تراكميًا أو قابلًا…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Valuing a share answers: what is it worth today? Methods use book value, market price, or discounted expected flows.",
+      "Simple and time value methods: Par, book and market values are simple but ignore expectations; time value methods discount expected…",
+      "Market based methods: Price to earnings compares price with earnings per share; price to book compares price with book value per…",
+      "Preferred shares: A preferred share ranks ahead of ordinary shares for dividends and liquidation, usually with a fixed…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

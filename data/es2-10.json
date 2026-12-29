@@ -408,6 +408,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المراجع لا يقدم خدمة واحدة.",
+      "مهام التأكد الأخرى: مهام التأكد بخلاف مراجعة أو فحص المعلومات المالية التاريخية تشمل التأكد على معلومات مستقبلية أو على نظم…",
+      "الإجراءات المتفق عليها وإعداد القوائم: في الإجراءات المتفق عليها لا يقدم المراجع تأكدًا: ينفذ إجراءات محددة اتفق عليها الأطراف ويبلغ بالنتائج…",
+      "فجوة التوقعات: فجوة التوقعات هي الفرق بين ما يعتقد الجمهور أن المراجعة تضمنه وما تضمنه فعلًا: المراجعة لا تضمن عدم وجود غش…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The auditor offers more than one service.",
+      "Other assurance engagements: Assurance on information other than historical financial information covers prospective information or…",
+      "Agreed-upon procedures and preparation: In agreed-upon procedures the auditor gives no assurance: he performs specified procedures and reports…",
+      "The expectation gap: The expectation gap is the difference between what the public believes an audit guarantees and what it does:…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

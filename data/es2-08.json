@@ -428,6 +428,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الإجراءات التحليلية هي تقييم معلومات مالية بتحليل علاقات معقولة بين بيانات مالية وغير مالية.",
+      "أساليب التحليل: الأساليب تمتد من البسيط إلى النمذجة: تحليل الاتجاه، والتوزيع النسبي، والتحليل بالنسب، وتحليل الانحدار،…",
+      "الاعتماد على الإجراء: الاعتماد على نتيجة الإجراء التحليلي يتوقف على: دقة التوقع، وموثوقية البيانات، ودرجة التجميع (بنود مجمعة أقل…",
+      "الخطر والقيود: الإجراء التحليلي يقيس علاقة متوقعة، فهو ضعيف أمام تحريف مقصود يحافظ على العلاقة (مثل توزيع خطأ على بنود…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Analytical procedures evaluate financial information by analysing plausible relationships among financial and non-financial data.",
+      "Techniques: Techniques run from simple to modelling: trend analysis, common size, ratio analysis, regression,…",
+      "Reliance on the procedure: Reliance depends on the precision of the expectation, data reliability, level of aggregation and the…",
+      "Risk and limits: Analytical procedures are weak against a misstatement that preserves the expected relation, so they cannot…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

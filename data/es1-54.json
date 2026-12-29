@@ -415,6 +415,66 @@
      "t": "Remember the dividing line: an intangible is identifiable and measured separately, while goodwill is not identifiable and is recognised only in a business combination. That line settles most questions in this item."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: لا يُرسمل ما لا يمكن قياس تكلفته بمصداقية، ولا يُرسمل ما لا يُتوقع له منفعة اقتصادية مستقبلية. الرسملة اختيار مقيد لا حرية تقدير.",
+      "والخطأ الشائع: رسملة تكاليف بحث وإطارات عامة بوصفها «تطويرًا». الفاصل هو وجود مشروع محدد قابل للقياس، لا وجود قسم يسمى البحث والتطوير.",
+      "القراءة: ٦٬٠٠٠٬٠٠٠ لم تُصرف مرة واحدة بل على ٥ سنوات، والشهرة لم تُطفأ لكنها انخفضت ١٬٥٠٠٬٠٠٠. من يخلط بين الإطفاء والاضمحلال يخطئ في السنة وفي المبلغ."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: nothing is capitalised whose cost cannot be measured reliably, and nothing is capitalised without expected future economic benefit. Capitalisation is a constrained choice, not a free judgement.",
+      "The common error: capitalising research cost and general frameworks as \"development\". The dividing line is a specific measurable project, not the existence of a department called research and development.",
+      "The reading: the 6,000,000 was not spent at once but over five years, and goodwill was not amortised yet fell by 1,500,000. Confusing amortisation with impairment gets both the year and the amount wrong."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الأصل غير الملموس أصل قابل للتحديد بلا جوهر مادي، مثل برنامج أو علامة تجارية أو ترخيص.",
+      "شروط رسملة التطوير: تُرسمل تكلفة التطوير فقط إذا تحققت الشروط مجتمعة.",
+      "قاعدة: لا يُرسمل ما لا يمكن قياس تكلفته بمصداقية، ولا يُرسمل ما لا يُتوقع له منفعة اقتصادية مستقبلية.",
+      "والخطأ الشائع: رسملة تكاليف بحث وإطارات عامة بوصفها «تطويرًا».",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An intangible asset is an identifiable asset without physical substance, such as software, a brand or a licence.",
+      "Conditions for capitalising development: Development cost is capitalised only where the conditions are met together.",
+      "The rule: nothing is capitalised whose cost cannot be measured reliably, and nothing is capitalised without expected…",
+      "The common error: capitalising research cost and general frameworks as \"development\".",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

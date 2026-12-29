@@ -303,6 +303,66 @@
      "t": "The reading: 500,000 is legally due and the 300,000 is an accounting liability presented in the statements. Confusing them is the most serious error in this item."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الضريبة المؤجلة لا تُخصم من الوعاء الضريبي ولا تُضاف إليه. من يخصمها من الضريبة المستحقة يخلط بين المحاسبة والالتزام القانوني.",
+      "وسؤال متكرر: هل تُقاص الضريبة المؤجلة مع الضريبة الجارية؟ بشروط، لا بشكل مطلق — وتُقرأ من المعيار.",
+      "القراءة: ٥٠٠٬٠٠٠ مستحقة قانونًا، والـ٣٠٠٬٠٠٠ التزام محاسبي يُعرض في القوائم. والخلط بينهما هو أخطر خطأ في هذا البند."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: deferred tax is neither deducted from nor added to the tax base. Deducting it from the tax due confuses accounting with the legal liability.",
+      "A recurring question: may deferred tax be offset against current tax? On conditions, not absolutely - and that is read from the standard.",
+      "The reading: 500,000 is legally due and the 300,000 is an accounting liability presented in the statements. Confusing them is the most serious error in this item."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الضريبة المؤجلة رقم محاسبي، فمكانها القوائم لا الإقرار.",
+      "التفصيل: العرض يبدأ بتصنيف البنود: التزامات مؤجلة وأصول مؤجلة، ويُقاس كل منها على حدة.",
+      "قاعدة: الضريبة المؤجلة لا تُخصم من الوعاء الضريبي ولا تُضاف إليه.",
+      "وسؤال متكرر: هل تُقاص الضريبة المؤجلة مع الضريبة الجارية؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Deferred tax is an accounting number, so it belongs in the statements, not the return.",
+      "The detail: Presentation starts with classifying the items: deferred liabilities and deferred assets, each measured…",
+      "The rule: deferred tax is neither deducted from nor added to the tax base.",
+      "A recurring question: may deferred tax be offset against current tax? On conditions, not absolutely - and that is read…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -311,6 +311,66 @@
      "t": "The reading: 675,000 is the liability in the example, the 75,000 shows the effect of the rate choice, and 225,000 is the possible effect of the dispute that is disclosed."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: لا تُبنى ضريبة مؤجلة على أساس ضريبي متوقع لم يُعتمد بعد، إلا مع إفصاح واضح عن عدم اليقين.",
+      "وسؤال متكرر: هل يُعاد قياس الضريبة المؤجلة عند تغيير السعر؟ نعم من تاريخ سريانه، والفرق يُحمّل للدخل (أو لحقوق الملكية إن كان البند الأصلي فيها).",
+      "القراءة: ٦٧٥٬٠٠٠ هو الالتزام في المثال، والفرق ٧٥٬٠٠٠ يوضح أثر اختيار السعر، و٢٢٥٬٠٠٠ هو الأثر المحتمل للنزاع الذي يُفصح عنه."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: deferred tax is not built on an unapproved expected tax base without clear disclosure of the uncertainty.",
+      "A recurring question: is deferred tax remeasured when the rate changes? Yes, from its effective date, and the difference goes to income (or to equity where the original item was in equity).",
+      "The reading: 675,000 is the liability in the example, the 75,000 shows the effect of the rate choice, and 225,000 is the possible effect of the dispute that is disclosed."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الضريبة المؤجلة رقم محاسبي مبني على فرق بين القيمة الدفترية والأساس الضريبي، فإذا كان الأساس الضريبي نفسه غير مؤكد (بسبب فحص أو…",
+      "التفصيل: المراجعة تبدأ من الإقرار: هل الأساس المستخدم مطابق لما قُدم فعلًا؟",
+      "قاعدة: لا تُبنى ضريبة مؤجلة على أساس ضريبي متوقع لم يُعتمد بعد، إلا مع إفصاح واضح عن عدم اليقين.",
+      "وسؤال متكرر: هل يُعاد قياس الضريبة المؤجلة عند تغيير السعر؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Deferred tax is an accounting number built on the difference between carrying amount and tax base, so where the tax base itself…",
+      "The detail: The review starts from the return: is the basis used the one actually filed? Then the temporary differences…",
+      "The rule: deferred tax is not built on an unapproved expected tax base without clear disclosure of the uncertainty.",
+      "A recurring question: is deferred tax remeasured when the rate changes? Yes, from its effective date, and the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

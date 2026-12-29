@@ -311,6 +311,66 @@
      "t": "The reading: 40 of 2,000 deserve the work. The tool produced the list and judgement produced the classification."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الأداة الجديدة توسّع القدرة ولا تلغي الحكم المهني. من يعتمد على مخرجات التحليل بلا فحص منطقها يبدّل دليلًا بدليل أضعف.",
+      "وسؤال متكرر: هل تحل الأدوات محل المراجع؟ لا؛ تغيّر توزيع وقته: أقل جمعًا وأكثر تقييمًا. والمسؤولية تبقى على الحكم.",
+      "القراءة: ٤٠ من ٢٬٠٠٠ هي ما يستحق العمل. والأداة أنتجت القائمة والحكم أنتج التصنيف، ولا واحد يغني عن الآخر."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a new tool widens capability without replacing professional judgement. Relying on analytics output without testing its logic swaps evidence for weaker evidence.",
+      "A recurring question: do tools replace the auditor? No; they change how time is split: less gathering, more evaluating. The responsibility stays with judgement.",
+      "The reading: 40 of 2,000 deserve the work. The tool produced the list and judgement produced the classification."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المشكلات المعاصرة هي ما دخل على المهنة بعد المعايير الكلاسيكية: البيانات الضخمة، والتحليل الآلي، والاستدامة، والأمن السيبراني،…",
+      "التفصيل: في التحليل الآلي يُختبر المجتمع كله بدل العينة، فتظهر استثناءات كثيرة لا تُفحص كلها.",
+      "قاعدة: الأداة الجديدة توسّع القدرة ولا تلغي الحكم المهني.",
+      "وسؤال متكرر: هل تحل الأدوات محل المراجع؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Current problems are what entered the profession after the classic standards: big data, analytics, sustainability, cybersecurity,…",
+      "The detail: With analytics the whole population is tested instead of a sample, producing many exceptions that cannot all…",
+      "The rule: a new tool widens capability without replacing professional judgement.",
+      "A recurring question: do tools replace the auditor? No; they change how time is split: less gathering, more evaluating.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

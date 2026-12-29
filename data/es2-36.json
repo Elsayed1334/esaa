@@ -412,6 +412,34 @@
      "t": "The computed example gives 11.4%."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: هيكل رأس المال هو مزيج الدين وحقوق الملكية.",
+      "دوراند وميلر-موديجلياني: دوراند (١٩٥٢) عرض ثلاث درجات: صافي الدخل، وصافي التشغيل، والدرجة التقليدية.",
+      "الإفلاس والوكالة والمقايضة: مع زيادة الدين تزيد احتمالية الإفلاس وتكاليفه: مباشرة (رسوم قانونية وإدارية) وغير مباشرة (فقد عملاء وموردين…",
+      "تكلفة التمويل المرجحة: تكلفة التمويل المرجحة (WACC) هي متوسط تكلفة مصادر التمويل موزونًا بأوزانها السوقية، مع تعديل تكلفة الدين…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Capital structure is the mix of debt and equity: is there an optimal mix that lowers cost and raises value?",
+      "Durand and Modigliani-Miller: Durand (1952) presented net income, net operating income and the traditional view, the last holding that a…",
+      "Bankruptcy, agency and the trade-off: More debt raises bankruptcy probability and its costs, direct and indirect, plus agency costs between…",
+      "Weighted average cost of capital: WACC is the average cost of financing weighted by market values, with debt cost adjusted for tax.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

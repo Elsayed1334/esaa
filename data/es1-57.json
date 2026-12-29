@@ -399,6 +399,66 @@
      "t": "Remember the balance: consolidated profit equals the parent's share plus the non-controlling interest. Any answer that does not balance has an error in an earlier step."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: حصة غير المسيطرة تُعرض توزيعًا للربح المجمع بعد الوصول إليه، لا مصروفًا في حساب الربح. من يضعها في المصروفات يخفض الربح المجمع خطأً.",
+      "سؤال شائع: هل يُجمع إيراد التابعة كاملًا عند ملكية ٨٠٪؟ نعم، التجميع يجمع ١٠٠٪ من الإيراد والمصروف ثم يوزع الربح، لأن السيطرة على النشاط كله لا على ٨٠٪ منه.",
+      "القراءة: الربح غير المحقق استُبعد كاملًا من الربح المجمع، لكنه لم يُحمّل على غير المسيطر في التوزيع لأنه خُصم قبل التوزيع. والحساب يتوازن: ١١٬٨٨٠٬٠٠٠ + ٥٢٠٬٠٠٠ = ١٢٬٤٠٠٬٠٠٠."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the non-controlling interest is presented as an allocation of consolidated profit once reached, not as an expense in arriving at profit. Putting it among expenses understates consolidated profit.",
+      "A frequent question: is a subsidiary's revenue consolidated in full at 80% ownership? Yes, consolidation adds 100% of revenue and expense and then allocates profit, because control is over the whole activity and not over 80% of it.",
+      "The reading: the unrealised profit was removed from consolidated profit in full but not charged to the NCI in the allocation, because it was deducted before the split. The arithmetic balances: 11,880,000 plus 520,000 equals 12,400,000."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قائمة الدخل المجمعة تجمع إيراد ومصروف الأم والتابعة كأنهما منشأة واحدة، بعد استبعاد ما حدث بينهما.",
+      "الخطوات: ابدأ بجمع الإيراد والمصروف، ثم استبعد المبيعات والأرصدة الداخلية، ثم استبعد الربح غير المحقق في المخزون، ثم…",
+      "قاعدة: حصة غير المسيطرة تُعرض توزيعًا للربح المجمع بعد الوصول إليه، لا مصروفًا في حساب الربح.",
+      "سؤال شائع: هل يُجمع إيراد التابعة كاملًا عند ملكية ٨٠٪؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The consolidated income statement adds the parent's and subsidiary's revenue and expense as one entity, after eliminating what…",
+      "The steps: Start by adding revenue and expense, then eliminate intra-group sales and balances, then remove unrealised…",
+      "The rule: the non-controlling interest is presented as an allocation of consolidated profit once reached, not as an…",
+      "A frequent question: is a subsidiary's revenue consolidated in full at 80% ownership? Yes, consolidation adds 100% of…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

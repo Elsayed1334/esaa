@@ -457,6 +457,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: في النظام الإلكتروني، الرقابة العامة تسبق اختبار التفاصيل. من يفحص ألف معاملة بنظام إعداده خاطئ يفحص ألف خطأ متكرر لا ألف حالة مستقلة.",
+      "قاعدة: إذا لم تكن الرقابة العامة موثوقة، فلا يمكن الاعتماد على التقارير الآلية كدليل. والاعتماد على تقرير بلا فحص مصدره أشهر خطأ في هذه البيئة.",
+      "القراءة: العينة قالت ٨٫٣٪، والإعداد قال السبب والحجم. الفرق بين ٥ أخطاء و٢٨٬٠٠٠ معاملة هو الفرق بين مراجعة تفحص البنود ومراجعة تفهم النظام."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: in an IT system, general controls come before detail testing. Someone who tests a thousand transactions on a wrongly configured system tests a thousand repeats of one error, not a thousand independent cases.",
+      "The rule: where general controls are unreliable, automated reports cannot be used as evidence. Relying on a report without testing its source is the commonest error in this environment.",
+      "The reading: the sample said 8.3%, and the settings said the cause and the size. The distance between 5 errors and 28,000 transactions is the distance between auditing items and understanding the system."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: المراجعة في بيئة التشغيل الإلكتروني لا تغيّر هدف المراجعة، بل تغيّر وسائلها: البيانات في نظام، والرقابة على النظام جزء من…",
+      "الإجراءات: والتدقيق بمساعدة الحاسب ليس رفاهية: استخراج كل المعاملات وفحصها بالكامل قد يكون أسهل من سحب عينة، ويحوّل…",
+      "قاعدة: في النظام الإلكتروني، الرقابة العامة تسبق اختبار التفاصيل.",
+      "قاعدة: إذا لم تكن الرقابة العامة موثوقة، فلا يمكن الاعتماد على التقارير الآلية كدليل.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Auditing in an IT environment does not change the objective but the means: data sits in a system, controls over the system are…",
+      "The procedures: Computer-assisted auditing is not a luxury: extracting and testing every transaction can be easier than…",
+      "The rule: in an IT system, general controls come before detail testing.",
+      "The rule: where general controls are unreliable, automated reports cannot be used as evidence.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

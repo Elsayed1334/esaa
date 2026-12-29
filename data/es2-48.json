@@ -418,6 +418,34 @@
      "t": "The two measurement formulas are the key."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الضريبة المؤجلة تنشأ من اختلاف توقيت الاعتراف بين القوائم والوعاء الضريبي: بند يُعترف به محاسبيًا الآن وضريبيًا لاحقًا، أو العكس.",
+      "الأساس وفق معيار ٢٤: يُقاس الفرق المؤقت بمقارنة القيمة الدفترية للأصل أو الالتزام بأساسه الضريبي.",
+      "المراجعة الضريبية للقياس: المراجع يفحص: صحة تحديد الفروق المؤقتة، وحساب الأساس الضريبي، وافتراضات الربح المستقبلي، وسعر الضريبة…",
+      "العرض والإفصاح: تُعرض الضريبة المؤجلة في القوائم كأصل أو التزام غير متداول عادة، وتُفصح عن مكونات مصروف الضريبة (جاري ومؤجل)…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Deferred tax arises from timing differences between accounting and tax recognition: an item recognised now for accounting and…",
+      "The basis under standard 24: A temporary difference is measured by comparing the carrying amount with the tax base: higher carrying amount…",
+      "Auditing the measurement: The auditor tests the completeness of temporary differences, the tax base, the future profit assumptions, the…",
+      "Presentation and disclosure: Deferred tax is presented as a non-current asset or liability, with disclosure of current and deferred…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

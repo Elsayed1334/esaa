@@ -1,99 +1,921 @@
-{"slug":"es1-39","crumb_ar":"المستوى المتوسط · المحاسبة المالية","crumb_en":"Intermediate level · Financial accounting",
-"chips":[["الفكرة ببساطة","The idea"],["التصنيف الثلاثي","The three sections"],["غير المباشرة","Indirect method"],["أمثلة وأرقام","Worked numbers"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"قائمة التدفقات النقدية تجيب سؤالًا واحدًا: من أين جاء النقد وأين ذهب؟ وتقسّمه إلى ثلاثة أبواب: التشغيلي من النشاط الأساسي، والاستثماري من الأصول طويلة الأجل والاستثمارات، والتمويلي من رأس المال والقروض والتوزيعات. ومجموع الأبواب الثلاثة يساوي التغير في النقدية وما يعادلها، وهذا هو الاختبار الحسابي للقائمة."},
-{"type":"p","t":"والقائمة ليست تكرارًا لقائمة الدخل: منشأة رابحة قد تنهار نقدًا لأن مدينيها لا يدفعون ومخزونها يتكدس، ومنشأة خاسرة قد تكون سيولتها سليمة. ولهذا تُقرأ معها معًا، لا بدلًا منها."},
-{"type":"note","t":"النقدية وما يعادلها: نقد بالصندوق والبنوك، وأدوات قصيرة الأجل عالية السيولة تُحوَّل إلى مبالغ نقدية معلومة ولا تتأثر بقيمة جوهرية في المخاطر. والسحب على المكشوف يُدرج ضمن التمويل عادةً، لا ضمن النقد، إلا إذا كان جزءًا من إدارة النقد."}],
-"en":[{"type":"p","t":"The statement of cash flows answers one question: where did cash come from and where did it go? It splits the answer into three doors: operating from the core activity, investing from long-term assets and investments, and financing from capital, borrowings and dividends. The three together equal the change in cash and cash equivalents, and that equality is the arithmetic check of the statement."},
-{"type":"p","t":"It is not a copy of profit or loss: a profitable entity can run out of cash because customers do not pay and inventory piles up, while a loss-making entity can stay liquid. The two statements are read together, never one instead of the other."},
-{"type":"note","t":"Cash and cash equivalents: cash on hand and at bank, plus short-term highly liquid instruments convertible into known amounts of cash and subject to an insignificant risk of change in value. Bank overdrafts are usually shown in financing rather than as cash, unless they form part of cash management."}]},
-{"h_ar":"التصنيف الثلاثي","h_en":"The three sections",
-"ar":[{"type":"table","title":"أين يقع كل بند","head":["البند","الباب","ملاحظة"],"rows":[
-["تحصيلات من العملاء ومدفوعات للموردين والعاملين","تشغيلي","النشاط الأساسي"],
-["الفوائد المدفوعة والمقبوضة","تشغيلي أو تمويلي/استثماري","حسب السياسة المعلنة، بثبات"],
-["التوزيعات المدفوعة","تمويلي عادةً","تُفصح عن السياسة"],
-["الضريبة على الدخل المدفوعة","تشغيلي عادةً","ما لم تُنسب لبند استثماري أو تمويلي"],
-["شراء أو بيع أصل ثابت","استثماري","بصافي المتحصلات"],
-["شراء أو بيع استثمار في شركة أخرى","استثماري","إلا إذا كان بغرض التداول"],
-["إصدار أسهم أو شراء أسهم خزينة","تمويلي","حركة رأس المال"],
-["الحصول على قرض أو سداده","تمويلي","حركة الاقتراض"],
-["شراء أصل مقابل إصدار أسهم","لا يُدرج","معاملة غير نقدية تُفصح عنها"],["إعادة تقييم أصل","لا تُدرج","غير نقدية"]]},
-{"type":"p","t":"القاعدة في التصنيف: تتبع طبيعة التدفق لا اسم الحساب. والاتساق أهم من الاختيار، فإذا اختارت المنشأة تصنيف الفوائد المدفوعة تشغيليًا التزمت بذلك كل سنة وأفصحت عنه."}],
-"en":[{"type":"table","title":"Where each item belongs","head":["Item","Section","Note"],"rows":[
-["Collections from customers, payments to suppliers and employees","Operating","The core activity"],
-["Interest paid and received","Operating, or financing and investing","Per the stated policy, applied consistently"],
-["Dividends paid","Usually financing","Disclose the policy"],
-["Income tax paid","Usually operating","Unless attributable to an investing or financing item"],
-["Purchase or sale of a fixed asset","Investing","At net proceeds"],
-["Purchase or sale of an investment in another entity","Investing","Unless held for trading"],
-["Share issue or treasury share purchase","Financing","Capital movements"],
-["Borrowing raised or repaid","Financing","Debt movements"],
-["An asset acquired for shares","Not included","A non-cash transaction, disclosed"],
-["A revaluation of an asset","Not included","Non-cash"]]},
-{"type":"p","t":"The classification rule: follow the nature of the flow, not the account name. Consistency matters more than the choice, so an entity that classifies interest paid as operating keeps doing so every year and discloses it."}]},
-{"h_ar":"الطريقة غير المباشرة والمباشرة","h_en":"Indirect and direct methods",
-"ar":[{"type":"calc","title":"غير المباشرة: من الربح إلى النقد التشغيلي","lines":[["صافي الربح قبل الضريبة","نقطة البداية"],["+ الإهلاك والاضمحلال","غير نقدي"],["− أرباح بيع الأصول","تُستبعد وتُدرج في الاستثماري"],["+ خسائر بيع الأصول","غير نقدية"],["− زيادة المدينين / + نقصها","رأس المال العامل"],["− زيادة المخزون / + نقصه","رأس مال عامل"],["+ زيادة الدائنين / − نقصها","رأس مال عامل"],["= النقد من التشغيل","النتيجة"]]},
-{"type":"p","t":"الطريقة المباشرة تعرض التحصيلات والمدفوعات الإجمالية بدل التسوية: التحصيلات من العملاء = المبيعات ± تغير المدينين، والمدفوعات للموردين = تكلفة المبيعات ± تغير المخزون والدائنين. والنتيجة واحدة في الطريقتين؛ الفرق في العرض فقط."},
-{"type":"note","t":"الخطأ الأشهر: إضافة زيادة المدينين بدل خصمها، أو اعتبار الإهلاك تدفقًا نقديًا داخلًا (هو تسوية لا تدفق)، أو إدراج شراء أصل مقابل أسهم ضمن الاستثماري."}],
-"en":[{"type":"calc","title":"Indirect: from profit to operating cash","lines":[["Profit before tax","the starting point"],["Add depreciation and impairment","non-cash"],["Less gains on disposal","removed, and shown in investing"],["Add losses on disposal","non-cash"],["Less an increase in receivables, or add a decrease","working capital"],["Less an increase in inventory, or add a decrease","working capital"],["Add an increase in payables, or less a decrease","working capital"],["Equals cash from operations","the result"]]},
-{"type":"p","t":"The direct method shows gross collections and payments instead of a reconciliation: collections from customers are sales adjusted for the change in receivables, and payments to suppliers are cost of sales adjusted for inventory and payables. Both methods give the same figure; only the presentation differs."},
-{"type":"note","t":"The commonest errors: adding an increase in receivables instead of deducting it, treating depreciation as a cash inflow (it is an adjustment, not a flow), and putting an asset bought for shares into investing."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"صافي الربح ٣٠٠٬٠٠٠، الإهلاك ٨٠٬٠٠٠، ربح بيع أصل ٢٠٬٠٠٠ (قيمته الدفترية ٣٠٬٠٠٠ وبيعت بـ٥٠٬٠٠٠)، زيادة المدينين ٥٠٬٠٠٠، نقص المخزون ٣٠٬٠٠٠، زيادة الدائنين ٢٠٬٠٠٠، شراء أصل ثابت ٢٠٠٬٠٠٠، قرض جديد ١٠٠٬٠٠٠، توزيعات مدفوعة ٤٠٬٠٠٠، ونقد بداية الفترة ١٥٠٬٠٠٠."},
-{"type":"calc","title":"التشغيلي (غير المباشرة)","lines":[["صافي الربح","٣٠٠٬٠٠٠"],["+ الإهلاك","٨٠٬٠٠٠"],["− ربح بيع الأصل","(٢٠٬٠٠٠)"],["− زيادة المدينين","(٥٠٬٠٠٠)"],["+ نقص المخزون","٣٠٬٠٠٠"],["+ زيادة الدائنين","٢٠٬٠٠٠"],["= النقد من التشغيل","٣٦٠٬٠٠٠"]]},
-{"type":"calc","title":"الاستثماري والتمويلي والتغير في النقد","lines":[["بيع أصل","+٥٠٬٠٠٠"],["شراء أصل ثابت","(٢٠٠٬٠٠٠)"],["= صافي الاستثماري","(١٥٠٬٠٠٠)"],["قرض جديد","+١٠٠٬٠٠٠"],["توزيعات مدفوعة","(٤٠٬٠٠٠)"],["= صافي التمويلي","٦٠٬٠٠٠"],["صافي التغير = ٣٦٠٬٠٠٠ − ١٥٠٬٠٠٠ + ٦٠٬٠٠٠","٢٧٠٬٠٠٠"],["نقد نهاية الفترة = ١٥٠٬٠٠٠ + ٢٧٠٬٠٠٠","٤٢٠٬٠٠٠"]]},
-{"type":"calc","title":"الطريقة المباشرة للمقارنة","lines":[["المبيعات ١٬٠٠٠٬٠٠٠ − زيادة المدينين ٥٠٬٠٠٠","تحصيلات ٩٥٠٬٠٠٠"],["تكلفة المبيعات ٦٠٠٬٠٠٠ + نقص المخزون ٣٠٬٠٠٠ − زيادة الدائنين ٢٠٬٠٠٠","مدفوعات ٦١٠٬٠٠٠"],["الفرق بين التحصيلات والمدفوعات ٣٤٠٬٠٠٠ زائد التسويات الأخرى","يصل إلى ٣٦٠٬٠٠٠"]]},
-{"type":"note","t":"اختبار الاتساق: النقد الافتتاحي ١٥٠٬٠٠٠ + صافي التغير ٢٧٠٬٠٠٠ = ٤٢٠٬٠٠٠، وهو ما يجب أن يظهر في الميزانية. وأي فرق يعني بندًا مصنفًا في غير بابه أو تغيرًا في رأس المال العامل لم يُعالج."}],
-"en":[{"type":"p","t":"Net profit 300,000, depreciation 80,000, gain on disposal 20,000 (carrying amount 30,000, sold for 50,000), receivables up 50,000, inventory down 30,000, payables up 20,000, fixed asset purchased 200,000, new loan 100,000, dividends paid 40,000, and opening cash 150,000."},
-{"type":"calc","title":"Operating, indirect","lines":[["Net profit","300,000"],["Add depreciation","80,000"],["Less the disposal gain","(20,000)"],["Less the increase in receivables","(50,000)"],["Add the decrease in inventory","30,000"],["Add the increase in payables","20,000"],["Equals cash from operations","360,000"]]},
-{"type":"calc","title":"Investing, financing and the change in cash","lines":[["Sale of an asset","+50,000"],["Purchase of a fixed asset","(200,000)"],["Net investing","(150,000)"],["New loan","+100,000"],["Dividends paid","(40,000)"],["Net financing","60,000"],["Net change = 360,000 - 150,000 + 60,000","270,000"],["Closing cash = 150,000 + 270,000","420,000"]]},
-{"type":"calc","title":"The direct method for comparison","lines":[["Sales 1,000,000 less the 50,000 rise in receivables","collections 950,000"],["Cost of sales 600,000 plus the 30,000 fall in inventory less the 20,000 rise in payables","payments 610,000"],["The 340,000 gap plus the other adjustments","reaches 360,000"]]},
-{"type":"note","t":"Consistency check: opening cash 150,000 plus the 270,000 change gives 420,000, which must also appear in the balance sheet. Any difference means an item in the wrong section or a working capital movement left unadjusted."}]},
-{"h_ar":"المصري والدولي ونقاط للحفظ","h_en":"Egyptian and IFRS, and memory points",
-"ar":[{"type":"p","t":"البند في المنهج الرسمي هو قائمة التدفقات النقدية وفق المعيار المصري رقم ٤، ومكافئة الدولي IAS 7، والمبادئ واحدة: نقدية وما يعادلها، وثلاثة أبواب، وطريقتان للعرض التشغيلي."},
-{"type":"note","t":"قبل الاعتماد على أي تفصيل خلافي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية. وتعديلات المعيار الدولي اللاحقة تتعلق بالإفصاح عن التغيرات في الالتزامات الناشئة عن أنشطة التمويل (تسوية صريحة بين أرصدة الافتتاح والختام)، وهو إفصاح قد لا يكون منصوصًا في النص المحلي؛ فإن سُئلت عنه فالمعتمد نص بلد الامتحان."},
-{"type":"ul","items":["الأبواب الثلاثة مجموعها = التغير في النقد، وهذا اختبار القائمة.","الإهلاك تسوية لا تدفق.","زيادة المدينين تُخصم، وزيادتها نقص سيولة.","زيادة الدائنين تُضاف.","أرباح بيع الأصول تُستبعد من التشغيلي وتظهر في الاستثماري بالتحصيل الكامل.","المعاملات غير النقدية تُفصح عنها ولا تُدرج.","أثر تغير أسعار الصرف يُعرض بندًا منفصلًا.","السياسة في الفوائد والتوزيعات تُعلن وتُطبق بثبات.","الطريقة المباشرة وغير المباشرة تعطيان الرقم نفسه."]},
-{"type":"table","title":"أرقام المثال","head":["البند","الرقم"],"rows":[
-["النقد من التشغيل","٣٦٠٬٠٠٠"],
-["صافي الاستثماري","(١٥٠٬٠٠٠)"],
-["صافي التمويلي","٦٠٬٠٠٠"],
-["صافي التغير في النقد","٢٧٠٬٠٠٠"],
-["نقد نهاية الفترة","٤٢٠٬٠٠٠"]]}],
-"en":[{"type":"p","t":"The syllabus item is the statement of cash flows under Egyptian standard 4, whose IFRS equivalent is IAS 7, with the same principles: cash and cash equivalents, three sections, and two methods for the operating section."},
-{"type":"note","t":"Before relying on any disputed detail: check the Egyptian text in force on the Financial Regulatory Authority site. Later IFRS amendments require a reconciliation of changes in liabilities arising from financing activities, a disclosure that may not be in the local text, so where it is examined the exam country's text governs."},
-{"type":"ul","items":["The three sections sum to the change in cash, which is the check on the statement.","Depreciation is an adjustment, not a flow.","An increase in receivables is deducted; it is a drain on liquidity.","An increase in payables is added.","Gains on disposal are removed from operating and appear in investing at the full proceeds.","Non-cash transactions are disclosed, not included.","The effect of exchange rate changes is a separate line.","The interest and dividend policy is stated and applied consistently.","The direct and indirect methods give the same figure."]},
-{"type":"table","title":"The example figures","head":["Item","Figure"],"rows":[
-["Cash from operations","360,000"],
-["Net investing","(150,000)"],
-["Net financing","60,000"],
-["Net change in cash","270,000"],
-["Closing cash","420,000"]]}]}],
-"ar":{"title":"قائمة التدفقات النقدية","sub":"المستوى المتوسط · مادة المحاسبة المالية — البند الثامن عشر: النقدية وما يعادلها، والتصنيف الثلاثي، والطريقة المباشرة وغير المباشرة، والمعاملات غير النقدية.",
-"tree":[{"t":"الأبواب","kids":["تشغيلي","استثماري","تمويلي","أثر الصرف"]},
-{"t":"الطرق","kids":["مباشرة","غير مباشرة","تسويات غير نقدية","رأس المال العامل"]},
-{"t":"بنود خاصة","kids":["الفوائد","التوزيعات","الضريبة","المعاملات غير النقدية"]}],
-"mcq":[
-{"q":"مجموع الأبواب الثلاثة في قائمة التدفقات النقدية يساوي:","opts":["صافي الربح","التغير في النقدية وما يعادلها","إجمالي الأصول","حقوق الملكية"],"a":1,"why":"هذا هو اختبار القائمة."},
-{"q":"الإهلاك في الطريقة غير المباشرة:","opts":["تدفق نقدي داخل","تسوية تُضاف للربح","تدفق خارج","لا يظهر"],"a":1,"why":"غير نقدي، يُضاف كتسوية."},
-{"q":"زيادة المدينين في الطريقة غير المباشرة:","opts":["تُضاف","تُخصم","لا أثر لها","تُضاف مرتين"],"a":1,"why":"زيادة المدينين تعني نقدًا لم يُحصل، فتُخصم."},
-{"q":"ربح بيع أصل ثابت يعالج في التشغيلي بـ:","opts":["الإضافة","الاستبعاد بالخصم","الإدراج الكامل","لا يظهر إطلاقًا"],"a":1,"why":"يُستبعد ويظهر التحصيل الكامل في الاستثماري."},
-{"q":"شراء أصل ثابت مقابل إصدار أسهم:","opts":["يُدرج استثماريًا وتمويليًا","معاملة غير نقدية تُفصح عنها","لا يُفصح عنها","يُدرج تشغيليًا"],"a":1,"why":"لا نقد تحرك، فتُفصح عنها فقط."},
-{"q":"صافي ربح ٣٠٠٬٠٠٠ وإهلاك ٨٠٬٠٠٠ وربح بيع ٢٠٬٠٠٠ وزيادة مدينين ٥٠٬٠٠٠ ونقص مخزون ٣٠٬٠٠٠ وزيادة دائنين ٢٠٬٠٠٠. النقد التشغيلي:","opts":["٣٦٠٬٠٠٠","٣٠٠٬٠٠٠","٤٠٠٬٠٠٠","٣٤٠٬٠٠٠"],"a":0,"why":"٣٠٠+٨٠−٢٠−٥٠+٣٠+٢٠ = ٣٦٠٬٠٠٠."},
-{"q":"التوزيعات المدفوعة تُصنف عادةً:","opts":["تشغيلي","استثماري","تمويلي","لا تُدرج"],"a":2,"why":"حركة على رأس المال، وتُفصح عن السياسة."},
-{"q":"الفرق بين النص المصري والنموذج الدولي في التدفقات النقدية:","opts":["المبادئ واحدة مع فروق في الإفصاحات اللاحقة","المصري يمنع الطريقة المباشرة","الدولي لا يعترف بالنقدية","لا يوجد معيار دولي مقابل"],"a":0,"why":"EAS 4 وIAS 7 بمبادئ واحدة."}]},
-"en":{"title":"The statement of cash flows","sub":"Intermediate level · Financial accounting — item eighteen: cash and cash equivalents, the three sections, the direct and indirect methods, and non-cash transactions.",
-"tree":[{"t":"Sections","kids":["Operating","Investing","Financing","Exchange effect"]},
-{"t":"Methods","kids":["Direct","Indirect","Non-cash adjustments","Working capital"]},
-{"t":"Special items","kids":["Interest","Dividends","Tax","Non-cash transactions"]}],
-"mcq":[
-{"q":"The three sections of the statement of cash flows sum to:","opts":["Net profit","The change in cash and cash equivalents","Total assets","Equity"],"a":1,"why":"That is the check on the statement."},
-{"q":"Depreciation under the indirect method is:","opts":["A cash inflow","An adjustment added back to profit","An outflow","Not shown"],"a":1,"why":"Non-cash, so it is added back."},
-{"q":"An increase in receivables under the indirect method is:","opts":["Added","Deducted","No effect","Added twice"],"a":1,"why":"Cash not yet collected, so it is deducted."},
-{"q":"A gain on disposal of a fixed asset is treated in operating as:","opts":["An addition","Removal by deduction","Fully included","Not shown at all"],"a":1,"why":"Removed, with the full proceeds shown in investing."},
-{"q":"A fixed asset bought by issuing shares is:","opts":["Shown in investing and financing","A non-cash transaction, disclosed","Not disclosed","Shown in operating"],"a":1,"why":"No cash moved, so it is disclosed only."},
-{"q":"Net profit 300,000, depreciation 80,000, disposal gain 20,000, receivables up 50,000, inventory down 30,000, payables up 20,000. Operating cash is:","opts":["360,000","300,000","400,000","340,000"],"a":0,"why":"300 + 80 - 20 - 50 + 30 + 20 = 360,000."},
-{"q":"Dividends paid are usually classified as:","opts":["Operating","Investing","Financing","Not included"],"a":2,"why":"A capital movement, with the policy disclosed."},
-{"q":"The difference between the Egyptian and IFRS cash flow models:","opts":["The principles are the same, with differences in later disclosures","The Egyptian model prohibits the direct method","IFRS does not recognise cash equivalents","There is no IFRS counterpart"],"a":0,"why":"EAS 4 and IAS 7 share the principles."}]},
-"source_ar":"منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند الثامن عشر: قائمة التدفقات النقدية. المرجع الفني: معيار المحاسبة المصري ٤ ومكافئة الدولي IAS 7، والنص المصري الساري يُراجع على موقع الهيئة العامة للرقابة المالية. والأمثلة والأرقام من تأليفنا.",
-"source_en":"ESAA official syllabus, intermediate level, financial accounting, item eighteen: the statement of cash flows. Technical reference: Egyptian Accounting Standard 4 and its IFRS equivalent IAS 7; the Egyptian text in force is checked on the Financial Regulatory Authority site. Examples and figures are our own."}
+{
+ "slug": "es1-39",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "التصنيف الثلاثي",
+   "The three sections"
+  ],
+  [
+   "غير المباشرة",
+   "Indirect method"
+  ],
+  [
+   "أمثلة وأرقام",
+   "Worked numbers"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "قائمة التدفقات النقدية تجيب سؤالًا واحدًا: من أين جاء النقد وأين ذهب؟ وتقسّمه إلى ثلاثة أبواب: التشغيلي من النشاط الأساسي، والاستثماري من الأصول طويلة الأجل والاستثمارات، والتمويلي من رأس المال والقروض والتوزيعات. ومجموع الأبواب الثلاثة يساوي التغير في النقدية وما يعادلها، وهذا هو الاختبار الحسابي للقائمة."
+    },
+    {
+     "type": "p",
+     "t": "والقائمة ليست تكرارًا لقائمة الدخل: منشأة رابحة قد تنهار نقدًا لأن مدينيها لا يدفعون ومخزونها يتكدس، ومنشأة خاسرة قد تكون سيولتها سليمة. ولهذا تُقرأ معها معًا، لا بدلًا منها."
+    },
+    {
+     "type": "note",
+     "t": "النقدية وما يعادلها: نقد بالصندوق والبنوك، وأدوات قصيرة الأجل عالية السيولة تُحوَّل إلى مبالغ نقدية معلومة ولا تتأثر بقيمة جوهرية في المخاطر. والسحب على المكشوف يُدرج ضمن التمويل عادةً، لا ضمن النقد، إلا إذا كان جزءًا من إدارة النقد."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The statement of cash flows answers one question: where did cash come from and where did it go? It splits the answer into three doors: operating from the core activity, investing from long-term assets and investments, and financing from capital, borrowings and dividends. The three together equal the change in cash and cash equivalents, and that equality is the arithmetic check of the statement."
+    },
+    {
+     "type": "p",
+     "t": "It is not a copy of profit or loss: a profitable entity can run out of cash because customers do not pay and inventory piles up, while a loss-making entity can stay liquid. The two statements are read together, never one instead of the other."
+    },
+    {
+     "type": "note",
+     "t": "Cash and cash equivalents: cash on hand and at bank, plus short-term highly liquid instruments convertible into known amounts of cash and subject to an insignificant risk of change in value. Bank overdrafts are usually shown in financing rather than as cash, unless they form part of cash management."
+    }
+   ]
+  },
+  {
+   "h_ar": "التصنيف الثلاثي",
+   "h_en": "The three sections",
+   "ar": [
+    {
+     "type": "table",
+     "title": "أين يقع كل بند",
+     "head": [
+      "البند",
+      "الباب",
+      "ملاحظة"
+     ],
+     "rows": [
+      [
+       "تحصيلات من العملاء ومدفوعات للموردين والعاملين",
+       "تشغيلي",
+       "النشاط الأساسي"
+      ],
+      [
+       "الفوائد المدفوعة والمقبوضة",
+       "تشغيلي أو تمويلي/استثماري",
+       "حسب السياسة المعلنة، بثبات"
+      ],
+      [
+       "التوزيعات المدفوعة",
+       "تمويلي عادةً",
+       "تُفصح عن السياسة"
+      ],
+      [
+       "الضريبة على الدخل المدفوعة",
+       "تشغيلي عادةً",
+       "ما لم تُنسب لبند استثماري أو تمويلي"
+      ],
+      [
+       "شراء أو بيع أصل ثابت",
+       "استثماري",
+       "بصافي المتحصلات"
+      ],
+      [
+       "شراء أو بيع استثمار في شركة أخرى",
+       "استثماري",
+       "إلا إذا كان بغرض التداول"
+      ],
+      [
+       "إصدار أسهم أو شراء أسهم خزينة",
+       "تمويلي",
+       "حركة رأس المال"
+      ],
+      [
+       "الحصول على قرض أو سداده",
+       "تمويلي",
+       "حركة الاقتراض"
+      ],
+      [
+       "شراء أصل مقابل إصدار أسهم",
+       "لا يُدرج",
+       "معاملة غير نقدية تُفصح عنها"
+      ],
+      [
+       "إعادة تقييم أصل",
+       "لا تُدرج",
+       "غير نقدية"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "القاعدة في التصنيف: تتبع طبيعة التدفق لا اسم الحساب. والاتساق أهم من الاختيار، فإذا اختارت المنشأة تصنيف الفوائد المدفوعة تشغيليًا التزمت بذلك كل سنة وأفصحت عنه."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Where each item belongs",
+     "head": [
+      "Item",
+      "Section",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Collections from customers, payments to suppliers and employees",
+       "Operating",
+       "The core activity"
+      ],
+      [
+       "Interest paid and received",
+       "Operating, or financing and investing",
+       "Per the stated policy, applied consistently"
+      ],
+      [
+       "Dividends paid",
+       "Usually financing",
+       "Disclose the policy"
+      ],
+      [
+       "Income tax paid",
+       "Usually operating",
+       "Unless attributable to an investing or financing item"
+      ],
+      [
+       "Purchase or sale of a fixed asset",
+       "Investing",
+       "At net proceeds"
+      ],
+      [
+       "Purchase or sale of an investment in another entity",
+       "Investing",
+       "Unless held for trading"
+      ],
+      [
+       "Share issue or treasury share purchase",
+       "Financing",
+       "Capital movements"
+      ],
+      [
+       "Borrowing raised or repaid",
+       "Financing",
+       "Debt movements"
+      ],
+      [
+       "An asset acquired for shares",
+       "Not included",
+       "A non-cash transaction, disclosed"
+      ],
+      [
+       "A revaluation of an asset",
+       "Not included",
+       "Non-cash"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The classification rule: follow the nature of the flow, not the account name. Consistency matters more than the choice, so an entity that classifies interest paid as operating keeps doing so every year and discloses it."
+    }
+   ]
+  },
+  {
+   "h_ar": "الطريقة غير المباشرة والمباشرة",
+   "h_en": "Indirect and direct methods",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "غير المباشرة: من الربح إلى النقد التشغيلي",
+     "lines": [
+      [
+       "صافي الربح قبل الضريبة",
+       "نقطة البداية"
+      ],
+      [
+       "+ الإهلاك والاضمحلال",
+       "غير نقدي"
+      ],
+      [
+       "− أرباح بيع الأصول",
+       "تُستبعد وتُدرج في الاستثماري"
+      ],
+      [
+       "+ خسائر بيع الأصول",
+       "غير نقدية"
+      ],
+      [
+       "− زيادة المدينين / + نقصها",
+       "رأس المال العامل"
+      ],
+      [
+       "− زيادة المخزون / + نقصه",
+       "رأس مال عامل"
+      ],
+      [
+       "+ زيادة الدائنين / − نقصها",
+       "رأس مال عامل"
+      ],
+      [
+       "= النقد من التشغيل",
+       "النتيجة"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "الطريقة المباشرة تعرض التحصيلات والمدفوعات الإجمالية بدل التسوية: التحصيلات من العملاء = المبيعات ± تغير المدينين، والمدفوعات للموردين = تكلفة المبيعات ± تغير المخزون والدائنين. والنتيجة واحدة في الطريقتين؛ الفرق في العرض فقط."
+    },
+    {
+     "type": "note",
+     "t": "الخطأ الأشهر: إضافة زيادة المدينين بدل خصمها، أو اعتبار الإهلاك تدفقًا نقديًا داخلًا (هو تسوية لا تدفق)، أو إدراج شراء أصل مقابل أسهم ضمن الاستثماري."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "Indirect: from profit to operating cash",
+     "lines": [
+      [
+       "Profit before tax",
+       "the starting point"
+      ],
+      [
+       "Add depreciation and impairment",
+       "non-cash"
+      ],
+      [
+       "Less gains on disposal",
+       "removed, and shown in investing"
+      ],
+      [
+       "Add losses on disposal",
+       "non-cash"
+      ],
+      [
+       "Less an increase in receivables, or add a decrease",
+       "working capital"
+      ],
+      [
+       "Less an increase in inventory, or add a decrease",
+       "working capital"
+      ],
+      [
+       "Add an increase in payables, or less a decrease",
+       "working capital"
+      ],
+      [
+       "Equals cash from operations",
+       "the result"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The direct method shows gross collections and payments instead of a reconciliation: collections from customers are sales adjusted for the change in receivables, and payments to suppliers are cost of sales adjusted for inventory and payables. Both methods give the same figure; only the presentation differs."
+    },
+    {
+     "type": "note",
+     "t": "The commonest errors: adding an increase in receivables instead of deducting it, treating depreciation as a cash inflow (it is an adjustment, not a flow), and putting an asset bought for shares into investing."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "صافي الربح ٣٠٠٬٠٠٠، الإهلاك ٨٠٬٠٠٠، ربح بيع أصل ٢٠٬٠٠٠ (قيمته الدفترية ٣٠٬٠٠٠ وبيعت بـ٥٠٬٠٠٠)، زيادة المدينين ٥٠٬٠٠٠، نقص المخزون ٣٠٬٠٠٠، زيادة الدائنين ٢٠٬٠٠٠، شراء أصل ثابت ٢٠٠٬٠٠٠، قرض جديد ١٠٠٬٠٠٠، توزيعات مدفوعة ٤٠٬٠٠٠، ونقد بداية الفترة ١٥٠٬٠٠٠."
+    },
+    {
+     "type": "calc",
+     "title": "التشغيلي (غير المباشرة)",
+     "lines": [
+      [
+       "صافي الربح",
+       "٣٠٠٬٠٠٠"
+      ],
+      [
+       "+ الإهلاك",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "− ربح بيع الأصل",
+       "(٢٠٬٠٠٠)"
+      ],
+      [
+       "− زيادة المدينين",
+       "(٥٠٬٠٠٠)"
+      ],
+      [
+       "+ نقص المخزون",
+       "٣٠٬٠٠٠"
+      ],
+      [
+       "+ زيادة الدائنين",
+       "٢٠٬٠٠٠"
+      ],
+      [
+       "= النقد من التشغيل",
+       "٣٦٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الاستثماري والتمويلي والتغير في النقد",
+     "lines": [
+      [
+       "بيع أصل",
+       "+٥٠٬٠٠٠"
+      ],
+      [
+       "شراء أصل ثابت",
+       "(٢٠٠٬٠٠٠)"
+      ],
+      [
+       "= صافي الاستثماري",
+       "(١٥٠٬٠٠٠)"
+      ],
+      [
+       "قرض جديد",
+       "+١٠٠٬٠٠٠"
+      ],
+      [
+       "توزيعات مدفوعة",
+       "(٤٠٬٠٠٠)"
+      ],
+      [
+       "= صافي التمويلي",
+       "٦٠٬٠٠٠"
+      ],
+      [
+       "صافي التغير = ٣٦٠٬٠٠٠ − ١٥٠٬٠٠٠ + ٦٠٬٠٠٠",
+       "٢٧٠٬٠٠٠"
+      ],
+      [
+       "نقد نهاية الفترة = ١٥٠٬٠٠٠ + ٢٧٠٬٠٠٠",
+       "٤٢٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الطريقة المباشرة للمقارنة",
+     "lines": [
+      [
+       "المبيعات ١٬٠٠٠٬٠٠٠ − زيادة المدينين ٥٠٬٠٠٠",
+       "تحصيلات ٩٥٠٬٠٠٠"
+      ],
+      [
+       "تكلفة المبيعات ٦٠٠٬٠٠٠ + نقص المخزون ٣٠٬٠٠٠ − زيادة الدائنين ٢٠٬٠٠٠",
+       "مدفوعات ٦١٠٬٠٠٠"
+      ],
+      [
+       "الفرق بين التحصيلات والمدفوعات ٣٤٠٬٠٠٠ زائد التسويات الأخرى",
+       "يصل إلى ٣٦٠٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "اختبار الاتساق: النقد الافتتاحي ١٥٠٬٠٠٠ + صافي التغير ٢٧٠٬٠٠٠ = ٤٢٠٬٠٠٠، وهو ما يجب أن يظهر في الميزانية. وأي فرق يعني بندًا مصنفًا في غير بابه أو تغيرًا في رأس المال العامل لم يُعالج."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Net profit 300,000, depreciation 80,000, gain on disposal 20,000 (carrying amount 30,000, sold for 50,000), receivables up 50,000, inventory down 30,000, payables up 20,000, fixed asset purchased 200,000, new loan 100,000, dividends paid 40,000, and opening cash 150,000."
+    },
+    {
+     "type": "calc",
+     "title": "Operating, indirect",
+     "lines": [
+      [
+       "Net profit",
+       "300,000"
+      ],
+      [
+       "Add depreciation",
+       "80,000"
+      ],
+      [
+       "Less the disposal gain",
+       "(20,000)"
+      ],
+      [
+       "Less the increase in receivables",
+       "(50,000)"
+      ],
+      [
+       "Add the decrease in inventory",
+       "30,000"
+      ],
+      [
+       "Add the increase in payables",
+       "20,000"
+      ],
+      [
+       "Equals cash from operations",
+       "360,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Investing, financing and the change in cash",
+     "lines": [
+      [
+       "Sale of an asset",
+       "+50,000"
+      ],
+      [
+       "Purchase of a fixed asset",
+       "(200,000)"
+      ],
+      [
+       "Net investing",
+       "(150,000)"
+      ],
+      [
+       "New loan",
+       "+100,000"
+      ],
+      [
+       "Dividends paid",
+       "(40,000)"
+      ],
+      [
+       "Net financing",
+       "60,000"
+      ],
+      [
+       "Net change = 360,000 - 150,000 + 60,000",
+       "270,000"
+      ],
+      [
+       "Closing cash = 150,000 + 270,000",
+       "420,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "The direct method for comparison",
+     "lines": [
+      [
+       "Sales 1,000,000 less the 50,000 rise in receivables",
+       "collections 950,000"
+      ],
+      [
+       "Cost of sales 600,000 plus the 30,000 fall in inventory less the 20,000 rise in payables",
+       "payments 610,000"
+      ],
+      [
+       "The 340,000 gap plus the other adjustments",
+       "reaches 360,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Consistency check: opening cash 150,000 plus the 270,000 change gives 420,000, which must also appear in the balance sheet. Any difference means an item in the wrong section or a working capital movement left unadjusted."
+    }
+   ]
+  },
+  {
+   "h_ar": "المصري والدولي ونقاط للحفظ",
+   "h_en": "Egyptian and IFRS, and memory points",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند في المنهج الرسمي هو قائمة التدفقات النقدية وفق المعيار المصري رقم ٤، ومكافئة الدولي IAS 7، والمبادئ واحدة: نقدية وما يعادلها، وثلاثة أبواب، وطريقتان للعرض التشغيلي."
+    },
+    {
+     "type": "note",
+     "t": "قبل الاعتماد على أي تفصيل خلافي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية. وتعديلات المعيار الدولي اللاحقة تتعلق بالإفصاح عن التغيرات في الالتزامات الناشئة عن أنشطة التمويل (تسوية صريحة بين أرصدة الافتتاح والختام)، وهو إفصاح قد لا يكون منصوصًا في النص المحلي؛ فإن سُئلت عنه فالمعتمد نص بلد الامتحان."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "الأبواب الثلاثة مجموعها = التغير في النقد، وهذا اختبار القائمة.",
+      "الإهلاك تسوية لا تدفق.",
+      "زيادة المدينين تُخصم، وزيادتها نقص سيولة.",
+      "زيادة الدائنين تُضاف.",
+      "أرباح بيع الأصول تُستبعد من التشغيلي وتظهر في الاستثماري بالتحصيل الكامل.",
+      "المعاملات غير النقدية تُفصح عنها ولا تُدرج.",
+      "أثر تغير أسعار الصرف يُعرض بندًا منفصلًا.",
+      "السياسة في الفوائد والتوزيعات تُعلن وتُطبق بثبات.",
+      "الطريقة المباشرة وغير المباشرة تعطيان الرقم نفسه."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "أرقام المثال",
+     "head": [
+      "البند",
+      "الرقم"
+     ],
+     "rows": [
+      [
+       "النقد من التشغيل",
+       "٣٦٠٬٠٠٠"
+      ],
+      [
+       "صافي الاستثماري",
+       "(١٥٠٬٠٠٠)"
+      ],
+      [
+       "صافي التمويلي",
+       "٦٠٬٠٠٠"
+      ],
+      [
+       "صافي التغير في النقد",
+       "٢٧٠٬٠٠٠"
+      ],
+      [
+       "نقد نهاية الفترة",
+       "٤٢٠٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The syllabus item is the statement of cash flows under Egyptian standard 4, whose IFRS equivalent is IAS 7, with the same principles: cash and cash equivalents, three sections, and two methods for the operating section."
+    },
+    {
+     "type": "note",
+     "t": "Before relying on any disputed detail: check the Egyptian text in force on the Financial Regulatory Authority site. Later IFRS amendments require a reconciliation of changes in liabilities arising from financing activities, a disclosure that may not be in the local text, so where it is examined the exam country's text governs."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "The three sections sum to the change in cash, which is the check on the statement.",
+      "Depreciation is an adjustment, not a flow.",
+      "An increase in receivables is deducted; it is a drain on liquidity.",
+      "An increase in payables is added.",
+      "Gains on disposal are removed from operating and appear in investing at the full proceeds.",
+      "Non-cash transactions are disclosed, not included.",
+      "The effect of exchange rate changes is a separate line.",
+      "The interest and dividend policy is stated and applied consistently.",
+      "The direct and indirect methods give the same figure."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The example figures",
+     "head": [
+      "Item",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Cash from operations",
+       "360,000"
+      ],
+      [
+       "Net investing",
+       "(150,000)"
+      ],
+      [
+       "Net financing",
+       "60,000"
+      ],
+      [
+       "Net change in cash",
+       "270,000"
+      ],
+      [
+       "Closing cash",
+       "420,000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "النقدية وما يعادلها: نقد بالصندوق والبنوك، وأدوات قصيرة الأجل عالية السيولة تُحوَّل إلى مبالغ نقدية معلومة ولا تتأثر بقيمة جوهرية في المخاطر. والسحب على المكشوف يُدرج ضمن التمويل عادةً، لا ضمن النقد، إلا إذا كان جزءًا من إدارة النقد.",
+      "الخطأ الأشهر: إضافة زيادة المدينين بدل خصمها، أو اعتبار الإهلاك تدفقًا نقديًا داخلًا (هو تسوية لا تدفق)، أو إدراج شراء أصل مقابل أسهم ضمن الاستثماري.",
+      "اختبار الاتساق: النقد الافتتاحي ١٥٠٬٠٠٠ + صافي التغير ٢٧٠٬٠٠٠ = ٤٢٠٬٠٠٠، وهو ما يجب أن يظهر في الميزانية. وأي فرق يعني بندًا مصنفًا في غير بابه أو تغيرًا في رأس المال العامل لم يُعالج.",
+      "قبل الاعتماد على أي تفصيل خلافي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية. وتعديلات المعيار الدولي اللاحقة تتعلق بالإفصاح عن التغيرات في الالتزامات الناشئة عن أنشطة التمويل (تسوية صريحة بين أرصدة الافتتاح والختام)، وهو إفصاح قد لا يكون منصوصًا في النص المحلي؛ فإن سُئلت عنه فالمعتمد نص بلد الامتحان."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Cash and cash equivalents: cash on hand and at bank, plus short-term highly liquid instruments convertible into known amounts of cash and subject to an insignificant risk of change in value. Bank overdrafts are usually shown in financing rather than as cash, unless they form part of cash management.",
+      "The commonest errors: adding an increase in receivables instead of deducting it, treating depreciation as a cash inflow (it is an adjustment, not a flow), and putting an asset bought for shares into investing.",
+      "Consistency check: opening cash 150,000 plus the 270,000 change gives 420,000, which must also appear in the balance sheet. Any difference means an item in the wrong section or a working capital movement left unadjusted.",
+      "Before relying on any disputed detail: check the Egyptian text in force on the Financial Regulatory Authority site. Later IFRS amendments require a reconciliation of changes in liabilities arising from financing activities, a disclosure that may not be in the local text, so where it is examined the exam country's text governs."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قائمة التدفقات النقدية تجيب سؤالًا واحدًا: من أين جاء النقد وأين ذهب؟",
+      "التصنيف الثلاثي: القاعدة في التصنيف: تتبع طبيعة التدفق لا اسم الحساب.",
+      "الطريقة غير المباشرة والمباشرة: الطريقة المباشرة تعرض التحصيلات والمدفوعات الإجمالية بدل التسوية: التحصيلات من العملاء = المبيعات ± تغير…",
+      "النقدية وما يعادلها: نقد بالصندوق والبنوك، وأدوات قصيرة الأجل عالية السيولة تُحوَّل إلى مبالغ نقدية معلومة ولا تتأثر…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The statement of cash flows answers one question: where did cash come from and where did it go? It splits the answer into three…",
+      "The three sections: The classification rule: follow the nature of the flow, not the account name.",
+      "Indirect and direct methods: The direct method shows gross collections and payments instead of a reconciliation: collections from…",
+      "Cash and cash equivalents: cash on hand and at bank, plus short-term highly liquid instruments convertible into known…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "قائمة التدفقات النقدية",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — البند الثامن عشر: النقدية وما يعادلها، والتصنيف الثلاثي، والطريقة المباشرة وغير المباشرة، والمعاملات غير النقدية.",
+  "tree": [
+   {
+    "t": "الأبواب",
+    "kids": [
+     "تشغيلي",
+     "استثماري",
+     "تمويلي",
+     "أثر الصرف"
+    ]
+   },
+   {
+    "t": "الطرق",
+    "kids": [
+     "مباشرة",
+     "غير مباشرة",
+     "تسويات غير نقدية",
+     "رأس المال العامل"
+    ]
+   },
+   {
+    "t": "بنود خاصة",
+    "kids": [
+     "الفوائد",
+     "التوزيعات",
+     "الضريبة",
+     "المعاملات غير النقدية"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مجموع الأبواب الثلاثة في قائمة التدفقات النقدية يساوي:",
+    "opts": [
+     "صافي الربح",
+     "التغير في النقدية وما يعادلها",
+     "إجمالي الأصول",
+     "حقوق الملكية"
+    ],
+    "a": 1,
+    "why": "هذا هو اختبار القائمة."
+   },
+   {
+    "q": "الإهلاك في الطريقة غير المباشرة:",
+    "opts": [
+     "تدفق نقدي داخل",
+     "تسوية تُضاف للربح",
+     "تدفق خارج",
+     "لا يظهر"
+    ],
+    "a": 1,
+    "why": "غير نقدي، يُضاف كتسوية."
+   },
+   {
+    "q": "زيادة المدينين في الطريقة غير المباشرة:",
+    "opts": [
+     "تُضاف",
+     "تُخصم",
+     "لا أثر لها",
+     "تُضاف مرتين"
+    ],
+    "a": 1,
+    "why": "زيادة المدينين تعني نقدًا لم يُحصل، فتُخصم."
+   },
+   {
+    "q": "ربح بيع أصل ثابت يعالج في التشغيلي بـ:",
+    "opts": [
+     "الإضافة",
+     "الاستبعاد بالخصم",
+     "الإدراج الكامل",
+     "لا يظهر إطلاقًا"
+    ],
+    "a": 1,
+    "why": "يُستبعد ويظهر التحصيل الكامل في الاستثماري."
+   },
+   {
+    "q": "شراء أصل ثابت مقابل إصدار أسهم:",
+    "opts": [
+     "يُدرج استثماريًا وتمويليًا",
+     "معاملة غير نقدية تُفصح عنها",
+     "لا يُفصح عنها",
+     "يُدرج تشغيليًا"
+    ],
+    "a": 1,
+    "why": "لا نقد تحرك، فتُفصح عنها فقط."
+   },
+   {
+    "q": "صافي ربح ٣٠٠٬٠٠٠ وإهلاك ٨٠٬٠٠٠ وربح بيع ٢٠٬٠٠٠ وزيادة مدينين ٥٠٬٠٠٠ ونقص مخزون ٣٠٬٠٠٠ وزيادة دائنين ٢٠٬٠٠٠. النقد التشغيلي:",
+    "opts": [
+     "٣٦٠٬٠٠٠",
+     "٣٠٠٬٠٠٠",
+     "٤٠٠٬٠٠٠",
+     "٣٤٠٬٠٠٠"
+    ],
+    "a": 0,
+    "why": "٣٠٠+٨٠−٢٠−٥٠+٣٠+٢٠ = ٣٦٠٬٠٠٠."
+   },
+   {
+    "q": "التوزيعات المدفوعة تُصنف عادةً:",
+    "opts": [
+     "تشغيلي",
+     "استثماري",
+     "تمويلي",
+     "لا تُدرج"
+    ],
+    "a": 2,
+    "why": "حركة على رأس المال، وتُفصح عن السياسة."
+   },
+   {
+    "q": "الفرق بين النص المصري والنموذج الدولي في التدفقات النقدية:",
+    "opts": [
+     "المبادئ واحدة مع فروق في الإفصاحات اللاحقة",
+     "المصري يمنع الطريقة المباشرة",
+     "الدولي لا يعترف بالنقدية",
+     "لا يوجد معيار دولي مقابل"
+    ],
+    "a": 0,
+    "why": "EAS 4 وIAS 7 بمبادئ واحدة."
+   }
+  ]
+ },
+ "en": {
+  "title": "The statement of cash flows",
+  "sub": "Intermediate level · Financial accounting — item eighteen: cash and cash equivalents, the three sections, the direct and indirect methods, and non-cash transactions.",
+  "tree": [
+   {
+    "t": "Sections",
+    "kids": [
+     "Operating",
+     "Investing",
+     "Financing",
+     "Exchange effect"
+    ]
+   },
+   {
+    "t": "Methods",
+    "kids": [
+     "Direct",
+     "Indirect",
+     "Non-cash adjustments",
+     "Working capital"
+    ]
+   },
+   {
+    "t": "Special items",
+    "kids": [
+     "Interest",
+     "Dividends",
+     "Tax",
+     "Non-cash transactions"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The three sections of the statement of cash flows sum to:",
+    "opts": [
+     "Net profit",
+     "The change in cash and cash equivalents",
+     "Total assets",
+     "Equity"
+    ],
+    "a": 1,
+    "why": "That is the check on the statement."
+   },
+   {
+    "q": "Depreciation under the indirect method is:",
+    "opts": [
+     "A cash inflow",
+     "An adjustment added back to profit",
+     "An outflow",
+     "Not shown"
+    ],
+    "a": 1,
+    "why": "Non-cash, so it is added back."
+   },
+   {
+    "q": "An increase in receivables under the indirect method is:",
+    "opts": [
+     "Added",
+     "Deducted",
+     "No effect",
+     "Added twice"
+    ],
+    "a": 1,
+    "why": "Cash not yet collected, so it is deducted."
+   },
+   {
+    "q": "A gain on disposal of a fixed asset is treated in operating as:",
+    "opts": [
+     "An addition",
+     "Removal by deduction",
+     "Fully included",
+     "Not shown at all"
+    ],
+    "a": 1,
+    "why": "Removed, with the full proceeds shown in investing."
+   },
+   {
+    "q": "A fixed asset bought by issuing shares is:",
+    "opts": [
+     "Shown in investing and financing",
+     "A non-cash transaction, disclosed",
+     "Not disclosed",
+     "Shown in operating"
+    ],
+    "a": 1,
+    "why": "No cash moved, so it is disclosed only."
+   },
+   {
+    "q": "Net profit 300,000, depreciation 80,000, disposal gain 20,000, receivables up 50,000, inventory down 30,000, payables up 20,000. Operating cash is:",
+    "opts": [
+     "360,000",
+     "300,000",
+     "400,000",
+     "340,000"
+    ],
+    "a": 0,
+    "why": "300 + 80 - 20 - 50 + 30 + 20 = 360,000."
+   },
+   {
+    "q": "Dividends paid are usually classified as:",
+    "opts": [
+     "Operating",
+     "Investing",
+     "Financing",
+     "Not included"
+    ],
+    "a": 2,
+    "why": "A capital movement, with the policy disclosed."
+   },
+   {
+    "q": "The difference between the Egyptian and IFRS cash flow models:",
+    "opts": [
+     "The principles are the same, with differences in later disclosures",
+     "The Egyptian model prohibits the direct method",
+     "IFRS does not recognise cash equivalents",
+     "There is no IFRS counterpart"
+    ],
+    "a": 0,
+    "why": "EAS 4 and IAS 7 share the principles."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند الثامن عشر: قائمة التدفقات النقدية. المرجع الفني: معيار المحاسبة المصري ٤ ومكافئة الدولي IAS 7، والنص المصري الساري يُراجع على موقع الهيئة العامة للرقابة المالية. والأمثلة والأرقام من تأليفنا.",
+ "source_en": "ESAA official syllabus, intermediate level, financial accounting, item eighteen: the statement of cash flows. Technical reference: Egyptian Accounting Standard 4 and its IFRS equivalent IAS 7; the Egyptian text in force is checked on the Financial Regulatory Authority site. Examples and figures are our own."
+}

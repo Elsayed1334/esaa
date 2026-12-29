@@ -418,6 +418,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: كفاءة السوق تعني أن الأسعار تعكس المعلومات المتاحة بسرعة.",
+      "أنواع الكفاءة: الكفاءة الضعيفة: الأسعار تعكس بيانات الأسعار التاريخية.",
+      "شروط الكفاءة والمخاطر والعائد: شروط الكفاءة: توافر المعلومات للجميع بتكلفة منخفضة، وحرية التداول، وسيولة، وغياب تكاليف معاملات كبيرة، وسلوك…",
+      "تسعير الأوراق وقرارات التمويل: في السوق الكفء يُسعَّر الورق بقيمته الحالية المتوقعة: سعر السهم يساوي القيمة الحالية للتدفقات المتوقعة مخصومة…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Market efficiency means prices reflect available information quickly, so no abnormal return can be earned from public information.",
+      "Forms of efficiency: Weak form: prices reflect historical price data.",
+      "Conditions, risk and return: Efficiency needs cheap information access, free trading, liquidity, low transaction costs and rational…",
+      "Pricing and financing decisions: In an efficient market a security is priced at its expected present value; in an inefficient one, timing an…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

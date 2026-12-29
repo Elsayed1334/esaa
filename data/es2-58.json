@@ -303,6 +303,66 @@
      "t": "The reading: 49,000 is the correct tax, and counting cash alone falls 7,000 short. The in-kind value is estimated, not left to an undocumented agreement."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: العبرة بطبيعة الخدمة لا باسم المنصة. من يأخذ مقابلًا مقابل عرض إعلان يقدم خدمة، ولو كان يسميها «محتوى».",
+      "وسؤال متكرر: هل الهدية أو المنتج المجاني مقابل محتوى توريد؟ العبرة بالمقابل: لو كان هناك مقابل (نقدًا أو عينًا) فهناك توريد بخدمة، وقيمته تُقدّر.",
+      "القراءة: ٤٩٬٠٠٠ هي الضريبة الصحيحة، والاعتماد على النقدي وحده ينقص ٧٬٠٠٠. وقيمة العيني تُقدّر ولا تُترك للاتفاق غير الموثق."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the nature of the service governs, not the platform's name. Taking consideration for displaying an advertisement is a supply, even if it is called content.",
+      "A recurring question: is a free product given in exchange for content a supply? Consideration is the test: where there is consideration, in cash or in kind, there is a supply of a service, and its value is estimated.",
+      "The reading: 49,000 is the correct tax, and counting cash alone falls 7,000 short. The in-kind value is estimated, not left to an undocumented agreement."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الإعلان خدمة خاضعة، وصانع المحتوى اللي بياخد مقابل إعلان بيقدم خدمة إعلانية.",
+      "التفصيل: التكييف يحتاج ثلاثة أسئلة: ما الخدمة المقدمة فعلًا؟",
+      "قاعدة: العبرة بطبيعة الخدمة لا باسم المنصة.",
+      "وسؤال متكرر: هل الهدية أو المنتج المجاني مقابل محتوى توريد؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Advertising is a taxable service, and a content creator paid for an advertisement is supplying an advertising service.",
+      "The detail: The classification needs three questions: what service is actually supplied? Who benefits and who pays? And…",
+      "The rule: the nature of the service governs, not the platform's name.",
+      "A recurring question: is a free product given in exchange for content a supply? Consideration is the test: where there…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

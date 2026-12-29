@@ -560,6 +560,34 @@
      "t": "The first formula carries the subject."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الأحكام العامة والنطاق: النطاق يشمل شركات الأموال والأشخاص والهيئات وغيرها من الأشخاص الاعتبارية، ويستثنى ما يعفيه القانون.",
+      "تحديد وقياس الوعاء: الوعاء هو صافي الربح المعدل: تُضاف المصروفات غير المقبولة، وتُخصم الإيرادات المعفاة، وتُعالج فروق الإهلاك…",
+      "المشكلات الخاصة في القياس: المنهج يحدد حالات خاصة: عوائد المدينة والدائنة للبنوك وشركات التأمين، والتأجير التمويلي والعقاري، والتمويل…",
+      "إعادة التقييم وتغيير الشكل: عند تغيير الشكل القانوني أو إعادة التقييم قد تنشأ أرباح دفترية لا يقابلها نقد.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "General rules and scope: Scope covers companies, partnerships, entities and other legal persons, with exemptions set by law, and the…",
+      "Determining and measuring the base: The base is adjusted net profit: disallowed expenses added back, exempt income deducted, and depreciation,…",
+      "Special measurement issues: The syllabus names special cases: debit and credit returns for banks and insurers, finance and property…",
+      "Revaluation and change of form: A change of legal form or a revaluation can create book gains with no cash.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

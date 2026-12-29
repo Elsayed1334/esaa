@@ -303,6 +303,66 @@
      "t": "The reading: 240,000 is the materiality in the example, and the effort changes with the type of engagement. The wording follows the type."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: لا تُستخدم كلمة «رأي» إلا في المراجعة والفحص. في الإجراءات المتفق عليها لا يوجد رأي، ومن يكتبه يتحمل مسؤولية لم يقبلها.",
+      "وسؤال متكرر: هل يمكن قبول مهمة تأكيد بلا معايير ملائمة؟ لا؛ المعايير الملائمة شرط لقبول المهمة.",
+      "القراءة: ٢٤٠٬٠٠٠ حد الجوهري في المثال، والجهد يتغير بنوع المهمة لا برقم واحد. والصياغة تتبع النوع."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the word opinion belongs only to an audit or a review. Agreed-upon procedures carry no opinion, and writing one accepts responsibility never taken on.",
+      "A recurring question: can an assurance engagement be accepted without suitable criteria? No; suitable criteria are a condition of acceptance.",
+      "The reading: 240,000 is the materiality in the example, and the effort changes with the type of engagement. The wording follows the type."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: عمليات التأكد ليست كلها مراجعة: المراجعة أعلى مستوى تأكيد على القوائم، والفحص المحدود تأكيد أقل، والإجراءات المتفق عليها لا تعطي…",
+      "التفصيل: الإطار يحدد ثلاثة أطراف: الممارس، والطرف المسؤول (الإدارة)، والمستخدم المستهدف.",
+      "قاعدة: لا تُستخدم كلمة «رأي» إلا في المراجعة والفحص.",
+      "وسؤال متكرر: هل يمكن قبول مهمة تأكيد بلا معايير ملائمة؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Assurance engagements are not all audits: an audit gives the highest level of assurance on the statements, a review gives less,…",
+      "The detail: The framework defines three parties: the practitioner, the responsible party (management) and the intended…",
+      "The rule: the word opinion belongs only to an audit or a review.",
+      "A recurring question: can an assurance engagement be accepted without suitable criteria? No; suitable criteria are a…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

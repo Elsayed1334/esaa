@@ -407,6 +407,66 @@
      "t": "Learn the relationship as it is examined: as inherent and control risk rise, allowable detection risk falls and the quantity or quality of evidence rises. The relationship is always inverse."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: خطر الاكتشاف هو الجزء الوحيد الذي يملكه المراجع. حين يرتفع الخطر المتأصل أو خطر الرقابة لا يملك تغييرهما، بل يخفض خطر الاكتشاف بتوسيع الإجراءات أو تغيير طبيعتها وتوقيتها.",
+      "سؤال شائع: هل يلزم فحص كل رقابة داخلية؟ لا. المراجع يفحص ما ينوي الاعتماد عليه أو ما يلزمه المعيار بفحصه، ويوثق الباقي كسبب لعدم الاعتماد.",
+      "والأرقام لا تُستخدم في التقرير، بل في التخطيط. ما يظهر للقارئ هو الأثر: مخاطر أعلى تعني أدلة أكثر أو أفضل، لا رأيًا أشد."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: detection risk is the only part the auditor owns. When inherent or control risk rises, the auditor cannot change them, but can lower detection risk by extending procedures or changing their nature and timing.",
+      "A common question: must every internal control be tested? No. The auditor tests what it intends to rely on or what the standard requires, and documents the rest as a reason for not relying.",
+      "These numbers are used in planning, not in the report. What surfaces is the effect: higher risk means more or better evidence, not a harsher opinion."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: خطر المراجعة هو احتمال أن يعطي المراجع رأيًا غير مناسب بينما القوائم محرفة جوهريًا.",
+      "الخطوات: تقييم المخاطر ليس استمارة تُملأ، بل سلسلة تبدأ بالفهم وتنتهي بإجراء مرتبط بخطر محدد.",
+      "قاعدة: خطر الاكتشاف هو الجزء الوحيد الذي يملكه المراجع.",
+      "سؤال شائع: هل يلزم فحص كل رقابة داخلية؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Audit risk is the risk that the auditor expresses an inappropriate opinion while the statements are materially misstated.",
+      "The steps: Risk assessment is not a form to fill in but a chain that starts with understanding and ends with a procedure…",
+      "The rule: detection risk is the only part the auditor owns.",
+      "A common question: must every internal control be tested? No.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

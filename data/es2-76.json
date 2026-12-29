@@ -303,6 +303,66 @@
      "t": "The reading: 70,000 at the invoice rate and 72,800 at the settlement rate, and the 2,800 shows why the rate is documented. The real tax rate is read from the law."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التسجيل ليس اختيارًا تجاريًا. تجاوز الحد المقرر يُلزم بالتسجيل، والتأخر فيه يُنتج التزامًا عن فترة لم تكن مسجلًا فيها.",
+      "وسؤال متكرر: هل التأخر في التسجيل يعفي من ضريبة الفترة السابقة؟ لا؛ الالتزام يبقى ويُحسب من تاريخ وجوب التسجيل.",
+      "القراءة: ٧٠٬٠٠٠ بسعر الفاتورة و٧٢٬٨٠٠ بسعر السداد، والفرق ٢٬٨٠٠ يوضح لماذا يُوثّق السعر. والسعر الحقيقي للضريبة يُقرأ من القانون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: registration is not a commercial choice. Crossing the set threshold requires it, and late registration creates a liability for the period before.",
+      "A recurring question: does late registration exempt the earlier period's tax? No; the liability remains and is computed from the date registration was due.",
+      "The reading: 70,000 at the invoice rate and 72,800 at the settlement rate, and the 2,800 shows why the rate is documented. The real tax rate is read from the law."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التسجيل هو البوابة: من يسجل يصبح ممولًا يورد الضريبة ويخصم مدخلاته.",
+      "التفصيل: التسجيل يترتب على بلوغ حد أعمال محدد في فترة معينة، ويُقرأ الحد من القانون.",
+      "قاعدة: التسجيل ليس اختيارًا تجاريًا.",
+      "وسؤال متكرر: هل التأخر في التسجيل يعفي من ضريبة الفترة السابقة؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Registration is the gateway: whoever registers becomes a taxpayer who remits tax and credits inputs.",
+      "The detail: Registration follows reaching a set turnover threshold in a defined period, with the threshold read from the…",
+      "The rule: registration is not a commercial choice.",
+      "A recurring question: does late registration exempt the earlier period's tax? No; the liability remains and is computed…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

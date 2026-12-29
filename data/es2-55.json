@@ -329,6 +329,66 @@
      "t": "The reading: a separate base is neither deducted from nor merged into the general base; it is computed on its own and only the final liabilities are added. Both rates are read from the law."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الوعاء المستقل لا يتأثر بخسارة الوعاء العام، ولا تُستخدم خسارته لتخفيض الوعاء العام. الخلط بينهما يخفض الضريبة خطأً.",
+      "وسؤال متكرر: هل يُسمح بترحيل خسارة الوعاء المستقل؟ الأثر بحسب النص الخاص به، ولا يُفترض أنه يتبع قواعد الوعاء العام.",
+      "القراءة: الوعاء المستقل لا يُخصم من العام ولا يُضاف إليه في الوعاء نفسه؛ يُحسب منفصلًا ويُجمع الالتزام النهائي فقط. والسعران يُقرآن من القانون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a separate base is unaffected by a loss in the general base, and its own loss is not used to reduce the general base. Mixing them understates the tax.",
+      "A recurring question: may a separate base's loss be carried forward? The effect follows its own text; it is not assumed to follow the general base's rules.",
+      "The reading: a separate base is neither deducted from nor merged into the general base; it is computed on its own and only the final liabilities are added. Both rates are read from the law."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الوعاء المستقل نشاط يُحاسب ضريبيًا على حدة، بسعر مقرر له، ولا يُجمع مع الوعاء العام للشركة ولا يُخصم منه.",
+      "التفصيل: التطبيق العملي يحتاج ثلاثة قرارات: هل النشاط من الأنشطة التي لها وعاء مستقل؟",
+      "قاعدة: الوعاء المستقل لا يتأثر بخسارة الوعاء العام، ولا تُستخدم خسارته لتخفيض الوعاء العام.",
+      "وسؤال متكرر: هل يُسمح بترحيل خسارة الوعاء المستقل؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A separate tax base is an activity taxed on its own, at a rate set for it, neither combined with the company's general base nor…",
+      "The detail: In practice three decisions are needed: is the activity one with a separate base? What is its taxable revenue…",
+      "The rule: a separate base is unaffected by a loss in the general base, and its own loss is not used to reduce the…",
+      "A recurring question: may a separate base's loss be carried forward? The effect follows its own text; it is not assumed…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -426,6 +426,34 @@
      "t": "Five relations and one model."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الأهمية النسبية هي مقدار الخطأ الذي لو وقع لتغيّر قرار مستخدم القوائم.",
+      "تحديد الأهمية النسبية: تُحدد الأهمية النسبية للقوائم ككل بمعيار كمي (نسبة من رقم أساس مثل الأرباح قبل الضريبة أو الإيرادات أو إجمالي…",
+      "مكونات خطر المراجعة: الخطر الملازم: طبيعة النشاط والحساب قبل الرقابة الداخلية (تقديرات، معاملات معقدة، ضغط أرباح).",
+      "الاستجابة للمخاطر: بعد التقييم يستجيب المراجع على مستوى القوائم (توزيع الفريق، الإشراف، التخصص) وعلى مستوى البند (طبيعة الإجراء،…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Materiality is the level of misstatement that would change a user decision.",
+      "Setting materiality: Materiality for the statements as a whole is set by a quantitative benchmark and then adjusted for…",
+      "The components of audit risk: Inherent risk is the nature of the activity and account before controls; control risk is the chance controls…",
+      "Responding to risk: After assessment the auditor responds at the statements level and at the assertion level through the nature,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

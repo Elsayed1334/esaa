@@ -441,6 +441,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: وجود مؤشر لا يعني عدم الاستمرارية. المؤشر يفتح الفحص، والدليل وحده يقرر النتيجة. من يستنتج من المؤشر مباشرة يخطئ في الاتجاهين.",
+      "قاعدة: الحكم على كفاية الإفصاح جزء من الاستنتاج. شك جوهري مع إفصاح ناقص لا يُنتج رأيًا غير معدَّل مع فقرة، بل رأيًا معدَّلًا لأن الإفصاح نفسه غير كافٍ.",
+      "لاحظ أن الأرقام لا تحكم وحدها: فجوة ١٨٥ لا تعني توقفًا، لكنها تعني أن الأساس يحتاج خطة موثقة وتأكيدًا من المُقرض وإفصاحًا صريحًا. غياب الثلاثة هو ما يحوّل الشك إلى تحفظ."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: an indicator does not mean the entity is not a going concern. The indicator opens the work, and evidence alone decides the conclusion. Concluding from the indicator alone errs in both directions.",
+      "The rule: judging the adequacy of disclosure is part of the conclusion. Material uncertainty with inadequate disclosure does not produce an unmodified opinion with a paragraph, but a modified opinion, because the disclosure itself is insufficient.",
+      "Note that the numbers do not decide alone: a gap of 185 does not mean failure, but it means the basis needs a documented plan, a lender confirmation and explicit disclosure. The absence of all three is what turns doubt into a qualification."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الاستمرارية ليست رأيًا في مستقبل الشركة، بل حكم على قدرتها على الوفاء بالتزاماتها خلال فترة التقييم — اثنا عشر شهرًا على الأقل من…",
+      "إجراءات المراجع: والفقرة الخاصة بحالة عدم اليقين الجوهرية ليست تحفظًا ولا تعديلًا للرأي: هي إشارة صريحة إلى أن القوائم أُعدت…",
+      "قاعدة: وجود مؤشر لا يعني عدم الاستمرارية.",
+      "قاعدة: الحكم على كفاية الإفصاح جزء من الاستنتاج.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Going concern is not a view on a company's future but a judgment on its ability to meet obligations over the assessment period,…",
+      "The auditor's procedures: The material uncertainty paragraph is neither a qualification nor a modification of the opinion: it points…",
+      "The rule: an indicator does not mean the entity is not a going concern.",
+      "The rule: judging the adequacy of disclosure is part of the conclusion.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

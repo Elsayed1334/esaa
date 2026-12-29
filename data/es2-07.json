@@ -420,6 +420,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: العينة هي فحص أقل من ١٠٠٪ من البنود لاستنتاج حكم على المجتمع كله.",
+      "العينات الإحصائية والحكمية: العينة الإحصائية تستخدم نظرية الاحتمالات وتسمح بقياس خطر العينة رقميًا.",
+      "طرق الاختيار: الطرق: العشوائية (بجداول أرقام عشوائية أو مولّد)، والمنتظمة (مسافة ثابتة من نقطة بداية عشوائية)، والطبقية…",
+      "التعميم وحجم العينة: بعد الفحص تُسقط نتائج العينة على المجتمع (التعميم)، ويُقارن الخطأ المسقط بالأهمية النسبية.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Sampling examines less than 100% of items to conclude on the population, with known confidence limits.",
+      "Statistical and judgmental sampling: Statistical sampling uses probability theory and measures sampling risk numerically; judgmental sampling…",
+      "Selection methods: Methods: random, systematic, stratified and multi-stage, plus judgmental selection.",
+      "Projection and sample size: Sample results are projected to the population and compared with materiality.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

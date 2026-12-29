@@ -588,6 +588,34 @@
      "t": "Five formulas and six rules, and the questions turn on the amount due, the deduction conditions and the exemption distinction."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الواقعة المنشأة والوعاء: الواقعة المنشأة هي بيع السلعة أو أداء الخدمة داخل الدولة، والاستيراد، وبعض الحالات الخاصة كالاستخدام الشخصي…",
+      "الإعفاءات والفرق بينها وبين عدم الخضوع: ثلاث حالات تبدو متشابهة وتختلف في الأثر: عملية خاضعة للضريبة، وعملية معفاة، وعملية خارج نطاق الضريبة.",
+      "الخصم والرد والتسوية: ثلاثة مفاهيم متجاورة: الخصم (طرح ضريبة المدخلات من المستحقة)، والرد (استعادة رصيد دائن نقدًا)، والتسوية…",
+      "التكليف العكسي والمناطق الحرة والخدمات: التكليف العكسي ينقل عبء الإقرار والسداد من البائع الأجنبي إلى المتلقي المحلي، فيُحسب المستحق على المتلقي…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The taxable event and the base: The taxable event is the sale of goods or the supply of a service inside the country, importation, and…",
+      "Exemptions and the difference from out of scope: Three cases look alike and differ in effect: a taxable supply, an exempt supply, and a supply outside the…",
+      "Deduction, refund and adjustment: Three neighbouring concepts: the deduction, subtracting input tax from the amount due; the refund, recovering…",
+      "Reverse charge, free zones and services: Reverse charge moves the reporting and payment burden from the foreign supplier to the local recipient, who…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

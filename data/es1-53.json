@@ -415,6 +415,66 @@
      "t": "Remember that the set is five statements: position, income, comprehensive income, changes in equity and cash flows, with the notes. Omitting one entirely is a presentation failure, not a choice."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: لا يُصحح خطأ عرض ببند «أخرى» يجمع ما لا يجتمع. التجميع المسموح يحتاج تجانسًا، وإلا صار إخفاءً.",
+      "ومن أسئلة الامتحان: هل يجوز إغفال قائمة التغيرات في حقوق الملكية؟ لا، لأنها تكشف حركة رأس المال والتوزيعات وإعادة التقييم، وهي معلومات لا تظهر في قائمة الدخل.",
+      "القراءة: ١٫٥ إلى ١٫٨٧٥ فرق في قراءة السيولة ينتج من بند واحد. من يعرض بلا فحص شروط التجديد يغيّر صورة المركز المالي دون أن يغيّر رقمًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: never fix a presentation error with an \"other\" line that gathers what does not belong together. Permitted aggregation needs homogeneity, otherwise it becomes concealment.",
+      "An exam question: may the statement of changes in equity be omitted? No, because it reveals capital movements, distributions and revaluation that the income statement does not show.",
+      "The reading: 1.5 against 1.875 is a difference in the reading of liquidity produced by one item. Presenting without testing the refinancing terms changes the picture of the position without changing a single figure."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: عرض القوائم المالية هو الطريقة التي تُقدم بها الأرقام، لا الأرقام نفسها.",
+      "التفصيل: التصنيف المتداول وغير المتداول هو أكثر ما يُسأل عنه.",
+      "قاعدة: لا يُصحح خطأ عرض ببند «أخرى» يجمع ما لا يجتمع.",
+      "ومن أسئلة الامتحان: هل يجوز إغفال قائمة التغيرات في حقوق الملكية؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Presentation is how the numbers are put forward, not the numbers themselves.",
+      "The detail: The current and non-current split is the most examined point.",
+      "The rule: never fix a presentation error with an \"other\" line that gathers what does not belong together.",
+      "An exam question: may the statement of changes in equity be omitted? No, because it reveals capital movements,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

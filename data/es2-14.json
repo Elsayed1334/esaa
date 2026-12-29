@@ -457,6 +457,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: المدخلات غير القابلة للملاحظة ليست خطأً، لكنها تفرض على المراجع أن يفهم كيف أثّرت في القيمة وأن يفحص حساسيتها، وأن يتأكد من الإفصاح عنها.",
+      "قاعدة: اختبار الحساسية هو أقوى إجراء في الدرجة الثالثة. إن كان تغيّر معقول في مدخل واحد يغيّر القيمة بنسبة جوهرية، فعدم اليقين جوهري ويجب أن يظهر في الإفصاح.",
+      "القراءة: الحساب سليم والقياس معقول، لكن تغيّر نقطة واحدة يحرك القيمة ٣٠ مليونًا، فهذا عدم يقين جوهري يجب أن يُفصح عنه بمدى. والقصور هنا في الإفصاح لا في المعادلة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: unobservable inputs are not an error, but they require the auditor to understand how they moved the value, to test their sensitivity and to confirm they are disclosed.",
+      "The rule: sensitivity testing is the strongest procedure at level three. Where a plausible change in one input moves the value materially, the uncertainty is material and must appear in the disclosure.",
+      "The reading: the arithmetic is sound and the measurement reasonable, but a one point change moves value by 30 million, so this is material uncertainty that must be disclosed as a range. The gap is in disclosure, not in the formula."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: قياس القيمة العادلة تقدير بدرجة أعلى من الحرية: لا سعر سوق مباشر في كثير من الحالات، فتُستخدم نماذج ومدخلات.",
+      "إجراءات المراجع: ولا يُطلب من المراجع أن يعيد تقييم الأصل بنفسه، لكنه مسؤول عن الحكم على معقولية القياس.",
+      "قاعدة: المدخلات غير القابلة للملاحظة ليست خطأً، لكنها تفرض على المراجع أن يفهم كيف أثّرت في القيمة وأن يفحص حساسيتها،…",
+      "قاعدة: اختبار الحساسية هو أقوى إجراء في الدرجة الثالثة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Fair value measurement is an estimate with more freedom: a direct market price is often absent, so models and inputs are used.",
+      "The auditor's procedures: The auditor is not asked to revalue the asset but is responsible for judging whether the measurement is…",
+      "The rule: unobservable inputs are not an error, but they require the auditor to understand how they moved the value, to…",
+      "The rule: sensitivity testing is the strongest procedure at level three.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

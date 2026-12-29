@@ -303,6 +303,66 @@
      "t": "The reading: relief saved 600,000 in the example, but it is conditional on ownership and the source of the profit. Without evidencing the conditions, the 600,000 becomes due again."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الإعفاء مشروط. نسبة الملكية، وطبيعة الشركتين، ومدة الاحتفاظ — كلها شروط تُقرأ من النص. ومن يتجاهلها يطبق إعفاءً بلا سند.",
+      "وسؤال متكرر: هل الإعفاء يشمل التوزيع من شركة زميلة؟ النص يحدد الشركات المشمولة، ولا يُوسّع الإعفاء بالقياس.",
+      "القراءة: الإعفاء وفّر ٦٠٠٬٠٠٠ في المثال، لكنه مشروط بالملكية ومصدر الربح. وبلا إثبات الشروط، تعود الـ٦٠٠٬٠٠٠ مستحقة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the exemption is conditional. The ownership percentage, the nature of the two companies and the holding period are all conditions read from the text. Ignoring them applies an exemption with no basis.",
+      "A recurring question: does the exemption cover a distribution from an associate? The text names the companies covered, and an exemption is not widened by analogy.",
+      "The reading: relief saved 600,000 in the example, but it is conditional on ownership and the source of the profit. Without evidencing the conditions, the 600,000 becomes due again."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: لما شركة قابضة تستلم توزيعات من شركة تابعة، فرض الضريبة على التوزيعات يعني فرضها مرتين على نفس الربح: مرة عند التابعة ومرة عند…",
+      "التفصيل: قانون ٣٠ لسنة ٢٠٢٣ نظّم إعفاء التوزيعات بين شركات المجموعة (القابضة، الأم، التابعة) ومعالجة الازدواج.",
+      "قاعدة: الإعفاء مشروط.",
+      "وسؤال متكرر: هل الإعفاء يشمل التوزيع من شركة زميلة؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: When a holding company receives dividends from a subsidiary, taxing the dividend means taxing the same profit twice: once at the…",
+      "The detail: Law 30 of 2023 set the exemption for distributions within a group (holding, parent, subsidiary) and the…",
+      "The rule: the exemption is conditional.",
+      "A recurring question: does the exemption cover a distribution from an associate? The text names the companies covered,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

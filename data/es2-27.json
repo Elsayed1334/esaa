@@ -342,6 +342,33 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الحوكمة بلا أدوات رقابة تبقى ورقًا.",
+      "أدوات الرقابة وإدارة المخاطر: نظام الرقابة الداخلية يقوم على بيئة رقابة، وتقييم مخاطر، وأنشطة رقابة، ومعلومات واتصال، ومتابعة.",
+      "دور مراقب الحسابات في الحوكمة: مراقب الحسابات يخدم الحوكمة من ثلاث جهات: رأي مستقل في القوائم، وتقرير عن أوجه القصور في الرقابة الداخلية،…",
+      "الفصل الحاكم: الإدارة تُدير الخطر، والرقابة تراقب، والمراجع يشهد، ولجنة المراجعة تسأل.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Governance without control tools is paper: internal control, risk management, an audit committee, internal audit and an…",
+      "Control tools and risk management: Internal control rests on the control environment, risk assessment, control activities, information and…",
+      "The auditor role in governance: The auditor serves governance through an independent opinion, reporting on internal control deficiencies, and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

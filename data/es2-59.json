@@ -311,6 +311,66 @@
      "t": "The reading: 50,000 is the correct withholding in the example, and the extra 25,000 comes from computing before classifying. The real rate is read from the law."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التكييف يسبق الحساب. من يبدأ بضرب المبلغ في النسبة قبل أن يقرر إن كان مقابل خدمة أو لا، ينتج رقمًا لا يمكن الدفاع عنه.",
+      "وسؤال متكرر: هل المصروف المُعاد سداده (Reimbursement) مقابل خدمة؟ ليس تلقائيًا؛ العبرة بما يقابله، وطريقة إثباته. وهذا هو موضع الالتباس الأول في هذا البند.",
+      "القراءة: ٥٠٬٠٠٠ هي المستقطعة الصحيحة في المثال، والزيادة ٢٥٬٠٠٠ ناتجة عن حساب قبل التكييف. والنسبة الحقيقية تُقرأ من القانون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: classification comes before arithmetic. Multiplying an amount by a rate before deciding whether it is consideration for a service produces a number no one can defend.",
+      "A recurring question: is a reimbursed expense consideration for a service? Not automatically; what matters is what it corresponds to and how it is evidenced. That is the first point of confusion in this item.",
+      "The reading: 50,000 is the correct withholding in the example, and the extra 25,000 comes from computing before classifying. The real rate is read from the law."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الضريبة المستقطعة من المنبع تُفرض على مبالغ تُدفع، لكن ليس كل مبلغ مدفوع مقابل خدمة.",
+      "التفصيل: القانون يضع حالات لا تُعد مقابل خدمات، وعددها محدد.",
+      "قاعدة: التكييف يسبق الحساب.",
+      "وسؤال متكرر: هل المصروف المُعاد سداده (Reimbursement) مقابل خدمة؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Withholding tax is charged on amounts paid, but not every amount paid is consideration for a service.",
+      "The detail: The law lists cases that are not consideration for services, and the number is fixed.",
+      "The rule: classification comes before arithmetic.",
+      "A recurring question: is a reimbursed expense consideration for a service? Not automatically; what matters is what it…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

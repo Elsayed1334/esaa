@@ -303,6 +303,66 @@
      "t": "The reading: the 50,000 is a separate return taxed at 10,000 in the example and does not enter the activity's base. The real rate is read from the law."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: العائد على الأذون والسندات لا يتحول إلى ربح نشاط لأنه ظهر في قائمة الدخل. المحاسبة تعرضه، والقانون يفرض عليه وعاءه الخاص.",
+      "وسؤال متكرر: هل يُخصم مصروف مرتبط بالوعاء المستقل من الوعاء العام؟ لا؛ الفصل يمنع الخلط في الاتجاهين.",
+      "القراءة: الـ٥٠٬٠٠٠ عائد مستقل بضريبة ١٠٬٠٠٠ في المثال، ولا يدخل في وعاء النشاط. والسعر الحقيقي يُقرأ من القانون."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a return on bills and bonds does not become business profit because it appears in the income statement. Accounting presents it; the law charges it on its own base.",
+      "A recurring question: is an expense relating to the separate base deducted from the general base? No; separation blocks mixing in both directions.",
+      "The reading: the 50,000 is a separate return taxed at 10,000 in the example and does not enter the activity's base. The real rate is read from the law."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: عائد أذون وسندات الخزانة لا يُحاسب كربح نشاط عادي: القانون يعطيه وعاءً مستقلًا وسعرًا خاصًا وتحصيلًا في تاريخ الاستحقاق.",
+      "التفصيل: التطبيق يحتاج تحديد الوعاء (العائد أو فرق الشراء والاسترداد)، والسعر المقرر، وتوقيت التوريد.",
+      "قاعدة: العائد على الأذون والسندات لا يتحول إلى ربح نشاط لأنه ظهر في قائمة الدخل.",
+      "وسؤال متكرر: هل يُخصم مصروف مرتبط بالوعاء المستقل من الوعاء العام؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The return on treasury bills and bonds is not taxed as ordinary business profit: the law gives it a separate base, its own rate…",
+      "The detail: Application needs the base (the return or the difference between purchase and redemption), the set rate and…",
+      "The rule: a return on bills and bonds does not become business profit because it appears in the income statement.",
+      "A recurring question: is an expense relating to the separate base deducted from the general base? No; separation blocks…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

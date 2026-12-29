@@ -1,92 +1,827 @@
-{"slug":"es1-37","crumb_ar":"المستوى المتوسط · المحاسبة المالية","crumb_en":"Intermediate level · Financial accounting",
-"chips":[["الفكرة ببساطة","The idea"],["الفروق المؤقتة","Temporary differences"],["القياس والعرض","Measurement"],["المصري والدولي","Egyptian and IFRS"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"مصروف الضريبة في قائمة الدخل ليس هو الضريبة المستحقة للمصلحة. الأول يُحسب على الربح المحاسبي بمبدأ الاستحقاق، والثاني على الوعاء الضريبي بقواعد القانون. والفرق بينهما إما دائم لا يعود، وإما مؤقت ينعكس في سنوات لاحقة فتُعالج ضريبته المؤجلة."},
-{"type":"p","t":"والمنطق الاقتصادي: الضريبة المؤجلة ليست حيلة لتسوية الرقم، بل أثر لتوقيت الاعتراف. فإذا خصمت المصلحة إهلاكًا أكبر اليوم، فستخصم أقل غدًا؛ ومن ثمّ يوجد التزام ضريبي حالي سيُسدد لاحقًا، ويجب أن يظهر في الميزانية."},
-{"type":"note","t":"القاعدة الحاكمة: كل فرق مؤقت يُنتج ضريبة مؤجلة، إلا ما استثناه المعيار (مثل الشهرة عند الاعتراف الأولي). والفرق الدائم لا يُنتج ضريبة مؤجلة أبدًا لأنه لا ينعكس."}],
-"en":[{"type":"p","t":"The tax expense in profit or loss is not the tax payable to the authority. The first is measured on accounting profit on an accrual basis, the second on taxable profit under the law's rules. The difference is either permanent, never reversing, or temporary, reversing in later years and giving rise to deferred tax."},
-{"type":"p","t":"The economic logic: deferred tax is not a device to smooth the figure but the effect of timing. If the authority allows a larger depreciation deduction today, it will allow less tomorrow, so a present tax obligation will be settled later and belongs in the balance sheet."},
-{"type":"note","t":"The governing rule: every temporary difference produces deferred tax except what the standard excludes, such as goodwill on initial recognition. A permanent difference never produces deferred tax because it never reverses."}]},
-{"h_ar":"الفروق المؤقتة والدائمة","h_en":"Temporary and permanent differences",
-"ar":[{"type":"table","title":"الأنواع والأثر","head":["النوع","مثال","الأثر"],"rows":[
-["مؤقت خاضع للضريبة (القيمة الدفترية أكبر من الوعاء الضريبي)","إهلاك ضريبي معجل أكبر من المحاسبي","التزام ضريبي مؤجل"],
-["مؤقت قابل للخصم (القيمة الدفترية أقل من الوعاء)","مخصص لا يُخصم إلا عند السداد الفعلي","أصل ضريبي مؤجل"],
-["خسائر ضريبية مُرحّلة","خسارة سنة سابقة تُخصم من أرباح لاحقة","أصل مؤجل بشرط احتمال أرباح مستقبلية"],
-["دائم","غرامات ومخالفات، مصروفات غير مسموحة","لا ضريبة مؤجلة؛ يرفع المعدل الفعلي"],
-["دائم","إيرادات معفاة بنص القانون","لا ضريبة مؤجلة؛ يخفض المعدل الفعلي"]]},
-{"type":"p","t":"ويُقاس الأصل المؤجل بالخسائر المُرحّلة بحدود ما يُتوقع تحقيقه من أرباح خاضعة في المستقبل. وإذا لم يكن محتملًا، لا يُعترف بالأصل، ويُعاد تقييمه كل تاريخ قوائم."}],
-"en":[{"type":"table","title":"Types and effect","head":["Type","Example","Effect"],"rows":[
-["Taxable temporary difference (carrying amount above tax base)","Tax depreciation accelerated beyond accounting depreciation","Deferred tax liability"],
-["Deductible temporary difference (carrying amount below tax base)","A provision deductible only when actually paid","Deferred tax asset"],
-["Tax losses carried forward","A prior year's loss set against later profits","Deferred asset, subject to probable future profits"],
-["Permanent","Fines and penalties, disallowed expenses","No deferred tax; raises the effective rate"],
-["Permanent","Income exempt by law","No deferred tax; lowers the effective rate"]]},
-{"type":"p","t":"A deferred asset on carried-forward losses is recognised only to the extent future taxable profit is expected. Where that is not probable, no asset is recognised, and the position is reassessed at each reporting date."}]},
-{"h_ar":"القياس والعرض","h_en":"Measurement and presentation",
-"ar":[{"type":"calc","title":"المعادلات","lines":[["الضريبة الجارية = الوعاء الضريبي × المعدل الساري","current"],["الوعاء = الربح المحاسبي ± الفروق الدائمة ± الفروق المؤقتة","taxable"],["الضريبة المؤجلة = الفرق المؤقت × المعدل المتوقع عند الانعكاس","deferred"],["مصروف الضريبة = الجارية ± المؤجلة","expense"],["المعدل الفعلي = مصروف الضريبة ÷ الربح المحاسبي","effective"]]},
-{"type":"p","t":"تُقاس الضريبة المؤجلة بمعدلات الضريبة المتوقع تطبيقها عند انعكاس الفرق، بناءً على القوانين السارية أو المعلنة. ولا تُخصم الأصول والالتزامات المؤجلة، وتُعرض ضمن البنود غير المتداولة في الميزانية، ويُفصح عن مكونات مصروف الضريبة وعن المعدل الفعلي وأسباب اختلافه عن المعدل القانوني."},
-{"type":"note","t":"نسب الضريبة أرقام رسمية تتغير بالقانون؛ في هذا الموضوع النسبة ٢٥٪ توضيحية للحساب فقط، والنسبة السارية تُقرأ من القانون والموقع الرسمي لمصلحة الضرائب."}],
-"en":[{"type":"calc","title":"The equations","lines":[["Current tax = taxable profit x the rate in force","current"],["Taxable profit = accounting profit plus or minus permanent and temporary differences","taxable"],["Deferred tax = temporary difference x the rate expected on reversal","deferred"],["Tax expense = current tax plus or minus deferred tax","expense"],["Effective rate = tax expense / accounting profit","effective"]]},
-{"type":"p","t":"Deferred tax is measured at the rates expected to apply when the difference reverses, based on laws enacted or announced. Deferred assets and liabilities are not discounted, are presented among non-current items, and the notes disclose the components of tax expense and why the effective rate differs from the statutory rate."},
-{"type":"note","t":"Tax rates are official figures that change by law; the 25% used in this topic is illustrative arithmetic only, and the rate in force is read from the law and the official tax authority site."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"الربح المحاسبي ٥٠٠٬٠٠٠ جنيه. إهلاك محاسبي ٥٠٬٠٠٠ وإهلاك ضريبي ٨٠٬٠٠٠. مخصص مصروف لم يُدفع بعد ٢٠٬٠٠٠ ولا يُخصم إلا عند السداد. غرامة ١٠٬٠٠٠ غير قابلة للخصم. والمعدل ٢٥٪ (توضيحي)."},
-{"type":"calc","title":"الوعاء الضريبي والضريبة الجارية","lines":[["الربح المحاسبي","٥٠٠٬٠٠٠"],["− زيادة الإهلاك الضريبي (٨٠٬٠٠٠ − ٥٠٬٠٠٠)","(٣٠٬٠٠٠)"],["+ مخصص لم يُدفع","٢٠٬٠٠٠"],["+ غرامة غير قابلة للخصم","١٠٬٠٠٠"],["الوعاء الضريبي","٥٠٠٬٠٠٠"],["الضريبة الجارية = ٥٠٠٬٠٠٠ × ٢٥٪","١٢٥٬٠٠٠"]]},
-{"type":"calc","title":"الضريبة المؤجلة ومصروف الضريبة","lines":[["فرق مؤقت خاضع = ٣٠٬٠٠٠ × ٢٥٪","التزام ٧٬٥٠٠"],["فرق مؤقت قابل للخصم = ٢٠٬٠٠٠ × ٢٥٪","أصل ٥٬٠٠٠"],["صافي المؤجلة = ٧٬٥٠٠ − ٥٬٠٠٠","٢٬٥٠٠ مصروفًا"],["مصروف الضريبة = ١٢٥٬٠٠٠ + ٢٬٥٠٠","١٢٧٬٥٠٠"],["المعدل الفعلي = ١٢٧٬٥٠٠ ÷ ٥٠٠٬٠٠٠","٢٥٫٥٪"]]},
-{"type":"p","t":"تفسير المعدل الفعلي: ٢٥٪ المعدل القانوني، زائد ٠٫٥٪ أثر الغرامة (١٠٬٠٠٠ × ٢٥٪ = ٢٬٥٠٠ على ربح ٥٠٠٬٠٠٠). ولا أثر للفروق المؤقتة على المعدل الفعلي، لأنها تُعترف بالكامل ضريبةً مؤجلة في السنة نفسها."},
-{"type":"p","t":"القيود: من ح/ مصروف الضريبة الجارية ١٢٥٬٠٠٠ إلى ح/ ضريبة مستحقة ١٢٥٬٠٠٠. ومن ح/ مصروف الضريبة المؤجلة ٧٬٥٠٠ إلى ح/ التزام ضريبة مؤجلة ٧٬٥٠٠. ومن ح/ أصل ضريبة مؤجلة ٥٬٠٠٠ إلى ح/ مصروف الضريبة المؤجلة ٥٬٠٠٠. وصافي مصروف الضريبة ١٢٧٬٥٠٠."}],
-"en":[{"type":"p","t":"Accounting profit is 500,000. Accounting depreciation is 50,000 and tax depreciation is 80,000. An expense provision of 20,000 has not been paid and is deductible only on payment. A fine of 10,000 is not deductible. The rate is 25%, illustrative."},
-{"type":"calc","title":"Taxable profit and current tax","lines":[["Accounting profit","500,000"],["Less the excess tax depreciation (80,000 - 50,000)","(30,000)"],["Add the unpaid provision","20,000"],["Add the non-deductible fine","10,000"],["Taxable profit","500,000"],["Current tax = 500,000 x 25%","125,000"]]},
-{"type":"calc","title":"Deferred tax and tax expense","lines":[["Taxable temporary difference 30,000 x 25%","Liability 7,500"],["Deductible temporary difference 20,000 x 25%","Asset 5,000"],["Net deferred = 7,500 - 5,000","2,500 expense"],["Tax expense = 125,000 + 2,500","127,500"],["Effective rate = 127,500 / 500,000","25.5%"]]},
-{"type":"p","t":"The effective rate reconciles: the 25% statutory rate plus 0.5% for the fine (10,000 x 25% = 2,500 on 500,000). Temporary differences do not move the effective rate because they are fully recognised as deferred tax in the same year."},
-{"type":"p","t":"Entries: debit current tax expense 125,000, credit tax payable 125,000. Debit deferred tax expense 7,500, credit deferred tax liability 7,500. Debit deferred tax asset 5,000, credit deferred tax expense 5,000. Net tax expense is 127,500."}]},
-{"h_ar":"المصري والدولي ونقاط للحفظ","h_en":"Egyptian and IFRS, and memory points",
-"ar":[{"type":"p","t":"البند في المنهج الرسمي هو المحاسبة عن الضرائب وفق المعيار المصري رقم ٢٤، ومكافئة الدولي IAS 12، والطريقة فيهما واحدة: طريقة الالتزام بالقائمة، أي القياس على أساس الفروق المؤقتة بين القيمة الدفترية والوعاء الضريبي."},
-{"type":"note","t":"قبل الاعتماد على أي تفصيل خلافي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية، وتفسيرات المعايير الدولية التي صدرت بعد إصدار النص المحلي. ومنها التفسير الخاص بعدم اليقين في معالجات ضريبة الدخل، وهو موجود في المعايير الدولية ولا مقابل له في كل النصوص المحلية — فإن سُئلت عنه فالمعتمد هو النص المصري في بلد الامتحان."},
-{"type":"ul","items":["مصروف الضريبة ≠ الضريبة المستحقة.","الفرق الدائم لا يُنتج ضريبة مؤجلة؛ المؤقت يُنتجها دائمًا إلا ما استُثني.","الإهلاك الضريبي المعجل يُنتج التزامًا مؤجلًا، والمخصص غير المخصوم أصلًا مؤجلًا.","الخسائر المُرحّلة أصل مؤجل بشرط احتمال أرباح مستقبلية.","القياس بالمعدل المتوقع عند الانعكاس، وبلا خصم.","العرض ضمن غير المتداول، والإفصاح عن مكونات المصروف والمعدل الفعلي.","المعدل الفعلي يختلف عن القانوني بالفروق الدائمة فقط.","نسب الضريبة أرقام رسمية تُقرأ من القانون، لا من الذاكرة."]},
-{"type":"table","title":"خلاصة الأرقام","head":["البند","الرقم"],"rows":[
-["الوعاء الضريبي","٥٠٠٬٠٠٠"],
-["الضريبة الجارية","١٢٥٬٠٠٠"],
-["الالتزام المؤجل","٧٬٥٠٠"],
-["الأصل المؤجل","٥٬٠٠٠"],
-["مصروف الضريبة","١٢٧٬٥٠٠"],
-["المعدل الفعلي","٢٥٫٥٪"]]}],
-"en":[{"type":"p","t":"The syllabus item is accounting for taxes under Egyptian standard 24, whose IFRS equivalent is IAS 12, and the method is the same in both: the liability method, measuring temporary differences between carrying amount and tax base."},
-{"type":"note","t":"Before relying on any disputed detail: check the Egyptian text in force on the Financial Regulatory Authority site, and the IFRS interpretations issued after the local text. One of them deals with uncertainty over income tax treatments and has no counterpart in every local text, so where it is examined the Egyptian text governs."},
-{"type":"ul","items":["Tax expense is not tax payable.","A permanent difference never produces deferred tax; a temporary one always does except where excluded.","Accelerated tax depreciation gives a deferred liability, an undeducted provision a deferred asset.","Carried-forward losses are a deferred asset only where future profits are probable.","Measure at the rate expected on reversal, with no discounting.","Present as non-current, and disclose the components and the effective rate.","The effective rate differs from the statutory rate only through permanent differences.","Tax rates are official figures read from the law, never from memory."]},
-{"type":"table","title":"The figures","head":["Item","Figure"],"rows":[
-["Taxable profit","500,000"],
-["Current tax","125,000"],
-["Deferred liability","7,500"],
-["Deferred asset","5,000"],
-["Tax expense","127,500"],
-["Effective rate","25.5%"]]}]}],
-"ar":{"title":"المحاسبة عن الضرائب","sub":"المستوى المتوسط · مادة المحاسبة المالية — البند السادس عشر: الفروق المؤقتة والدائمة، والضريبة الجارية والمؤجلة، والقياس والعرض، والمعدل الفعلي.",
-"tree":[{"t":"الفروق","kids":["مؤقت خاضع","مؤقت قابل للخصم","دائم","خسائر مُرحّلة"]},
-{"t":"القياس","kids":["الوعاء الضريبي","المعدل المتوقع","بلا خصم","إعادة التقييم"]},
-{"t":"العرض","kids":["مكونات المصروف","غير متداول","المعدل الفعلي","الإفصاح"]}],
-"mcq":[
-{"q":"مصروف الضريبة يُقاس على:","opts":["الوعاء الضريبي فقط","الربح المحاسبي مع أثر الفروق المؤقتة والدائمة","الضريبة المحصلة","الضريبة المدفوعة مقدمًا"],"a":1,"why":"المصروف = الجارية ± المؤجلة."},
-{"q":"الإهلاك الضريبي المعجل يُنتج:","opts":["أصلًا مؤجلًا","التزامًا ضريبيًا مؤجلًا","فرقًا دائمًا","لا شيء"],"a":1,"why":"القيمة الدفترية أكبر من الوعاء، فيوجد التزام مؤجل."},
-{"q":"مخصص لا يُخصم إلا عند السداد يُنتج:","opts":["أصلًا ضريبيًا مؤجلًا","التزامًا مؤجلًا","فرقًا دائمًا","تخفيض المعدل القانوني"],"a":0,"why":"فرق مؤقت قابل للخصم."},
-{"q":"الغرامات غير القابلة للخصم:","opts":["فرق مؤقت","فرق دائم يرفع المعدل الفعلي","أصل مؤجل","تخفيض الضريبة الجارية"],"a":1,"why":"لا تنعكس، فلا ضريبة مؤجلة لها."},
-{"q":"ربح محاسبي ٥٠٠٬٠٠٠ وإهلاك ضريبي زائد ٣٠٬٠٠٠ ومخصص غير مدفوع ٢٠٬٠٠٠ وغرامة ١٠٬٠٠٠. الوعاء:","opts":["٤٧٠٬٠٠٠","٥٠٠٬٠٠٠","٥٢٠٬٠٠٠","٤٩٠٬٠٠٠"],"a":1,"why":"٥٠٠٬٠٠٠ − ٣٠٬٠٠٠ + ٢٠٬٠٠٠ + ١٠٬٠٠٠ = ٥٠٠٬٠٠٠."},
-{"q":"وبمعدل ٢٥٪ ومؤجلة صافية ٢٬٥٠٠، مصروف الضريبة:","opts":["١٢٥٬٠٠٠","١٢٧٬٥٠٠","١٢٢٬٥٠٠","١٣٠٬٠٠٠"],"a":1,"why":"١٢٥٬٠٠٠ + ٢٬٥٠٠ = ١٢٧٬٥٠٠."},
-{"q":"الضريبة المؤجلة تُعرض في الميزانية:","opts":["ضمن المتداول","ضمن غير المتداول","داخل حقوق الملكية","خارج الميزانية"],"a":1,"why":"تُعرض غير متداولة ولا تُخصم."},
-{"q":"الفرق بين النص المصري والنموذج الدولي في الضرائب:","opts":["المصري على الأساس النقدي","الطريقة واحدة (طريقة الالتزام بالقائمة) مع فروق في التفسيرات اللاحقة","المصري يمنع الضريبة المؤجلة","الدولي يخصم الأرصدة المؤجلة"],"a":1,"why":"EAS 24 وIAS 12 بطريقة واحدة، والفروق في التفسيرات والنسب."}]},
-"en":{"title":"Accounting for taxes","sub":"Intermediate level · Financial accounting — item sixteen: temporary and permanent differences, current and deferred tax, measurement and presentation, and the effective rate.",
-"tree":[{"t":"Differences","kids":["Taxable temporary","Deductible temporary","Permanent","Carried-forward losses"]},
-{"t":"Measurement","kids":["Taxable profit","Expected rate","No discounting","Reassessment"]},
-{"t":"Presentation","kids":["Components of expense","Non-current","Effective rate","Disclosure"]}],
-"mcq":[
-{"q":"Tax expense is measured on:","opts":["Taxable profit only","Accounting profit with the effect of temporary and permanent differences","Tax collected","Tax paid in advance"],"a":1,"why":"Expense = current plus or minus deferred."},
-{"q":"Accelerated tax depreciation gives rise to:","opts":["A deferred asset","A deferred tax liability","A permanent difference","Nothing"],"a":1,"why":"Carrying amount above tax base, so a deferred liability."},
-{"q":"A provision deductible only when paid gives rise to:","opts":["A deferred tax asset","A deferred liability","A permanent difference","A lower statutory rate"],"a":0,"why":"A deductible temporary difference."},
-{"q":"Non-deductible fines are:","opts":["A temporary difference","A permanent difference that raises the effective rate","A deferred asset","A reduction of current tax"],"a":1,"why":"They never reverse, so no deferred tax."},
-{"q":"Accounting profit 500,000, excess tax depreciation 30,000, unpaid provision 20,000, fine 10,000. Taxable profit is:","opts":["470,000","500,000","520,000","490,000"],"a":1,"why":"500,000 - 30,000 + 20,000 + 10,000 = 500,000."},
-{"q":"At 25% with net deferred of 2,500, tax expense is:","opts":["125,000","127,500","122,500","130,000"],"a":1,"why":"125,000 + 2,500 = 127,500."},
-{"q":"Deferred tax is presented in the balance sheet:","opts":["As current","As non-current","Within equity","Off balance sheet"],"a":1,"why":"Non-current, and not discounted."},
-{"q":"The difference between the Egyptian and IFRS tax models:","opts":["The Egyptian model is cash based","The method is the same liability method, with differences in later interpretations","The Egyptian model prohibits deferred tax","IFRS discounts deferred balances"],"a":1,"why":"EAS 24 and IAS 12 share the method; interpretations and rates differ."}]},
-"source_ar":"منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند السادس عشر: المحاسبة عن الضرائب. المرجع الفني: معيار المحاسبة المصري ٢٤ ومكافئة الدولي IAS 12، والنص المصري الساري يُراجع على موقع الهيئة العامة للرقابة المالية، والنسب الضريبية تُقرأ من القانون الساري. والنسبة ٢٥٪ في الأمثلة توضيحية للحساب. والأمثلة والأرقام من تأليفنا.",
-"source_en":"ESAA official syllabus, intermediate level, financial accounting, item sixteen: accounting for taxes. Technical reference: Egyptian Accounting Standard 24 and its IFRS equivalent IAS 12; the Egyptian text in force is checked on the Financial Regulatory Authority site, and tax rates are read from the law in force. The 25% rate in the examples is illustrative arithmetic. Examples and figures are our own."}
+{
+ "slug": "es1-37",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "الفروق المؤقتة",
+   "Temporary differences"
+  ],
+  [
+   "القياس والعرض",
+   "Measurement"
+  ],
+  [
+   "المصري والدولي",
+   "Egyptian and IFRS"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "مصروف الضريبة في قائمة الدخل ليس هو الضريبة المستحقة للمصلحة. الأول يُحسب على الربح المحاسبي بمبدأ الاستحقاق، والثاني على الوعاء الضريبي بقواعد القانون. والفرق بينهما إما دائم لا يعود، وإما مؤقت ينعكس في سنوات لاحقة فتُعالج ضريبته المؤجلة."
+    },
+    {
+     "type": "p",
+     "t": "والمنطق الاقتصادي: الضريبة المؤجلة ليست حيلة لتسوية الرقم، بل أثر لتوقيت الاعتراف. فإذا خصمت المصلحة إهلاكًا أكبر اليوم، فستخصم أقل غدًا؛ ومن ثمّ يوجد التزام ضريبي حالي سيُسدد لاحقًا، ويجب أن يظهر في الميزانية."
+    },
+    {
+     "type": "note",
+     "t": "القاعدة الحاكمة: كل فرق مؤقت يُنتج ضريبة مؤجلة، إلا ما استثناه المعيار (مثل الشهرة عند الاعتراف الأولي). والفرق الدائم لا يُنتج ضريبة مؤجلة أبدًا لأنه لا ينعكس."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The tax expense in profit or loss is not the tax payable to the authority. The first is measured on accounting profit on an accrual basis, the second on taxable profit under the law's rules. The difference is either permanent, never reversing, or temporary, reversing in later years and giving rise to deferred tax."
+    },
+    {
+     "type": "p",
+     "t": "The economic logic: deferred tax is not a device to smooth the figure but the effect of timing. If the authority allows a larger depreciation deduction today, it will allow less tomorrow, so a present tax obligation will be settled later and belongs in the balance sheet."
+    },
+    {
+     "type": "note",
+     "t": "The governing rule: every temporary difference produces deferred tax except what the standard excludes, such as goodwill on initial recognition. A permanent difference never produces deferred tax because it never reverses."
+    }
+   ]
+  },
+  {
+   "h_ar": "الفروق المؤقتة والدائمة",
+   "h_en": "Temporary and permanent differences",
+   "ar": [
+    {
+     "type": "table",
+     "title": "الأنواع والأثر",
+     "head": [
+      "النوع",
+      "مثال",
+      "الأثر"
+     ],
+     "rows": [
+      [
+       "مؤقت خاضع للضريبة (القيمة الدفترية أكبر من الوعاء الضريبي)",
+       "إهلاك ضريبي معجل أكبر من المحاسبي",
+       "التزام ضريبي مؤجل"
+      ],
+      [
+       "مؤقت قابل للخصم (القيمة الدفترية أقل من الوعاء)",
+       "مخصص لا يُخصم إلا عند السداد الفعلي",
+       "أصل ضريبي مؤجل"
+      ],
+      [
+       "خسائر ضريبية مُرحّلة",
+       "خسارة سنة سابقة تُخصم من أرباح لاحقة",
+       "أصل مؤجل بشرط احتمال أرباح مستقبلية"
+      ],
+      [
+       "دائم",
+       "غرامات ومخالفات، مصروفات غير مسموحة",
+       "لا ضريبة مؤجلة؛ يرفع المعدل الفعلي"
+      ],
+      [
+       "دائم",
+       "إيرادات معفاة بنص القانون",
+       "لا ضريبة مؤجلة؛ يخفض المعدل الفعلي"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "ويُقاس الأصل المؤجل بالخسائر المُرحّلة بحدود ما يُتوقع تحقيقه من أرباح خاضعة في المستقبل. وإذا لم يكن محتملًا، لا يُعترف بالأصل، ويُعاد تقييمه كل تاريخ قوائم."
+    }
+   ],
+   "en": [
+    {
+     "type": "table",
+     "title": "Types and effect",
+     "head": [
+      "Type",
+      "Example",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Taxable temporary difference (carrying amount above tax base)",
+       "Tax depreciation accelerated beyond accounting depreciation",
+       "Deferred tax liability"
+      ],
+      [
+       "Deductible temporary difference (carrying amount below tax base)",
+       "A provision deductible only when actually paid",
+       "Deferred tax asset"
+      ],
+      [
+       "Tax losses carried forward",
+       "A prior year's loss set against later profits",
+       "Deferred asset, subject to probable future profits"
+      ],
+      [
+       "Permanent",
+       "Fines and penalties, disallowed expenses",
+       "No deferred tax; raises the effective rate"
+      ],
+      [
+       "Permanent",
+       "Income exempt by law",
+       "No deferred tax; lowers the effective rate"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "A deferred asset on carried-forward losses is recognised only to the extent future taxable profit is expected. Where that is not probable, no asset is recognised, and the position is reassessed at each reporting date."
+    }
+   ]
+  },
+  {
+   "h_ar": "القياس والعرض",
+   "h_en": "Measurement and presentation",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الضريبة الجارية = الوعاء الضريبي × المعدل الساري",
+       "current"
+      ],
+      [
+       "الوعاء = الربح المحاسبي ± الفروق الدائمة ± الفروق المؤقتة",
+       "taxable"
+      ],
+      [
+       "الضريبة المؤجلة = الفرق المؤقت × المعدل المتوقع عند الانعكاس",
+       "deferred"
+      ],
+      [
+       "مصروف الضريبة = الجارية ± المؤجلة",
+       "expense"
+      ],
+      [
+       "المعدل الفعلي = مصروف الضريبة ÷ الربح المحاسبي",
+       "effective"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "تُقاس الضريبة المؤجلة بمعدلات الضريبة المتوقع تطبيقها عند انعكاس الفرق، بناءً على القوانين السارية أو المعلنة. ولا تُخصم الأصول والالتزامات المؤجلة، وتُعرض ضمن البنود غير المتداولة في الميزانية، ويُفصح عن مكونات مصروف الضريبة وعن المعدل الفعلي وأسباب اختلافه عن المعدل القانوني."
+    },
+    {
+     "type": "note",
+     "t": "نسب الضريبة أرقام رسمية تتغير بالقانون؛ في هذا الموضوع النسبة ٢٥٪ توضيحية للحساب فقط، والنسبة السارية تُقرأ من القانون والموقع الرسمي لمصلحة الضرائب."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "Current tax = taxable profit x the rate in force",
+       "current"
+      ],
+      [
+       "Taxable profit = accounting profit plus or minus permanent and temporary differences",
+       "taxable"
+      ],
+      [
+       "Deferred tax = temporary difference x the rate expected on reversal",
+       "deferred"
+      ],
+      [
+       "Tax expense = current tax plus or minus deferred tax",
+       "expense"
+      ],
+      [
+       "Effective rate = tax expense / accounting profit",
+       "effective"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Deferred tax is measured at the rates expected to apply when the difference reverses, based on laws enacted or announced. Deferred assets and liabilities are not discounted, are presented among non-current items, and the notes disclose the components of tax expense and why the effective rate differs from the statutory rate."
+    },
+    {
+     "type": "note",
+     "t": "Tax rates are official figures that change by law; the 25% used in this topic is illustrative arithmetic only, and the rate in force is read from the law and the official tax authority site."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الربح المحاسبي ٥٠٠٬٠٠٠ جنيه. إهلاك محاسبي ٥٠٬٠٠٠ وإهلاك ضريبي ٨٠٬٠٠٠. مخصص مصروف لم يُدفع بعد ٢٠٬٠٠٠ ولا يُخصم إلا عند السداد. غرامة ١٠٬٠٠٠ غير قابلة للخصم. والمعدل ٢٥٪ (توضيحي)."
+    },
+    {
+     "type": "calc",
+     "title": "الوعاء الضريبي والضريبة الجارية",
+     "lines": [
+      [
+       "الربح المحاسبي",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "− زيادة الإهلاك الضريبي (٨٠٬٠٠٠ − ٥٠٬٠٠٠)",
+       "(٣٠٬٠٠٠)"
+      ],
+      [
+       "+ مخصص لم يُدفع",
+       "٢٠٬٠٠٠"
+      ],
+      [
+       "+ غرامة غير قابلة للخصم",
+       "١٠٬٠٠٠"
+      ],
+      [
+       "الوعاء الضريبي",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "الضريبة الجارية = ٥٠٠٬٠٠٠ × ٢٥٪",
+       "١٢٥٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "الضريبة المؤجلة ومصروف الضريبة",
+     "lines": [
+      [
+       "فرق مؤقت خاضع = ٣٠٬٠٠٠ × ٢٥٪",
+       "التزام ٧٬٥٠٠"
+      ],
+      [
+       "فرق مؤقت قابل للخصم = ٢٠٬٠٠٠ × ٢٥٪",
+       "أصل ٥٬٠٠٠"
+      ],
+      [
+       "صافي المؤجلة = ٧٬٥٠٠ − ٥٬٠٠٠",
+       "٢٬٥٠٠ مصروفًا"
+      ],
+      [
+       "مصروف الضريبة = ١٢٥٬٠٠٠ + ٢٬٥٠٠",
+       "١٢٧٬٥٠٠"
+      ],
+      [
+       "المعدل الفعلي = ١٢٧٬٥٠٠ ÷ ٥٠٠٬٠٠٠",
+       "٢٥٫٥٪"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "تفسير المعدل الفعلي: ٢٥٪ المعدل القانوني، زائد ٠٫٥٪ أثر الغرامة (١٠٬٠٠٠ × ٢٥٪ = ٢٬٥٠٠ على ربح ٥٠٠٬٠٠٠). ولا أثر للفروق المؤقتة على المعدل الفعلي، لأنها تُعترف بالكامل ضريبةً مؤجلة في السنة نفسها."
+    },
+    {
+     "type": "p",
+     "t": "القيود: من ح/ مصروف الضريبة الجارية ١٢٥٬٠٠٠ إلى ح/ ضريبة مستحقة ١٢٥٬٠٠٠. ومن ح/ مصروف الضريبة المؤجلة ٧٬٥٠٠ إلى ح/ التزام ضريبة مؤجلة ٧٬٥٠٠. ومن ح/ أصل ضريبة مؤجلة ٥٬٠٠٠ إلى ح/ مصروف الضريبة المؤجلة ٥٬٠٠٠. وصافي مصروف الضريبة ١٢٧٬٥٠٠."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Accounting profit is 500,000. Accounting depreciation is 50,000 and tax depreciation is 80,000. An expense provision of 20,000 has not been paid and is deductible only on payment. A fine of 10,000 is not deductible. The rate is 25%, illustrative."
+    },
+    {
+     "type": "calc",
+     "title": "Taxable profit and current tax",
+     "lines": [
+      [
+       "Accounting profit",
+       "500,000"
+      ],
+      [
+       "Less the excess tax depreciation (80,000 - 50,000)",
+       "(30,000)"
+      ],
+      [
+       "Add the unpaid provision",
+       "20,000"
+      ],
+      [
+       "Add the non-deductible fine",
+       "10,000"
+      ],
+      [
+       "Taxable profit",
+       "500,000"
+      ],
+      [
+       "Current tax = 500,000 x 25%",
+       "125,000"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Deferred tax and tax expense",
+     "lines": [
+      [
+       "Taxable temporary difference 30,000 x 25%",
+       "Liability 7,500"
+      ],
+      [
+       "Deductible temporary difference 20,000 x 25%",
+       "Asset 5,000"
+      ],
+      [
+       "Net deferred = 7,500 - 5,000",
+       "2,500 expense"
+      ],
+      [
+       "Tax expense = 125,000 + 2,500",
+       "127,500"
+      ],
+      [
+       "Effective rate = 127,500 / 500,000",
+       "25.5%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The effective rate reconciles: the 25% statutory rate plus 0.5% for the fine (10,000 x 25% = 2,500 on 500,000). Temporary differences do not move the effective rate because they are fully recognised as deferred tax in the same year."
+    },
+    {
+     "type": "p",
+     "t": "Entries: debit current tax expense 125,000, credit tax payable 125,000. Debit deferred tax expense 7,500, credit deferred tax liability 7,500. Debit deferred tax asset 5,000, credit deferred tax expense 5,000. Net tax expense is 127,500."
+    }
+   ]
+  },
+  {
+   "h_ar": "المصري والدولي ونقاط للحفظ",
+   "h_en": "Egyptian and IFRS, and memory points",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند في المنهج الرسمي هو المحاسبة عن الضرائب وفق المعيار المصري رقم ٢٤، ومكافئة الدولي IAS 12، والطريقة فيهما واحدة: طريقة الالتزام بالقائمة، أي القياس على أساس الفروق المؤقتة بين القيمة الدفترية والوعاء الضريبي."
+    },
+    {
+     "type": "note",
+     "t": "قبل الاعتماد على أي تفصيل خلافي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية، وتفسيرات المعايير الدولية التي صدرت بعد إصدار النص المحلي. ومنها التفسير الخاص بعدم اليقين في معالجات ضريبة الدخل، وهو موجود في المعايير الدولية ولا مقابل له في كل النصوص المحلية — فإن سُئلت عنه فالمعتمد هو النص المصري في بلد الامتحان."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مصروف الضريبة ≠ الضريبة المستحقة.",
+      "الفرق الدائم لا يُنتج ضريبة مؤجلة؛ المؤقت يُنتجها دائمًا إلا ما استُثني.",
+      "الإهلاك الضريبي المعجل يُنتج التزامًا مؤجلًا، والمخصص غير المخصوم أصلًا مؤجلًا.",
+      "الخسائر المُرحّلة أصل مؤجل بشرط احتمال أرباح مستقبلية.",
+      "القياس بالمعدل المتوقع عند الانعكاس، وبلا خصم.",
+      "العرض ضمن غير المتداول، والإفصاح عن مكونات المصروف والمعدل الفعلي.",
+      "المعدل الفعلي يختلف عن القانوني بالفروق الدائمة فقط.",
+      "نسب الضريبة أرقام رسمية تُقرأ من القانون، لا من الذاكرة."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "خلاصة الأرقام",
+     "head": [
+      "البند",
+      "الرقم"
+     ],
+     "rows": [
+      [
+       "الوعاء الضريبي",
+       "٥٠٠٬٠٠٠"
+      ],
+      [
+       "الضريبة الجارية",
+       "١٢٥٬٠٠٠"
+      ],
+      [
+       "الالتزام المؤجل",
+       "٧٬٥٠٠"
+      ],
+      [
+       "الأصل المؤجل",
+       "٥٬٠٠٠"
+      ],
+      [
+       "مصروف الضريبة",
+       "١٢٧٬٥٠٠"
+      ],
+      [
+       "المعدل الفعلي",
+       "٢٥٫٥٪"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The syllabus item is accounting for taxes under Egyptian standard 24, whose IFRS equivalent is IAS 12, and the method is the same in both: the liability method, measuring temporary differences between carrying amount and tax base."
+    },
+    {
+     "type": "note",
+     "t": "Before relying on any disputed detail: check the Egyptian text in force on the Financial Regulatory Authority site, and the IFRS interpretations issued after the local text. One of them deals with uncertainty over income tax treatments and has no counterpart in every local text, so where it is examined the Egyptian text governs."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Tax expense is not tax payable.",
+      "A permanent difference never produces deferred tax; a temporary one always does except where excluded.",
+      "Accelerated tax depreciation gives a deferred liability, an undeducted provision a deferred asset.",
+      "Carried-forward losses are a deferred asset only where future profits are probable.",
+      "Measure at the rate expected on reversal, with no discounting.",
+      "Present as non-current, and disclose the components and the effective rate.",
+      "The effective rate differs from the statutory rate only through permanent differences.",
+      "Tax rates are official figures read from the law, never from memory."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The figures",
+     "head": [
+      "Item",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Taxable profit",
+       "500,000"
+      ],
+      [
+       "Current tax",
+       "125,000"
+      ],
+      [
+       "Deferred liability",
+       "7,500"
+      ],
+      [
+       "Deferred asset",
+       "5,000"
+      ],
+      [
+       "Tax expense",
+       "127,500"
+      ],
+      [
+       "Effective rate",
+       "25.5%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "calc",
+     "title": "المعادلات",
+     "lines": [
+      [
+       "الضريبة الجارية = الوعاء الضريبي × المعدل الساري",
+       "current"
+      ],
+      [
+       "الوعاء = الربح المحاسبي ± الفروق الدائمة ± الفروق المؤقتة",
+       "taxable"
+      ],
+      [
+       "الضريبة المؤجلة = الفرق المؤقت × المعدل المتوقع عند الانعكاس",
+       "deferred"
+      ],
+      [
+       "مصروف الضريبة = الجارية ± المؤجلة",
+       "expense"
+      ],
+      [
+       "المعدل الفعلي = مصروف الضريبة ÷ الربح المحاسبي",
+       "effective"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "المعادلات أعلاه هي نفسها المطبَّقة في الأمثلة داخل الفصل؛ الأرقام هنا للتوضيح فقط، والقاعدة تبقى كما وردت."
+    }
+   ],
+   "en": [
+    {
+     "type": "calc",
+     "title": "The equations",
+     "lines": [
+      [
+       "Current tax = taxable profit x the rate in force",
+       "current"
+      ],
+      [
+       "Taxable profit = accounting profit plus or minus permanent and temporary differences",
+       "taxable"
+      ],
+      [
+       "Deferred tax = temporary difference x the rate expected on reversal",
+       "deferred"
+      ],
+      [
+       "Tax expense = current tax plus or minus deferred tax",
+       "expense"
+      ],
+      [
+       "Effective rate = tax expense / accounting profit",
+       "effective"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "The formulas above are the ones applied in the chapter's examples; the figures here are illustrative and the rule stays as stated."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: مصروف الضريبة في قائمة الدخل ليس هو الضريبة المستحقة للمصلحة.",
+      "الفروق المؤقتة والدائمة: ويُقاس الأصل المؤجل بالخسائر المُرحّلة بحدود ما يُتوقع تحقيقه من أرباح خاضعة في المستقبل.",
+      "القياس والعرض: تُقاس الضريبة المؤجلة بمعدلات الضريبة المتوقع تطبيقها عند انعكاس الفرق، بناءً على القوانين السارية أو المعلنة.",
+      "القاعدة الحاكمة: كل فرق مؤقت يُنتج ضريبة مؤجلة، إلا ما استثناه المعيار (مثل الشهرة عند الاعتراف الأولي).",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The tax expense in profit or loss is not the tax payable to the authority.",
+      "Temporary and permanent differences: A deferred asset on carried-forward losses is recognised only to the extent future taxable profit is expected.",
+      "Measurement and presentation: Deferred tax is measured at the rates expected to apply when the difference reverses, based on laws enacted…",
+      "The governing rule: every temporary difference produces deferred tax except what the standard excludes, such as…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "المحاسبة عن الضرائب",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — البند السادس عشر: الفروق المؤقتة والدائمة، والضريبة الجارية والمؤجلة، والقياس والعرض، والمعدل الفعلي.",
+  "tree": [
+   {
+    "t": "الفروق",
+    "kids": [
+     "مؤقت خاضع",
+     "مؤقت قابل للخصم",
+     "دائم",
+     "خسائر مُرحّلة"
+    ]
+   },
+   {
+    "t": "القياس",
+    "kids": [
+     "الوعاء الضريبي",
+     "المعدل المتوقع",
+     "بلا خصم",
+     "إعادة التقييم"
+    ]
+   },
+   {
+    "t": "العرض",
+    "kids": [
+     "مكونات المصروف",
+     "غير متداول",
+     "المعدل الفعلي",
+     "الإفصاح"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مصروف الضريبة يُقاس على:",
+    "opts": [
+     "الوعاء الضريبي فقط",
+     "الربح المحاسبي مع أثر الفروق المؤقتة والدائمة",
+     "الضريبة المحصلة",
+     "الضريبة المدفوعة مقدمًا"
+    ],
+    "a": 1,
+    "why": "المصروف = الجارية ± المؤجلة."
+   },
+   {
+    "q": "الإهلاك الضريبي المعجل يُنتج:",
+    "opts": [
+     "أصلًا مؤجلًا",
+     "التزامًا ضريبيًا مؤجلًا",
+     "فرقًا دائمًا",
+     "لا شيء"
+    ],
+    "a": 1,
+    "why": "القيمة الدفترية أكبر من الوعاء، فيوجد التزام مؤجل."
+   },
+   {
+    "q": "مخصص لا يُخصم إلا عند السداد يُنتج:",
+    "opts": [
+     "أصلًا ضريبيًا مؤجلًا",
+     "التزامًا مؤجلًا",
+     "فرقًا دائمًا",
+     "تخفيض المعدل القانوني"
+    ],
+    "a": 0,
+    "why": "فرق مؤقت قابل للخصم."
+   },
+   {
+    "q": "الغرامات غير القابلة للخصم:",
+    "opts": [
+     "فرق مؤقت",
+     "فرق دائم يرفع المعدل الفعلي",
+     "أصل مؤجل",
+     "تخفيض الضريبة الجارية"
+    ],
+    "a": 1,
+    "why": "لا تنعكس، فلا ضريبة مؤجلة لها."
+   },
+   {
+    "q": "ربح محاسبي ٥٠٠٬٠٠٠ وإهلاك ضريبي زائد ٣٠٬٠٠٠ ومخصص غير مدفوع ٢٠٬٠٠٠ وغرامة ١٠٬٠٠٠. الوعاء:",
+    "opts": [
+     "٤٧٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٥٢٠٬٠٠٠",
+     "٤٩٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "٥٠٠٬٠٠٠ − ٣٠٬٠٠٠ + ٢٠٬٠٠٠ + ١٠٬٠٠٠ = ٥٠٠٬٠٠٠."
+   },
+   {
+    "q": "وبمعدل ٢٥٪ ومؤجلة صافية ٢٬٥٠٠، مصروف الضريبة:",
+    "opts": [
+     "١٢٥٬٠٠٠",
+     "١٢٧٬٥٠٠",
+     "١٢٢٬٥٠٠",
+     "١٣٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "١٢٥٬٠٠٠ + ٢٬٥٠٠ = ١٢٧٬٥٠٠."
+   },
+   {
+    "q": "الضريبة المؤجلة تُعرض في الميزانية:",
+    "opts": [
+     "ضمن المتداول",
+     "ضمن غير المتداول",
+     "داخل حقوق الملكية",
+     "خارج الميزانية"
+    ],
+    "a": 1,
+    "why": "تُعرض غير متداولة ولا تُخصم."
+   },
+   {
+    "q": "الفرق بين النص المصري والنموذج الدولي في الضرائب:",
+    "opts": [
+     "المصري على الأساس النقدي",
+     "الطريقة واحدة (طريقة الالتزام بالقائمة) مع فروق في التفسيرات اللاحقة",
+     "المصري يمنع الضريبة المؤجلة",
+     "الدولي يخصم الأرصدة المؤجلة"
+    ],
+    "a": 1,
+    "why": "EAS 24 وIAS 12 بطريقة واحدة، والفروق في التفسيرات والنسب."
+   }
+  ]
+ },
+ "en": {
+  "title": "Accounting for taxes",
+  "sub": "Intermediate level · Financial accounting — item sixteen: temporary and permanent differences, current and deferred tax, measurement and presentation, and the effective rate.",
+  "tree": [
+   {
+    "t": "Differences",
+    "kids": [
+     "Taxable temporary",
+     "Deductible temporary",
+     "Permanent",
+     "Carried-forward losses"
+    ]
+   },
+   {
+    "t": "Measurement",
+    "kids": [
+     "Taxable profit",
+     "Expected rate",
+     "No discounting",
+     "Reassessment"
+    ]
+   },
+   {
+    "t": "Presentation",
+    "kids": [
+     "Components of expense",
+     "Non-current",
+     "Effective rate",
+     "Disclosure"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "Tax expense is measured on:",
+    "opts": [
+     "Taxable profit only",
+     "Accounting profit with the effect of temporary and permanent differences",
+     "Tax collected",
+     "Tax paid in advance"
+    ],
+    "a": 1,
+    "why": "Expense = current plus or minus deferred."
+   },
+   {
+    "q": "Accelerated tax depreciation gives rise to:",
+    "opts": [
+     "A deferred asset",
+     "A deferred tax liability",
+     "A permanent difference",
+     "Nothing"
+    ],
+    "a": 1,
+    "why": "Carrying amount above tax base, so a deferred liability."
+   },
+   {
+    "q": "A provision deductible only when paid gives rise to:",
+    "opts": [
+     "A deferred tax asset",
+     "A deferred liability",
+     "A permanent difference",
+     "A lower statutory rate"
+    ],
+    "a": 0,
+    "why": "A deductible temporary difference."
+   },
+   {
+    "q": "Non-deductible fines are:",
+    "opts": [
+     "A temporary difference",
+     "A permanent difference that raises the effective rate",
+     "A deferred asset",
+     "A reduction of current tax"
+    ],
+    "a": 1,
+    "why": "They never reverse, so no deferred tax."
+   },
+   {
+    "q": "Accounting profit 500,000, excess tax depreciation 30,000, unpaid provision 20,000, fine 10,000. Taxable profit is:",
+    "opts": [
+     "470,000",
+     "500,000",
+     "520,000",
+     "490,000"
+    ],
+    "a": 1,
+    "why": "500,000 - 30,000 + 20,000 + 10,000 = 500,000."
+   },
+   {
+    "q": "At 25% with net deferred of 2,500, tax expense is:",
+    "opts": [
+     "125,000",
+     "127,500",
+     "122,500",
+     "130,000"
+    ],
+    "a": 1,
+    "why": "125,000 + 2,500 = 127,500."
+   },
+   {
+    "q": "Deferred tax is presented in the balance sheet:",
+    "opts": [
+     "As current",
+     "As non-current",
+     "Within equity",
+     "Off balance sheet"
+    ],
+    "a": 1,
+    "why": "Non-current, and not discounted."
+   },
+   {
+    "q": "The difference between the Egyptian and IFRS tax models:",
+    "opts": [
+     "The Egyptian model is cash based",
+     "The method is the same liability method, with differences in later interpretations",
+     "The Egyptian model prohibits deferred tax",
+     "IFRS discounts deferred balances"
+    ],
+    "a": 1,
+    "why": "EAS 24 and IAS 12 share the method; interpretations and rates differ."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند السادس عشر: المحاسبة عن الضرائب. المرجع الفني: معيار المحاسبة المصري ٢٤ ومكافئة الدولي IAS 12، والنص المصري الساري يُراجع على موقع الهيئة العامة للرقابة المالية، والنسب الضريبية تُقرأ من القانون الساري. والنسبة ٢٥٪ في الأمثلة توضيحية للحساب. والأمثلة والأرقام من تأليفنا.",
+ "source_en": "ESAA official syllabus, intermediate level, financial accounting, item sixteen: accounting for taxes. Technical reference: Egyptian Accounting Standard 24 and its IFRS equivalent IAS 12; the Egyptian text in force is checked on the Financial Regulatory Authority site, and tax rates are read from the law in force. The 25% rate in the examples is illustrative arithmetic. Examples and figures are our own."
+}

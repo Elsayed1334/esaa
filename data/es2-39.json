@@ -322,6 +322,34 @@
      "t": "The computed example is 15.6%."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: نموذج تسعير الأصول الرأسمالية (CAPM) يجيب على سؤال: ما العائد الذي يستحقه مستثمر يحمل هذه المخاطرة؟",
+      "المخاطرة والبيتا: بيتا تقيس حساسية السهم لحركة السوق: بيتا ١ يتحرك مع السوق، وأكبر من ١ أكثر حساسية، وأقل من ١ أقل.",
+      "النموذج وخط سوق الأوراق: المعادلة: العائد المطلوب = العائد الخالي من المخاطرة + بيتا × (عائد السوق − العائد الخالي من المخاطرة).",
+      "مثال CAPM محسوب: ١٥٫٦٪.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: CAPM answers what return a given systematic risk deserves: risk-free rate plus a premium for beta risk.",
+      "Risk and beta: Beta measures sensitivity to the market: 1 moves with it, above 1 is more sensitive, below 1 less.",
+      "The model and the security market line: Required return = risk-free rate + beta x (market return - risk-free rate).",
+      "The computed example is 15.6%.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

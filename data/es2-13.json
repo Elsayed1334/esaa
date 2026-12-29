@@ -441,6 +441,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التقدير المعقول ليس الرقم الأوسط في المدى، بل الرقم الذي يدعمه دليل. والمدى نفسه تقدير، فلا يُستخدم كبديل عن الفحص.",
+      "قاعدة: إن خرج تقدير الإدارة عن مدى المراجع المعقول، فالنتيجة تحريف محتمل يُجمع مع غيره ويُقيَّم إجمالًا قبل الحكم على القوائم. التحريف الفردي الصغير ليس صغيرًا إذا تكرر في الاتجاه نفسه.",
+      "القراءة: التقدير داخل المدى لا يعني السلامة. اقترابه المستمر من الطرف المنخفض مع مطالبات فعلية أعلى يعني تحيزًا، والتحيز المتكرر يُعالج كتحريف محتمل لا كتقدير مقبول."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a reasonable estimate is not the midpoint of the range but the number the evidence supports. The range is itself an estimate, so it does not replace the work.",
+      "The rule: where management's estimate falls outside the auditor's reasonable range, the result is a likely misstatement, accumulated with others and judged in aggregate before concluding on the statements. A small individual misstatement is not small when it repeats in one direction.",
+      "The reading: an estimate inside the range is not automatically sound. A repeated position at the low end against higher actual claims is bias, and repeated bias is treated as a likely misstatement rather than an acceptable estimate."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقدير المحاسبي رقم لا يمكن قياسه بدقة، فيُقدَّر بمدى.",
+      "إجراءات المراجع: ولا يُطلب من المراجع أن يعيد بناء كل تقدير من الصفر: يُطلب أن يصل إلى نتيجة مدعومة.",
+      "قاعدة: التقدير المعقول ليس الرقم الأوسط في المدى، بل الرقم الذي يدعمه دليل.",
+      "قاعدة: إن خرج تقدير الإدارة عن مدى المراجع المعقول، فالنتيجة تحريف محتمل يُجمع مع غيره ويُقيَّم إجمالًا قبل الحكم على…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: An accounting estimate is a number that cannot be measured precisely, so it is estimated as a range.",
+      "The auditor's procedures: The auditor is not asked to rebuild every estimate from scratch but to reach a supported conclusion.",
+      "The rule: a reasonable estimate is not the midpoint of the range but the number the evidence supports.",
+      "The rule: where management's estimate falls outside the auditor's reasonable range, the result is a likely…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

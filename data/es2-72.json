@@ -295,6 +295,66 @@
      "t": "The reading: 11,250 is a deferred liability arising from a 50,000 difference. Had tax depreciation been lower than accounting (150,000 against 200,000), the difference would run the other way and create a deferred asset."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الفرق الدائم لا يؤجل، والفرق المؤقت يؤجل. من يعامل كل فرق كأنه مؤقت ينشئ ضريبة مؤجلة من لا شيء.",
+      "وسؤال متكرر: هل كل التزام مؤجل يُعترف به؟ في الأصل نعم، لكن هناك استثناءات في البنود التي لا تؤثر في الربح المحاسبي ولا في الربح الضريبي عند نشوئها — وتُقرأ من المعيار.",
+      "القراءة: ١١٬٢٥٠ التزام مؤجل ناتج عن ٥٠٬٠٠٠ فرق. ولو كان الإهلاك الضريبي أقل من المحاسبي (٢٠٠٬٠٠٠ مقابل ١٥٠٬٠٠٠) لكان الفرق في الاتجاه الآخر وأنشأ أصلًا مؤجلًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a permanent difference is not deferred; a temporary one is. Treating every difference as temporary creates deferred tax out of nothing.",
+      "A recurring question: is every deferred liability recognised? In principle yes, but there are exceptions for items that affect neither accounting nor taxable profit on inception - and they are read from the standard.",
+      "The reading: 11,250 is a deferred liability arising from a 50,000 difference. Had tax depreciation been lower than accounting (150,000 against 200,000), the difference would run the other way and create a deferred asset."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الضريبة المؤجلة تُنشأ من فرق بين القيمة الدفترية والأساس الضريبي للبند.",
+      "التفصيل: الأساس الضريبي للأصل هو ما يُخصم مستقبلًا منه، وللالتزام ما يُخصم مستقبلًا منه.",
+      "قاعدة: الفرق الدائم لا يؤجل، والفرق المؤقت يؤجل.",
+      "وسؤال متكرر: هل كل التزام مؤجل يُعترف به؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Deferred tax arises from a difference between the carrying amount of an item and its tax base.",
+      "The detail: The tax base of an asset is what will be deducted from it in future; for a liability, what will be deducted…",
+      "The rule: a permanent difference is not deferred; a temporary one is.",
+      "A recurring question: is every deferred liability recognised? In principle yes, but there are exceptions for items that…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

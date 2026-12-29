@@ -460,6 +460,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التأكد المحدود لا يعني مهمة أقل جهدًا في التفكير بل إجراءات أقل عمقًا؛ والاستنتاج يُصاغ بصيغة سلبية («لم يظهر لنا ما يدفع للاعتقاد بأن…») لا إيجابية.",
+      "قاعدة: إذا لم يوجد معيار مناسب، فالمهمة ليست مهمة تأكد بل خدمة أخرى. والقبول بها كمهمة تأكد يضلل المستخدم.",
+      "لاحظ أن الرقم صحيح وأن المهمة سليمة، لكن الصياغة هي موضع الخطر: لو كتب المراجع «النسبة ٤٢٪ صحيحة» فقد أعطى تأكيدًا معقولًا بلا عمل معقول. الصياغة السلبية ليست تحفظًا لغويًا بل تصريح بمستوى العمل."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: limited assurance means fewer procedures rather than less thought; the conclusion is worded negatively, as nothing has come to our attention, rather than positively.",
+      "The rule: where no suitable criteria exist, the work is not an assurance engagement but another service. Accepting it as assurance misleads the user.",
+      "Note that the figure is correct and the engagement sound, but the wording is where the risk sits: writing the 42% is correct would give reasonable assurance without reasonable work. Negative wording is not verbal caution but a statement of the level of work."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: مهام التأكد الأخرى هي مهام يعطي فيها المهني استنتاجًا لرفع درجة الثقة في موضوع غير القوائم المالية التاريخية: استدامة، أو مؤشرات…",
+      "الإجراءات والتقرير: والمعيار المناسب شرط جوهري: يجب أن يكون ملائمًا للموضوع، وكاملًا بما يكفي، وموثوقًا، ومحايدًا، ومفهومًا للقارئ.",
+      "قاعدة: التأكد المحدود لا يعني مهمة أقل جهدًا في التفكير بل إجراءات أقل عمقًا؛ والاستنتاج يُصاغ بصيغة سلبية («لم يظهر…",
+      "قاعدة: إذا لم يوجد معيار مناسب، فالمهمة ليست مهمة تأكد بل خدمة أخرى.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Other assurance engagements are those where a professional gives a conclusion that raises confidence in a subject matter other…",
+      "Procedures and the report: Suitable criteria are a condition: relevant to the subject, complete enough, reliable, neutral and…",
+      "The rule: limited assurance means fewer procedures rather than less thought; the conclusion is worded negatively, as…",
+      "The rule: where no suitable criteria exist, the work is not an assurance engagement but another service.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

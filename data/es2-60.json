@@ -303,6 +303,66 @@
      "t": "The reading: 4,800,000 is the reasonable share in the example, and the 1,200,000 gap between bases shows why the basis is documented: it sets the number."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: مبدأ الطول الكامل للذراع يطبق هنا أيضًا؛ فالمصروف بين أطراف مرتبطة يجب أن يكون بسعر يمكن الدفاع عنه، لا بأي رقم اتفق عليه.",
+      "وسؤال متكرر: هل تُقبل مصروفات المقر الإدارية العامة كاملة؟ لا؛ تُقبل الحصة المخصصة للفرع بأساس معقول ومُوثّق، لا الكل.",
+      "القراءة: ٤٬٨٠٠٬٠٠٠ هي الحصة المعقولة في المثال، والفرق بين الأساسين ١٬٢٠٠٬٠٠٠ يوضح لماذا يُوثّق الأساس: هو الذي يحدد الرقم."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the arm's length principle applies here too; a cost between related parties must be at a defensible price, not at whatever number was agreed.",
+      "A recurring question: are the head office's general administrative costs accepted in full? No; the share allocated to the branch on a reasonable, documented basis is accepted, not the whole.",
+      "The reading: 4,800,000 is the reasonable share in the example, and the 1,200,000 gap between bases shows why the basis is documented: it sets the number."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الفرع الأجنبي أو التابع بيشتغل لصالح المقر الرئيسي، فمصروفاته مش كلها مقبولة: المقبول هو ما يخصه فعلًا، وله سند، ولا يُحمّل المقر…",
+      "التفصيل: التطبيق يبدأ بتخصيص المصروف: ما يخص الفرع مباشرة يُحمّل عليه، وما يخص المقر لا يُحمّل، وما يخدم الاثنين…",
+      "قاعدة: مبدأ الطول الكامل للذراع يطبق هنا أيضًا؛ فالمصروف بين أطراف مرتبطة يجب أن يكون بسعر يمكن الدفاع عنه، لا بأي رقم…",
+      "وسؤال متكرر: هل تُقبل مصروفات المقر الإدارية العامة كاملة؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: A foreign branch or subsidiary works for the head office, so not all of its costs are accepted: what is accepted relates to it,…",
+      "The detail: Application starts with allocating the cost: what relates directly to the branch is charged to it, what…",
+      "The rule: the arm's length principle applies here too; a cost between related parties must be at a defensible price,…",
+      "A recurring question: are the head office's general administrative costs accepted in full? No; the share allocated to…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

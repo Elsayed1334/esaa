@@ -415,6 +415,66 @@
      "t": "Remember the five-step chain: facts, threats, evaluation, safeguard, re-evaluation. Every question in the code is answered by that chain rather than by a ready verdict."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الميثاق لا يمنع كل علاقة، بل يمنع العلاقة التي تخلق تهديدًا لا يمكن خفضه إلى مستوى مقبول بضمانة. والامتناع نتيجة مشروعة، لا فشل.",
+      "التهديد بالترهيب لا يُدار بالصبر عليه: يُوثق ويُبلَّغ للجهة المختصة داخل المكتب، وإن استمر يصبح سببًا للانسحاب من المهمة.",
+      "القراءة: القرار ليس «ممنوع» أو «مقبول» بل سلسلة موثقة تنتهي بمستوى مقبول. ومن يقبل بلا توثيق فقد خالف الإطار حتى لو كان القرار صحيحًا."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the code does not forbid every relationship, but it forbids one creating a threat that cannot be reduced to an acceptable level by a safeguard. Declining is a legitimate outcome, not a failure.",
+      "Intimidation is not managed by endurance: it is documented and reported to the appropriate authority in the firm, and if it persists it becomes a reason to withdraw from the engagement.",
+      "The reading: the decision is neither \"prohibited\" nor \"acceptable\" but a documented chain ending at an acceptable level. Accepting without documentation breaches the framework even where the decision is right."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: الميثاق العام لآداب المهنة ليس قائمة نصائح، بل خمسة مبادئ أساسية تُطبق عبر إطار مفاهيمي: تعرّف التهديد، وتقيسه، وتضع ضمانة أو…",
+      "إطار المفاهيم: الإطار يعمل في خمس خطوات: فهم الحقائق، وتحديد التهديدات، وتقييم مستواها، ووضع ضمانة أو إزالة السبب، ثم إعادة…",
+      "قاعدة: الميثاق لا يمنع كل علاقة، بل يمنع العلاقة التي تخلق تهديدًا لا يمكن خفضه إلى مستوى مقبول بضمانة.",
+      "التهديد بالترهيب لا يُدار بالصبر عليه: يُوثق ويُبلَّغ للجهة المختصة داخل المكتب، وإن استمر يصبح سببًا للانسحاب من…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: The professional code of ethics is not a list of advice but five fundamental principles applied through a conceptual framework:…",
+      "The conceptual framework: The framework works in five steps: understand the facts, identify the threats, evaluate their level, apply a…",
+      "The rule: the code does not forbid every relationship, but it forbids one creating a threat that cannot be reduced to…",
+      "Intimidation is not managed by endurance: it is documented and reported to the appropriate authority in the firm, and…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -936,6 +936,40 @@
      "t": "Five numbers govern an audit: risk, materiality, sample, projection and the misstatement ratio."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "• الإطار العام لعمليات التأكد: عملية التأكد تقوم على خمسة عناصر: ثلاثة أطراف (المزاول، والطرف المسؤول عن الموضوع، والمستخدم المرتقب)، وموضوع المهمة، والمقاييس المحددة التي يُقاس…",
+      "• أهداف المراجعة والمسؤوليات: هدف المراجعة: إبداء رأي في عدالة عرض القوائم المالية من كل جوانبها الجوهرية وفقًا للإطار المحاسبي المطبق.",
+      "• مراقبة الجودة والتوثيق: جودة المهمة ليست اجتهادًا فرديًا، بل نظام: مسؤولية القائد، قبول العميل، أداء المهمة، الموارد، والمتابعة.",
+      "• تقييم مخاطر التحريف: المراجعة القائمة على المخاطر تبدأ بالفهم: نموذج العمل، والبيئة، والرقابة الداخلية، ثم تُحوّل الفهم إلى مخاطر على مستوى التأكيد.",
+      "• الأدلة وإجراءات المراجعة: الدليل يُقاس بمعيارين: الملاءمة (هل يخص التأكيد المطلوب؟) والكفاية (هل كميته تكفي؟).",
+      "• الأهمية النسبية وتقييم التحريفات: الأهمية النسبية قرار حكمي بأساس كمي: نسبة من الإيراد أو الأصول أو الربح.",
+      "• تقرير المراجع: التقرير يُقرأ من أوله: الرأي، ثم أساسه، ثم ما يخصّ العمل.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "• The assurance framework: An assurance engagement has five elements: three parties (the practitioner, the responsible party, the intended user), the subject matter, the…",
+      "• Audit objective and responsibilities: The objective: express an opinion on whether the financial statements are presented fairly, in all material respects, under the applicable financial…",
+      "• Quality control and documentation: Engagement quality is not individual effort but a system: leadership responsibility, client acceptance, engagement performance, resources and…",
+      "• Assessing the risk of material misstatement: A risk-based audit starts with understanding: the business model, the environment and internal control, then converts that understanding into risks…",
+      "• Evidence and audit procedures: Evidence is judged on two criteria: appropriateness (does it address the assertion?) and sufficiency (is the quantity enough?).",
+      "• Materiality and evaluating misstatements: Materiality is a judgement on a quantitative base: a percentage of revenue, assets or profit.",
+      "• The auditor's report: A report is read from the top: the opinion, its basis, then the matters relating to the work.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

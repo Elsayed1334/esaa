@@ -1,84 +1,781 @@
-{"slug":"es1-38","crumb_ar":"المستوى المتوسط · المحاسبة المالية","crumb_en":"Intermediate level · Financial accounting",
-"chips":[["الفكرة ببساطة","The idea"],["المتوسط المرجح","Weighted average"],["المخفَّض","Diluted"],["أمثلة وأرقام","Worked numbers"]],
-"sections":[
-{"h_ar":"الفكرة ببساطة","h_en":"The idea",
-"ar":[{"type":"p","t":"نصيب السهم رقم واحد لكنه يُحسب بقسمة: الربح العائد لحملة الأسهم العادية مقسومًا على المتوسط المرجح لعدد الأسهم العادية القائمة خلال الفترة. والبسط ليس صافي الربح دائمًا، والمقام ليس عدد الأسهم في نهاية السنة أبدًا. ومن هنا يأتي معظم الخطأ في الامتحان."},
-{"type":"p","t":"ويُعرض رقمان: الأساسي، ويُحسب على الأسهم القائمة فعلًا؛ والمخفَّض، ويُحسب كأن كل الأدوات التي قد تتحول إلى أسهم قد تحولت فعلًا. والهدف أن يرى القارئ أسوأ أثر ممكن على نصيب السهم، لا أفضل أثر."},
-{"type":"note","t":"قاعدة العرض: الرقمان معًا في قائمة الدخل، ولو كان الثاني مساويًا للأول أو أعلى منه فلا يُعرض المخفَّض لأن الأدوات مضادة للتخفيف."}],
-"en":[{"type":"p","t":"Earnings per share is one figure but it is a division: profit attributable to ordinary shareholders over the weighted average number of ordinary shares outstanding during the period. The numerator is not always net profit, and the denominator is never the share count at the year end. Most exam errors come from exactly those two points."},
-{"type":"p","t":"Two figures are presented: basic, on the shares actually outstanding; and diluted, computed as if every instrument that could convert into shares had converted. The purpose is to show the reader the worst possible effect on earnings per share, not the best."},
-{"type":"note","t":"Presentation rule: both figures appear in profit or loss, and where the second is equal to or higher than the first it is not presented, because the instruments are anti-dilutive."}]},
-{"h_ar":"المتوسط المرجح والإصدار المجاني","h_en":"Weighted average and bonus issues",
-"ar":[{"type":"p","t":"الأسهم الصادرة أو المشتراة خلال الفترة تُوزن بالزمن: عدد الأسهم × عدد الأشهر ÷ ١٢. أما الإصدار المجاني (أسهم المنحة) وتجزئة الأسهم فتختلف: لا تدخل نقودًا ولا تزيد الموارد، فتُعالج بأثر رجعي كأنها وقعت من أول الفترة، ويُعدَّل بها رقم المقارنة في السنة السابقة أيضًا."},
-{"type":"calc","title":"المتوسط المرجح","lines":[["رصيد أول الفترة × ١٢ ÷ ١٢","وزن كامل"],["إصدار في ١ يوليو × ٦ ÷ ١٢","نصف وزن"],["شراء أسهم خزينة في ١ أكتوبر × ٣ ÷ ١٢","ربع وزن"],["المتوسط = مجموع الأوزان","المقام"],["إصدار مجاني أو تجزئة","أثر رجعي بلا وزن زمني"]]},
-{"type":"p","t":"والبسط: صافي الربح ناقص توزيعات الأسهم الممتازة وفروق تسوية الأسهم الممتازة، لأن نصيب السهم يخص العادية وحدها. وإذا كانت هناك عمليات مستمرة ومتوقفة يُفصح عن نصيب السهم لكل منهما حيث تُعرض."}],
-"en":[{"type":"p","t":"Shares issued or bought back during the period are weighted by time: number of shares times months divided by twelve. A bonus issue or a share split is different: no cash comes in and no resources increase, so it is treated retrospectively as if it had happened at the start of the period, and the comparative figure is restated too."},
-{"type":"calc","title":"The weighted average","lines":[["Opening balance x 12 / 12","full weight"],["Issue on 1 July x 6 / 12","half weight"],["Treasury purchase on 1 October x 3 / 12","quarter weight"],["Weighted average is the sum of the weights","the denominator"],["Bonus issue or split","retrospective, no time weight"]]},
-{"type":"p","t":"The numerator is net profit less preference dividends and preference settlement differences, because earnings per share belongs to ordinary shareholders. Where continuing and discontinued operations are presented, earnings per share is disclosed for each."}]},
-{"h_ar":"المخفَّض: الأسهم المحتملة","h_en":"Diluted: potential ordinary shares",
-"ar":[{"type":"p","t":"الأسهم المحتملة تشمل السندات القابلة للتحويل، والأسهم الممتازة القابلة للتحويل، والخيارات وحقوق الاكتتاب، والعقود التي قد تُسدد بأسهم. وكل أداة تُعالج بتعديل البسط والمقام معًا."},
-{"type":"calc","title":"الطريقتان","lines":[["سند قابل للتحويل: البسط += الفائدة بعد الضريبة، والمقام += الأسهم الناتجة","if-converted"],["خيارات: المقام += الأسهم الإضافية = الخيارات − (الخيارات × سعر التنفيذ ÷ السعر السوقي)","treasury stock"],["الأسهم الإضافية للخيارات = الخيارات × (١ − التنفيذ ÷ السوق)","net shares"],["أداة ترفع نصيب السهم عند التحويل","مضادة للتخفيف فتُستبعد"]]},
-{"type":"p","t":"طريقة الخيارات: تُفترض حصيلة التنفيذ تُستخدم في شراء أسهم بالسعر السوقي، فلا تُضاف إلا الأسهم الصافية. وإذا كان سعر التنفيذ أعلى من السعر السوقي فلا أسهم إضافية إطلاقًا، والأداة مضادة للتخفيف."}],
-"en":[{"type":"p","t":"Potential ordinary shares include convertible bonds, convertible preference shares, options and warrants, and contracts that may be settled in shares. Each instrument is handled by adjusting the numerator and the denominator together."},
-{"type":"calc","title":"The two methods","lines":[["Convertible bond: numerator plus interest after tax, denominator plus the shares issued","if-converted"],["Options: denominator plus incremental shares = options - (options x exercise price / market price)","treasury stock"],["Incremental shares = options x (1 - exercise / market)","net shares"],["An instrument that raises earnings per share on conversion","anti-dilutive, so excluded"]]},
-{"type":"p","t":"Under the treasury stock method, assumed exercise proceeds buy shares at the market price, so only the net shares are added. Where the exercise price is above the market price there are no incremental shares at all, and the instrument is anti-dilutive."}]},
-{"h_ar":"مثال رقمي كامل","h_en":"A full worked example",
-"ar":[{"type":"p","t":"صافي الربح ١٬٠٠٠٬٠٠٠ جنيه، توزيعات أسهم ممتازة ١٠٠٬٠٠٠. الأسهم: ٥٠٠٬٠٠٠ سهم من أول يناير، وإصدار ١٢٠٬٠٠٠ سهم في أول يوليو. وهناك سندات قابلة للتحويل ١٬٠٠٠٬٠٠٠ بمعدل ٨٪ تُحوَّل إلى ٨٠٬٠٠٠ سهم، ومعدل الضريبة ٢٥٪."},
-{"type":"calc","title":"الأساسي","lines":[["البسط = ١٬٠٠٠٬٠٠٠ − ١٠٠٬٠٠٠","٩٠٠٬٠٠٠"],["المقام = ٥٠٠٬٠٠٠ + ١٢٠٬٠٠٠ × ٦ ÷ ١٢","٥٦٠٬٠٠٠"],["نصيب السهم الأساسي = ٩٠٠٬٠٠٠ ÷ ٥٦٠٬٠٠٠","١٫٦١"]]},
-{"type":"calc","title":"المخفَّض","lines":[["فائدة السندات = ١٬٠٠٠٬٠٠٠ × ٨٪","٨٠٬٠٠٠"],["بعد الضريبة = ٨٠٬٠٠٠ × ٧٥٪","٦٠٬٠٠٠"],["البسط المعدل = ٩٠٠٬٠٠٠ + ٦٠٬٠٠٠","٩٦٠٬٠٠٠"],["المقام المعدل = ٥٦٠٬٠٠٠ + ٨٠٬٠٠٠","٦٤٠٬٠٠٠"],["نصيب السهم المخفَّض = ٩٦٠٬٠٠٠ ÷ ٦٤٠٬٠٠٠","١٫٥٠"]]},
-{"type":"p","t":"وبما أن ١٫٥٠ أقل من ١٫٦١ فالسندات مخفِّضة وتُدرج في الحساب. ولو نتج رقم أعلى من الأساسي لكانت مضادة للتخفيف وتُستبعد."},
-{"type":"calc","title":"طريقة الخيارات","lines":[["خيارات ٤٠٬٠٠٠ وسعر تنفيذ ٢٠ جنيهًا والسعر السوقي ٢٥","معطيات"],["الحصيلة = ٤٠٬٠٠٠ × ٢٠","٨٠٠٬٠٠٠"],["أسهم مشتراة بالحصيلة = ٨٠٠٬٠٠٠ ÷ ٢٥","٣٢٬٠٠٠"],["الأسهم الإضافية = ٤٠٬٠٠٠ − ٣٢٬٠٠٠","٨٬٠٠٠"]]},
-{"type":"note","t":"ولو كان سعر التنفيذ ٣٠ جنيهًا والسوقي ٢٥، فالخيارات مضادة للتخفيف ولا تُضاف أسهم إضافية."}],
-"en":[{"type":"p","t":"Net profit is 1,000,000 with preference dividends of 100,000. Shares: 500,000 from 1 January and 120,000 issued on 1 July. Convertible bonds of 1,000,000 carry 8% and convert into 80,000 shares; the tax rate is 25%."},
-{"type":"calc","title":"Basic","lines":[["Numerator = 1,000,000 - 100,000","900,000"],["Denominator = 500,000 + 120,000 x 6 / 12","560,000"],["Basic earnings per share = 900,000 / 560,000","1.61"]]},
-{"type":"calc","title":"Diluted","lines":[["Bond interest = 1,000,000 x 8%","80,000"],["After tax = 80,000 x 75%","60,000"],["Adjusted numerator = 900,000 + 60,000","960,000"],["Adjusted denominator = 560,000 + 80,000","640,000"],["Diluted earnings per share = 960,000 / 640,000","1.50"]]},
-{"type":"p","t":"Because 1.50 is below 1.61 the bonds are dilutive and are included. Had the result been higher than the basic figure they would be anti-dilutive and excluded."},
-{"type":"calc","title":"The treasury stock method","lines":[["40,000 options, exercise price 20, market price 25","given"],["Proceeds = 40,000 x 20","800,000"],["Shares bought with proceeds = 800,000 / 25","32,000"],["Incremental shares = 40,000 - 32,000","8,000"]]},
-{"type":"note","t":"Had the exercise price been 30 against a market price of 25, the options would be anti-dilutive and no incremental shares added."}]},
-{"h_ar":"المصري والدولي ونقاط للحفظ","h_en":"Egyptian and IFRS, and memory points",
-"ar":[{"type":"p","t":"البند في المنهج الرسمي هو نصيب السهم في الأرباح وفق المعيار المصري رقم ٢٢، ومكافئة الدولي IAS 33، والمبادئ واحدة: متوسط مرجح، وأثر رجعي للتجزئة والمنحة، وأساسي ومخفَّض، واستبعاد المضاد للتخفيف."},
-{"type":"note","t":"قبل الاعتماد على أي تفصيل خلافي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية، وتعديلات المعيار الدولي بعد إصدار النص المحلي. والتعديلات الدولية هنا تتعلق بالعرض والإفصاح أكثر من جوهر الحساب، فإن اختلفت الصياغة فالمعتمد نص بلد الامتحان."},
-{"type":"ul","items":["البسط = صافي الربح − توزيعات الأسهم الممتازة.","المقام = المتوسط المرجح بالزمن، لا رصيد نهاية السنة.","المنحة والتجزئة بأثر رجعي، ويُعدَّل رقم المقارنة.","الشراء والإصدار النقدي بالوزن الزمني.","المخفَّض يعدّل البسط والمقام معًا.","السند القابل للتحويل: أضف الفائدة بعد الضريبة والأسهم الناتجة.","الخيارات: الأسهم الإضافية = الخيارات × (١ − التنفيذ ÷ السوق).","الأداة المضادة للتخفيف تُستبعد، ولو أدى ذلك إلى مساواة الرقمين.","لا تُعرض الخسارة الأساسية والمخفَّضة بغير تمييز؛ الخسارة تُخففها الأدوات عادةً فتكون مضادة للتخفيف."]},
-{"type":"table","title":"خلاصة الأرقام","head":["البند","الرقم"],"rows":[
-["البسط الأساسي","٩٠٠٬٠٠٠"],
-["المقام الأساسي","٥٦٠٬٠٠٠"],
-["نصيب السهم الأساسي","١٫٦١"],
-["نصيب السهم المخفَّض","١٫٥٠"],
-["الأسهم الإضافية من الخيارات","٨٬٠٠٠"]]}],
-"en":[{"type":"p","t":"The syllabus item is earnings per share under Egyptian standard 22, whose IFRS equivalent is IAS 33, with the same principles: weighted average, retrospective treatment of splits and bonus issues, basic and diluted, and exclusion of anti-dilutive instruments."},
-{"type":"note","t":"Before relying on any disputed detail: check the Egyptian text in force on the Financial Regulatory Authority site, and IFRS amendments issued after the local text. The international amendments here concern presentation and disclosure more than the arithmetic, so where wording differs the exam country's text governs."},
-{"type":"ul","items":["Numerator = net profit less preference dividends.","Denominator = the time-weighted average, never the year-end balance.","Bonus issues and splits are retrospective, with the comparative restated.","Cash issues and buybacks take a time weight.","Dilution adjusts both numerator and denominator.","Convertible bond: add interest after tax and the shares issued.","Options: incremental shares = options x (1 - exercise / market).","An anti-dilutive instrument is excluded, even if that makes the two figures equal.","A loss is presented separately for basic and diluted, since instruments usually reduce a loss per share and are therefore anti-dilutive."]},
-{"type":"table","title":"The figures","head":["Item","Figure"],"rows":[
-["Basic numerator","900,000"],
-["Basic denominator","560,000"],
-["Basic earnings per share","1.61"],
-["Diluted earnings per share","1.50"],
-["Incremental shares from options","8,000"]]}]}],
-"ar":{"title":"نصيب السهم في الأرباح","sub":"المستوى المتوسط · مادة المحاسبة المالية — البند السابع عشر: المتوسط المرجح لعدد الأسهم، ونصيب السهم الأساسي والمخفَّض، والأسهم المحتملة، والمضاد للتخفيف.",
-"tree":[{"t":"البسط","kids":["صافي الربح","توزيعات الأسهم الممتازة","الفائدة بعد الضريبة عند التحويل"]},
-{"t":"المقام","kids":["المتوسط المرجح","المنحة والتجزئة بأثر رجعي","الأسهم الإضافية للخيارات"]},
-{"t":"العرض","kids":["الأساسي","المخفَّض","المضاد للتخفيف","الإفصاح"]}],
-"mcq":[
-{"q":"مقام نصيب السهم هو:","opts":["عدد الأسهم نهاية السنة","المتوسط المرجح لعدد الأسهم خلال الفترة","عدد الأسهم المصدرة","رأس المال ÷ القيمة الاسمية"],"a":1,"why":"المتوسط المرجح بالزمن."},
-{"q":"إصدار أسهم منحة خلال السنة يُعالج:","opts":["بالوزن الزمني","بأثر رجعي كأنه وقع من أول الفترة","بلا أثر","في السنة القادمة فقط"],"a":1,"why":"المنحة لا تجلب موارد، فتُعالج بأثر رجعي ويُعدَّل المقارن."},
-{"q":"صافي ربح ١٬٠٠٠٬٠٠٠ وتوزيعات ممتازة ١٠٠٬٠٠٠. البسط:","opts":["١٬٠٠٠٬٠٠٠","٩٠٠٬٠٠٠","١٬١٠٠٬٠٠٠","٨٠٠٬٠٠٠"],"a":1,"why":"يُخصم نصيب الأسهم الممتازة."},
-{"q":"٥٠٠٬٠٠٠ سهم أول العام وإصدار ١٢٠٬٠٠٠ في أول يوليو. المتوسط المرجح:","opts":["٦٢٠٬٠٠٠","٥٦٠٬٠٠٠","٥٠٠٬٠٠٠","٦٠٠٬٠٠٠"],"a":1,"why":"١٢٠٬٠٠٠ × ٦ ÷ ١٢ = ٦٠٬٠٠٠."},
-{"q":"السند القابل للتحويل في حساب المخفَّض:","opts":["يزيد المقام فقط","يزيد البسط بالفائدة بعد الضريبة والمقام بالأسهم","يُستبعد دائمًا","يزيد البسط فقط"],"a":1,"why":"تعديل مزدوج: بسط ومقام."},
-{"q":"خيارات ٤٠٬٠٠٠ وسعر تنفيذ ٢٠ والسوق ٢٥. الأسهم الإضافية:","opts":["٤٠٬٠٠٠","٣٢٬٠٠٠","٨٬٠٠٠","صفر"],"a":2,"why":"٤٠٬٠٠٠ − (٨٠٠٬٠٠٠ ÷ ٢٥) = ٨٬٠٠٠."},
-{"q":"أداة ترفع نصيب السهم عند التحويل:","opts":["تدرج في المخفَّض","مضادة للتخفيف فتُستبعد","تُعرض منفصلة","تُحول إلزاميًا"],"a":1,"why":"تُستبعد لأن الهدف أسوأ أثر ممكن."},
-{"q":"الفرق بين النص المصري والنموذج الدولي في نصيب السهم:","opts":["المصري يمنع المخفَّض","المبادئ واحدة، والفروق في العرض والإفصاح","الدولي يخصم التوزيعات مرتين","لا يوجد معيار دولي مقابل"],"a":1,"why":"EAS 22 وIAS 33 بمبادئ واحدة."}]},
-"en":{"title":"Earnings per share","sub":"Intermediate level · Financial accounting — item seventeen: the weighted average share count, basic and diluted earnings per share, potential ordinary shares, and anti-dilution.",
-"tree":[{"t":"Numerator","kids":["Net profit","Preference dividends","Interest after tax on conversion"]},
-{"t":"Denominator","kids":["Weighted average","Bonus issues and splits retrospective","Incremental option shares"]},
-{"t":"Presentation","kids":["Basic","Diluted","Anti-dilutive","Disclosure"]}],
-"mcq":[
-{"q":"The denominator of earnings per share is:","opts":["The share count at year end","The weighted average number of shares during the period","Shares issued","Capital divided by nominal value"],"a":1,"why":"The time-weighted average."},
-{"q":"A bonus issue during the year is treated:","opts":["With a time weight","Retrospectively, as if it happened at the start","With no effect","In the following year only"],"a":1,"why":"A bonus issue brings no resources, so it is retrospective and the comparative is restated."},
-{"q":"Net profit 1,000,000 and preference dividends 100,000. The numerator is:","opts":["1,000,000","900,000","1,100,000","800,000"],"a":1,"why":"Preference dividends are deducted."},
-{"q":"500,000 shares at the start and 120,000 issued on 1 July. The weighted average is:","opts":["620,000","560,000","500,000","600,000"],"a":1,"why":"120,000 x 6 / 12 = 60,000."},
-{"q":"A convertible bond in the diluted calculation:","opts":["Increases the denominator only","Increases the numerator by after-tax interest and the denominator by the shares","Is always excluded","Increases the numerator only"],"a":1,"why":"A double adjustment to numerator and denominator."},
-{"q":"40,000 options, exercise price 20, market 25. Incremental shares are:","opts":["40,000","32,000","8,000","Nil"],"a":2,"why":"40,000 - (800,000 / 25) = 8,000."},
-{"q":"An instrument that raises earnings per share on conversion is:","opts":["Included in diluted","Anti-dilutive and excluded","Presented separately","Compulsorily converted"],"a":1,"why":"It is excluded because the aim is the worst possible effect."},
-{"q":"The difference between the Egyptian and IFRS earnings per share models:","opts":["The Egyptian model prohibits dilution","The principles are the same, with differences in presentation and disclosure","IFRS deducts dividends twice","There is no IFRS counterpart"],"a":1,"why":"EAS 22 and IAS 33 share the principles."}]},
-"source_ar":"منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند السابع عشر: نصيب السهم في الأرباح. المرجع الفني: معيار المحاسبة المصري ٢٢ ومكافئة الدولي IAS 33، والنص المصري الساري يُراجع على موقع الهيئة العامة للرقابة المالية. والأمثلة والأرقام من تأليفنا.",
-"source_en":"ESAA official syllabus, intermediate level, financial accounting, item seventeen: earnings per share. Technical reference: Egyptian Accounting Standard 22 and its IFRS equivalent IAS 33; the Egyptian text in force is checked on the Financial Regulatory Authority site. Examples and figures are our own."}
+{
+ "slug": "es1-38",
+ "crumb_ar": "المستوى المتوسط · المحاسبة المالية",
+ "crumb_en": "Intermediate level · Financial accounting",
+ "chips": [
+  [
+   "الفكرة ببساطة",
+   "The idea"
+  ],
+  [
+   "المتوسط المرجح",
+   "Weighted average"
+  ],
+  [
+   "المخفَّض",
+   "Diluted"
+  ],
+  [
+   "أمثلة وأرقام",
+   "Worked numbers"
+  ]
+ ],
+ "sections": [
+  {
+   "h_ar": "الفكرة ببساطة",
+   "h_en": "The idea",
+   "ar": [
+    {
+     "type": "p",
+     "t": "نصيب السهم رقم واحد لكنه يُحسب بقسمة: الربح العائد لحملة الأسهم العادية مقسومًا على المتوسط المرجح لعدد الأسهم العادية القائمة خلال الفترة. والبسط ليس صافي الربح دائمًا، والمقام ليس عدد الأسهم في نهاية السنة أبدًا. ومن هنا يأتي معظم الخطأ في الامتحان."
+    },
+    {
+     "type": "p",
+     "t": "ويُعرض رقمان: الأساسي، ويُحسب على الأسهم القائمة فعلًا؛ والمخفَّض، ويُحسب كأن كل الأدوات التي قد تتحول إلى أسهم قد تحولت فعلًا. والهدف أن يرى القارئ أسوأ أثر ممكن على نصيب السهم، لا أفضل أثر."
+    },
+    {
+     "type": "note",
+     "t": "قاعدة العرض: الرقمان معًا في قائمة الدخل، ولو كان الثاني مساويًا للأول أو أعلى منه فلا يُعرض المخفَّض لأن الأدوات مضادة للتخفيف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Earnings per share is one figure but it is a division: profit attributable to ordinary shareholders over the weighted average number of ordinary shares outstanding during the period. The numerator is not always net profit, and the denominator is never the share count at the year end. Most exam errors come from exactly those two points."
+    },
+    {
+     "type": "p",
+     "t": "Two figures are presented: basic, on the shares actually outstanding; and diluted, computed as if every instrument that could convert into shares had converted. The purpose is to show the reader the worst possible effect on earnings per share, not the best."
+    },
+    {
+     "type": "note",
+     "t": "Presentation rule: both figures appear in profit or loss, and where the second is equal to or higher than the first it is not presented, because the instruments are anti-dilutive."
+    }
+   ]
+  },
+  {
+   "h_ar": "المتوسط المرجح والإصدار المجاني",
+   "h_en": "Weighted average and bonus issues",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأسهم الصادرة أو المشتراة خلال الفترة تُوزن بالزمن: عدد الأسهم × عدد الأشهر ÷ ١٢. أما الإصدار المجاني (أسهم المنحة) وتجزئة الأسهم فتختلف: لا تدخل نقودًا ولا تزيد الموارد، فتُعالج بأثر رجعي كأنها وقعت من أول الفترة، ويُعدَّل بها رقم المقارنة في السنة السابقة أيضًا."
+    },
+    {
+     "type": "calc",
+     "title": "المتوسط المرجح",
+     "lines": [
+      [
+       "رصيد أول الفترة × ١٢ ÷ ١٢",
+       "وزن كامل"
+      ],
+      [
+       "إصدار في ١ يوليو × ٦ ÷ ١٢",
+       "نصف وزن"
+      ],
+      [
+       "شراء أسهم خزينة في ١ أكتوبر × ٣ ÷ ١٢",
+       "ربع وزن"
+      ],
+      [
+       "المتوسط = مجموع الأوزان",
+       "المقام"
+      ],
+      [
+       "إصدار مجاني أو تجزئة",
+       "أثر رجعي بلا وزن زمني"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "والبسط: صافي الربح ناقص توزيعات الأسهم الممتازة وفروق تسوية الأسهم الممتازة، لأن نصيب السهم يخص العادية وحدها. وإذا كانت هناك عمليات مستمرة ومتوقفة يُفصح عن نصيب السهم لكل منهما حيث تُعرض."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Shares issued or bought back during the period are weighted by time: number of shares times months divided by twelve. A bonus issue or a share split is different: no cash comes in and no resources increase, so it is treated retrospectively as if it had happened at the start of the period, and the comparative figure is restated too."
+    },
+    {
+     "type": "calc",
+     "title": "The weighted average",
+     "lines": [
+      [
+       "Opening balance x 12 / 12",
+       "full weight"
+      ],
+      [
+       "Issue on 1 July x 6 / 12",
+       "half weight"
+      ],
+      [
+       "Treasury purchase on 1 October x 3 / 12",
+       "quarter weight"
+      ],
+      [
+       "Weighted average is the sum of the weights",
+       "the denominator"
+      ],
+      [
+       "Bonus issue or split",
+       "retrospective, no time weight"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "The numerator is net profit less preference dividends and preference settlement differences, because earnings per share belongs to ordinary shareholders. Where continuing and discontinued operations are presented, earnings per share is disclosed for each."
+    }
+   ]
+  },
+  {
+   "h_ar": "المخفَّض: الأسهم المحتملة",
+   "h_en": "Diluted: potential ordinary shares",
+   "ar": [
+    {
+     "type": "p",
+     "t": "الأسهم المحتملة تشمل السندات القابلة للتحويل، والأسهم الممتازة القابلة للتحويل، والخيارات وحقوق الاكتتاب، والعقود التي قد تُسدد بأسهم. وكل أداة تُعالج بتعديل البسط والمقام معًا."
+    },
+    {
+     "type": "calc",
+     "title": "الطريقتان",
+     "lines": [
+      [
+       "سند قابل للتحويل: البسط += الفائدة بعد الضريبة، والمقام += الأسهم الناتجة",
+       "if-converted"
+      ],
+      [
+       "خيارات: المقام += الأسهم الإضافية = الخيارات − (الخيارات × سعر التنفيذ ÷ السعر السوقي)",
+       "treasury stock"
+      ],
+      [
+       "الأسهم الإضافية للخيارات = الخيارات × (١ − التنفيذ ÷ السوق)",
+       "net shares"
+      ],
+      [
+       "أداة ترفع نصيب السهم عند التحويل",
+       "مضادة للتخفيف فتُستبعد"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "طريقة الخيارات: تُفترض حصيلة التنفيذ تُستخدم في شراء أسهم بالسعر السوقي، فلا تُضاف إلا الأسهم الصافية. وإذا كان سعر التنفيذ أعلى من السعر السوقي فلا أسهم إضافية إطلاقًا، والأداة مضادة للتخفيف."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Potential ordinary shares include convertible bonds, convertible preference shares, options and warrants, and contracts that may be settled in shares. Each instrument is handled by adjusting the numerator and the denominator together."
+    },
+    {
+     "type": "calc",
+     "title": "The two methods",
+     "lines": [
+      [
+       "Convertible bond: numerator plus interest after tax, denominator plus the shares issued",
+       "if-converted"
+      ],
+      [
+       "Options: denominator plus incremental shares = options - (options x exercise price / market price)",
+       "treasury stock"
+      ],
+      [
+       "Incremental shares = options x (1 - exercise / market)",
+       "net shares"
+      ],
+      [
+       "An instrument that raises earnings per share on conversion",
+       "anti-dilutive, so excluded"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Under the treasury stock method, assumed exercise proceeds buy shares at the market price, so only the net shares are added. Where the exercise price is above the market price there are no incremental shares at all, and the instrument is anti-dilutive."
+    }
+   ]
+  },
+  {
+   "h_ar": "مثال رقمي كامل",
+   "h_en": "A full worked example",
+   "ar": [
+    {
+     "type": "p",
+     "t": "صافي الربح ١٬٠٠٠٬٠٠٠ جنيه، توزيعات أسهم ممتازة ١٠٠٬٠٠٠. الأسهم: ٥٠٠٬٠٠٠ سهم من أول يناير، وإصدار ١٢٠٬٠٠٠ سهم في أول يوليو. وهناك سندات قابلة للتحويل ١٬٠٠٠٬٠٠٠ بمعدل ٨٪ تُحوَّل إلى ٨٠٬٠٠٠ سهم، ومعدل الضريبة ٢٥٪."
+    },
+    {
+     "type": "calc",
+     "title": "الأساسي",
+     "lines": [
+      [
+       "البسط = ١٬٠٠٠٬٠٠٠ − ١٠٠٬٠٠٠",
+       "٩٠٠٬٠٠٠"
+      ],
+      [
+       "المقام = ٥٠٠٬٠٠٠ + ١٢٠٬٠٠٠ × ٦ ÷ ١٢",
+       "٥٦٠٬٠٠٠"
+      ],
+      [
+       "نصيب السهم الأساسي = ٩٠٠٬٠٠٠ ÷ ٥٦٠٬٠٠٠",
+       "١٫٦١"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "المخفَّض",
+     "lines": [
+      [
+       "فائدة السندات = ١٬٠٠٠٬٠٠٠ × ٨٪",
+       "٨٠٬٠٠٠"
+      ],
+      [
+       "بعد الضريبة = ٨٠٬٠٠٠ × ٧٥٪",
+       "٦٠٬٠٠٠"
+      ],
+      [
+       "البسط المعدل = ٩٠٠٬٠٠٠ + ٦٠٬٠٠٠",
+       "٩٦٠٬٠٠٠"
+      ],
+      [
+       "المقام المعدل = ٥٦٠٬٠٠٠ + ٨٠٬٠٠٠",
+       "٦٤٠٬٠٠٠"
+      ],
+      [
+       "نصيب السهم المخفَّض = ٩٦٠٬٠٠٠ ÷ ٦٤٠٬٠٠٠",
+       "١٫٥٠"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "وبما أن ١٫٥٠ أقل من ١٫٦١ فالسندات مخفِّضة وتُدرج في الحساب. ولو نتج رقم أعلى من الأساسي لكانت مضادة للتخفيف وتُستبعد."
+    },
+    {
+     "type": "calc",
+     "title": "طريقة الخيارات",
+     "lines": [
+      [
+       "خيارات ٤٠٬٠٠٠ وسعر تنفيذ ٢٠ جنيهًا والسعر السوقي ٢٥",
+       "معطيات"
+      ],
+      [
+       "الحصيلة = ٤٠٬٠٠٠ × ٢٠",
+       "٨٠٠٬٠٠٠"
+      ],
+      [
+       "أسهم مشتراة بالحصيلة = ٨٠٠٬٠٠٠ ÷ ٢٥",
+       "٣٢٬٠٠٠"
+      ],
+      [
+       "الأسهم الإضافية = ٤٠٬٠٠٠ − ٣٢٬٠٠٠",
+       "٨٬٠٠٠"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "ولو كان سعر التنفيذ ٣٠ جنيهًا والسوقي ٢٥، فالخيارات مضادة للتخفيف ولا تُضاف أسهم إضافية."
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "Net profit is 1,000,000 with preference dividends of 100,000. Shares: 500,000 from 1 January and 120,000 issued on 1 July. Convertible bonds of 1,000,000 carry 8% and convert into 80,000 shares; the tax rate is 25%."
+    },
+    {
+     "type": "calc",
+     "title": "Basic",
+     "lines": [
+      [
+       "Numerator = 1,000,000 - 100,000",
+       "900,000"
+      ],
+      [
+       "Denominator = 500,000 + 120,000 x 6 / 12",
+       "560,000"
+      ],
+      [
+       "Basic earnings per share = 900,000 / 560,000",
+       "1.61"
+      ]
+     ]
+    },
+    {
+     "type": "calc",
+     "title": "Diluted",
+     "lines": [
+      [
+       "Bond interest = 1,000,000 x 8%",
+       "80,000"
+      ],
+      [
+       "After tax = 80,000 x 75%",
+       "60,000"
+      ],
+      [
+       "Adjusted numerator = 900,000 + 60,000",
+       "960,000"
+      ],
+      [
+       "Adjusted denominator = 560,000 + 80,000",
+       "640,000"
+      ],
+      [
+       "Diluted earnings per share = 960,000 / 640,000",
+       "1.50"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "t": "Because 1.50 is below 1.61 the bonds are dilutive and are included. Had the result been higher than the basic figure they would be anti-dilutive and excluded."
+    },
+    {
+     "type": "calc",
+     "title": "The treasury stock method",
+     "lines": [
+      [
+       "40,000 options, exercise price 20, market price 25",
+       "given"
+      ],
+      [
+       "Proceeds = 40,000 x 20",
+       "800,000"
+      ],
+      [
+       "Shares bought with proceeds = 800,000 / 25",
+       "32,000"
+      ],
+      [
+       "Incremental shares = 40,000 - 32,000",
+       "8,000"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "t": "Had the exercise price been 30 against a market price of 25, the options would be anti-dilutive and no incremental shares added."
+    }
+   ]
+  },
+  {
+   "h_ar": "المصري والدولي ونقاط للحفظ",
+   "h_en": "Egyptian and IFRS, and memory points",
+   "ar": [
+    {
+     "type": "p",
+     "t": "البند في المنهج الرسمي هو نصيب السهم في الأرباح وفق المعيار المصري رقم ٢٢، ومكافئة الدولي IAS 33، والمبادئ واحدة: متوسط مرجح، وأثر رجعي للتجزئة والمنحة، وأساسي ومخفَّض، واستبعاد المضاد للتخفيف."
+    },
+    {
+     "type": "note",
+     "t": "قبل الاعتماد على أي تفصيل خلافي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية، وتعديلات المعيار الدولي بعد إصدار النص المحلي. والتعديلات الدولية هنا تتعلق بالعرض والإفصاح أكثر من جوهر الحساب، فإن اختلفت الصياغة فالمعتمد نص بلد الامتحان."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "البسط = صافي الربح − توزيعات الأسهم الممتازة.",
+      "المقام = المتوسط المرجح بالزمن، لا رصيد نهاية السنة.",
+      "المنحة والتجزئة بأثر رجعي، ويُعدَّل رقم المقارنة.",
+      "الشراء والإصدار النقدي بالوزن الزمني.",
+      "المخفَّض يعدّل البسط والمقام معًا.",
+      "السند القابل للتحويل: أضف الفائدة بعد الضريبة والأسهم الناتجة.",
+      "الخيارات: الأسهم الإضافية = الخيارات × (١ − التنفيذ ÷ السوق).",
+      "الأداة المضادة للتخفيف تُستبعد، ولو أدى ذلك إلى مساواة الرقمين.",
+      "لا تُعرض الخسارة الأساسية والمخفَّضة بغير تمييز؛ الخسارة تُخففها الأدوات عادةً فتكون مضادة للتخفيف."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "خلاصة الأرقام",
+     "head": [
+      "البند",
+      "الرقم"
+     ],
+     "rows": [
+      [
+       "البسط الأساسي",
+       "٩٠٠٬٠٠٠"
+      ],
+      [
+       "المقام الأساسي",
+       "٥٦٠٬٠٠٠"
+      ],
+      [
+       "نصيب السهم الأساسي",
+       "١٫٦١"
+      ],
+      [
+       "نصيب السهم المخفَّض",
+       "١٫٥٠"
+      ],
+      [
+       "الأسهم الإضافية من الخيارات",
+       "٨٬٠٠٠"
+      ]
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "p",
+     "t": "The syllabus item is earnings per share under Egyptian standard 22, whose IFRS equivalent is IAS 33, with the same principles: weighted average, retrospective treatment of splits and bonus issues, basic and diluted, and exclusion of anti-dilutive instruments."
+    },
+    {
+     "type": "note",
+     "t": "Before relying on any disputed detail: check the Egyptian text in force on the Financial Regulatory Authority site, and IFRS amendments issued after the local text. The international amendments here concern presentation and disclosure more than the arithmetic, so where wording differs the exam country's text governs."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Numerator = net profit less preference dividends.",
+      "Denominator = the time-weighted average, never the year-end balance.",
+      "Bonus issues and splits are retrospective, with the comparative restated.",
+      "Cash issues and buybacks take a time weight.",
+      "Dilution adjusts both numerator and denominator.",
+      "Convertible bond: add interest after tax and the shares issued.",
+      "Options: incremental shares = options x (1 - exercise / market).",
+      "An anti-dilutive instrument is excluded, even if that makes the two figures equal.",
+      "A loss is presented separately for basic and diluted, since instruments usually reduce a loss per share and are therefore anti-dilutive."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The figures",
+     "head": [
+      "Item",
+      "Figure"
+     ],
+     "rows": [
+      [
+       "Basic numerator",
+       "900,000"
+      ],
+      [
+       "Basic denominator",
+       "560,000"
+      ],
+      [
+       "Basic earnings per share",
+       "1.61"
+      ],
+      [
+       "Diluted earnings per share",
+       "1.50"
+      ],
+      [
+       "Incremental shares from options",
+       "8,000"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة العرض: الرقمان معًا في قائمة الدخل، ولو كان الثاني مساويًا للأول أو أعلى منه فلا يُعرض المخفَّض لأن الأدوات مضادة للتخفيف.",
+      "ولو كان سعر التنفيذ ٣٠ جنيهًا والسوقي ٢٥، فالخيارات مضادة للتخفيف ولا تُضاف أسهم إضافية.",
+      "قبل الاعتماد على أي تفصيل خلافي: راجع النص المصري الساري على موقع الهيئة العامة للرقابة المالية، وتعديلات المعيار الدولي بعد إصدار النص المحلي. والتعديلات الدولية هنا تتعلق بالعرض والإفصاح أكثر من جوهر الحساب، فإن اختلفت الصياغة فالمعتمد نص بلد الامتحان."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Presentation rule: both figures appear in profit or loss, and where the second is equal to or higher than the first it is not presented, because the instruments are anti-dilutive.",
+      "Had the exercise price been 30 against a market price of 25, the options would be anti-dilutive and no incremental shares added.",
+      "Before relying on any disputed detail: check the Egyptian text in force on the Financial Regulatory Authority site, and IFRS amendments issued after the local text. The international amendments here concern presentation and disclosure more than the arithmetic, so where wording differs the exam country's text governs."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: نصيب السهم رقم واحد لكنه يُحسب بقسمة: الربح العائد لحملة الأسهم العادية مقسومًا على المتوسط المرجح لعدد الأسهم العادية القائمة…",
+      "المتوسط المرجح والإصدار المجاني: الأسهم الصادرة أو المشتراة خلال الفترة تُوزن بالزمن: عدد الأسهم × عدد الأشهر ÷ ١٢.",
+      "المخفَّض: الأسهم المحتملة: الأسهم المحتملة تشمل السندات القابلة للتحويل، والأسهم الممتازة القابلة للتحويل، والخيارات وحقوق الاكتتاب،…",
+      "قاعدة العرض: الرقمان معًا في قائمة الدخل، ولو كان الثاني مساويًا للأول أو أعلى منه فلا يُعرض المخفَّض لأن الأدوات مضادة…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Earnings per share is one figure but it is a division: profit attributable to ordinary shareholders over the weighted average…",
+      "Weighted average and bonus issues: Shares issued or bought back during the period are weighted by time: number of shares times months divided by…",
+      "Diluted: potential ordinary shares: Potential ordinary shares include convertible bonds, convertible preference shares, options and warrants, and…",
+      "Presentation rule: both figures appear in profit or loss, and where the second is equal to or higher than the first it…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
+  }
+ ],
+ "ar": {
+  "title": "نصيب السهم في الأرباح",
+  "sub": "المستوى المتوسط · مادة المحاسبة المالية — البند السابع عشر: المتوسط المرجح لعدد الأسهم، ونصيب السهم الأساسي والمخفَّض، والأسهم المحتملة، والمضاد للتخفيف.",
+  "tree": [
+   {
+    "t": "البسط",
+    "kids": [
+     "صافي الربح",
+     "توزيعات الأسهم الممتازة",
+     "الفائدة بعد الضريبة عند التحويل"
+    ]
+   },
+   {
+    "t": "المقام",
+    "kids": [
+     "المتوسط المرجح",
+     "المنحة والتجزئة بأثر رجعي",
+     "الأسهم الإضافية للخيارات"
+    ]
+   },
+   {
+    "t": "العرض",
+    "kids": [
+     "الأساسي",
+     "المخفَّض",
+     "المضاد للتخفيف",
+     "الإفصاح"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "مقام نصيب السهم هو:",
+    "opts": [
+     "عدد الأسهم نهاية السنة",
+     "المتوسط المرجح لعدد الأسهم خلال الفترة",
+     "عدد الأسهم المصدرة",
+     "رأس المال ÷ القيمة الاسمية"
+    ],
+    "a": 1,
+    "why": "المتوسط المرجح بالزمن."
+   },
+   {
+    "q": "إصدار أسهم منحة خلال السنة يُعالج:",
+    "opts": [
+     "بالوزن الزمني",
+     "بأثر رجعي كأنه وقع من أول الفترة",
+     "بلا أثر",
+     "في السنة القادمة فقط"
+    ],
+    "a": 1,
+    "why": "المنحة لا تجلب موارد، فتُعالج بأثر رجعي ويُعدَّل المقارن."
+   },
+   {
+    "q": "صافي ربح ١٬٠٠٠٬٠٠٠ وتوزيعات ممتازة ١٠٠٬٠٠٠. البسط:",
+    "opts": [
+     "١٬٠٠٠٬٠٠٠",
+     "٩٠٠٬٠٠٠",
+     "١٬١٠٠٬٠٠٠",
+     "٨٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "يُخصم نصيب الأسهم الممتازة."
+   },
+   {
+    "q": "٥٠٠٬٠٠٠ سهم أول العام وإصدار ١٢٠٬٠٠٠ في أول يوليو. المتوسط المرجح:",
+    "opts": [
+     "٦٢٠٬٠٠٠",
+     "٥٦٠٬٠٠٠",
+     "٥٠٠٬٠٠٠",
+     "٦٠٠٬٠٠٠"
+    ],
+    "a": 1,
+    "why": "١٢٠٬٠٠٠ × ٦ ÷ ١٢ = ٦٠٬٠٠٠."
+   },
+   {
+    "q": "السند القابل للتحويل في حساب المخفَّض:",
+    "opts": [
+     "يزيد المقام فقط",
+     "يزيد البسط بالفائدة بعد الضريبة والمقام بالأسهم",
+     "يُستبعد دائمًا",
+     "يزيد البسط فقط"
+    ],
+    "a": 1,
+    "why": "تعديل مزدوج: بسط ومقام."
+   },
+   {
+    "q": "خيارات ٤٠٬٠٠٠ وسعر تنفيذ ٢٠ والسوق ٢٥. الأسهم الإضافية:",
+    "opts": [
+     "٤٠٬٠٠٠",
+     "٣٢٬٠٠٠",
+     "٨٬٠٠٠",
+     "صفر"
+    ],
+    "a": 2,
+    "why": "٤٠٬٠٠٠ − (٨٠٠٬٠٠٠ ÷ ٢٥) = ٨٬٠٠٠."
+   },
+   {
+    "q": "أداة ترفع نصيب السهم عند التحويل:",
+    "opts": [
+     "تدرج في المخفَّض",
+     "مضادة للتخفيف فتُستبعد",
+     "تُعرض منفصلة",
+     "تُحول إلزاميًا"
+    ],
+    "a": 1,
+    "why": "تُستبعد لأن الهدف أسوأ أثر ممكن."
+   },
+   {
+    "q": "الفرق بين النص المصري والنموذج الدولي في نصيب السهم:",
+    "opts": [
+     "المصري يمنع المخفَّض",
+     "المبادئ واحدة، والفروق في العرض والإفصاح",
+     "الدولي يخصم التوزيعات مرتين",
+     "لا يوجد معيار دولي مقابل"
+    ],
+    "a": 1,
+    "why": "EAS 22 وIAS 33 بمبادئ واحدة."
+   }
+  ]
+ },
+ "en": {
+  "title": "Earnings per share",
+  "sub": "Intermediate level · Financial accounting — item seventeen: the weighted average share count, basic and diluted earnings per share, potential ordinary shares, and anti-dilution.",
+  "tree": [
+   {
+    "t": "Numerator",
+    "kids": [
+     "Net profit",
+     "Preference dividends",
+     "Interest after tax on conversion"
+    ]
+   },
+   {
+    "t": "Denominator",
+    "kids": [
+     "Weighted average",
+     "Bonus issues and splits retrospective",
+     "Incremental option shares"
+    ]
+   },
+   {
+    "t": "Presentation",
+    "kids": [
+     "Basic",
+     "Diluted",
+     "Anti-dilutive",
+     "Disclosure"
+    ]
+   }
+  ],
+  "mcq": [
+   {
+    "q": "The denominator of earnings per share is:",
+    "opts": [
+     "The share count at year end",
+     "The weighted average number of shares during the period",
+     "Shares issued",
+     "Capital divided by nominal value"
+    ],
+    "a": 1,
+    "why": "The time-weighted average."
+   },
+   {
+    "q": "A bonus issue during the year is treated:",
+    "opts": [
+     "With a time weight",
+     "Retrospectively, as if it happened at the start",
+     "With no effect",
+     "In the following year only"
+    ],
+    "a": 1,
+    "why": "A bonus issue brings no resources, so it is retrospective and the comparative is restated."
+   },
+   {
+    "q": "Net profit 1,000,000 and preference dividends 100,000. The numerator is:",
+    "opts": [
+     "1,000,000",
+     "900,000",
+     "1,100,000",
+     "800,000"
+    ],
+    "a": 1,
+    "why": "Preference dividends are deducted."
+   },
+   {
+    "q": "500,000 shares at the start and 120,000 issued on 1 July. The weighted average is:",
+    "opts": [
+     "620,000",
+     "560,000",
+     "500,000",
+     "600,000"
+    ],
+    "a": 1,
+    "why": "120,000 x 6 / 12 = 60,000."
+   },
+   {
+    "q": "A convertible bond in the diluted calculation:",
+    "opts": [
+     "Increases the denominator only",
+     "Increases the numerator by after-tax interest and the denominator by the shares",
+     "Is always excluded",
+     "Increases the numerator only"
+    ],
+    "a": 1,
+    "why": "A double adjustment to numerator and denominator."
+   },
+   {
+    "q": "40,000 options, exercise price 20, market 25. Incremental shares are:",
+    "opts": [
+     "40,000",
+     "32,000",
+     "8,000",
+     "Nil"
+    ],
+    "a": 2,
+    "why": "40,000 - (800,000 / 25) = 8,000."
+   },
+   {
+    "q": "An instrument that raises earnings per share on conversion is:",
+    "opts": [
+     "Included in diluted",
+     "Anti-dilutive and excluded",
+     "Presented separately",
+     "Compulsorily converted"
+    ],
+    "a": 1,
+    "why": "It is excluded because the aim is the worst possible effect."
+   },
+   {
+    "q": "The difference between the Egyptian and IFRS earnings per share models:",
+    "opts": [
+     "The Egyptian model prohibits dilution",
+     "The principles are the same, with differences in presentation and disclosure",
+     "IFRS deducts dividends twice",
+     "There is no IFRS counterpart"
+    ],
+    "a": 1,
+    "why": "EAS 22 and IAS 33 share the principles."
+   }
+  ]
+ },
+ "source_ar": "منهج ESAA الرسمي — المستوى المتوسط، مادة المحاسبة المالية، البند السابع عشر: نصيب السهم في الأرباح. المرجع الفني: معيار المحاسبة المصري ٢٢ ومكافئة الدولي IAS 33، والنص المصري الساري يُراجع على موقع الهيئة العامة للرقابة المالية. والأمثلة والأرقام من تأليفنا.",
+ "source_en": "ESAA official syllabus, intermediate level, financial accounting, item seventeen: earnings per share. Technical reference: Egyptian Accounting Standard 22 and its IFRS equivalent IAS 33; the Egyptian text in force is checked on the Financial Regulatory Authority site. Examples and figures are our own."
+}

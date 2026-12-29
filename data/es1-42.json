@@ -439,6 +439,66 @@
      "t": "Add the documentation rule: every piece of evidence is recorded with its source, its date and the conclusion drawn from it. Evidence not documented does not count in the file, even where it was in fact obtained."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الإقرار المكتوب من الإدارة لا يُستخدم بديلًا عن إجراء، بل تأكيدًا لإجراء تم. من يستبدل الفحص بالإقرار يفقد الملاءمة قبل الكفاية.",
+      "المعاينة تعطي دليلًا في لحظة التنفيذ فقط، ولا تثبت أن الإجراء تم في بقية السنة. لهذا تُستكمل بفحص سجلات أو إعادة أداء، ولا تُستخدم وحدها كدليل على تشغيل رقابة على مدار العام.",
+      "القراءة: ١٥٪ بلا رد ليست تحريفًا، بل نقص دليل. و٤٪ فروق ليست ١٦٠٬٠٠٠ تلقائيًا، بل تقدير يخضع لطبيعة الخطأ وسببه. التمييز بين نقص الدليل والتحريف هو نصف الإجابة."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a written representation is not a substitute for a procedure, but a confirmation of one performed. Replacing testing with a representation loses appropriateness before it loses sufficiency.",
+      "Observation gives evidence only at the moment of performance; it does not show the control operated for the rest of the year. It is therefore supplemented by inspecting logs or reperformance, and is never used alone as evidence that a control operated throughout the period.",
+      "The reading: 15% with no reply is not a misstatement but a gap in evidence. And 4% of differences is not automatically 160,000; it is an estimate that depends on the nature and cause of the error. Separating missing evidence from misstatement is half the answer."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: دليل المراجعة هو كل ما يجمع المراجع من معلومات يستند إليها في استنتاجه.",
+      "الإجراءات: الإجراءات سبعة، وكل منها يعطي نوعًا مختلفًا من الدليل.",
+      "قاعدة: الإقرار المكتوب من الإدارة لا يُستخدم بديلًا عن إجراء، بل تأكيدًا لإجراء تم.",
+      "المعاينة تعطي دليلًا في لحظة التنفيذ فقط، ولا تثبت أن الإجراء تم في بقية السنة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Audit evidence is all the information the auditor gathers to support the conclusion.",
+      "Procedures: There are seven procedures, and each yields a different kind of evidence.",
+      "The rule: a written representation is not a substitute for a procedure, but a confirmation of one performed.",
+      "Observation gives evidence only at the moment of performance; it does not show the control operated for the rest of the…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

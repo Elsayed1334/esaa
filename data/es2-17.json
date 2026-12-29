@@ -449,6 +449,66 @@
      ]
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التقرير يذكر أن المهمة لم تُعطِ رأيًا، وأن القارئ يستنتج بنفسه. وإسقاط هذه العبارة يحوّل المهمة إلى ضمان مضلل.",
+      "قاعدة: إن طلب العميل رأيًا، فالمهمة ليست إجراءات متفق عليها بل فحص أو مراجعة، وتُغيَّر الشروط قبل البدء لا بعد إصدار التقرير.",
+      "الدرس: الرقم نفسه (١٠٪ من العينة) لا يقول شيئًا عن المجتمع كله. ومن يقرأ التقرير ليستنتج نسبة الخطأ في كل الفواتير يبني على ما لم يُفحص، والتقرير لا يمنحه ذلك."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: the report states that no opinion is given and that the reader draws their own conclusions. Dropping that sentence turns the engagement into misleading assurance.",
+      "The rule: where the client asks for an opinion, the engagement is not agreed-upon procedures but an examination or a review, and the terms change before work begins rather than after the report is issued.",
+      "The lesson: the number itself, 10% of the sample, says nothing about the population. A reader who infers the error rate across all invoices builds on what was not tested, and the report does not grant that."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: في مهمة الإجراءات المتفق عليها لا يعطي المهني رأيًا ولا استنتاجًا: ينفّذ إجراءات اتفق عليها مع الأطراف، ويبلغ بالنتائج الواقعية…",
+      "الإجراءات والتقرير: والمعيار يطلب أن يكون وصف النتائج دقيقًا بما يكفي ليتمكن القارئ من إعادة الحساب: العينة وحجمها والاستثناءات…",
+      "قاعدة: التقرير يذكر أن المهمة لم تُعطِ رأيًا، وأن القارئ يستنتج بنفسه.",
+      "قاعدة: إن طلب العميل رأيًا، فالمهمة ليست إجراءات متفق عليها بل فحص أو مراجعة، وتُغيَّر الشروط قبل البدء لا بعد إصدار…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: In an agreed-upon procedures engagement the practitioner gives no opinion and no conclusion: they perform procedures agreed with…",
+      "Procedures and the report: The standard requires findings described precisely enough for the reader to recompute: the sample, its size,…",
+      "The rule: the report states that no opinion is given and that the reader draws their own conclusions.",
+      "The rule: where the client asks for an opinion, the engagement is not agreed-upon procedures but an examination or a…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

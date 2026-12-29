@@ -303,6 +303,66 @@
      "t": "The reading: 1,000,000 is materiality in the example, and the 500 hours follow risk rather than the size of the caption. Reallocation is a response, not a planning failure."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التخطيط يوثَّق قبل التنفيذ ويُحدَّث عند التغير. خطة مكتوبة بعد انتهاء العمل ليست تخطيطًا بل وصفًا.",
+      "وسؤال متكرر: هل يمكن تغيير الخطة بعد بدء العمل؟ نعم ويجب؛ فالخطة أداة لا عقد. لكن التغيير يُوثّق بسببه.",
+      "القراءة: ١٬٠٠٠٬٠٠٠ حد الجوهري في المثال، و٥٠٠ ساعة موزعة على الخطر لا على حجم البند. وإعادة التوزيع استجابة لا فشل تخطيط."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: planning is documented before execution and updated on change. A plan written after the work is a description, not planning.",
+      "A recurring question: may the plan change once work has started? Yes, and it should; the plan is a tool, not a contract. The change is documented with its reason.",
+      "The reading: 1,000,000 is materiality in the example, and the 500 hours follow risk rather than the size of the caption. Reallocation is a response, not a planning failure."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التخطيط ليس ورقة تُملأ قبل العمل، بل قرارات: أين الخطر؟",
+      "التفصيل: التخطيط يبدأ بفهم المنشأة وبيئتها، ثم السياسات المحاسبية، ثم تقييم الخطر على مستوى القوائم ومستوى البند.",
+      "قاعدة: التخطيط يوثَّق قبل التنفيذ ويُحدَّث عند التغير.",
+      "وسؤال متكرر: هل يمكن تغيير الخطة بعد بدء العمل؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Planning is not a form completed before the work but a set of decisions: where is the risk, what is materiality, how much time…",
+      "The detail: Planning starts with understanding the entity and its environment, then its accounting policies, then…",
+      "The rule: planning is documented before execution and updated on change.",
+      "A recurring question: may the plan change once work has started? Yes, and it should; the plan is a tool, not a contract.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

@@ -428,6 +428,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: ثلاثة بنود تجمعها فكرة واحدة: أن بيئة المراجعة تغيّرت.",
+      "المراجعة في ظل التشغيل الإلكتروني: في النظم الإلكترونية ينتقل الدليل من الورق إلى السجلات والملفات، وتتغير الرقابة من الفصل بين الأشخاص إلى ضبط…",
+      "مراجعة البيئة: مراجعة البيئة تعني فحص الالتزام بالقوانين البيئية والإفصاح عن التكاليف والالتزامات البيئية (مخصصات إعادة…",
+      "المشكلات المعاصرة: المشكلات المعاصرة تشمل: توقعات الجمهور بعد الأزمات، وجودة المعلومات غير المالية، والتحول الرقمي والأمن…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Three items share one idea: the audit environment changed.",
+      "Auditing under electronic processing: In electronic systems evidence moves to records and files, and control moves from segregation of people to…",
+      "Environmental audit: An environmental audit examines compliance with environmental law and the disclosure of environmental costs…",
+      "Contemporary issues: Contemporary issues include public expectations after crises, quality of non-financial information,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

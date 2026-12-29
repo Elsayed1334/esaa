@@ -600,6 +600,34 @@
      "t": "Five formulas and six rules, and the questions turn on what is deductible, the income type and the base."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "أنواع الإيرادات الخاضعة: ستة أنواع: الأجور والمرتبات وما في حكمها، وأرباح النشاط التجاري والصناعي، وإيرادات المهن غير التجارية…",
+      "التكاليف واجبة الخصم وغير الواجبة: الخصم ليس حقًا مطلقًا: التكلفة تُخصم إذا كانت مرتبطة بالنشاط ولازمة لإنتاجه الإيراد، ومستندة، ولم تكن محظورة…",
+      "الوعاء والمعالجة بالأرقام: الوعاء = الإيراد الخاضع − التكاليف الواجبة الخصم − الإعفاءات.",
+      "الالتزام الإجرائي والملف الضريبي: الالتزام ليس السداد فقط: فتح ملف ضريبي، واستخراج البطاقة الضريبية، وتقديم الإقرارات في مواعيدها، والاحتفاظ…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The taxable income types: Six types: salaries and the like, profits of commercial and industrial activity, income of non-commercial…",
+      "Deductible and non-deductible costs: Deduction is not an absolute right: a cost is deducted when it is related to the activity, needed to produce…",
+      "The base and the working: The base is taxable income less deductible costs less exemptions, then the applicable rate schedule is applied.",
+      "Compliance and the tax file: Compliance is not payment alone: opening a tax file, obtaining the tax card, filing returns on time, keeping…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

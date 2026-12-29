@@ -444,6 +444,34 @@
      "t": "The total return formula carries the item."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: أسواق رأس المال مكان انتقال الأموال من من لديه فائض إلى من لديه مشروع.",
+      "أنواع الأسواق والأدوات: الأسواق أنواع: سوق إصدار وسوق تداول، وسوق نقد وسوق رأسمال، وسوق منظم وسوق خارج المقصورة.",
+      "مؤسسات السوق والوسطاء: السوق يحتاج مؤسسات: بورصة تنظم التداول، وشركة إيداع وتسوية، وشركات سمسرة، ومديرو محافظ، وبنوك أمينة، ووكالات…",
+      "جودة السوق ومؤشراته: جودة السوق تُقاس بالسيولة والعمق والشفافية وكفاءة التسعير وحماية المستثمر.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Capital markets move funds from surplus units to projects: a primary market for issuance, then a secondary market for trading.",
+      "Market types and instruments: Markets split into primary and secondary, money and capital, organised and off-market; instruments include…",
+      "Market institutions and intermediaries: Markets need institutions: an exchange, a depository and settlement company, brokers, portfolio managers,…",
+      "Market quality and indices: Market quality is measured by liquidity, depth, transparency, pricing efficiency and investor protection;…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

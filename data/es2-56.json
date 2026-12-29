@@ -303,6 +303,66 @@
      "t": "The reading: same activity, same inputs, but the exemption blocked 42,000 of credit so it became a cost. An exemption is cheaper for the consumer and dearer for the business, which is the essence of its difference from a zero rate."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: الإعفاء ليس «سعرًا صفريًا»؛ الفرق أن الخصم على المدخلات المرتبطة بالسلعة المعفاة لا يُسترد. ومن هنا تنشأ معظم أخطاء التطبيق.",
+      "وسؤال متكرر: هل تُخصم ضريبة المدخلات المرتبطة بسلعة معفاة؟ لا. والاختبار يميل لسؤال الخصم لا لسؤال السعر.",
+      "القراءة: نفس النشاط ونفس المدخلات، لكن الإعفاء منع خصم ٤٢٬٠٠٠ فصارت تكلفة. الإعفاء أرخص للمستهلك وأغلى للمنشأة، وهذا جوهر الفرق بينه وبين السعر الصفري."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: an exemption is not a zero rate; the difference is that input tax on goods and services used for the exempt supply is not recovered. That is where most application errors begin.",
+      "A recurring question: is input tax on goods used for an exempt supply creditable? No. Exams tend to test the credit, not the rate.",
+      "The reading: same activity, same inputs, but the exemption blocked 42,000 of credit so it became a cost. An exemption is cheaper for the consumer and dearer for the business, which is the essence of its difference from a zero rate."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: في مصر ضريبتان مختلفتان تُخلطان كثيرًا: الضريبة على القيمة المضافة بسعرها العام، وضريبة الجدول التي تُفرض على سلع وخدمات بعينها…",
+      "التفصيل: الضريبة على القيمة المضافة تُفرض على الفرق الذي تضيفه كل مرحلة، فيُخصم ما سُدد على المدخلات من الضريبة على…",
+      "قاعدة: الإعفاء ليس «سعرًا صفريًا»؛ الفرق أن الخصم على المدخلات المرتبطة بالسلعة المعفاة لا يُسترد.",
+      "وسؤال متكرر: هل تُخصم ضريبة المدخلات المرتبطة بسلعة معفاة؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Egypt has two different taxes that are often confused: value added tax at its general rate, and schedule tax charged on specific…",
+      "The detail: Value added tax is charged on the value each stage adds, so tax paid on inputs is credited against tax on…",
+      "The rule: an exemption is not a zero rate; the difference is that input tax on goods and services used for the exempt…",
+      "A recurring question: is input tax on goods used for an exempt supply creditable? No.",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

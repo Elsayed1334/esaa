@@ -682,6 +682,34 @@
      "t": "Six formulas and six rules, and the questions turn on computing the score, reading the zones and ranking the warning ratios."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "مراحل الفشل ومؤشراته: أربع مراحل متتابعة: مرحلة كامنة يظهر فيها ضعف الإدارة والربحية، ثم نقص السيولة، ثم العجز عن الوفاء…",
+      "النسب المنبهة: أربع عائلات من النسب تكشف المسار: السيولة، والمديونية، والربحية،…",
+      "نموذج التمان للدرجة المجمعة: نموذج التمان يجمع خمس نسب بأوزان إلى درجة واحدة: رأس المال العامل إلى الأصول، والأرباح المحتجزة إلى الأصول،…",
+      "وسائل العلاج والإنقاذ: التدخل يبدأ مبكرًا: خفض التكاليف غير المنتجة، وتحصيل المستحقات، وإعادة جدولة الديون، وبيع أصول غير أساسية،…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The stages of failure and their indicators: Four stages follow: a latent stage of weak management and profitability, then a liquidity shortage, then…",
+      "The warning ratios: Four families of ratios reveal the path: liquidity, leverage, profitability and…",
+      "The Altman composite score: The Altman model combines five ratios with weights into one score: working capital to assets, retained…",
+      "Treatment and rescue: Intervention starts early: cutting unproductive cost, collecting receivables, rescheduling debt, selling…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

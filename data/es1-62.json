@@ -319,6 +319,66 @@
      "t": "The reading: 500,000 is the projected misstatement from a sample of 100, and the judgement moves with materiality. The schedule is the basis, not an impression."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: المصادقة الخارجية دليل أقوى من مستند داخلي، لكنها لا تكفي وحدها: تُستخدم مع إجراءات أخرى لا بدلًا منها.",
+      "وسؤال متكرر: ماذا لو رفض العميل المصادقة؟ تُستخدم إجراءات بديلة، ويُوثّق الرفض وأثره على تقييم الخطر.",
+      "القراءة: ٥٠٠٬٠٠٠ تقدير التحريف من عينة ١٠٠، والحكم يتغير بتغير حد الجوهري. والجدول هو الأساس لا الانطباع."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: external confirmation is stronger evidence than an internal document, but it is not enough alone; it is used with other procedures, not instead of them.",
+      "A recurring question: what if the client refuses confirmation? Alternative procedures are used, and the refusal and its effect on risk are documented.",
+      "The reading: 500,000 is the projected misstatement from a sample of 100, and the judgement moves with materiality. The schedule is the basis, not an impression."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: مراجعة بنود القوائم تعني اختبار كل رقم من الأسفل للأعلى: هل البند موجود؟",
+      "التفصيل: لكل بند إجراءاته: المصادقات للمدينين، والجرد للمخزون، والبحث عن الالتزامات غير المسجلة للدائنين، واختبار…",
+      "قاعدة: المصادقة الخارجية دليل أقوى من مستند داخلي، لكنها لا تكفي وحدها: تُستخدم مع إجراءات أخرى لا بدلًا منها.",
+      "وسؤال متكرر: ماذا لو رفض العميل المصادقة؟",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Auditing statement captions means testing each figure bottom-up: does the item exist, does it belong to the entity, is it valued…",
+      "The detail: Each caption has its procedures: confirmations for receivables, a count for inventory, a search for…",
+      "The rule: external confirmation is stronger evidence than an internal document, but it is not enough alone; it is used…",
+      "A recurring question: what if the client refuses confirmation? Alternative procedures are used, and the refusal and its…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

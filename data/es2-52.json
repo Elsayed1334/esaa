@@ -339,6 +339,66 @@
      "t": "For the exam: a question on current developments is answered by a principle, not a detail. Is the information verifiable? Is it comparable? Does it change a decision? Those three answers settle its value."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: أي معلومة جديدة تبقى بلا قيمة لو مش قابلة للتحقق. فالاتجاه العام مش «معلومات أكتر»، لكن «معلومات موثقة وقابلة للمقارنة».",
+      "والمصدر الرسمي: معايير الإفصاح عن الاستدامة تُقرأ من موقع مؤسسة IFRS: https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ — ولا ننقل نصوصها هنا.",
+      "والقاعدة: الإفصاح الجيد يقول المنهج والافتراض وحدود عدم اليقين. رقم بلا منهج هو رأي مكتوب بصيغة رقم."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: new information is worth nothing unless it can be verified. The direction is not more information but information that is documented and comparable.",
+      "The official source: the sustainability disclosure standards are read from the IFRS Foundation site: https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ - we do not reproduce their text here.",
+      "The rule: good disclosure states the method, the assumption and the limits of uncertainty. A number with no method is an opinion written as a figure."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: التقارير المالية مش واقفة: فيه أربع حركات كبرى بتغيّر شكلها الآن — تقارير الاستدامة، والتقارير الرقمية، والتكامل بين القوائم…",
+      "التفصيل: تقارير الاستدامة انتقلت من تقارير تطوعية إلى معايير: مجلس معايير الاستدامة الدولية (ISSB) أصدر معياري الإفصاح…",
+      "قاعدة: أي معلومة جديدة تبقى بلا قيمة لو مش قابلة للتحقق.",
+      "والمصدر الرسمي: معايير الإفصاح عن الاستدامة تُقرأ من موقع مؤسسة IFRS:…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: Financial reporting is not standing still: four movements are reshaping it now - sustainability reporting, digital reporting,…",
+      "The detail: Sustainability reporting has moved from voluntary reports to standards: the International Sustainability…",
+      "The rule: new information is worth nothing unless it can be verified.",
+      "The official source: the sustainability disclosure standards are read from the IFRS Foundation site:…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

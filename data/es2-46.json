@@ -492,6 +492,34 @@
      "t": "Six rules."
     }
    ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "المبالغ المعالجة خارج قائمة الدخل: بعض المبالغ تُعالج محاسبيًا في الدخل الشامل أو حقوق الملكية (فروق ترجمة، إعادة تقييم، أرباح فروق تسوية).",
+      "إيرادات الاستثمارات والأدوات المالية: المعالجة تختلف بحسب نوع الورقة: أرباح توزيعات، وأرباح رأسمالية من بيع أوراق مالية، وعوائد أذون وسندات.",
+      "إعفاء التوزيعات بين شركات المجموعة: القانون ٣٠ لسنة ٢٠٢٣ عالج إعفاء التوزيعات بين شركات المجموعة (القابضة والأم والتابعة) لتفادي الازدواج…",
+      "الأوعية المستقلة: بعض الإيرادات تُحاسب في وعاء مستقل بذاته (مثل عوائد أذون وسندات الخزانة)، فلا تُجمع مع وعاء النشاط، ولا تُخفف…",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "Amounts outside profit or loss: Some amounts are taken to other comprehensive income or equity: translation differences, revaluation, prior…",
+      "Investment and financial instrument income: Treatment differs by instrument: dividends, capital gains on sale, and treasury bill or bond yields, with…",
+      "Intra-group distributions: Law 30 of 2023 addressed exempting intra-group distributions (holding, parent, subsidiary) to avoid economic…",
+      "Separate bases: Some income is computed on a separate base, such as treasury bill and bond yields, and cannot absorb activity…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {

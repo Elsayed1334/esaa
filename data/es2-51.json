@@ -391,6 +391,66 @@
      "t": "Remember that the exam tends to hinge on one question: is the change a policy change or an estimate? The answer fixes everything after it: the number, the entry, the disclosure and the comparative."
     }
    ]
+  },
+  {
+   "h_ar": "المعادلات والقوانين",
+   "h_en": "Formulas and rules",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "قاعدة: التغيير في السياسة يُقاس كأنه كان مطبقًا من الأول. والتغيير في التقدير نتيجة معلومة جديدة، فلا يصح تحميله للسنوات السابقة.",
+      "والإفصاح شرط: طبيعة التغيير، وسببه، ومبلغ التعديل في كل بند متأثر، ومبلغ التعديل على ربحية السهم إن كانت معروضة. بلا هذه الأرقام يصبح التغيير غير قابل للتحقق.",
+      "القراءة: تغيير سعر الضريبة أعاد قياس الالتزام فورًا، وتغيير العمر الإنتاجي عدّل الإهلاك من تاريخه فقط. لو عُومل الثاني بأثر رجعي لكان تعديل أرباح سابقة بلا سبب."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "هذه قواعد الفصل كما وردت في متنه، مجموعة في مكان واحد للمراجعة السريعة."
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The rule: a policy change is measured as if it had always applied. An estimate changes because new information arrived, so it is not charged to earlier years.",
+      "Disclosure is not optional: the nature of the change, why it was made, the amount adjusted in each affected caption, and the effect on earnings per share where presented. Without those numbers the change cannot be verified.",
+      "The reading: the tax rate change remeasured the liability immediately, and the useful life change adjusted depreciation from its own date only. Treating the second retrospectively would adjust earlier profits with no cause."
+     ]
+    },
+    {
+     "type": "note",
+     "t": "These are the chapter's rules as stated in its body, gathered in one place for a quick review."
+    }
+   ]
+  },
+  {
+   "h_ar": "ملخص",
+   "h_en": "Summary",
+   "ar": [
+    {
+     "type": "ul",
+     "items": [
+      "الفكرة: لما يتغيّر تشريع محاسبي أو معيار، السؤال مش «إيه الرقم الجديد» بس، لكن «إيه اللي يتعمل في الأرقام القديمة».",
+      "التفصيل: الأثر الرجعي يمر بثلاث خطوات: احسب الفرق التراكمي في بداية أول فترة معروضة، اعدّل الأرصدة الافتتاحية (الأرباح…",
+      "قاعدة: التغيير في السياسة يُقاس كأنه كان مطبقًا من الأول.",
+      "والإفصاح شرط: طبيعة التغيير، وسببه، ومبلغ التعديل في كل بند متأثر، ومبلغ التعديل على ربحية السهم إن كانت معروضة.",
+      "راجع الشجرة أعلى الصفحة قبل المذاكرة، ثم اختبر نفسك بأسئلة الفصل أدناه."
+     ]
+    }
+   ],
+   "en": [
+    {
+     "type": "ul",
+     "items": [
+      "The idea: When an accounting rule or standard changes, the question is not only what the new number is but what happens to the old numbers.",
+      "The detail: Retrospective treatment runs in three steps: compute the cumulative difference at the start of the earliest…",
+      "The rule: a policy change is measured as if it had always applied.",
+      "Disclosure is not optional: the nature of the change, why it was made, the amount adjusted in each affected caption,…",
+      "Review the tree at the top before studying, then test yourself with the chapter questions below."
+     ]
+    }
+   ]
   }
  ],
  "ar": {
