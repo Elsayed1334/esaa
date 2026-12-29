@@ -25,12 +25,12 @@ PARTS = [
      ('es1-40','التحليل المالي وتفسير القوائم','Financial analysis and interpretation of statements')
    ]},
    {'k':'B','ar':'المراجعة','en':'Auditing','pct':'—','topics':[
-     ('es1-02','المراجعة: الإطار والأدلة والتقرير','Auditing: framework, evidence and the report'),
+     ('es1-02','الإطار والأدلة والتقرير — نظرة عامة','Framework, evidence and report - an overview'),
      ('es1-09','المراجعة: الغش والقوانين والتواصل مع الحوكمة','Auditing: fraud, laws and communication with governance'),
-     ('es1-10','المراجعة: إجراءات الأدلة والعينة والتحريفات','Auditing: evidence procedures, sampling and misstatements'),
-     ('es1-11','المراجعة: التخطيط وتقييم المخاطر ومراجعة البنود','Auditing: planning, risk assessment and testing the items'),
-     ('es1-12','المراجعة: استخدام عمل الآخرين وتقرير المراجع','Auditing: using the work of others and the audit report'),
-     ('es1-13','المراجعة: الأحداث اللاحقة والمهام الخاصة والأطراف ذات العلاقة','Auditing: subsequent events, special engagements and related parties'),
+     ('es1-10','إجراءات الأدلة والعينة والتحريفات — نظرة عامة','Evidence procedures, sampling and misstatements - an overview'),
+     ('es1-11','التخطيط وتقييم المخاطر ومراجعة البنود — نظرة عامة','Planning, risk assessment and item testing - an overview'),
+     ('es1-12','استخدام عمل الآخرين والتقرير — نظرة عامة','Using others work and the report - an overview'),
+     ('es1-13','الأحداث اللاحقة والمهام الخاصة والأطراف — نظرة عامة','Subsequent events, special engagements and related parties - an overview'),
      ('es1-14','المراجعة: واجبات المراجع ومسؤولياته والآداب المهنية','Auditing: auditor duties, liability and professional ethics'),
      ('es1-41','المراجعة: أهداف ومسؤوليات مراجعة القوائم المالية','Auditing: objectives and responsibilities of the audit'),
      ('es1-42','المراجعة: أدلة المراجعة','Auditing: audit evidence'),
@@ -52,6 +52,11 @@ PARTS = [
      ('es1-17','التكاليف: تحليل التعادل ومفاهيم التكلفة للقرارات','Break-even analysis and cost concepts for decisions'),
      ('es1-18','التكاليف: محاسبة المسؤولية وأسعار التحويل','Responsibility accounting and transfer pricing'),
      ('es1-59','التكاليف: أسعار التحويل','Costing: transfer pricing'),
+     ('es1-60','الإطار العام لعمليات التأكد','The general framework of assurance engagements'),
+     ('es1-61','تخطيط المراجعة','Planning the audit'),
+     ('es1-62','مراجعة بنود القوائم المالية','Auditing statement captions'),
+     ('es1-63','استخدام عمل الآخرين','Using the work of others'),
+     ('es1-64','الأحداث اللاحقة لتاريخ القوائم','Events after the reporting date'),
      ('es1-19','التكاليف: التنبؤ بالفشل المالي والاقتصادي','Predicting financial failure')
    ]},
    {'k':'D','ar':'الضرائب','en':'Taxation','pct':'—','topics':[
